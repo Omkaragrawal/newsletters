@@ -1,0 +1,27 @@
+---
+title: "Uber’s AI infra, from the inside"
+source: "The Pragmatic Engineer"
+date: 2026-10-14
+topic: ai-engineering
+tags: [llm-gateway, coding-agents, ai-spend, code-review, developer-productivity, case-study]
+link: "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside"
+---
+
+## Summary
+
+This podcast write-up with Uber Distinguished Engineer Uday Kiran Medisetty covers how Uber's internal developer tooling became the base for its AI agent setup. Uber built many systems in-house because nothing existed at its scale (service ownership tracking, the M3DB metrics store, the Cadence workflow engine, a combined feature flag and experimentation platform), and cities are a first-class concept down to infrastructure. Since 2023 every AI feature goes through a single model gateway that adds security checks, latency tracking, per-user spend tracking and audit logs, and a wrapper lets engineers switch between coding agent harnesses while keeping their settings. The episode also covers spend tiers, AI-assisted code review with risk scores, a CI overload caused by agent-generated PRs, and how Uber now tags PRs by type instead of measuring PR velocity.
+
+## Key takeaways
+
+- A single model gateway makes products vendor-agnostic and gives one place for guardrails, latency monitoring, spend tracking and audit logs.
+- Uber uses spend tiers per engineer with manager sign-off for more, plus a tool that suggests ways to cut token use; token costs dropped about 50% in a few months.
+- Humans still review every PR, but AI review, screenshots or videos and a risk score arrive first so reviewers know how much attention a change needs.
+- CI jobs more than doubled in a year; cheap checks (lint, build rules) moved into a local validate step agents run before opening a PR.
+- PR counts are a weak metric with agents; tagging PRs as feature, bugfix, maintenance, testing or docs shows where effort goes.
+- Engineering work shifts towards building good context for agents, multitasking across parallel tasks, and verifying output.
+- Years of investment in dev environments, service registries and tracing made the agent tooling fast to build: what helps engineers also helps agents.
+
+## Worth learning next
+
+- Put an LLM gateway (for example LiteLLM or a small Node.js proxy) in front of model calls in your services to centralise keys, retries, logging and cost per team.
+- Look at Temporal (the successor to Cadence) for durable multi-step workflows that would otherwise need hand-built Kafka consumers and retry state.

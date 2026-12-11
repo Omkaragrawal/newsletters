@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-20 notes, newest first.
+34 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -24,3 +24,17 @@
 | 2026-11-17 | [Day 85: The API Gateway Problem — Putting a Front Door on Six Services](../backend-apis/2026-11-17-sdcourse-api-gateway-front-door-six-services.md) | Hands On System Design (sdcourse) | `api-gateway` `idempotency` `circuit-breaker` `pagination` `rfc-7807` |
 | 2026-11-16 | [How DNS Actually Resolves a Name](../backend-apis/2026-11-16-thecodinggopher-how-dns-resolves-a-name.md) | The Coding Gopher | `dns` `networking` `caching` `ttl` `migrations` |
 | 2026-11-12 | [Day 85: Bot Ecosystem - Designing the API for External Bots](../backend-apis/2026-11-12-javatsc-bot-ecosystem-webhook-api.md) | Build Discord With Java (javatsc) | `webhooks` `circuit-breaker` `hmac` `timeouts` `fault-isolation` |
+| 2026-11-10 | [The Hidden Gatekeepers of the AI Agent Ecosystem](../backend-apis/2026-11-10-ipenewsletter-hidden-gatekeepers-ai-agent-ecosystem.md) | Last Week in Plain English | `api-design` `coding-agents` `developer-experience` `mcp` `webhooks` |
+| 2026-11-09 | [Beyond REST: 8 API Communication Patterns and Their Trade-offs](../backend-apis/2026-11-09-designgurus-8-api-communication-patterns.md) | System Design Nuggets | `rest` `grpc` `graphql` `webhooks` `api-design` |
+| 2026-11-08 | [Polling vs WebSockets vs SSE](../backend-apis/2026-11-08-systemdesignfromscratch-polling-websockets-sse.md) | System Design From Scratch | `websockets` `sse` `polling` `real-time` |
+| 2026-11-05 | [429s, Webhook Storms, and the Wrong Fix](../backend-apis/2026-11-05-systemdesignclassroom-429s-webhook-storms-wrong-fix.md) | System Design Classroom | `rate-limiting` `webhooks` `concurrency` `queueing-theory` `token-bucket` |
+| 2026-11-04 | [Day 83: Image Processing - Building an Image Proxy to Resize Uploads on the Fly](../backend-apis/2026-11-04-javatsc-day-83-image-proxy-resize.md) | Build Discord With Java | `load-shedding` `backpressure` `concurrency` `thread-pools` |
+| 2026-11-03 | [Indie Developers Have Leverage. Here's How to Use It.](../backend-apis/2026-11-03-ipenewsletter-indie-developers-leverage-agent-ready.md) | Last Week in Plain English | `api-design` `coding-agents` `idempotency` `developer-experience` |
+| 2026-10-24 | [Coding Challenge #142 - Software KVM](../backend-apis/2026-10-24-codingchallenges-142-software-kvm.md) | Coding Challenges | `coding-challenge` `networking` `heartbeats` `protocol-design` |
+| 2026-10-23 | [Day 80: Push Notifications - Queuing for a Server You Don't Control](../backend-apis/2026-10-23-javatsc-day-80-push-notifications-queuing.md) | Build Discord With Java | `notifications` `rate-limiting` `token-bucket` `retries` `bounded-queues` |
+| 2026-10-20 | [Your Next User Is a Coding Agent. Will It Pick Your Product?](../backend-apis/2026-10-20-ipenewsletter-next-user-is-a-coding-agent.md) | Last Week in Plain English | `sdk-design` `mcp` `api-design` `opentelemetry` `coding-agents` `authentication` |
+| 2026-10-20 | [Deloitte USI Java Full-Stack Interview Experience](../backend-apis/2026-10-20-pragmaticengineers-deloitte-java-full-stack-interview.md) | Pragmatic Engineers | `interview-prep` `jvm` `kafka` `microservices` `n-plus-one` `resilience` |
+| 2026-10-19 | [The Story Behind Creating DNS | Paul Mockapetris](../backend-apis/2026-10-19-ryanlpeterman-story-behind-creating-dns.md) | Developing Dev | `dns` `networking` `caching` `distributed-systems` `ttl` |
+| 2026-10-18 | [MUST-KNOW Concurrency Concepts for System Design Interviews](../backend-apis/2026-10-18-systemdesignfromscratch-must-know-concurrency-concepts.md) | System Design From Scratch | `concurrency` `threads` `locking` `deadlocks` `thread-pools` `system-design-interview` |
+| 2026-10-17 | [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](../backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md) | System Design One | `http` `http3` `quic` `networking` `performance` |
+| 2026-10-15 | [HTTP1 vs HTTP2 vs HTTP3 (Part 1)](../backend-apis/2026-10-15-systemdesignone-http1-vs-http2-vs-http3-part-1.md) | System Design One | `http` `networking` `performance` `http-caching` `tls` `nginx` |

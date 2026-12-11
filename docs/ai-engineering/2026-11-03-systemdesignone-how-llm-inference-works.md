@@ -1,0 +1,25 @@
+---
+title: "How LLM Inference Works"
+source: "System Design One"
+date: 2026-11-03
+topic: ai-engineering
+tags: [llm-inference, kv-cache, streaming, tokenization]
+link: "https://newsletter.systemdesign.one/p/how-llm-inference-works"
+---
+
+## Summary
+
+Follows a single chat request ("Why is the sky blue?") through an LLM serving system: tokenization, the context window, prefill, decode, and streaming back to the browser. It explains why prefill is parallel across prompt tokens while decode is sequential and memory-bound, and how the KV cache avoids recomputing keys and values for earlier tokens. The free part ends where the multi-user memory and batching problems begin (the rest is subscriber-only).
+
+## Key takeaways
+
+- Tokenizers (BPE, SentencePiece) turn text into integer token IDs; pricing, context limits and speed are all measured in tokens.
+- The context window holds system prompt, history, retrieved docs and tool definitions too; apps must trim, summarize or retrieve when it fills, and long prompts cost more compute and memory.
+- Prefill processes all prompt tokens in parallel, builds the KV cache, and dominates Time to First Token along with queueing and network time.
+- Decode is autoregressive: one token per step, reusing cached keys/values and repeatedly reading the model weights, which makes memory bandwidth the bottleneck.
+- Streaming (usually Server-Sent Events, or WebSockets for two-way cases like voice) improves perceived latency, not generation speed; buffering several tokens per chunk trades smoothness for less overhead.
+
+## Worth learning next
+
+- Implement an SSE streaming endpoint in Node.js that proxies an LLM provider's token stream with backpressure handling.
+- Continuous batching and PagedAttention (vLLM), covered in the follow-up "How LLM Inference Works at Scale".

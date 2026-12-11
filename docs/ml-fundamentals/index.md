@@ -1,6 +1,6 @@
 # ML fundamentals
 
-19 notes, newest first.
+46 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -23,3 +23,30 @@
 | 2026-11-16 | [AI Agent Engineering Interview #45 - The Online Softmax Trick](../ml-fundamentals/2026-11-16-aiinterviewprep-online-softmax-trick.md) | AI Interview Prep | `softmax` `flash-attention` `numerical-stability` `gpu` `inference` |
 | 2026-11-13 | [Where RLHF actually gets expensive](../ml-fundamentals/2026-11-13-newline-where-rlhf-gets-expensive.md) | newline (fullstack.io) | `rlhf` `dpo` `llm-training` `alignment` |
 | 2026-11-11 | [16 Policy Optimization Methods for LLM Training](../ml-fundamentals/2026-11-11-avichawla-16-policy-optimization-methods-llm.md) | Daily Dose of Data Science | `reinforcement-learning` `rlhf` `grpo` `kv-cache` `llm-training` |
+| 2026-11-09 | [Issue #147 - Reinforcement Learning Explained with a Practical Python Example](../ml-fundamentals/2026-11-09-mlpills-147-reinforcement-learning-python.md) | Machine Learning Pills | `reinforcement-learning` `q-learning` `rlhf` `reward-design` |
+| 2026-11-09 | [AI Agent Engineering Interview #38 - The Goodhart Machine Trap](../ml-fundamentals/2026-11-09-aiinterviewprep-goodhart-machine-trap.md) | AI Interview Prep | `evaluation` `reward-hacking` `agents` `interview-prep` `llm-training` |
+| 2026-11-07 | [7 MoE routing strategies in production, clearly explained](../ml-fundamentals/2026-11-07-avichawla-7-moe-routing-strategies.md) | Daily Dose of Data Science | `mixture-of-experts` `inference` `load-balancing` `llm-inference` |
+| 2026-11-03 | [12 Optimizers for Training Neural Networks, clearly explained!](../ml-fundamentals/2026-11-03-avichawla-12-optimizers-training-neural-networks.md) | Daily Dose of Data Science | `llm-training` `gpu` `benchmarking` `agent-memory` |
+| 2026-11-02 | [How Nvidia's New Nemotron Model Works](../ml-fundamentals/2026-11-02-bytebytego-how-nvidia-nemotron-model-works.md) | ByteByteGo | `model-architecture` `mixture-of-experts` `kv-cache` `speculative-decoding` `quantization` |
+| 2026-10-29 | [Latent Reasoning vs. Chain-of-Thought: How Models Think and Learn New Tasks](../ml-fundamentals/2026-10-29-llmsresearch-latent-reasoning-vs-chain-of-thought.md) | LLMs Research | `chain-of-thought` `looped-models` `test-time-compute` `reasoning-models` `kv-cache` |
+| 2026-10-29 | [Advanced NLP Interview #14 - The Silent LaTeX Extraction Trap](../ml-fundamentals/2026-10-29-aiinterviewprep-silent-latex-extraction-trap.md) | AI Interview Prep | `llm-training` `data-pipelines` `interview-prep` `debugging` |
+| 2026-10-28 | [Advanced NLP Interview #13 - The Step-Function Accuracy Trap](../ml-fundamentals/2026-10-28-aiinterviewprep-step-function-accuracy-trap.md) | AI Interview Prep | `llm-evaluation` `scaling-laws` `interview-prep` `metrics` |
+| 2026-10-27 | [Why Temperature 0 Isn't Deterministic in LLM Inference](../ml-fundamentals/2026-10-27-avichawla-temperature-0-not-deterministic.md) | Daily Dose of Data Science | `llm-inference` `floating-point` `batching` `vllm` `evals` |
+| 2026-10-27 | [Advanced NLP Interview #12 - The Attention Slicing Trap](../ml-fundamentals/2026-10-27-aiinterviewprep-attention-slicing-trap.md) | AI Interview Prep | `transformers` `interview-prep` `gpu` `kv-cache` |
+| 2026-10-26 | [Advanced NLP Interview #11 - The Causal Mask Leak](../ml-fundamentals/2026-10-26-aiinterviewprep-causal-mask-leak.md) | AI Interview Prep | `transformers` `interview-prep` `numerical-stability` `floating-point` `testing` |
+| 2026-10-26 | [AI vs ML vs Deep Learning vs LLMs](../ml-fundamentals/2026-10-26-pragmaticengineers-ai-vs-ml-vs-deep-learning-vs-llms.md) | Pragmatic Engineers | `llm-fundamentals` `llm` `model-selection` `interview-prep` |
+| 2026-10-24 | [Advanced NLP Interview #10 - The Absolute Position Cliff](../ml-fundamentals/2026-10-24-aiinterviewprep-absolute-position-cliff.md) | AI Interview Prep | `transformers` `long-context` `kv-cache` `interview-prep` |
+| 2026-10-22 | [What is a Transformer?](../ml-fundamentals/2026-10-22-theaiengineer-what-is-a-transformer.md) | The AI Engineer | `transformers` `llm-fundamentals` `kv-cache` `context-window` `tokenization` |
+| 2026-10-22 | [The 80/20 of AI Concepts](../ml-fundamentals/2026-10-22-systemdesignone-80-20-of-ai-concepts.md) | System Design One | `llm-fundamentals` `mixture-of-experts` `inference-serving` `llm-as-judge` `dpo` `distillation` |
+| 2026-10-22 | [Issue #145 - Regression and Classification in Machine Learning](../ml-fundamentals/2026-10-22-mlpills-regression-vs-classification.md) | Machine Learning Pills | `classification` `evaluation` `model-evaluation` `statistics` |
+| 2026-10-22 | [Advanced NLP Interview #8 - The Sequential Recurrence Trap](../ml-fundamentals/2026-10-22-aiinterviewprep-sequential-recurrence-trap.md) | AI Interview Prep | `transformers` `interview-prep` `parallelism` `gpu` `llm-fundamentals` |
+| 2026-10-20 | [98% GPU Utilization and a 6x Speedup Left on the Table](../ml-fundamentals/2026-10-20-bytesizeddesign-98-percent-gpu-utilization-6x-speedup.md) | Byte-Sized Design | `gpu` `fine-tuning` `performance` `llm-training` `observability` |
+| 2026-10-19 | [Issue #144 - Supervised and Unsupervised Learning Explained](../ml-fundamentals/2026-10-19-mlpills-supervised-unsupervised-learning.md) | Machine Learning Pills | `classification` `clustering` `overfitting` `anomaly-detection` `evaluation` |
+| 2026-10-19 | [Advanced NLP Interview #5 - The Bigram Patch](../ml-fundamentals/2026-10-19-aiinterviewprep-bigram-patch.md) | AI Interview Prep | `classification` `interview-prep` `model-routing` `evaluation` |
+| 2026-10-18 | [Advanced NLP Interview #4 - The Two-Slot Swap](../ml-fundamentals/2026-10-18-aiinterviewprep-two-slot-swap.md) | AI Interview Prep | `transformers` `diffusion-llm` `interview-prep` `model-architecture` |
+| 2026-10-17 | [Advanced NLP Interview #3 - The Softmax Confidence Trick](../ml-fundamentals/2026-10-17-aiinterviewprep-softmax-confidence-trick.md) | AI Interview Prep | `softmax` `classification` `interview-prep` `evaluation` |
+| 2026-10-16 | [Advanced NLP Interview #2 - The State-of-the-Art Mandate](../ml-fundamentals/2026-10-16-aiinterviewprep-state-of-the-art-mandate.md) | AI Interview Prep | `interview-prep` `fine-tuning` `reinforcement-learning` `rlhf` `llm-training` |
+| 2026-10-15 | [Advanced NLP Interview #1 - The Innocent Checkpoint](../ml-fundamentals/2026-10-15-aiinterviewprep-innocent-checkpoint.md) | AI Interview Prep | `interview-prep` `classification` `mlops` `debugging` `tokenization` |
+| 2026-10-14 | [The Terminator Problem: How Teaching an LLM One Bad Habit Can Change Its Behavior](../ml-fundamentals/2026-10-14-bytebytego-terminator-problem-emergent-misalignment.md) | ByteByteGo | `fine-tuning` `alignment` `llm-training` `evals` `guardrails` |
+| 2026-10-13 | [How the Math Used in 19th-Century Heat Physics Helps LLMs Understand Sentences](../ml-fundamentals/2026-10-13-bytebytego-heat-physics-positional-encoding.md) | ByteByteGo | `transformers` `positional-encoding` `llm-fundamentals` `embeddings` |
+| 2026-10-12 | [How to Build Models Without Language, with Logical Intelligence](../ml-fundamentals/2026-10-12-bytebytego-build-models-without-language.md) | ByteByteGo | `model-architecture` `ai-research` `formal-verification` `reasoning` |

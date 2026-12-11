@@ -1,6 +1,6 @@
 # Databases
 
-18 notes, newest first.
+26 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -22,3 +22,11 @@
 | 2026-11-14 | [B-Trees vs LSM Trees](../databases/2026-11-14-thecodinggopher-b-trees-vs-lsm-trees.md) | The Coding Gopher | `b-tree` `lsm-tree` `storage-engines` `write-amplification` `rocksdb` |
 | 2026-11-13 | [Snowflake IDs vs UUIDv7 vs ULIDs](../databases/2026-11-13-thecodinggopher-snowflake-ids-uuidv7-ulids.md) | The Coding Gopher | `primary-keys` `uuid` `b-tree` `indexing` `postgresql` |
 | 2026-11-12 | [How Postgres MVCC Actually Works](../databases/2026-11-12-thecodinggopher-how-postgres-mvcc-works.md) | The Coding Gopher | `postgresql` `mvcc` `vacuum` `isolation-levels` `indexing` |
+| 2026-11-06 | [How Slack Scaled MySQL to 2.3 Million Queries Per Second](../databases/2026-11-06-betterengineers-slack-scaled-mysql-vitess.md) | Better Engineering | `sharding` `case-study` `hot-keys` `zero-downtime` `system-design-interview` |
+| 2026-11-03 | [Sharding vs Partitioning vs Replication: A System Design Interview Guide](../databases/2026-11-03-designgurus-sharding-vs-partitioning-vs-replication.md) | System Design Nuggets | `sharding` `partitioning` `replication` `consistent-hashing` `system-design-interview` |
+| 2026-10-26 | [The Edge Database Revolution: Why the Backend Is Going Global](../databases/2026-10-26-thebackenddevelopers-edge-database-revolution.md) | The Backend Developers | `sqlite` `edge-computing` `crdt` `eventual-consistency` `latency` `conflict-resolution` |
+| 2026-10-19 | [How D1 Manages Millions Of Databases At The Edge](../databases/2026-10-19-hungrymindsdev-d1-millions-of-databases-edge.md) | Hungry Minds | `sqlite` `control-plane` `edge-computing` `multi-tenancy` `eventual-consistency` `heartbeats` |
+| 2026-10-14 | [PostgreSQL vs MySQL in System Design Interviews: Explain Your Choice and Its Trade-offs](../databases/2026-10-14-designgurus-postgresql-vs-mysql-trade-offs.md) | System Design Nuggets | `postgres` `mysql` `indexing` `mvcc` `connection-pooling` `system-design-interview` |
+| 2026-10-12 | [Redis Data Types Explained: 8 Types and When to Use Each](../databases/2026-10-12-designgurus-redis-data-types-explained.md) | System Design Nuggets | `redis` `caching` `data-structures` `message-queues` `rate-limiting` |
+| 2026-10-12 | [Quorum Reads/Writes](../databases/2026-10-12-systemdesignprimer-quorum-reads-writes.md) | System Design Primer | `consistency` `distributed-systems` `dynamo` `latency` |
+| 2026-10-12 | [Airbnb Tested DB Migrations With Real Production Traffic](../databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md) | Hungry Minds | `mysql` `migrations` `testing` `postgres` `digest` |

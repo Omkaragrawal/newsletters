@@ -1,6 +1,6 @@
 # Kafka & messaging
 
-13 notes, newest first.
+27 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -17,3 +17,17 @@
 | 2026-11-17 | [Day 29: Schema Evolution Strategies](../kafka-messaging/2026-11-17-handsonkafka-schema-evolution-compatibility-modes.md) | Hands On Kafka | `kafka` `schema-registry` `avro` `schema-evolution` |
 | 2026-11-14 | [Lesson 76: Connecting Kafka to WebSockets](../kafka-messaging/2026-11-14-handsonkafka-connecting-kafka-to-websockets.md) | Hands On Kafka | `kafka` `websockets` `consumer-groups` `rebalancing` `idempotency` |
 | 2026-11-11 | [Lesson 75: Topic Subscriptions](../kafka-messaging/2026-11-11-handsonkafka-lesson-75-topic-subscriptions.md) | Hands On Kafka | `pub-sub` `websockets` `stomp` `authorization` `memory-leaks` |
+| 2026-11-10 | [Day 27: Avro Serialization & Schema Registry](../kafka-messaging/2026-11-10-handsonkafka-day-27-avro-schema-registry.md) | Hands On Kafka | `kafka` `avro` `schema-registry` `schema-evolution` `spring-boot` |
+| 2026-11-09 | [How Kafka Actually Works](../kafka-messaging/2026-11-09-thecodinggopher-how-kafka-actually-works.md) | The Coding Gopher | `kafka` `partitioning` `consumer-groups` `replication` |
+| 2026-11-06 | [Beyond Kafka and RabbitMQ: 8 Messaging Models for Backend Systems](../kafka-messaging/2026-11-06-designgurus-8-messaging-models-backend.md) | System Design Nuggets | `queues` `pub-sub` `kafka` `at-least-once` `idempotency` |
+| 2026-11-04 | [When Should You Use Kafka? 12 Use Cases and When to Choose Something Simpler](../kafka-messaging/2026-11-04-designgurus-when-to-use-kafka-12-use-cases.md) | System Design Nuggets | `kafka` `cdc` `outbox-pattern` `event-driven` `exactly-once` |
+| 2026-11-04 | [Kafka Has Queues Now. Here's When to Use Them](../kafka-messaging/2026-11-04-handsonkafka-kafka-has-queues-share-groups.md) | Hands On Kafka | `kafka` `consumer-groups` `queues` `retries` `message-queues` |
+| 2026-11-03 | [Day 25: Error Handling & Poison Pills](../kafka-messaging/2026-11-03-handsonkafka-day-25-error-handling-poison-pills.md) | Hands On Kafka | `kafka` `spring-kafka` `error-handling` `consumer` `testcontainers` |
+| 2026-11-01 | [System Design : Change Data Capture Essentials](../kafka-messaging/2026-11-01-systemdesignfromscratch-change-data-capture-essentials.md) | System Design From Scratch | `cdc` `kafka` `wal` `data-pipelines` `search` |
+| 2026-10-30 | [Kafka 4.4 Is Out: The 6 Changes Worth Your Time](../kafka-messaging/2026-10-30-handsonkafka-kafka-4-4-six-changes.md) | Hands On Kafka | `kafka` `kafka-streams` `message-queues` `kubernetes` `migrations` |
+| 2026-10-26 | [LinkedIn's 9× Infrastructure Rewrite](../kafka-messaging/2026-10-26-hungrymindsdev-linkedin-tracking-infrastructure-rewrite.md) | Hungry Minds | `kafka` `migration` `grpc` `shadow-traffic` `case-study` `avro` |
+| 2026-10-22 | [Lesson 70: Service Discovery](../kafka-messaging/2026-10-22-handsonkafka-lesson-70-service-discovery.md) | Hands On Kafka | `kafka-streams` `service-discovery` `kubernetes` `dns` `jvm` |
+| 2026-10-16 | [Transactional Outbox Pattern](../kafka-messaging/2026-10-16-systemdesignprimer-transactional-outbox-pattern.md) | System Design Primer | `transactional-outbox` `event-driven` `at-least-once` `idempotency` `cdc` |
+| 2026-10-16 | [Day 20: Replication & ISR Management](../kafka-messaging/2026-10-16-handsonkafka-day-20-replication-isr.md) | Hands On Kafka | `kafka` `replication` `durability` `leader-election` `fault-tolerance` |
+| 2026-10-15 | [Inside Apache Kafka: How Partitions, Brokers, and Consumers Work Together](../kafka-messaging/2026-10-15-designgurus-inside-apache-kafka-partitions-brokers-consumers.md) | System Design Nuggets | `kafka` `partitioning` `consumer-groups` `system-design-interview` `throughput` |
+| 2026-10-13 | [Day 80: Predictive Analytics for Forecasting](../kafka-messaging/2026-10-13-sdcourse-day-80-predictive-analytics-forecasting.md) | System Design Course | `kafka-streams` `monitoring` `alerting` `redis` `postgres` |

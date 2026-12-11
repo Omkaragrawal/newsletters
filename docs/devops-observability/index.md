@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-13 notes, newest first.
+25 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -17,3 +17,15 @@
 | 2026-11-14 | [Week 12: Advanced Analytics](../devops-observability/2026-11-14-sdcourse-advanced-log-analytics.md) | sdcourse (System Design Course with Java) | `logging` `anomaly-detection` `root-cause-analysis` `kafka` `alerting` |
 | 2026-11-13 | [The Microsoft Out(r)age Bumper Issue](../devops-observability/2026-11-13-secpro-microsoft-365-outage-security-response.md) | _secpro (Packt) | `incident-response` `outages` `saas-dependency` `security-operations` `business-continuity` |
 | 2026-11-12 | [Infrastructure as Code - A Deep Dive](../devops-observability/2026-11-12-systemdesignone-infrastructure-as-code-terraform.md) | System Design Newsletter (Neo Kim) | `terraform` `infrastructure-as-code` `state-management` `aws` |
+| 2026-11-10 | [Deployment Patterns in System Design: 10 Strategies and Their Trade-offs](../devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md) | System Design Nuggets | `deployments` `blue-green` `canary-deployment` `kubernetes` `system-design` |
+| 2026-11-10 | [Day 84: NLP for Log Understanding](../devops-observability/2026-11-10-sdcourse-day-84-nlp-log-understanding.md) | System Design Course | `logs` `kafka-streams` `rocksdb` `observability` `anomaly-detection` |
+| 2026-11-09 | [Shopify runs 1,700 mobile tests in 4 minutes](../devops-observability/2026-11-09-hungrymindsdev-shopify-1700-mobile-tests.md) | Hungry Minds | `testing` `ci-cd` `coding-agents` `postgres` `digest` |
+| 2026-11-07 | [Coding Challenge #145 - Disk Analyser](../devops-observability/2026-11-07-codingchallenges-145-disk-analyser.md) | Coding Challenges | `coding-challenge` `linux` `file-io` `filesystems` |
+| 2026-10-31 | [Coding Challenge #144 - Matrix Falling Text Generator](../devops-observability/2026-10-31-codingchallenges-144-matrix-falling-text.md) | Coding Challenges | `coding-challenge` `linux` |
+| 2026-10-27 | [AI SRE: what is it, how could it change on-call – and does it work?](../devops-observability/2026-10-27-pragmaticengineer-ai-sre-on-call.md) | The Pragmatic Engineer | `incident-response` `on-call` `sre` `multi-agent` `knowledge-graphs` `agent-memory` |
+| 2026-10-24 | [Week 17 : Storage and Retention Management](../devops-observability/2026-10-24-sdcourse-week-17-storage-retention-management.md) | System Design Course | `logging` `data-residency` `replication` `capacity-planning` `cost-optimization` |
+| 2026-10-24 | [The Complete CI/CD Guide: Pipeline Stages, Deployment Strategies, and the Metrics That Matter](../devops-observability/2026-10-24-designgurus-complete-ci-cd-guide.md) | System Design Nuggets | `ci-cd` `testing` `supply-chain-security` `deployments` |
+| 2026-10-23 | [30 Git Commands Every Engineer Should Know (And the Mental Model Behind Them)](../devops-observability/2026-10-23-designgurus-30-git-commands-mental-model.md) | System Design Nuggets | `git` `tooling` `developer-productivity` |
+| 2026-10-22 | [The Pulse: Anthropic builds its own source control system](../devops-observability/2026-10-22-pragmaticengineer-pulse-anthropic-own-source-control.md) | The Pragmatic Engineer | `developer-productivity` `coding-agents` `scalability` `ci` `case-study` |
+| 2026-10-17 | [Leap Seconds: The Backend Time Zone You Never Knew You Had](../devops-observability/2026-10-17-thebackenddevelopers-leap-seconds-backend.md) | The Backend Developers | `time` `ntp` `distributed-systems` `outages` `reliability` |
+| 2026-10-17 | [Coding Challenge #141 - Tail](../devops-observability/2026-10-17-codingchallenges-141-build-your-own-tail.md) | Coding Challenges | `coding-challenge` `logging` `file-io` `linux` |

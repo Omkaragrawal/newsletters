@@ -1,6 +1,6 @@
 # System design
 
-39 notes, newest first.
+64 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -43,3 +43,28 @@
 | 2026-11-12 | [SWIM Protocol and Variants](../system-design/2026-11-12-systemdesignprimer-swim-protocol-variants.md) | System Design Primer | `distributed-systems` `failure-detection` `gossip` `membership` |
 | 2026-11-12 | [Day 190: Eventual Consistency With Conflict Resolution](../system-design/2026-11-12-sdcourse-eventual-consistency-conflict-resolution.md) | Hands On System Design (sdcourse) | `eventual-consistency` `vector-clocks` `gossip` `conflict-resolution` `distributed-systems` |
 | 2026-11-11 | [Why Idempotency Keys Aren't Enough: Designing Exactly-Once Payments](../system-design/2026-11-11-designgurus-exactly-once-payments-idempotency.md) | System Design Nuggets (Design Gurus) | `idempotency` `payments` `transactional-outbox` `exactly-once` `kafka` |
+| 2026-11-10 | [Design a Distributed Rate Limiter](../system-design/2026-11-10-thecodinggopher-distributed-rate-limiter.md) | The Coding Gopher | `rate-limiting` `redis` `token-bucket` `api-gateway` |
+| 2026-11-06 | [System Design Interview: Design Live Streaming System](../system-design/2026-11-06-systemdesignone-design-live-streaming-system.md) | System Design One | `video-streaming` `cdn` `system-design-interview` `capacity-estimation` `aws` |
+| 2026-11-06 | [Day 188: Implement Linearizable Consistency](../system-design/2026-11-06-sdcourse-implement-linearizable-consistency.md) | System Design Course | `consistency` `quorum` `leader-election` `leases` `distributed-systems` |
+| 2026-11-05 | [Scaling Slack and GitHub with Maude Lemaire](../system-design/2026-11-05-pragmaticengineer-scaling-slack-github-maude-lemaire.md) | The Pragmatic Engineer | `scalability` `thundering-herd` `websockets` `sharding` `orm` |
+| 2026-11-05 | [Day 189: Causal Consistency — Preserving Cause and Effect Across a Cluster](../system-design/2026-11-05-sdcourse-day-189-causal-consistency.md) | System Design Course | `consistency` `vector-clocks` `replication` `distributed-systems` |
+| 2026-11-05 | [Cache Writes: Write-Through, Write-Back, Write-Around, and What Facebook Actually Does](../system-design/2026-11-05-systemdr-cache-writes-write-through-back-around.md) | System Design Interview Roadmap | `caching` `cache-invalidation` `thundering-herd` `leases` `system-design-interview` |
+| 2026-11-04 | [Push vs. Pull Architecture: Who Controls the Data Flow in Distributed Systems](../system-design/2026-11-04-thecodinggopher-push-vs-pull-architecture.md) | The Coding Gopher | `distributed-systems` `backpressure` `websockets` `kafka` `webhooks` |
+| 2026-11-03 | [PACELC Theorem](../system-design/2026-11-03-systemdesignprimer-pacelc-theorem.md) | System Design Primer | `trade-offs` `consistency` `latency` `replication` `quorum` |
+| 2026-11-03 | [Load Balancing: How Traffic Gets Distributed](../system-design/2026-11-03-pragmaticengineers-load-balancing-traffic-distributed.md) | Pragmatic Engineers | `load-balancing` `scalability` `fault-tolerance` `reverse-proxy` |
+| 2026-11-01 | [100 System Design Terms You Should Be Able to Explain in an Interview](../system-design/2026-11-01-designgurus-100-system-design-terms.md) | System Design Nuggets | `system-design-interview` `distributed-systems` `consistency` `databases` `reliability` |
+| 2026-10-31 | [The 4-Second Query That Killed a Perfectly Healthy Service](../system-design/2026-10-31-systemdesignprimer-4-second-query-circuit-breaker.md) | System Design Primer | `circuit-breaker` `cascading-failure` `thread-pools` `timeouts` `resilience` |
+| 2026-10-30 | [System Design: Google Docs](../system-design/2026-10-30-betterengineers-system-design-google-docs.md) | Better Engineering | `system-design` `websockets` `crdt` `pub-sub` `interview-prep` |
+| 2026-10-30 | [28 System Design Concepts to Learn](../system-design/2026-10-30-pragmaticengineers-28-system-design-concepts.md) | Pragmatic Engineers | `system-design` `interview-prep` `distributed-systems` `resilience` `caching` |
+| 2026-10-29 | [Quorum in System Design: Read, Write, and Majority Quorums Explained](../system-design/2026-10-29-designgurus-quorum-read-write-majority.md) | System Design Nuggets | `quorum` `replication` `consistency` `distributed-systems` `consensus` |
+| 2026-10-29 | [Everyone is a scalability expert till traffic spikes](../system-design/2026-10-29-systemdesignone-scalability-patterns.md) | System Design One | `scalability` `sharding` `consistent-hashing` `replication` `cqrs` `system-design-interview` |
+| 2026-10-27 | [Wait-Free Algorithms: High-Concurrency Design Without Traditional Locking](../system-design/2026-10-27-systemdesignprimer-wait-free-algorithms.md) | System Design Primer | `concurrency` `compare-and-swap` `latency` `performance` |
+| 2026-10-27 | [Latency, Throughput, and Bandwidth in System Design: How They Connect](../system-design/2026-10-27-designgurus-latency-throughput-bandwidth.md) | System Design Nuggets | `latency` `throughput` `networking` `performance` `system-design-interview` |
+| 2026-10-25 | [Discord System Design: Handling Millions of Concurrent Voice Users](../system-design/2026-10-25-systemdesignfromscratch-discord-voice-system-design.md) | System Design From Scratch | `case-study` `websockets` `service-discovery` `etcd` `fault-tolerance` |
+| 2026-10-24 | [Five Algorithms Every Backend Engineer Should Be Able to Whiteboard](../system-design/2026-10-24-pragmaticengineers-five-algorithms-backend-whiteboard.md) | Pragmatic Engineers | `consistent-hashing` `bloom-filters` `token-bucket` `caching` `raft` `system-design-interview` |
+| 2026-10-22 | [Day 187: Gossip Protocols — How Nodes Learn Things Without Asking Everyone](../system-design/2026-10-22-sdcourse-day-187-gossip-protocols.md) | System Design Course | `gossip` `eventual-consistency` `vector-clocks` `conflict-resolution` `distributed-systems` |
+| 2026-10-20 | [Load Balancing Algorithms: How They Work, When to Use Each, and What the Choice Actually Changes](../system-design/2026-10-20-designgurus-load-balancing-algorithms.md) | System Design Nuggets | `load-balancing` `canary-deployment` `nginx` `system-design-interview` `latency` |
+| 2026-10-20 | [Day 81: A Recommendation System for Troubleshooting](../system-design/2026-10-20-sdcourse-day-81-recommendation-system-troubleshooting.md) | System Design Course | `recommendation-systems` `incident-response` `circuit-breaker` `graceful-degradation` `search` |
+| 2026-10-15 | [Day 186: Version Vectors — Untangling Who Wrote What, When](../system-design/2026-10-15-sdcourse-day-186-version-vectors.md) | System Design Course | `vector-clocks` `conflict-resolution` `dynamo` `replication` `eventual-consistency` |
+| 2026-10-15 | [10 Scaling Bottlenecks Every Backend Engineer Should Know](../system-design/2026-10-15-designgurus-10-scaling-bottlenecks-backend.md) | System Design Nuggets | `scalability` `postgresql` `indexing` `connection-pooling` `caching` `background-jobs` |
+| 2026-10-13 | [Building resilient AI-powered software, and planning for when things go wrong](../system-design/2026-10-13-pragmaticengineer-resilient-ai-software-disaster-recovery.md) | The Pragmatic Engineer | `resilience` `disaster-recovery` `reliability` `llm-routing` `ai-cost` |

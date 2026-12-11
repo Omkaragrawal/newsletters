@@ -1,0 +1,28 @@
+---
+title: "System Design: Google Docs"
+source: "Better Engineering"
+date: 2026-10-30
+topic: system-design
+tags: [system-design, websockets, crdt, pub-sub, interview-prep]
+link: "https://betterengineers.substack.com/p/system-design-google-docs"
+---
+
+## Summary
+
+A full interview-style design of a real-time collaborative editor like Google Docs. It covers requirements, estimates, entities, a REST plus WebSocket API, the high-level design and a deep dive. The main problem is merging concurrent edits so every client ends up with the same document, with edits showing in under 100ms. At about 2 million operations per second at peak, writing each keystroke as a database row is ruled out. The answer is a per-document sequencing service using Operational Transformation (OT), an append-only operation log with periodic snapshots, and pub/sub fan-out to WebSocket gateways.
+
+## Key takeaways
+
+- Estimates drive the design: about 1M concurrent editors times about 2 ops/sec gives about 2M ops/sec. Storing the full op history naively can be 10–100x the document size, so periodic snapshots are needed.
+- Clients send each op with the `baseRevision` it was computed against and a `clientOpId` for idempotent retries. The server is the single authority that transforms the op against concurrent ones and assigns the next monotonic revision.
+- OT's `transform(opA, opB)` shifts positions so concurrent edits give the same result in any order. Clients mirror this by transforming their own pending ops against incoming remote ops. CRDTs merge without a central server but carry per-character metadata and tombstones. With a server in the loop anyway, OT is the defensible interview choice.
+- Each document is owned by one collaboration instance (consistent hashing on documentId) that holds in-memory state. On failover a new owner loads the latest snapshot and replays the log. Results fan out to stateless gateways over pub/sub (Redis or Kafka keyed by documentId).
+- The durable path is an append-only, batched op log, written before an op is confirmed. Snapshots every N ops keep load and failover times bounded.
+- Presence and cursors are ephemeral: kept in Redis on a separate channel and never written to the durable log.
+- For hot documents, separate cheap sequencing from high fan-out, and move read-only viewers to snapshot polling or a slower update channel.
+
+## Worth learning next
+
+- Building WebSocket gateways in Node.js that scale horizontally, using Redis pub/sub or Kafka to fan out per-document messages across instances.
+- Kafka as an append-only per-key operation log: partitioning by documentId, ordering guarantees and log compaction alongside snapshots.
+- Trying a CRDT library such as Yjs or Automerge with a Node.js sync server, to compare it with OT in practice.

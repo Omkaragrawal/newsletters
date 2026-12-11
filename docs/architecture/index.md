@@ -1,6 +1,6 @@
 # Software architecture
 
-14 notes, newest first.
+32 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -18,3 +18,21 @@
 | 2026-11-20 | [Redis vs PostgreSQL vs Kafka: Where Should Your Application State Live?](../architecture/2026-11-20-designgurus-redis-vs-postgres-vs-kafka-state.md) | System Design Nuggets (Design Gurus) | `redis` `postgres` `kafka` `data-modeling` `cqrs` |
 | 2026-11-16 | [Which Architecture Patterns Should You Learn First? A Level-by-Level Guide](../architecture/2026-11-16-designgurus-architecture-patterns-by-level.md) | System Design Nuggets | `architecture-patterns` `monolith` `layered-architecture` `career-growth` `api-design` |
 | 2026-11-12 | [Microservices in System Design: 8 Patterns and When to Use Them](../architecture/2026-11-12-designgurus-microservices-8-patterns.md) | System Design Nuggets (Design Gurus) | `microservices` `api-gateway` `service-discovery` `circuit-breaker` `resilience` |
+| 2026-11-10 | [Software correctness & supply chain security, with Sean Allen](../architecture/2026-11-10-pragmaticengineer-software-correctness-supply-chain-sean-allen.md) | The Pragmatic Engineer | `testing` `isolation-levels` `distributed-systems` `supply-chain-security` `technical-debt` |
+| 2026-11-06 | [Service Discovery: Client-Side vs. Server-Side](../architecture/2026-11-06-thecodinggopher-service-discovery-client-vs-server.md) | The Coding Gopher | `service-discovery` `load-balancing` `service-mesh` `kubernetes` |
+| 2026-11-06 | [Data Products: The Backend Engineer's New Prime Directive](../architecture/2026-11-06-thebackenddevelopers-data-products-backend-prime-directive.md) | The Backend Developers | `data-pipelines` `schema-evolution` `data-modeling` `ci-cd` `career-growth` |
+| 2026-11-05 | [Architecture Weekly #206: Supply Chain Policies, Turning Point for Postgres, Doing Right Things with Agents](../architecture/2026-11-05-softwarearchitectureweekly-206-supply-chain-postgres-turning-point.md) | Architecture Weekly | `supply-chain-security` `postgres` `prompt-injection` `observability` `kafka` |
+| 2026-11-04 | [How Anthropic Redesigned Source Control](../architecture/2026-11-04-bytebytego-how-anthropic-redesigned-source-control.md) | ByteByteGo | `caching` `ci` `coding-agents` `case-study` |
+| 2026-11-02 | [Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub](../architecture/2026-11-02-ryanlpeterman-port-codebase-to-rust-stephen-toub.md) | Developing Dev | `legacy-migration` `rust` `coding-agents` `testing` `nodejs` |
+| 2026-10-31 | [Never Let the Model Choose the tenant_id](../architecture/2026-10-31-systemdesignclassroom-never-let-model-choose-tenant-id.md) | System Design Classroom | `multi-tenancy` `postgresql` `authorization` `rag` `security` |
+| 2026-10-30 | [Modular Monolith Architecture: 20 Principles for Keeping Modules Independent](../architecture/2026-10-30-designgurus-modular-monolith-20-principles.md) | System Design Nuggets | `modular-monolith` `monolith` `microservices` `architecture` |
+| 2026-10-26 | [The 10 Architecture Patterns Behind Every System Design Interview Answer](../architecture/2026-10-26-designgurus-10-architecture-patterns-system-design-interview.md) | System Design Nuggets | `architecture-patterns` `modular-monolith` `microservices` `event-driven` `system-design-interview` `trade-offs` |
+| 2026-10-23 | [CXL: The Interconnect Reshaping Server Memory for Modern Backends](../architecture/2026-10-23-thebackenddevelopers-cxl-interconnect-server-memory.md) | The Backend Developers | `numa` `linux` `kv-cache` `memory-bandwidth` `ai-infrastructure` |
+| 2026-10-22 | [Good Saga Design Starts with the Order of the Steps](../architecture/2026-10-22-systemdesignclassroom-saga-design-order-of-steps.md) | System Design Classroom | `saga` `distributed-transactions` `idempotency` `payments` `durable-execution` `microservices` |
+| 2026-10-21 | [The Adapter Design Pattern](../architecture/2026-10-21-thecodinggopher-adapter-design-pattern.md) | The Coding Gopher | `design-patterns` `abstraction` `legacy-migration` `strangler-fig` `sdk-design` |
+| 2026-10-20 | [Why Shopify Migrated From React Native](../architecture/2026-10-20-bytebytego-why-shopify-migrated-from-react-native.md) | ByteByteGo | `migration` `coding-agents` `case-study` `testing` `architecture-decisions` |
+| 2026-10-20 | [How to debug in the age of AI, How to build a Software Factory, Redesigning Source Control at Anthropic and more](../architecture/2026-10-20-softwarearchitectureweekly-205-debug-ai-code-source-control.md) | Architecture Weekly | `debugging` `case-study` `postgres` `garbage-collection` `llm-observability` `digest` |
+| 2026-10-15 | [The Modular Monolith: Rediscovering the Simple Backend Architecture](../architecture/2026-10-15-thebackenddevelopers-modular-monolith-rediscovered.md) | The Backend Developers | `modular-monolith` `monolith` `microservices` `domain-modelling` `trade-offs` |
+| 2026-10-14 | [Mastering the Strategy Design Pattern](../architecture/2026-10-14-thecodinggopher-strategy-design-pattern.md) | The Coding Gopher | `design-patterns` `refactoring` `abstraction` `payments` |
+| 2026-10-13 | [Decompose Run-On Tests](../architecture/2026-10-13-tidyfirst-decompose-run-on-tests.md) | Software Design: Tidy First? | `testing` `refactoring` `tdd` `engineering-practices` |
+| 2026-10-13 | [10 Software Architecture Patterns and When to Use Each](../architecture/2026-10-13-designgurus-10-software-architecture-patterns.md) | System Design Nuggets | `architecture-patterns` `microservices` `modular-monolith` `cqrs` `event-driven` `layered-architecture` |

@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-26 notes, newest first.
+42 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -30,3 +30,19 @@
 | 2026-11-13 | [The Pulse: Details of incident.io's AI spend](../llm-usage/2026-11-13-pragmaticengineer-incident-io-ai-spend.md) | The Pragmatic Engineer | `ai-spend` `coding-agents` `engineering-productivity` `code-review` `incidents` |
 | 2026-11-11 | [When to Use Fable 5.2 vs Opus 5.5 in Claude Code (Full Tutorial)](../llm-usage/2026-11-11-peteryang-fable-vs-opus-claude-code.md) | Peter Yang (Behind the Craft) | `claude-code` `model-selection` `prompting` `coding-agents` |
 | 2026-11-11 | [The Roundup by ByteByteGo](../llm-usage/2026-11-11-bytebytego-roundup-agents-open-40-percent-prs.md) | ByteByteGo | `coding-agents` `code-review` `ai-spend` `supply-chain-security` `php` |
+| 2026-11-10 | [This Free Claude Skill Makes 100 Agents Fight So You Never See a Bad Response](../llm-usage/2026-11-10-abhijayvuyyuru-claude-arena-skill-tournament.md) | AI Action Letter (Abhijay Vuyyuru) | `claude-code` `multi-agent` `prompting` `llm-cost` |
+| 2026-11-10 | [Spotify's Claude Code Token Trick, Tested: The Real Savings](../llm-usage/2026-11-10-aibyaakash-spotify-claude-code-token-trick-tested.md) | AI by Aakash | `claude-code` `llm-cost` `prompt-caching` `coding-agents` |
+| 2026-11-09 | [Small Contributions Matter Too | DEV Digest](../llm-usage/2026-11-09-devto-dev-digest-small-contributions.md) | DEV Digest | `coding-agents` `open-source` `secrets-management` `llm-cost` `digest` |
+| 2026-11-09 | [How I AI: How this founder built a better Duolingo with Codex](../llm-usage/2026-11-09-lenny-how-i-ai-better-duolingo-codex.md) | Lenny's Newsletter (How I AI) | `coding-agents` `ai-agents` `prompting` `voice-ai` |
+| 2026-11-03 | [How software engineering is changing: a tale of two eras](../llm-usage/2026-11-03-pragmaticengineer-tale-of-two-eras.md) | The Pragmatic Engineer | `coding-agents` `code-review` `developer-productivity` `migrations` |
+| 2026-11-02 | [Not A Copier](../llm-usage/2026-11-02-tidyfirst-not-a-copier.md) | Software Design: Tidy First? | `coding-agents` `human-in-the-loop` `ai-assisted-coding` `simplification` |
+| 2026-10-31 | [How to Cut Your Claude Code Token Usage](../llm-usage/2026-10-31-systemdesignone-cut-claude-code-token-usage.md) | System Design One | `claude-code` `context-window` `context-engineering` |
+| 2026-10-27 | [Issue #146 - Build Your First AI Workflow with Claude Code](../llm-usage/2026-10-27-mlpills-first-ai-workflow-claude-code.md) | Machine Learning Pills | `claude-code` `workflows` `context-engineering` `prompting` |
+| 2026-10-27 | [Engineering vs. Vibe-Coding: Where to Spend Your Budget](../llm-usage/2026-10-27-ipenewsletter-engineering-vs-vibe-coding-budget.md) | Last Week in Plain English | `coding-agents` `tooling` `developer-experience` `nodejs` `security-releases` |
+| 2026-10-24 | [How to Read and Evaluate an LLM API (OpenAI, Anthropic, Gemini)](../llm-usage/2026-10-24-dglearning-read-and-evaluate-llm-api.md) | Cracking the Tech Interview | `llm-apis` `rate-limits` `llm-cost` `prompt-caching` `structured-output` |
+| 2026-10-16 | [Taste.](../llm-usage/2026-10-16-ruben-taste-never-ask-ai-opinion.md) | Ruben Hassid | `prompting` `sycophancy` `prompt-design` `llm` |
+| 2026-10-15 | [The Pulse: new trend of building "internal vibe-coding apps" at tech companies](../llm-usage/2026-10-15-pragmaticengineer-internal-vibe-coding-apps.md) | The Pragmatic Engineer | `internal-tools` `ai-adoption` `developer-productivity` `ai-infrastructure` |
+| 2026-10-15 | [How to Build Better Software with Spec-Driven Development](../llm-usage/2026-10-15-gregorojstersek-spec-driven-development.md) | Engineering Leadership | `spec-driven-development` `ai-assisted-development` `prompting` `engineering-practices` |
+| 2026-10-14 | [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](../llm-usage/2026-10-14-dglearning-prompting-for-engineers.md) | Cracking the Tech Interview | `prompt-engineering` `prompting` `structured-output` `code-review` `debugging` |
+| 2026-10-13 | [How to Build a Software Factory and Not Fuck Up. Part 1: Why](../llm-usage/2026-10-13-softwarearchitectureweekly-software-factory-part-1-why.md) | Architecture Weekly | `coding-agents` `ai-assisted-development` `system-design` `engineering-practices` |
+| 2026-10-12 | [How to Use AI to Learn Faster](../llm-usage/2026-10-12-gregorojstersek-use-ai-to-learn-faster.md) | Engineering Leadership | `claude-code` `learning` `prompt-engineering` `ai-assisted-coding` |
