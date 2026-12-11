@@ -1,6 +1,29 @@
 # Engineering leadership & career
 
-0 notes, newest first.
+23 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-12 | [Five Principles to Tell If AI Taught You Something](../engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md) | Hungry Minds | `learning` `ai-assisted-coding` `career-growth` `mentoring` |
+| 2026-12-10 | [The Pulse: new gig offers devs $150-$250/hour to train AI models](../engineering-career/2026-12-10-pragmaticengineer-pulse-devs-paid-to-train-ai-models.md) | The Pragmatic Engineer | `ai-training` `evals` `rlhf` `contracting` |
+| 2026-12-10 | [How to Become an Engineering Multiplier](../engineering-career/2026-12-10-gregorojstersek-how-to-become-engineering-multiplier.md) | Engineering Leadership | `engineering-leadership` `tech-lead` `career-growth` `mentoring` |
+| 2026-12-08 | [Now that AI agents write most of the code, what's the role of Software Engineers?](../engineering-career/2026-12-08-gregorojstersek-role-of-engineers-when-agents-write-code.md) | Engineering Leadership | `career-growth` `leadership` `ai-assisted-development` |
+| 2026-12-07 | [Hard conversations, pairing, and readings!](../engineering-career/2026-12-07-refactoring-hard-conversations-pairing-readings.md) | Refactoring | `engineering-management` `leadership` `ai-assisted-development` `pair-programming` |
+| 2026-12-04 | [Community Wisdom – December 2026](../engineering-career/2026-12-04-refactoring-community-wisdom-december.md) | Refactoring | `engineering-leadership` `simplification` `ai-agents` `team-practices` |
+| 2026-12-03 | [The Pulse: Is Amazon's writing culture collapsing because of AI?](../engineering-career/2026-12-03-pragmaticengineer-amazon-writing-culture-ai.md) | The Pragmatic Engineer | `engineering-culture` `technical-writing` `ai-adoption` `decision-making` |
+| 2026-12-01 | [How to Learn a New Tech Stack Without Watching 40 Hours of Tutorials](../engineering-career/2026-12-01-dglearning-learn-new-tech-stack-build-first.md) | Cracking the Tech Interview | `learning` `new-tech-stack` `documentation` `deliberate-practice` |
+| 2026-11-30 | [Human PRs, repetitions, and weekly readings!](../engineering-career/2026-11-30-refactoring-human-prs-repetitions-weekly-readings.md) | Refactoring | `code-review` `ai-coding` `developer-productivity` `pull-requests` |
+| 2026-11-30 | [Ex-OpenAI Eng Lead: Building Sora, IG's Algorithm, Career Growth & Promos](../engineering-career/2026-11-30-ryanlpeterman-thomas-dimson-sora-ig-career.md) | Developing Dev | `career-growth` `recommendation-systems` `influence` `ai-coding` |
+| 2026-11-29 | [How to Expand Your Leadership Range as an Engineering Leader](../engineering-career/2026-11-29-gregorojstersek-expand-leadership-range.md) | Engineering Leadership | `leadership` `engineering-management` `management-styles` |
+| 2026-11-25 | [The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)](../engineering-career/2026-11-25-pragmaticengineer-essay-challenge-category-winners-part-1.md) | The Pragmatic Engineer | `ai-coding` `code-review` `engineering-management` `coding-agents` |
+| 2026-11-25 | [How Anthropic builds software in 2026 with Katelyn Lesse](../engineering-career/2026-11-25-pragmaticengineer-how-anthropic-builds-software-2026.md) | The Pragmatic Engineer | `ai-coding` `code-review` `oncall` `migration` `rust` |
+| 2026-11-23 | [How AWS's Tech Lead Works and Uses AI](../engineering-career/2026-11-23-gregorojstersek-aws-tech-lead-uses-ai.md) | Engineering Leadership (Gregor Ojstersek) | `tech-lead` `leadership` `ai-adoption` `coding-agents` |
+| 2026-11-23 | [Backlogs, naming things, and readings!](../engineering-career/2026-11-23-refactoring-backlogs-naming-things-readings.md) | Refactoring | `engineering-management` `backlog` `code-review` `ai-coding` |
+| 2026-11-20 | [The 15 Coding Patterns That Solve Most Technical Interview Problems (With Examples)](../engineering-career/2026-11-20-dglearning-15-coding-patterns-interviews.md) | Cracking the Tech Interview | `interview-prep` `algorithms` `data-structures` `coding-agents` |
+| 2026-11-19 | [How a Big Tech Principal Solutions Architect Succeeds by Multiplying His Impact](../engineering-career/2026-11-19-gregorojstersek-principal-architect-multiplying-impact.md) | Engineering Leadership | `engineering-leadership` `promotion` `multiplier` `staff-plus` |
+| 2026-11-17 | [How an Experienced Architect Works and Uses AI](../engineering-career/2026-11-17-gregorojstersek-experienced-architect-uses-ai.md) | Engineering Leadership | `spec-driven-development` `architecture` `leadership` `claude-code` `mentoring` |
+| 2026-11-16 | [Software engineering after code becomes cheap with Satya Nadella](../engineering-career/2026-11-16-pragmaticengineer-software-engineering-code-becomes-cheap.md) | The Pragmatic Engineer | `ai-coding` `verification` `software-factory` `career` `coding-agents` |
+| 2026-11-16 | [Coordination, old intuitions, and readings!](../engineering-career/2026-11-16-refactoring-coordination-old-intuitions.md) | Refactoring | `engineering-management` `coordination` `ai-coding` `code-review` `leadership` |
+| 2026-11-13 | [One-way and two-way doors](../engineering-career/2026-11-13-theengineeringmanager-one-way-two-way-doors.md) | The Engineering Manager (James Stanier) | `decision-making` `engineering-management` `velocity` `technical-leadership` |
+| 2026-11-12 | [How an Experienced Staff Engineer Works and Uses AI](../engineering-career/2026-11-12-gregorojstersek-staff-engineer-works-uses-ai.md) | Engineering Leadership (Gregor Ojstersek) | `staff-engineer` `technical-leadership` `multiplier` `code-review` |
+| 2026-11-11 | [When to Take the L5 Offer vs Wait for L6](../engineering-career/2026-11-11-systemdr-take-l5-offer-vs-wait-l6.md) | System Design Interview Roadmap (systemdr) | `career-growth` `leveling` `job-offers` `staff-engineer` |
