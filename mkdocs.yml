@@ -1,0 +1,34 @@
+site_name: Newsletter knowledge base
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - By date: by-date.md
+  - Tags: tags.md
+  - Node.js: nodejs/index.md
+  - Kafka & messaging: kafka-messaging/index.md
+  - Kubernetes: kubernetes/index.md
+  - Docker & containers: docker-containers/index.md
+  - Cloud & AWS: cloud-aws/index.md
+  - DevOps & observability: devops-observability/index.md
+  - System design: system-design/index.md
+  - Architecture: architecture/index.md
+  - Databases: databases/index.md
+  - Backend & APIs: backend-apis/index.md
+  - Security: security/index.md
+  - AI engineering: ai-engineering/index.md
+  - Using LLMs better: llm-usage/index.md
+  - ML fundamentals: ml-fundamentals/index.md
+  - Engineering career: engineering-career/index.md
