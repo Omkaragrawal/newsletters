@@ -7,16 +7,22 @@ keep working. The daily update run follows this file exactly.
 ## Layout
 
 ```
-README.md              index: topics, latest notes (generated)
+README.md              repo front page: site link, topics, latest notes (generated)
 READING.md             ranked reading queue with ticks (generated, ticks kept)
 CONTRIBUTING.md        this file
 mkdocs.yml             wiki site (Material theme + search), published to GitHub Pages
+overrides/             theme overrides (note header card on every note page)
 .github/workflows/pages.yml  builds the site and deploys it on every push to main
 scripts/build_index.py regenerates every index file from note frontmatter
                        and the packages index from Packages and tools sections
 scripts/build_reading.py     rebuilds READING.md and picks the daily reading list
+scripts/build_home.py  writes docs/index.md (site home) and README.md; the two
+                       scripts above run it at the end, so it rarely needs a
+                       separate run
 docs/
-  index.md             site home (generated)
+  index.md             site home: hero, today's picks, topic cards, latest notes (generated)
+  stylesheets/extra.css  site colours, cards and note styling
+  assets/              logo and favicon
   reading.md           site copy of READING.md (generated)
   by-date.md           every note, newest first (generated)
   tags.md              every tag with its notes (generated)
@@ -31,7 +37,8 @@ docs/
 ```
 
 Never hand-edit the generated files. Run `python3 scripts/build_index.py`
-and `python3 scripts/build_reading.py` after adding or changing notes.
+and `python3 scripts/build_reading.py` after adding or changing notes (each
+also rebuilds the home page and README through `build_home.py`).
 
 ## Topics (folder names)
 
@@ -248,7 +255,7 @@ When the daily run files new notes, for each note:
 `mkdocs.yml` defines the site; the nav lists the home page, reading queue,
 concept pages and topic pages (individual notes are reachable from those and
 from search). `.github/workflows/pages.yml` runs `build_index.py`,
-`build_reading.py` and `mkdocs build --strict` on every push to main and
+`build_reading.py`, `build_home.py` and `mkdocs build --strict` on every push to main and
 deploys to GitHub Pages when Pages is enabled for the repo (Settings > Pages >
 Source: GitHub Actions). The custom domain is `learn.omkaragrawal.dev`
 (`docs/CNAME`, `site_url`). Keep `mkdocs build --strict` passing: if you add a
@@ -268,5 +275,8 @@ concept page, add it to the nav and to `docs/concepts/index.md`.
 6. Run `python3 scripts/build_reading.py --pick 5 --new-since <first date filed
    today> --mark-sent <today, IST>` and use its output for the morning post.
    On a day with no new notes, still run it to post the next 5 unread picks.
-7. Optional check: `mkdocs build --strict` (needs `pip install mkdocs-material`).
-8. Commit with `notes: add N issues (YYYY-MM-DD)` and push.
+7. Run `python3 scripts/build_home.py` so the site home and README show today's
+   picks, counts and latest notes (steps 5 and 6 already call it; running it
+   again is harmless).
+8. Optional check: `mkdocs build --strict` (needs `pip install mkdocs-material`).
+9. Commit with `notes: add N issues (YYYY-MM-DD)` and push.
