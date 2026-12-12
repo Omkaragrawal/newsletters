@@ -5,6 +5,7 @@ date: 2026-11-10
 topic: engineering-career
 tags: [engineering-management, leadership, ai-coding, productivity]
 link: "https://newsletter.eng-leadership.com/p/how-microsofts-principal-software"
+gmail_thread: "1a1c283fe13bc5b3"
 ---
 
 ## Summary
@@ -18,6 +19,15 @@ This case study, taken from the author's book on "multiplier" engineers, profile
 - AI helps most with drafts, meeting summaries, reconstructing context in long threads, tailoring messages, exploring options and routine PR and pipeline work.
 - Start small: apply AI to real current problems inside existing workflows and focus on outcomes, not tools.
 
+## Links
+
+- [How Microsoft's Principal Software Engineering Manager Works and Uses AI](https://newsletter.eng-leadership.com/p/how-microsofts-principal-software) — The post itself, a book case study with no outbound content links; it covers systems thinking about bottlenecks, leading versus lagging indicators, culture, goals and tooling as multipliers, and AI as a layer over existing workflows.
+
 ## Worth learning next
 - Pick one leading indicator for your team (for example PR review wait time) and track it alongside a reliability metric.
 - Use AI to summarize long incident or design threads before joining, and compare how fast you get up to speed.
+
+## Source
+
+- Issue on the web: https://newsletter.eng-leadership.com/p/how-microsofts-principal-software
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1c283fe13bc5b3)

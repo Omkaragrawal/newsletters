@@ -5,6 +5,7 @@ date: 2026-11-19
 topic: devops-observability
 tags: [incident-response, debugging, observability, retries, sre]
 link: "https://designgurus.substack.com/p/how-senior-engineers-debug-distributed"
+gmail_thread: "1a1f37146a0400ca"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ Describes how senior engineers debug distributed incidents: mitigate before find
 - Retry storm: independent, immediate retries at three layers turned a 90-second DB failover into a metastable outage; detect by comparing request rates between tiers.
 - Fix with retries owned by one layer, exponential backoff with full jitter, a retry budget (~10%), propagated deadlines, load shedding, and failover game days.
 
+## Links
+
+- [10 Distributed Systems Failures: Symptoms, Debugging Steps, and Fixes](https://designgurus.substack.com/p/how-senior-engineers-debug-distributed) — The post itself. The free part covers the debugging mindset, the observability toolkit, the retry storm scenario and the first step of the gray-failure case; the rest is for paid subscribers, and the post cites no outside sources.
+
+## Packages and tools
+
+- [Kubernetes](https://kubernetes.io/) — Container orchestration platform; its events and node conditions are listed as part of the platform-health view during an incident · area: devops-infra
+
 ## Worth learning next
 
 - Retry budgets and deadline propagation in Node.js HTTP clients (AbortSignal timeouts).
 - Tail-based sampling with OpenTelemetry to keep slow and failed traces.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/how-senior-engineers-debug-distributed
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1f37146a0400ca)

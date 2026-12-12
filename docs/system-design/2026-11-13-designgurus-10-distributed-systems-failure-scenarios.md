@@ -5,6 +5,7 @@ date: 2026-11-13
 topic: system-design
 tags: [distributed-systems, fault-tolerance, split-brain, cascading-failure, idempotency]
 link: "https://designgurus.substack.com/p/10-distributed-systems-failure-scenarios"
+gmail_thread: "1a1d4bb83c7ef772"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ A catalogue of ten recurring failure shapes in distributed systems (partial fail
 - Break the loop with load shedding (serve 70% well rather than 100% badly, shed low-value traffic first), propagated deadlines, circuit breakers, bulkheads, backpressure, DB connection limits and staged recovery with warm caches.
 - Retry storms and thundering herds (mass retries, synchronised cache expiry, mass reconnects) multiply load on a struggling system; they need backoff with jitter and retry budgets.
 
+## Links
+
+- [10 Distributed Systems Failure Scenarios Every Backend Engineer Should Know](https://designgurus.substack.com/p/10-distributed-systems-failure-scenarios) — The post itself. The free part sets up the timeout ambiguity and covers partial failure, split brain, cascading failure and the start of retry storms; the other scenarios, checklist and FAQs are for paid subscribers, and the post cites no outside sources.
+
 ## Worth learning next
 
 - Fencing tokens and leader election with etcd or Redis locks, and why naive Redis locks are unsafe.
 - Load shedding and deadline propagation in Node.js services (AbortController, request timeouts).
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/10-distributed-systems-failure-scenarios
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1d4bb83c7ef772)

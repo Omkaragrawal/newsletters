@@ -5,6 +5,7 @@ date: 2026-12-03
 topic: llm-usage
 tags: [coding-agents, software-factory, developer-productivity, engineering-leadership]
 link: "https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software"
+gmail_thread: "1a23cd8c2c7ba4a9"
 ---
 
 ## Summary
@@ -20,7 +21,31 @@ Second part of a series on "software factories", companies automating the softwa
 - No mandate to use it; adoption came from it having better repo-specific context. Ramp reported 74% of merged PRs authored by the agent, with a human still approving and merging.
 - Sponsor angle worth noting: set token budgets by productive output per dollar rather than blanket caps.
 
+## Links
+
+- [How Ramp and Uber Build Software Factories](https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software) — The post itself; apart from tool homepages and the first part of the series, its free part has no outbound content links, and it describes Ramp's Inspect agent closing the loop with tests, telemetry and feature flags in cloud sandboxes.
+
+## Packages and tools
+
+- [Modal](https://modal.com/) — Serverless cloud for running code in containers and sandboxes; each Inspect session runs in a sandboxed VM on it · area: devops-infra
+- [Vite](https://www.npmjs.com/package/vite) — Frontend dev server and build tool, part of the local stack inside each agent sandbox · area: build-tooling
+- [PostgreSQL](https://www.postgresql.org/) — Relational database available inside each agent sandbox · area: databases-orms
+- [Temporal](https://temporal.io/) — Durable workflow execution engine, also available in the sandbox · area: messaging-queues
+- [Sentry](https://sentry.io/) — Error and performance monitoring that Inspect can read to verify changes · area: observability
+- [Datadog](https://www.datadoghq.com/) — Monitoring and telemetry platform Inspect queries when checking backend work · area: observability
+- [LaunchDarkly](https://launchdarkly.com/) — Feature flag platform Inspect can query · area: devops-infra
+- [Braintrust](https://www.braintrust.dev/) — LLM evaluation and observability platform wired into Inspect · area: ai-llm
+- [GitHub](https://github.com/) — Code hosting where Inspect opens PRs and can be invoked · area: devops-infra
+- [Buildkite](https://buildkite.com/) — CI/CD platform integrated with Inspect · area: devops-infra
+- [Slack](https://slack.com/) — Team chat where engineers can ask Inspect to fix something from a screenshot · area: utilities
+- [Linear](https://linear.app/) — Issue tracker from which Inspect can also be invoked · area: utilities
+
 ## Worth learning next
 
 - Giving coding agents verification tools (test runners, log/trace queries) via MCP for your own services.
 - Ephemeral sandboxed dev environments (containers or microVMs) for agent sessions.
+
+## Source
+
+- Issue on the web: https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a23cd8c2c7ba4a9)

@@ -5,6 +5,7 @@ date: 2026-11-26
 topic: devops-observability
 tags: [incident-response, on-call, retries, connection-pooling, debugging]
 link: "https://designgurus.substack.com/p/the-backend-engineers-on-call-guide"
+gmail_thread: "1a21823a64b9b89c"
 ---
 
 ## Summary
@@ -21,8 +22,23 @@ A field guide arguing that most production outages fall into about a dozen recur
 - Fixes for pools: size from database capacity (tens, not hundreds), add PgBouncer, set statement/idle-in-transaction/checkout timeouts, and never make network calls while a transaction is open.
 - Memory leaks show a sawtooth or steady climb ending in OOM kills; GC pressure raises latency before the kill.
 
+## Links
+
+- [The Backend Engineer's On-Call Guide: 12 Incidents and How to Handle Them](https://designgurus.substack.com/p/the-backend-engineers-on-call-guide) — The article itself, which has no outbound links. The free part gives a general incident method (stabilise, build a timeline, check golden signals, walk dependencies) and covers retry storms and connection pool exhaustion in full; it stops early in the memory-leak incident, and the rest is for paid subscribers.
+
+## Packages and tools
+
+- [PgBouncer](https://www.pgbouncer.org/) — Lightweight connection pooler for PostgreSQL, recommended to sit between many app instances and the database when pools run out. · area: databases-orms
+- [PostgreSQL](https://www.postgresql.org/) — Open-source relational database; the guide uses its pg_stat_activity view to spot sessions stuck idle in transaction. · area: databases-orms
+- [top](https://man7.org/linux/man-pages/man1/top.1.html) — Linux process monitor, suggested for capturing a snapshot of an unhealthy instance before restarting it. · area: cli-terminal
+
 ## Worth learning next
 
 - Retry budgets and deadline propagation in Node.js HTTP clients (AbortSignal timeouts, undici/axios retry config).
 - PostgreSQL pg_stat_activity, idle_in_transaction_session_timeout and PgBouncer pooling modes.
 - Heap snapshots and memory-leak hunting in Node.js containers under Kubernetes memory limits.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/the-backend-engineers-on-call-guide
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a21823a64b9b89c)

@@ -5,6 +5,7 @@ date: 2026-10-31
 topic: ai-engineering
 tags: [llm-fundamentals, rag, mcp, gpu, transformers]
 link: "https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know"
+gmail_thread: "1a19299754187ed0"
 ---
 
 ## Summary
@@ -20,8 +21,23 @@ This weekly refresher has four short explainers. It defines core AI terms (agent
 - A GPU is many streaming multiprocessors (SMs). Each has a warp scheduler, CUDA cores, a register file, load/store and texture units, and L1 cache, with a shared L2 cache and memory controllers in front of high-bandwidth, high-latency global memory.
 - GPUs hide memory latency with massive parallelism: while some warps wait on memory, thousands of other threads keep running.
 
+## Links
+
+- [EP231: AI Terms You Need to Know](https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know) — The issue itself. Apart from a sponsor slot and a course promo it has no outbound content links; it defines core AI terms, traces GPT-2 to GPT-6, lists AI/ML interview topics and explains how GPUs hide memory latency with parallelism.
+
+## Packages and tools
+
+- [CUDA](https://developer.nvidia.com/cuda-toolkit) — NVIDIA's parallel computing platform; the GPU section explains CUDA cores inside streaming multiprocessors. · area: ai-llm
+- [Model Context Protocol](https://modelcontextprotocol.io/) — Standard for connecting AI applications to external tools and data, defined among the key terms. · area: ai-llm
+- [ChatGPT](https://chatgpt.com/) — OpenAI's assistant, cited for GPT-5's routing that decides when the model should think longer. · area: ai-llm
+
 ## Worth learning next
 
 - Building a small MCP server in Node.js/TypeScript that exposes a backend API as tools, and connecting it to an agent.
 - Hybrid retrieval for RAG (BM25 plus vectors plus reranking) in a production service, compared with vector-only search.
 - GPU basics for serving LLMs: memory bandwidth, KV cache size and batching, and how they affect GPU node sizing on Kubernetes or AWS.
+
+## Source
+
+- Issue on the web: https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a19299754187ed0)

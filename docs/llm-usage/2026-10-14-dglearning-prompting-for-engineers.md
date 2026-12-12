@@ -5,6 +5,7 @@ date: 2026-10-14
 topic: llm-usage
 tags: [prompt-engineering, prompting, structured-output, code-review, debugging]
 link: "https://dglearning.substack.com/p/prompting-for-engineers-not-chatgpt"
+gmail_thread: "1a138092cb639f40"
 ---
 
 ## Summary
@@ -21,7 +22,21 @@ The post argues that poor AI output for engineering work usually comes from vagu
 - Refactor in small confirmed steps that keep tests green, and ask the model to attack a feature to find edge cases before launch.
 - Split big asks into chained sub-prompts, critique the first answer, and keep a personal library of prompts that worked.
 
+## Links
+
+- [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](https://dglearning.substack.com/p/prompting-for-engineers-not-chatgpt) — The article itself, which has no outbound links. It breaks an engineering prompt into seven parts and gives six reusable patterns (debugging, multi-persona review, architecture, structured extraction, incremental refactoring, adversarial testing) plus common mistakes.
+
+## Packages and tools
+
+- [ChatGPT](https://chatgpt.com/) — OpenAI's chat assistant, named in the title as shorthand for casual consumer prompting that the post moves beyond. · area: ai-llm
+- [PostgreSQL](https://www.postgresql.org/) — Open-source relational database, used in the post's example role prompt about high-traffic deployments. · area: databases-orms
+
 ## Worth learning next
 
 - Turn the structured-extraction pattern into a Node.js log triage script that validates model output against a JSON schema before using it.
 - Build a small prompt library for your own backend work (debugging Kafka consumers, reviewing Kubernetes manifests, designing APIs) and track which prompts produce usable first drafts.
+
+## Source
+
+- Issue on the web: https://dglearning.substack.com/p/prompting-for-engineers-not-chatgpt
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a138092cb639f40)

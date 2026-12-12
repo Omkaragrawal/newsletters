@@ -5,6 +5,7 @@ date: 2026-10-22
 topic: engineering-career
 tags: [career-growth, influence, promotion, engineering-leadership]
 link: "https://newsletter.eng-leadership.com/p/how-to-communicate-your-impact"
+gmail_thread: "1a160c4b48fd3289"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ A chapter adapted from Gregor Ojstersek's book "The Multiplier Mindset" on why g
 - Not communicating impact has side effects: burnout from effort that never gets recognised, and engineers from under-represented groups being overlooked even when they are critical to projects.
 - Frame it as being clear about outcomes, not bragging: share wins in terms the audience cares about and confirm you have understood your manager's feedback.
 
+## Links
+
+- [How to Communicate Your Impact](https://newsletter.eng-leadership.com/p/how-to-communicate-your-impact) — The post itself, a book chapter with no outbound content links in its free part: it explains why good work goes unnoticed, says a manager sees only a fraction of your work, and lists burnout, marginalisation and manager disinterest as costs of staying quiet; the five methods are for paid subscribers.
+
 ## Worth learning next
 
 - Keeping a running brag document of shipped work, incidents handled and decisions led, to use in reviews and interviews.
 - Writing short impact-focused status updates for backend projects (problem, outcome, metric moved).
+
+## Source
+
+- Issue on the web: https://newsletter.eng-leadership.com/p/how-to-communicate-your-impact
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a160c4b48fd3289)

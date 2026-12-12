@@ -5,6 +5,7 @@ date: 2026-11-30
 topic: ai-engineering
 tags: [llm-evaluation, lora, caching, canary-deployment, case-study]
 link: "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline"
+gmail_thread: "1a22d4e58f9ba2d4"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ How Airbnb cut the time to fix a production LLM problem from weeks to about a da
 - Patch safety: no regression on expert-reviewed domains, high-uncertainty outputs flagged for humans, canary rollout with automatic rollback; fuse overlapping patches, retrain when patches accumulate, and auto-unload unused ones.
 - Component tests miss seam failures (mixed-language detection, preprocessing truncation, cache-warmth latency), so run representative inputs, long-tail locales and past-incident cases through the whole pipeline and measure quality and tail latency.
 
+## Links
+
+- [From weeks to a day: how we made LLM evaluation fast enough to iterate on](https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4) — Airbnb Engineering's original post and the article's only reference; per the article it explains how reproducible, cached evaluation and small LoRA patches cut the time to fix a production LLM issue from weeks to about a day. (not read: failed)
+
+## Packages and tools
+
+- [LoRA](https://github.com/microsoft/LoRA) — Low-rank adapter fine-tuning; Airbnb's micro adapters are narrow LoRA patches stacked on a shared adapter. · area: ai-llm
+
 ## Worth learning next
 
 - Building a reproducible LLM eval harness for your own features (cached judge results keyed by config hash).
 - Canary deployments and automated rollback for model or prompt changes behind a Node.js API.
+
+## Source
+
+- Issue on the web: https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a22d4e58f9ba2d4)

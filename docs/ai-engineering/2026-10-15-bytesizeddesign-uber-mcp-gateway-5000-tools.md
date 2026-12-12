@@ -5,6 +5,7 @@ date: 2026-10-15
 topic: ai-engineering
 tags: [mcp, api-gateway, tool-design, case-study, governance]
 link: "https://read.bytesizeddesign.com/p/uber-mcp-gateway-5000-tools-switched-off"
+gmail_thread: "1a13e0de3fc3c9c5"
 ---
 
 ## Summary
@@ -20,7 +21,26 @@ Uber runs more than 800 MCP servers and 5,000 tools behind a single gateway used
 - Treat tool description changes as config diffs that need owner approval and can be rolled back, since descriptions drive agent behaviour.
 - Hand-written MCP servers are discovered through heartbeats and registered the same way, also disabled by default.
 
+## Links
+
+- [Cadence](https://cadenceworkflow.io/) — Home page of Uber's open-source workflow engine, which runs long-lived, fault-tolerant processes written as ordinary Go, Java or Python code and keeps each run's history so it can resume after failures; the article says the tool-drafting crawler runs on it.
+
+## Packages and tools
+
+- [Cadence](https://cadenceworkflow.io/) — Durable workflow engine that runs Uber's AutoCrawler on a cron schedule. · area: messaging-queues
+- [Model Context Protocol](https://modelcontextprotocol.io) — Protocol agents use to discover and call tools; Uber's gateway speaks MCP to agents and translates calls to existing services. · area: ai-llm
+- [Protocol Buffers](https://protobuf.dev) — Schema format whose IDL files the crawler parses for method names, request and response types and doc comments. · area: data-validation
+- [Apache Thrift](https://thrift.apache.org) — The other IDL and RPC framework whose schemas feed tool generation. · area: http-networking
+- [gRPC](https://grpc.io) — One of the backend protocols the proxy gateway translates MCP calls into. · area: http-networking
+- [TChannel](https://github.com/uber/tchannel) — Uber's RPC protocol, also supported as a target by the proxy gateway. · area: http-networking
+- [JSON-RPC 2.0](https://www.jsonrpc.org/specification) — Message format MCP uses; schemas are translated into MCP-compatible JSON-RPC tool definitions. · area: http-networking
+
 ## Worth learning next
 
 - Prototype an MCP proxy in Node.js that generates tools from an existing OpenAPI or gRPC definition and keeps an allow-list of enabled tools.
 - Look at how to scope agent authorization (on-behalf-of tokens, per-tool permissions) when an agent calls internal APIs for a user.
+
+## Source
+
+- Issue on the web: https://read.bytesizeddesign.com/p/uber-mcp-gateway-5000-tools-switched-off
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13e0de3fc3c9c5)

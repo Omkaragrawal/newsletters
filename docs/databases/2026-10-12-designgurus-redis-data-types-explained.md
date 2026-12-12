@@ -5,6 +5,7 @@ date: 2026-10-12
 topic: databases
 tags: [redis, caching, data-structures, message-queues, rate-limiting]
 link: "https://designgurus.substack.com/p/eight-redis-data-types-every-backend"
+gmail_thread: "1a12f6559a33ed4e"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ A guide to Redis as a data structure server rather than just a cache, covering s
 - Job queue pattern: producers RPUSH, workers BLPOP (no polling, each job to exactly one worker); use LMOVE into a processing list plus a watchdog that requeues stale jobs for crash safety.
 - Capped activity feed: LPUSH + LTRIM 0 N + LRANGE for pages.
 
+## Links
+
+- [Redis Data Types Explained: 8 Types and When to Use Each](https://designgurus.substack.com/p/eight-redis-data-types-every-backend) — The post has no outbound content links; it presents Redis as a data structure server and, in the free part, details strings and lists (internal encodings, commands, job queue and feed patterns) before the paywall cuts in during sets.
+
+## Packages and tools
+
+- [Redis](https://redis.io/) — In-memory data structure server; the post covers its strings, lists, sets, sorted sets, hashes, streams, bitmaps and HyperLogLog, with listpack and quicklist encodings · area: databases-orms
+
 ## Worth learning next
 
 - Redis Streams with consumer groups vs Kafka for background jobs in Node.js (BullMQ uses lists and streams under the hood).
 - Sliding-window rate limiting with sorted sets and Lua scripts.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/eight-redis-data-types-every-backend
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a12f6559a33ed4e)

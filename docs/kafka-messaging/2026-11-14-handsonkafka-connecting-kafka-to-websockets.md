@@ -5,6 +5,7 @@ date: 2026-11-14
 topic: kafka-messaging
 tags: [kafka, websockets, consumer-groups, rebalancing, idempotency]
 link: "https://handsonkafka.substack.com/p/lesson-76-connecting-kafka-to-websockets"
+gmail_thread: "1a1d85301f72d35f"
 ---
 
 ## Summary
@@ -20,8 +21,25 @@ A lesson in a ride-hailing course that wires a raw KafkaConsumer reading match e
 - At-least-once consumption requires explicit dedup (e.g. by event id) before pushing to users.
 - Derive staleness flags on replayed data from the Kafka record's event timestamp, not ingestion time.
 
+## Links
+
+- [Lesson 76: Connecting Kafka to WebSockets](https://handsonkafka.substack.com/p/lesson-76-connecting-kafka-to-websockets) — The lesson itself; the free part explains why pushing to WebSockets on the poll thread can trigger rebalances and duplicate deliveries, and the fix sits behind the paid section. (not read: paywall)
+
+## Packages and tools
+
+- [Apache Kafka](https://kafka.apache.org) — Distributed event streaming platform the whole course is built on. · area: messaging-queues
+- [KafkaConsumer](https://kafka.apache.org/documentation/#consumerapi) — Kafka's Java consumer client, used raw here instead of a framework listener. · area: messaging-queues
+- [Spring for Apache Kafka](https://spring.io/projects/spring-kafka) — Its `@KafkaListener` annotation is deliberately not used in this lesson. · area: messaging-queues
+- [Spring WebSocket messaging](https://docs.spring.io/spring-framework/reference/web/websocket.html) — Provides `SimpMessagingTemplate`, which the lesson also avoids in favour of its own registry. · area: web-frameworks
+- [STOMP](https://stomp.github.io) — Simple text messaging protocol; the course runs a hand-rolled STOMP broker over WebSockets with `CONNECT`, `SUBSCRIBE` and `ERROR` frames. · area: http-networking
+
 ## Worth learning next
 
 - Decoupling Kafka consumption from slow sinks in Node.js (kafkajs pause/resume, bounded in-memory queues, backpressure).
 - Manual offset commits and idempotent consumers.
 - Scaling WebSocket fan-out across instances (Redis pub/sub or Kafka per-instance consumers).
+
+## Source
+
+- Issue on the web: https://handsonkafka.substack.com/p/lesson-76-connecting-kafka-to-websockets
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1d85301f72d35f)

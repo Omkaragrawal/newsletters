@@ -5,6 +5,7 @@ date: 2026-10-15
 topic: llm-usage
 tags: [spec-driven-development, ai-assisted-development, prompting, engineering-practices]
 link: "https://newsletter.eng-leadership.com/p/how-to-build-better-software-with"
+gmail_thread: "1a13fbd021170f39"
 ---
 
 ## Summary
@@ -20,7 +21,21 @@ Gregor Ojstersek argues that fast AI code generation only helps when requirement
 - A working example steers a model better than pages of prose, because it stops the model guessing.
 - Have the model restate the task, list its assumptions and flag ambiguities; write down "obvious" decisions, since they are not obvious to the model.
 
+## Links
+
+- [Larridin](https://larridin.com/about) — Company whose engineering team supplied the seven-step SDD process; its platform measures AI cost and value, tracking AI and token spend by team and agent and finding repetitive work to automate.
+
+## Packages and tools
+
+- [OpenAI Codex](https://github.com/openai/codex) — OpenAI's open-source coding agent; its tech lead's simple spec, review, prompt, review workflow is the first SDD option · area: ai-llm
+- [Notion](https://www.notion.com/) — Where the simple workflow drafts the initial tech spec for peer review · area: utilities
+
 ## Worth learning next
 
 - Try SDD on a small Node.js service change: spike the risky part, write a one-page spec, then compare the generated code with a prompt-only attempt.
 - Look at writing a test plan before the implementation plan so the AI-generated code has acceptance checks from the start.
+
+## Source
+
+- Issue on the web: https://newsletter.eng-leadership.com/p/how-to-build-better-software-with
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13fbd021170f39)

@@ -5,6 +5,7 @@ date: 2026-11-23
 topic: system-design
 tags: [case-study, scalability, grpc, sharding, migration]
 link: "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning"
+gmail_thread: "1a20941d287339bb"
 ---
 
 ## Summary
@@ -20,7 +21,21 @@ How DoorDash replaced a monolithic dispatch engine, whose roughly quadratic algo
 - Safe replacement of a critical system: shadow mode on duplicated production traffic for behavioural regression analysis, then switchback experiments with limited exposure and fallbacks.
 - Two-tier model serving: frequent, cheap inference runs in-process (ONNX Runtime in workers); heavy, rarer models run on a remote serving cluster.
 
+## Links
+
+- [How DoorDash built a next-generation real-time dispatch platform](https://careersatdoordash.com/blog/how-doordash-built-a-next-generation-real-time-dispatch-platform/) — DoorDash Engineering's source post (cited in the body and the references) on splitting the monolithic dispatch engine into a coordinator and a distributed compute tier with ML and RL model serving. It reports about 10x throughput, runs finishing under 20 seconds (the post says 99.9%), better on-time delivery, more than 99.99% availability at Super Bowl peak, and large yearly fulfilment savings.
+
+## Packages and tools
+
+- [gRPC](https://grpc.io) — RPC framework the coordinator uses to send each compute worker its self-contained slice of dispatch state. · area: http-networking
+- [ONNX Runtime](https://onnxruntime.ai) — Engine for running trained ML models, embedded in each compute worker for frequent, cheap inference. · area: ai-llm
+
 ## Worth learning next
 
 - Coordinator/worker patterns over gRPC in Node.js and how to keep workers stateless.
 - Shadow traffic and switchback experiments as migration techniques for critical backends.
+
+## Source
+
+- Issue on the web: https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a20941d287339bb)

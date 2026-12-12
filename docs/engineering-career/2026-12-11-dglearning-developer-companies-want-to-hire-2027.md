@@ -5,6 +5,7 @@ date: 2026-12-11
 topic: engineering-career
 tags: [job-market, interviews, career-growth, system-design, ai-assisted-coding]
 link: "https://dglearning.substack.com/p/how-to-become-the-developer-companies"
+gmail_thread: "1a262a26f43ba8f3"
 ---
 
 ## Summary
@@ -21,8 +22,23 @@ A long read on why the 2026 market shows layoffs and open roles at the same time
 - Interviews: LeetCode carries less weight, AI use is allowed and assessed at many companies, and behavioural questions focus on ownership of outcomes (for example catching a production issue before users did).
 - Domain depth is the multiplier: an engineer who understands payments at a regulatory and infrastructure level makes better decisions faster than an equally skilled generalist.
 
+## Links
+
+- [How to Become the Developer Companies Still Want to Hire in 2027](https://dglearning.substack.com/p/how-to-become-the-developer-companies) — The article itself, which has no outbound content links: it reads the 2026 market as a shift toward fewer, more experienced engineers who direct AI, names five hard-to-fill skill areas, and gives a six-month plan. It cites figures (48,000 postings, a 64% drop in junior postings, a Gartner view of AI-native engineering) without linking their sources.
+
+## Packages and tools
+
+- [Kubernetes](https://kubernetes.io/) — Listed among the container orchestration skills companies want alongside ML knowledge for MLOps roles · area: devops-infra
+- [LeetCode](https://leetcode.com/) — Its style of algorithm question is said to carry less weight now that AI can solve most of them · area: utilities
+- [GitHub](https://github.com/) — Where hiring managers look for working code and visible open source diffs · area: devops-infra
+
 ## Worth learning next
 
 - Turn domain experience into a portfolio piece: a production-style service with a README explaining trade-offs.
 - Prepare system design depth on a few categories (payments, webhooks, job scheduling) with failure modes and cost.
 - Build one LLM feature end to end with evals and observability to back an AI engineering claim.
+
+## Source
+
+- Issue on the web: https://dglearning.substack.com/p/how-to-become-the-developer-companies
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a262a26f43ba8f3)

@@ -5,6 +5,7 @@ date: 2026-11-23
 topic: llm-usage
 tags: [code-review, ai-coding, coding-agents, quality]
 link: "https://dglearning.substack.com/p/how-to-review-ai-generated-code-like"
+gmail_thread: "1a205f06f8695f44"
 ---
 
 ## Summary
@@ -18,8 +19,23 @@ Argues that AI-generated code fails in predictable categories and should be revi
 - Before reading a generated function, write down in plain English what it should do, then trace the actual execution path against that instead of trusting names and formatting.
 - AI code targets the happy path: for every function ask what happens with invalid input, an unreachable dependency, empty or huge data, and concurrent calls.
 - The rest of the checklist to apply: security review, checking for hallucinated or outdated packages, incomplete error handling, and performance regressions.
+- The post names no study or source for its statistics, so treat the 81% and 2.74x figures as indicative only.
+
+## Links
+
+- [How to Review AI-Generated Code Like a Senior Engineer](https://dglearning.substack.com/p/how-to-review-ai-generated-code-like) — The article itself, which has no outbound content links: it explains why AI-written code fails in predictable ways and starts a review checklist; the free part stops partway through the edge-case step and the rest is for paid subscribers.
+
+## Packages and tools
+
+- [GitHub Copilot](https://github.com/features/copilot) — Named as one of the tools whose output can hide logic gaps, security holes and invented APIs · area: ai-llm
+- [Claude](https://www.anthropic.com/claude) — Named with Copilot as a source of plausible but unchecked code · area: ai-llm
 
 ## Worth learning next
 
 - A team code-review checklist for agent-written Node.js PRs (input validation, error paths, dependency checks).
 - Using tests and static analysis as gates before human review of AI code.
+
+## Source
+
+- Issue on the web: https://dglearning.substack.com/p/how-to-review-ai-generated-code-like
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a205f06f8695f44)

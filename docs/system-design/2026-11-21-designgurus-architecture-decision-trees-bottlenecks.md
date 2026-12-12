@@ -5,6 +5,7 @@ date: 2026-11-21
 topic: system-design
 tags: [scalability, caching, sharding, performance, adr]
 link: "https://designgurus.substack.com/p/20-architecture-decision-trees-choosing"
+gmail_thread: "1a1ff2f1f20738e5"
 ---
 
 ## Summary
@@ -20,7 +21,22 @@ Argues for choosing system components from a measured bottleneck rather than fro
 - Heavy writes: batch (multi-row insert, COPY), drop unused indexes, queue non-urgent writes, then partition by time/tenant before sharding.
 - Slow query: `EXPLAIN (ANALYZE, BUFFERS)`, check for unused indexes (functions on columns, type mismatch, composite order) and stale statistics.
 
+## Links
+
+- [20 Architecture Decision Trees: Choosing the Right Component for Every Bottleneck](https://designgurus.substack.com/p/20-architecture-decision-trees-choosing) — The post itself. The free part gives the measure-locate-escalate method and the first trees for slow reads, hot rows, heavy writes and the start of slow queries; the remaining trees, master table and interview material are for paid subscribers.
+- [Video embedded in the post](https://www.youtube.com/watch?v=lYZNjWRlRto) — A video embedded in the article as a companion to the written decision trees; its page could not be opened, so its exact content is unknown (not read: failed)
+
+## Packages and tools
+
+- [Redis](https://redis.io/) — In-memory data structure store; named for atomic counters and caching in the hot-row and slow-read trees · area: databases-orms
+- [Apache Kafka](https://kafka.apache.org/) — Distributed, partitioned commit log for event streaming; named as the log for queuing non-urgent writes and fan-out · area: messaging-queues
+
 ## Worth learning next
 
 - Writing ADRs for backend decisions as a lead.
 - The USE method and golden signals for diagnosing Node.js services and Postgres.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/20-architecture-decision-trees-choosing
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1ff2f1f20738e5)

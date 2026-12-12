@@ -5,6 +5,7 @@ date: 2026-10-28
 topic: security
 tags: [jwt, authentication, api-security, key-management]
 link: "https://designgurus.substack.com/p/jwt-in-90-minutes-a-backend-engineers"
+gmail_thread: "1a1822b627eb7ae7"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ The guide contrasts server-side sessions (an opaque id looked up on every reques
 - Use RS256/ES256 when several services verify: only the auth service holds the private key, so a compromised verifier cannot mint tokens.
 - Publish public keys as a JWKS, select by the kid header, keep old keys until old tokens expire, cache keys, and rate-limit refreshes on unknown kids so fake kids cannot flood the key endpoint.
 
+## Links
+
+- [JWT Authentication Explained: How It Works, Where It Fails, and When to Use It](https://designgurus.substack.com/p/jwt-in-90-minutes-a-backend-engineers) — The article itself, which has no outbound content links. It compares sessions with JWTs, explains token structure, registered claims, symmetric and asymmetric signing and JWKS key rotation, and the paywall falls at the start of the authentication-flow section.
+
 ## Worth learning next
 
 - Verifying JWTs in Node.js with a JWKS client (e.g. jose), pinning allowed algorithms and checking aud/iss.
 - Short-lived access tokens with refresh-token rotation, and when server-side sessions are the better choice.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/jwt-in-90-minutes-a-backend-engineers
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1822b627eb7ae7)

@@ -5,6 +5,7 @@ date: 2026-12-02
 topic: system-design
 tags: [caching, message-queues, trade-offs, scalability, system-design-interview]
 link: "https://designgurus.substack.com/p/15-architecture-patterns-that-solve"
+gmail_thread: "1a237e189c27ca3d"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Argues that the patterns worth their complexity are the ones where one mechanism
 - Queues require idempotent consumers (at-least-once), explicit ordering/duplicate/poison-message design, and add a broker as a critical dependency; avoid when the caller needs the result now.
 - In design reviews and interviews, naming the multiple benefits ("decoupling, burst absorption, retry isolation") is stronger than just "add a queue".
 
+## Links
+
+- [15 System Design Patterns That Solve Multiple Problems at Once](https://designgurus.substack.com/p/15-architecture-patterns-that-solve) — The article itself, which has no outbound links. The free part sets out why some patterns pay off several times over (distance, copies, partitions, records) and covers caching and message queues in depth; patterns 3 to 15 are for paid subscribers.
+
 ## Worth learning next
 
 - Cache stampede protection (request coalescing, jittered TTLs, stale-while-revalidate) for Redis-backed Node services.
 - Idempotent Kafka/SQS consumers and dead-letter queue handling.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/15-architecture-patterns-that-solve
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a237e189c27ca3d)

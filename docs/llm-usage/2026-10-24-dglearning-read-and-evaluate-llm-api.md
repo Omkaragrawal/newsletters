@@ -5,6 +5,7 @@ date: 2026-10-24
 topic: llm-usage
 tags: [llm-apis, rate-limits, llm-cost, prompt-caching, structured-output]
 link: "https://dglearning.substack.com/p/how-to-read-and-evaluate-an-llm-api"
+gmail_thread: "1a16b90cd7706615"
 ---
 
 ## Summary
@@ -20,8 +21,25 @@ A beginner-friendly guide to reading LLM API documentation as a product, not onl
 - For interactive apps, time to first token matters more than total generation time; check that streaming is stable.
 - Red flags: hidden pricing or deprecation dates, vague error messages and no changelog or model release history.
 
+## Links
+
+- [How to Read and Evaluate an LLM API (OpenAI, Anthropic, Gemini)](https://dglearning.substack.com/p/how-to-read-and-evaluate-an-llm-api) — The article itself, which has no outbound content links: it explains the parameters, limits, pricing and latency details to check in provider docs and ends with an evaluation checklist.
+
+## Packages and tools
+
+- [OpenAI API](https://platform.openai.com/docs) — Presented as the default choice, with mature function calling and an assistants and threads API · area: ai-llm
+- [Anthropic Claude API](https://docs.claude.com/en/api/overview) — Takes the system prompt as its own parameter and offers prompt caching · area: ai-llm
+- [Gemini API](https://ai.google.dev/gemini-api/docs) — Described as strongest for multimodal work and very long context · area: ai-llm
+- [Vertex AI](https://cloud.google.com/vertex-ai) — Google Cloud's AI platform, where the Gemini integration is said to be cleanest · area: ai-llm
+- [Google Cloud](https://cloud.google.com/) — Named as the natural fit for teams already running workloads there · area: devops-infra
+
 ## Worth learning next
 
 - Retry and backoff for 429s from LLM providers in a Node.js client, with per-tenant queuing
 - Prompt caching and batch APIs to cut LLM costs for background jobs
 - Abstracting multiple LLM providers behind one internal gateway
+
+## Source
+
+- Issue on the web: https://dglearning.substack.com/p/how-to-read-and-evaluate-an-llm-api
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a16b90cd7706615)

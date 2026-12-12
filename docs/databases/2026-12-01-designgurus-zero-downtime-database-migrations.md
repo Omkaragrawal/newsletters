@@ -5,6 +5,7 @@ date: 2026-12-01
 topic: databases
 tags: [migrations, postgres, expand-contract, locking, zero-downtime]
 link: "https://designgurus.substack.com/p/the-complete-guide-to-database-schema"
+gmail_thread: "1a2322b58c066c99"
 ---
 
 ## Summary
@@ -20,7 +21,21 @@ Explains why "harmless" schema migrations cause outages (lock queues, table rewr
 - Expand (add new structure), migrate (dual-write, backfill, verify, switch reads), contract (drop only after no running code or rollback target uses it), each as a separate deploy.
 - Migrations are versioned with the code, applied by the pipeline separately from the app deploy, small, guarded (`IF NOT EXISTS`), and tested against production-sized data.
 
+## Links
+
+- [Zero-Downtime Database Migrations: 12 Common Changes Explained Step by Step](https://designgurus.substack.com/p/the-complete-guide-to-database-schema) — The article itself, which has no outbound links. The free part explains lock queues, table rewrites, long transactions, version skew and replication lag, the expand and contract method and the first recipe (adding a column); recipes 2 to 12 are for paid subscribers.
+
+## Packages and tools
+
+- [PostgreSQL](https://www.postgresql.org/) — Open-source relational database; the article covers ACCESS EXCLUSIVE locks on ALTER TABLE, lock_timeout and statement_timeout, and rewrite-free constant defaults from version 11. · area: databases-orms
+- [MySQL](https://www.mysql.com/) — Open-source relational database; version 8 can add many columns with ALGORITHM=INSTANT without a table copy. · area: databases-orms
+
 ## Worth learning next
 
 - Running migrations safely from a Node.js pipeline (Knex/Prisma/node-pg-migrate) with lock and statement timeouts.
 - `CREATE INDEX CONCURRENTLY` and `NOT VALID` + `VALIDATE CONSTRAINT` patterns in Postgres.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/the-complete-guide-to-database-schema
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a2322b58c066c99)

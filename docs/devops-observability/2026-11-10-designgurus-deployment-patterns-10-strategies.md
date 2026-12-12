@@ -5,6 +5,7 @@ date: 2026-11-10
 topic: devops-observability
 tags: [deployments, blue-green, canary-deployment, kubernetes, system-design]
 link: "https://designgurus.substack.com/p/top-10-deployment-patterns-every"
+gmail_thread: "1a1c46a35fd8c33d"
 ---
 
 ## Summary
@@ -19,7 +20,21 @@ A survey of deployment strategies built around three questions: how many users a
 - Blue-Green gives a near-instant rollback by switching traffic back, at the cost of running double infrastructure.
 - Blue-Green's weak spot is the shared database: schema changes must work for both versions, and switching at the load balancer or service mesh beats DNS, which caches.
 
+## Links
+
+- [Deployment Patterns in System Design: 10 Strategies and Their Trade-offs](https://designgurus.substack.com/p/top-10-deployment-patterns-every) — The post itself. The web page is fully paywalled, so this was read from the email, which covers the three questions, Recreate, Rolling and Blue-Green before stopping at Canary; the post cites no outside sources.
+
+## Packages and tools
+
+- [Jenkins](https://www.jenkins.io/) — Open-source CI/CD automation server; used as the example of shipping with no real deployment strategy · area: devops-infra
+- [Kubernetes](https://kubernetes.io/) — Container orchestration platform; does rolling updates by default, tuned with maxUnavailable and maxSurge and gated by readiness probes · area: devops-infra
+
 ## Worth learning next
 - Kubernetes Deployment strategy fields (maxSurge, maxUnavailable, readiness and liveness probes) on a real Node.js service.
 - Expand-contract database migrations so schema changes stay compatible across Blue-Green and rolling releases.
 - Canary analysis with Argo Rollouts or Flagger, wired to Prometheus error-rate and latency metrics.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/top-10-deployment-patterns-every
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1c46a35fd8c33d)

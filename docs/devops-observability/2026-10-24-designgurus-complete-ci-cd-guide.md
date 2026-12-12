@@ -5,6 +5,7 @@ date: 2026-10-24
 topic: devops-observability
 tags: [ci-cd, testing, supply-chain-security, deployments]
 link: "https://designgurus.substack.com/p/the-complete-cicd-guide-pipeline"
+gmail_thread: "1a16f4faaf84cd3f"
 ---
 
 ## Summary
@@ -20,8 +21,17 @@ The guide starts from the idea that CI/CD exists to make releases boring: releas
 - Treat flaky tests as bugs: quarantine, fix and track the flake rate, because rerun-until-green destroys trust in the pipeline.
 - Shift security left with dependency, secret, container image and infrastructure-as-code scanning, and generate an SBOM.
 
+## Links
+
+- [The Complete CI/CD Guide: Pipeline Stages, Deployment Strategies, and the Metrics That Matter](https://designgurus.substack.com/p/the-complete-cicd-guide-pipeline) — The article itself, which has no outbound content links and names no specific CI tools. It defines CI, continuous delivery and continuous deployment and orders pipeline stages from cheap to expensive; the free part stops at the security scanning stage, before deployment strategies and metrics.
+
 ## Worth learning next
 
 - Canary and blue-green deployments on Kubernetes with automated rollback
 - Contract testing between Node.js services and Kafka consumers
 - Container image scanning and SBOM generation in a CI pipeline
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/the-complete-cicd-guide-pipeline
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a16f4faaf84cd3f)

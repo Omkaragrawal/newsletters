@@ -5,6 +5,7 @@ date: 2026-12-01
 topic: ai-engineering
 tags: [search, knowledge-distillation, relevance, case-study, embeddings]
 link: "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"
+gmail_thread: "1a232744f295c51d"
 ---
 
 ## Summary
@@ -20,7 +21,23 @@ Pinterest wanted an explicit search relevance signal alongside engagement predic
 - Student inputs: query features/embeddings (SearchSAGE), Pin embeddings (PinSAGE, visual), and pair features (BM25, text match, historical engagement); its score feeds the final ranker.
 - Online A/B: +2.18% nDCG@20 and higher search fulfilment (+0.7% US, +2.0% non-US).
 
+## Links
+
+- [Improving Pinterest Search Relevance Using Large Language Models](https://medium.com/pinterest-engineering/improving-pinterest-search-relevance-using-large-language-models-4cd938d4e892) — Pinterest Engineering's own write-up, cited in the body and in the references; per the article it describes the fine-tuned LLM cross-encoder teacher, the distilled real-time student and the online A/B results. (not read: failed)
+- [Improving Pinterest Search Relevance Using Large Language Models (arXiv)](https://arxiv.org/abs/2410.17152) — The Pinterest research paper behind the post: it feeds the relevance model text such as generated image captions, link text, engaged queries, board titles and Pin descriptions, uses semi-supervised labelling and multilingual LLMs to widen coverage, and serves distilled models in real time.
+
+## Packages and tools
+
+- [BLIP](https://github.com/salesforce/BLIP) — Salesforce image-captioning model used to generate synthetic captions for Pin images. · area: ai-llm
+- [Llama 3](https://www.llama.com) — Meta's open-weight model family; the 8B version was the strongest teacher backbone in Pinterest's experiments. · area: ai-llm
+- [QLoRA](https://github.com/artidoro/qlora) — Fine-tuning method that trains small adapters on top of quantised weights, used to cut the teacher's training cost. · area: ai-llm
+
 ## Worth learning next
 
 - Teacher/student distillation as a pattern for putting LLM judgment into a low-latency API path.
 - Ranking metrics (nDCG, AUROC at thresholds) and hybrid lexical + embedding features for search in your own services.
+
+## Source
+
+- Issue on the web: https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a232744f295c51d)

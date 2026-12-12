@@ -5,6 +5,7 @@ date: 2026-12-03
 topic: system-design
 tags: [trade-offs, rate-limiting, id-generation, news-feed, system-design-interview]
 link: "https://designgurus.substack.com/p/12-system-design-problems-with-three"
+gmail_thread: "1a23a136a8e8799c"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Argues that a strong system design answer is a comparison of alternatives, not a
 - News feed fan-out on read: cheap writes, always fresh, but expensive merges for users following many accounts; best for small graphs or early stage (fan-out on write and hybrids are the alternatives).
 - When asked "why a queue?", name what it buys (decoupling, burst absorption) and what alternatives offer (synchronous simplicity, outbox consistency) before choosing.
 
+## Links
+
+- [12 System Design Problems with Three Possible Solutions Each](https://designgurus.substack.com/p/12-system-design-problems-with-three) — The article itself, which has no outbound links. The free part gives the comparison framework and three options each for URL-shortener ID generation and rate limiting, plus fan-out on read for news feeds; the remaining options and problems 4 to 12 are for paid subscribers.
+
 ## Worth learning next
 
 - Token bucket rate limiter in Node.js with Redis and an atomic Lua script.
 - Fan-out on write vs hybrid feeds for celebrity accounts.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/12-system-design-problems-with-three
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a23a136a8e8799c)

@@ -5,6 +5,7 @@ date: 2026-12-02
 topic: system-design
 tags: [caching, cache-invalidation, consistency, system-design-interview]
 link: "https://cracksystemdesign.substack.com/p/caching-layers-cache-aside-read-through"
+gmail_thread: "1a235c1cb0ad44f3"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Compares the four core caching strategies by who writes to the cache and when, a
 - Use TTL as a safety net and explicit invalidation as the primary mechanism; mitigate stampedes with jittered TTLs, single-flight locking or serve-stale-while-refreshing.
 - Watch multi-variant cache keys for one entity: invalidating only one variant leaves others stale.
 
+## Links
+
+- [Caching Layers: Cache-Aside, Read-Through, Write-Through, and Write-Back](https://cracksystemdesign.substack.com/p/caching-layers-cache-aside-read-through) — The post has no outbound links; it compares the four caching strategies by who writes to the cache and when, walks through a product price update under cache-aside and write-through, and covers TTL plus explicit invalidation, stampede mitigations and how to argue the choice in an interview.
+
 ## Worth learning next
 
 - Implementing single-flight/request coalescing for Redis cache misses in Node.js.
 - Event-driven cache invalidation using CDC (e.g. Debezium to Kafka) instead of app-level deletes.
+
+## Source
+
+- Issue on the web: https://cracksystemdesign.substack.com/p/caching-layers-cache-aside-read-through
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a235c1cb0ad44f3)

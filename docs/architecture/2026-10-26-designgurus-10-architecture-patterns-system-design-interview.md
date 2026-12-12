@@ -5,6 +5,7 @@ date: 2026-10-26
 topic: architecture
 tags: [architecture-patterns, modular-monolith, microservices, event-driven, system-design-interview, trade-offs]
 link: "https://designgurus.substack.com/p/10-top-architecture-patterns-every"
+gmail_thread: "1a1786370e7be4ea"
 ---
 
 ## Summary
@@ -21,8 +22,22 @@ A guide to ten architecture patterns (monolith, microservices, event-driven, lay
 - Event-driven architecture inverts dependencies: the order service publishes OrderPlaced and returns quickly, and inventory, fulfillment, notification, fraud and analytics each consume it independently; a new consumer needs no producer change.
 - The costs of events: eventual consistency, harder debugging across hops, event-flow testing and schema versioning; a persistent broker such as Kafka allows replay to backfill new consumers.
 
+## Links
+
+- [The 10 Architecture Patterns Behind Every System Design Interview Answer](https://designgurus.substack.com/p/10-top-architecture-patterns-every) — The article itself; its only other link is a promotion for the author's paid course, which is left out. It covers monolith, microservices and event-driven architecture in depth with sample interview answers, and the paywall falls early in the layered-architecture pattern.
+
+## Packages and tools
+
+- [Apache Kafka](https://kafka.apache.org/) — Distributed event log used as the persistent broker in the event-driven example, where replay lets new consumers backfill · area: messaging-queues
+- [gRPC](https://grpc.io/) — RPC framework named as an option for synchronous calls between microservices alongside REST and message queues · area: http-networking
+
 ## Worth learning next
 
 - Structure a Node.js modular monolith with enforced module boundaries (for example NestJS modules or lint rules on imports).
 - Kafka topic and schema design (Avro or Protobuf with a schema registry) for domain events.
 - Saga and CQRS trade-offs, the patterns the email did not reach.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/10-top-architecture-patterns-every
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1786370e7be4ea)

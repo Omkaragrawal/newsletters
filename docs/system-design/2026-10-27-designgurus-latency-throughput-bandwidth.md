@@ -5,6 +5,7 @@ date: 2026-10-27
 topic: system-design
 tags: [latency, throughput, networking, performance, system-design-interview]
 link: "https://designgurus.substack.com/p/performance-basics-every-backend"
+gmail_thread: "1a17e267bc476f54"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ A fundamentals piece separating three things engineers lump together as "slow": 
 - Processing delay (parsing, business logic, DB queries) and queuing add on top; user-perceived response time includes all of them.
 - Classic mistake: buying more bandwidth to fix a latency problem. Diagnose which of the three is actually the constraint first.
 
+## Links
+
+- [Latency, Throughput, and Bandwidth in System Design: How They Connect](https://designgurus.substack.com/p/performance-basics-every-backend) — The article itself, which has no outbound content links. It defines the three measures with a highway analogy and breaks latency into propagation, transmission, processing and queuing delay; the rest of the guide is behind a paywall.
+
 ## Worth learning next
 
 - Little's Law (concurrency = throughput x latency) for sizing Node.js connection pools and worker concurrency.
 - Measuring p95/p99 latency rather than averages in service dashboards.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/performance-basics-every-backend
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a17e267bc476f54)

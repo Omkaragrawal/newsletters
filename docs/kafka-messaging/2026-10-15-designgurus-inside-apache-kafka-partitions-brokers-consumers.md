@@ -5,6 +5,7 @@ date: 2026-10-15
 topic: kafka-messaging
 tags: [kafka, partitioning, consumer-groups, system-design-interview, throughput]
 link: "https://designgurus.substack.com/p/kafka-in-system-design-how-it-works"
+gmail_thread: "1a13d6009fcddf9a"
 ---
 
 ## Summary
@@ -21,7 +22,22 @@ The post explains Kafka from its origin at LinkedIn, where point-to-point integr
 - Partition count caps consumer parallelism in a group: extra consumers beyond the partition count sit idle.
 - Too few partitions limit throughput; too many waste file handles, memory and replication work, so size for expected peak consumer parallelism.
 
+## Links
+
+- [Inside Apache Kafka: How Partitions, Brokers, and Consumers Work Together](https://designgurus.substack.com/p/kafka-in-system-design-how-it-works) — The post has no outbound content links; the free part covers Kafka's origin at LinkedIn, the append-only log, segment and index files, zero-copy transfer and how partitions set parallelism and ordering, and it stops at the producer write path.
+
+## Packages and tools
+
+- [Apache Kafka](https://kafka.apache.org/) — Distributed append-only log whose storage layout, partitioning and consumer parallelism the post explains · area: messaging-queues
+- [RabbitMQ](https://www.rabbitmq.com/) — Message broker cited as a mature queue that deletes messages once acknowledged, which did not fit LinkedIn's replay needs · area: messaging-queues
+- [Apache ActiveMQ](https://activemq.apache.org/) — Java message broker cited for the same delete-on-acknowledge limitation · area: messaging-queues
+
 ## Worth learning next
 
 - In a Node.js service using KafkaJS or a librdkafka client, pick message keys deliberately (e.g. order ID) and observe partition assignment and ordering.
 - Study what happens to key-to-partition mapping when you add partitions, and how to plan partition counts up front.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/kafka-in-system-design-how-it-works
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13d6009fcddf9a)

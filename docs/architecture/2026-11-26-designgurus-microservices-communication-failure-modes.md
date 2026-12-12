@@ -5,6 +5,7 @@ date: 2026-11-26
 topic: architecture
 tags: [microservices, resilience, retries, circuit-breaker, idempotency]
 link: "https://designgurus.substack.com/p/the-hidden-cost-of-microservices"
+gmail_thread: "1a21438e654d2b9a"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Catalogues what breaks when in-process function calls become network calls betwe
 - Slow is worse than down: a slow dependency exhausts the caller's threads or connections and failure climbs the call graph. Use timeouts shorter than the caller's deadline with deadline propagation, circuit breakers, per-dependency bulkheads, graceful degradation and load shedding.
 - Retry storms can leave a system in a metastable overloaded state: exponential backoff with full jitter, retry budgets (~10% of traffic), retry at one layer only, and only for idempotent operations. Gray failures (instances that pass shallow health checks but are slow) need per-instance percentiles, outlier ejection, deep health checks and least-outstanding-request balancing.
 
+## Links
+
+- [The Hidden Cost of Microservices: 12 Failure Modes of Service-to-Service Communication](https://designgurus.substack.com/p/the-hidden-cost-of-microservices) — The article itself, which has no outbound links. Its free part works through the availability, tail-latency and retry-amplification arithmetic and the first four failure modes (ambiguous timeouts, cascading resource exhaustion, retry storms, gray failure), each with a story, detection signals and defences; the other eight modes are for paid subscribers.
+
 ## Worth learning next
 
 - Implementing timeouts, retries with jitter, circuit breakers and bulkheads in Node.js HTTP clients (undici, opossum).
 - Idempotency keys and the transactional outbox for payment flows.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/the-hidden-cost-of-microservices
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a21438e654d2b9a)

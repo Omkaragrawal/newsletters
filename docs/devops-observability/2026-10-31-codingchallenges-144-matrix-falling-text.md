@@ -5,6 +5,7 @@ date: 2026-10-31
 topic: devops-observability
 tags: [coding-challenge, linux]
 link: "https://codingchallenges.substack.com/p/coding-challenge-144-matrix-falling"
+gmail_thread: "1a191347753648b8"
 ---
 
 ## Summary
@@ -20,8 +21,21 @@ This week's challenge is to build `ccmatrix`, a clone of cmatrix that fills the 
 - `-c` draws half-width katakana, which needs a UTF-8 terminal and a font that supports them. Handling window resizes (in practice, SIGWINCH) means redrawing to the new size with no leftover pieces or columns drawn outside the window.
 - Extensions: bold modes, asynchronous column speeds, a hidden-message mode, a config file, flickering characters, true-colour fades and measuring CPU use.
 
+## Links
+
+- [Coding Challenges Shared Solutions](https://github.com/CodingChallengesFYI/SharedSolutions) — Community GitHub repo where readers add links to their solutions; its Solutions folder has one markdown page per challenge (wc, JSON parser, Redis server, grep and more), and new entries come in by pull request.
+
+## Packages and tools
+
+- [cmatrix](https://github.com/abishekvashok/cmatrix) — Terminal program that shows Matrix-style falling characters; the challenge builds a clone of it called ccmatrix · area: cli-terminal
+
 ## Worth learning next
 
 - Building the challenge in Node.js: `process.stdin.setRawMode`, ANSI escape sequences, `process.stdout.on('resize')`, and cleanup in `exit`/`SIGINT` handlers.
 - Signals and terminal state on Linux (SIGWINCH, SIGINT, termios), which also matter for CLI tools and for containers run with `docker run -it`.
 - Profiling a render loop's CPU use and reducing redraws by only updating changed cells.
+
+## Source
+
+- Issue on the web: https://codingchallenges.substack.com/p/coding-challenge-144-matrix-falling
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a191347753648b8)

@@ -5,6 +5,7 @@ date: 2026-10-23
 topic: devops-observability
 tags: [git, tooling, developer-productivity]
 link: "https://designgurus.substack.com/p/30-git-commands-every-engineer-should"
+gmail_thread: "1a169302425b0382"
 ---
 
 ## Summary
@@ -20,8 +21,21 @@ The post argues that most Git anxiety comes from memorising commands without the
 - git commit --amend rewrites the last commit, so only amend before it has been shared.
 - Adding a tracked file to .gitignore does nothing until you run git rm --cached; a committed secret must be rotated, because removing it from history does not undo exposure.
 
+## Links
+
+- [30 Git Commands Every Engineer Should Know (And the Mental Model Behind Them)](https://designgurus.substack.com/p/30-git-commands-every-engineer-should) — The article itself, which has no outbound content links. It builds Git's snapshot and pointer model first and then walks through everyday commands; the free part ends at the start of the branching section, with workflows and recovery behind the paywall.
+
+## Packages and tools
+
+- [Git](https://git-scm.com/) — Distributed version control system; the article covers its object model and commands such as add -p, diff --staged, commit --amend, rm --cached, bisect, reflog, revert, reset, stash and cherry-pick · area: cli-terminal
+
 ## Worth learning next
 
 - Trunk-based development versus Gitflow for teams deploying services to Kubernetes
 - git bisect for finding the commit that introduced a regression
 - Recovering from mistakes with git reflog, revert and reset
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/30-git-commands-every-engineer-should
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a169302425b0382)

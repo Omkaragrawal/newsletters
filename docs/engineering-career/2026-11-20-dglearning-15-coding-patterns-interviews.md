@@ -5,6 +5,7 @@ date: 2026-11-20
 topic: engineering-career
 tags: [interview-prep, algorithms, data-structures, coding-agents]
 link: "https://dglearning.substack.com/p/the-15-coding-patterns-that-solve"
+gmail_thread: "1a1f6a24d3ce3068"
 ---
 
 ## Summary
@@ -20,7 +21,23 @@ A guide to preparing for coding interviews by learning to recognise problem shap
 - Interview flow: restate and clarify, trace a small example, state brute force, name and justify the pattern, implement and test, then state complexity.
 - Understanding the invariant each pattern maintains is what lets you adapt it, and what lets you catch inefficient or wrong AI-generated code.
 
+## Links
+
+- [The 15 Coding Patterns That Solve Most Technical Interview Problems (With Examples)](https://dglearning.substack.com/p/the-15-coding-patterns-that-solve) — The article itself, which has no outbound content links: 15 patterns with short Python implementations, how to tell look-alike patterns apart, a six-step approach to new problems and a 30-day plan.
+
+## Packages and tools
+
+- [LeetCode](https://leetcode.com/) — Practice site the 30-day plan draws problems from, including random mode near the end · area: utilities
+- [Python](https://www.python.org/) — Language used for every pattern implementation · area: runtime
+- [heapq](https://docs.python.org/3/library/heapq.html) — Python standard-library min-heap, used for the top-K and Kth-largest examples · area: utilities
+- [collections.deque](https://docs.python.org/3/library/collections.html#collections.deque) — Double-ended queue used for BFS and topological sort for O(1) pops from the front · area: utilities
+
 ## Worth learning next
 
 - Practising the same patterns in JavaScript/TypeScript for Node.js interview rounds.
 - Spaced re-solving of problems a week later to confirm the pattern stuck.
+
+## Source
+
+- Issue on the web: https://dglearning.substack.com/p/the-15-coding-patterns-that-solve
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1f6a24d3ce3068)

@@ -5,6 +5,7 @@ date: 2026-11-27
 topic: databases
 tags: [durability, replication, kafka, outbox-pattern, concurrency, data-loss]
 link: "https://designgurus.substack.com/p/10-reasons-your-distributed-system"
+gmail_thread: "1a21dbea4b211f3d"
 ---
 
 ## Summary
@@ -22,8 +23,24 @@ A long guide to silent data loss: acknowledged writes that later vanish with no 
 - Application code drops data via swallowed exceptions, fire-and-forget calls, bounded buffers and timeouts treated as failures (they are unknown outcomes); lost updates come from read-modify-write, fixed with atomic/conditional updates or optimistic locking.
 - Detection must be built: end-to-end counters and sequence numbers, reconciliation jobs, canary writes, crash testing, checksums, and restore-tested backups.
 
+## Links
+
+- [10 Reasons Your Distributed System Loses Data Without Throwing an Error](https://designgurus.substack.com/p/10-reasons-your-distributed-system) — The article itself; its only outbound links point to the author's other posts and course, so they are not listed. It explains ten ways acknowledged writes disappear (replication lag on failover, weak durability settings, sloppy quorums, last-write-wins, queue offsets, dual writes, application bugs and more) and how to detect and prevent each.
+
+## Packages and tools
+
+- [Apache Cassandra](https://cassandra.apache.org/) — Leaderless, Dynamo-style database with tunable N, R and W quorums, the article's example of quorum-based storage. · area: databases-orms
+- [Jepsen](https://jepsen.io/) — Distributed-systems testing tool and analysis series that has exposed acknowledged-write loss in many databases. · area: testing
+- [Apache Kafka](https://kafka.apache.org/) — Distributed log and message broker; the guide covers offset commits, acks=all and min.insync.replicas as places data can quietly vanish. · area: messaging-queues
+- [Redis](https://redis.io/) — In-memory data store; its AOF fsync interval is cited as a durability setting that trades safety for latency. · area: databases-orms
+
 ## Worth learning next
 
 - Transactional outbox with PostgreSQL and a relay to Kafka (or Debezium CDC) for a Node.js service.
 - KafkaJS producer/consumer durability settings: acks, idempotent producer, manual offset commits.
 - Optimistic concurrency with version columns and atomic UPDATE ... SET qty = qty - 1 WHERE qty >= 1.
+
+## Source
+
+- Issue on the web: https://designgurus.substack.com/p/10-reasons-your-distributed-system
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a21dbea4b211f3d)

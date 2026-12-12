@@ -5,6 +5,7 @@ date: 2026-11-06
 topic: engineering-career
 tags: [learning, deliberate-practice, career-growth]
 link: "https://dglearning.substack.com/p/how-to-learn-fast-when-everything"
+gmail_thread: "1a1ae8fbf3e3b917"
 ---
 
 ## Summary
@@ -21,7 +22,22 @@ Argues that the "study the course, then apply it" approach fails when tools and 
 - Teach what you just learned (a short post, a Loom, a Slack explainer) to expose gaps; show rough work early to get structural feedback.
 - Drop resources that will not change your work within a month; difficulty is fine, irrelevance is not. Short feedback loops (frequent shipping, stronger peers, real users) matter more than tools.
 
+## Links
+
+- [How to Learn Fast When Everything Is Changing](https://dglearning.substack.com/p/how-to-learn-fast-when-everything) — The article itself, which has no outbound content links: seven rules for learning new tech through short build, feedback and explain cycles instead of long consumption.
+
+## Packages and tools
+
+- [Kubernetes](https://kubernetes.io/) — Used as the running example of a vague goal versus a concrete one-week target · area: devops-infra
+- [Loom](https://www.loom.com/) — Screen-recording tool suggested for explaining what you built · area: utilities
+- [Slack](https://slack.com/) — Suggested as a place to post a short explainer of what you learned · area: utilities
+
 ## Worth learning next
 
 - Picking one target project (e.g. a Kafka consumer service on local Kubernetes) to learn an unfamiliar tool end to end.
 - Writing short public notes on each new backend concept learned, as part of a portfolio.
+
+## Source
+
+- Issue on the web: https://dglearning.substack.com/p/how-to-learn-fast-when-everything
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1ae8fbf3e3b917)
