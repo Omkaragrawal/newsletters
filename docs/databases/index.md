@@ -1,6 +1,6 @@
 # Databases
 
-26 notes, newest first.
+28 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | 2026-12-07 | [Database Pages - A deep dive](../databases/2026-12-07-hnasr-database-pages-deep-dive.md) | Hussein Nasser | `postgres` `storage-engines` `database-internals` `mvcc` |
 | 2026-12-04 | [Why Your Graph Database Is Slow](../databases/2026-12-04-avichawla-why-your-graph-database-is-slow.md) | Daily Dose of Data Science | `graph-database` `knowledge-graphs` `falkordb` `evals` `agents` |
 | 2026-12-04 | [MongoDB or DynamoDB? 6 Scenarios That Show When to Use Each](../databases/2026-12-04-designgurus-mongodb-vs-dynamodb-scenarios.md) | System Design Nuggets (Design Gurus) | `mongodb` `dynamodb` `nosql` `data-modeling` `aws` |
+| 2026-12-03 | [DEV Community: Scanning Tread Wear Indicators: Two ONNX Detectors (Grid + Heatmap) | DEV Digest](../databases/2026-12-03-devto-dev-digest-tread-wear-onnx-detectors.md) | DEV Community | `row-level-security` `multi-tenancy` `vector-search` `docker-desktop` `onnx` `digest` |
 | 2026-12-02 | [Replication Lag: Why Users Can't See What They Just Saved](../databases/2026-12-02-systemdr-replication-lag-read-your-writes.md) | System Design Interview Roadmap (systemdr) | `replication` `consistency` `read-replicas` `system-design-interview` |
 | 2026-12-01 | [Zero-Downtime Database Migrations: 12 Common Changes Explained Step by Step](../databases/2026-12-01-designgurus-zero-downtime-database-migrations.md) | System Design Nuggets | `migrations` `postgres` `expand-contract` `locking` `zero-downtime` |
 | 2026-11-27 | [10 Reasons Your Distributed System Loses Data Without Throwing an Error](../databases/2026-11-27-designgurus-distributed-system-loses-data-silently.md) | System Design Nuggets (Design Gurus) | `durability` `replication` `kafka` `outbox-pattern` `concurrency` `data-loss` |
@@ -23,6 +24,7 @@
 | 2026-11-13 | [Snowflake IDs vs UUIDv7 vs ULIDs](../databases/2026-11-13-thecodinggopher-snowflake-ids-uuidv7-ulids.md) | The Coding Gopher | `primary-keys` `uuid` `b-tree` `indexing` `postgresql` |
 | 2026-11-12 | [How Postgres MVCC Actually Works](../databases/2026-11-12-thecodinggopher-how-postgres-mvcc-works.md) | The Coding Gopher | `postgresql` `mvcc` `vacuum` `isolation-levels` `indexing` |
 | 2026-11-06 | [How Slack Scaled MySQL to 2.3 Million Queries Per Second](../databases/2026-11-06-betterengineers-slack-scaled-mysql-vitess.md) | Better Engineering | `sharding` `case-study` `hot-keys` `zero-downtime` `system-design-interview` |
+| 2026-11-05 | [DEV Community: I shipped my biggest project ever and felt… nothing | DEV Digest](../databases/2026-11-05-devto-dev-digest-shipped-biggest-project-nothing.md) | DEV Community | `backups` `race-conditions` `phishing` `n8n` `ai-coding` `digest` |
 | 2026-11-03 | [Sharding vs Partitioning vs Replication: A System Design Interview Guide](../databases/2026-11-03-designgurus-sharding-vs-partitioning-vs-replication.md) | System Design Nuggets | `sharding` `partitioning` `replication` `consistent-hashing` `system-design-interview` |
 | 2026-10-26 | [The Edge Database Revolution: Why the Backend Is Going Global](../databases/2026-10-26-thebackenddevelopers-edge-database-revolution.md) | The Backend Developers | `sqlite` `edge-computing` `crdt` `eventual-consistency` `latency` `conflict-resolution` |
 | 2026-10-19 | [How D1 Manages Millions Of Databases At The Edge](../databases/2026-10-19-hungrymindsdev-d1-millions-of-databases-edge.md) | Hungry Minds | `sqlite` `control-plane` `edge-computing` `multi-tenancy` `eventual-consistency` `heartbeats` |

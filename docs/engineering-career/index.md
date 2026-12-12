@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-50 notes, newest first.
+53 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -28,6 +28,7 @@
 | 2026-11-16 | [Coordination, old intuitions, and readings!](../engineering-career/2026-11-16-refactoring-coordination-old-intuitions.md) | Refactoring | `engineering-management` `coordination` `ai-coding` `code-review` `leadership` |
 | 2026-11-13 | [One-way and two-way doors](../engineering-career/2026-11-13-theengineeringmanager-one-way-two-way-doors.md) | The Engineering Manager (James Stanier) | `decision-making` `engineering-management` `velocity` `technical-leadership` |
 | 2026-11-12 | [How an Experienced Staff Engineer Works and Uses AI](../engineering-career/2026-11-12-gregorojstersek-staff-engineer-works-uses-ai.md) | Engineering Leadership (Gregor Ojstersek) | `staff-engineer` `technical-leadership` `multiplier` `code-review` |
+| 2026-11-12 | [DEV Community: Ultimate AI Roast! 😂😹 | DEV Digest](../engineering-career/2026-11-12-devto-dev-digest-ultimate-ai-roast.md) | DEV Community | `ai-productivity` `resumes` `junior-developers` `php` `digest` |
 | 2026-11-11 | [When to Take the L5 Offer vs Wait for L6](../engineering-career/2026-11-11-systemdr-take-l5-offer-vs-wait-l6.md) | System Design Interview Roadmap (systemdr) | `career-growth` `leveling` `job-offers` `staff-engineer` |
 | 2026-11-10 | [State of the tech job market: late 2026](../engineering-career/2026-11-10-lenny-state-tech-job-market-late-2026.md) | Lenny's Newsletter | `career` `ai-adoption` `kubernetes` |
 | 2026-11-10 | [How Microsoft's Principal Software Engineering Manager Works and Uses AI](../engineering-career/2026-11-10-gregorojstersek-microsoft-principal-em-uses-ai.md) | Engineering Leadership | `engineering-management` `leadership` `ai-coding` `productivity` |
@@ -42,11 +43,13 @@
 | 2026-10-29 | [Software engineering at Google & CS education with Titus Winters](../engineering-career/2026-10-29-pragmaticengineer-software-engineering-at-google-titus-winters.md) | The Pragmatic Engineer | `refactoring` `code-review` `testing` `engineering-culture` `developer-productivity` |
 | 2026-10-29 | [How to Navigate Different Personalities at Work](../engineering-career/2026-10-29-behavioralosfortechies-navigate-different-personalities.md) | Big Tech Careers | `career-growth` `influence` `design-review` `interview-prep` |
 | 2026-10-28 | [Is LeetCode Dead? What's the Alternative?](../engineering-career/2026-10-28-gregorojstersek-is-leetcode-dead-alternatives.md) | Engineering Leadership | `interview-prep` `hiring` `code-review` `ai-assisted-development` |
+| 2026-10-27 | [DEV Community: Don't Be a Proxy Between Me and Your AI | DEV Digest](../engineering-career/2026-10-27-devto-dev-digest-dont-be-proxy-ai.md) | DEV Community | `ai-collaboration` `ats-parsing` `local-ai` `open-source-debugging` `agent-security` `digest` |
 | 2026-10-26 | [Brian Kernighan: Inside Bell Labs, The Best Programmer, Why C Won](../engineering-career/2026-10-26-ryanlpeterman-brian-kernighan-bell-labs.md) | Developing Dev | `engineering-culture` `technical-writing` `learning` `career-growth` |
 | 2026-10-26 | [Bicycle gears, governance fences, and weekly readings!](../engineering-career/2026-10-26-refactoring-bicycle-gears-governance-fences.md) | Refactoring | `governance` `guardrails` `ai-adoption` `engineering-culture` `abstraction` |
 | 2026-10-22 | [Only hire when it hurts](../engineering-career/2026-10-22-theengineeringmanager-only-hire-when-it-hurts.md) | The Engineering Manager (James Stanier) | `engineering-management` `team-practices` `lean` `decision-making` `ai-adoption` |
 | 2026-10-22 | [How to Communicate Your Impact](../engineering-career/2026-10-22-gregorojstersek-how-to-communicate-your-impact.md) | Engineering Leadership | `career-growth` `influence` `promotion` `engineering-leadership` |
 | 2026-10-22 | [Doing Great Work Isn't Enough. Here's How to Get It Recognized.](../engineering-career/2026-10-22-behavioralosfortechies-get-great-work-recognized.md) | Big Tech Careers | `career-growth` `promotion` `technical-writing` `influence` |
+| 2026-10-22 | [DEV Community: How to Become a Tech Conference Speaker (And Why You Might Regret It) | DEV Digest](../engineering-career/2026-10-22-devto-dev-digest-tech-conference-speaker.md) | DEV Community | `public-speaking` `typescript` `nodejs-frameworks` `local-ai` `digest` |
 | 2026-10-21 | [The revised rules of engineering management with Will Larson](../engineering-career/2026-10-21-pragmaticengineer-revised-rules-engineering-management-will-larson.md) | The Pragmatic Engineer | `engineering-management` `leadership` `career-growth` `tech-lead` `staff-engineer` |
 | 2026-10-20 | [What's the ROI of software engineers' spending on AI?](../engineering-career/2026-10-20-pragmaticengineer-roi-of-ai-spending.md) | The Pragmatic Engineer | `ai-spend` `developer-productivity` `ai-adoption` `code-review` `engineering-management` |
 | 2026-10-20 | [Take My Toil, Leave Me My Struggle](../engineering-career/2026-10-20-tidyfirst-take-my-toil-leave-me-my-struggle.md) | Software Design: Tidy First? | `learning` `deliberate-practice` `ai-assisted-development` `developer-productivity` |

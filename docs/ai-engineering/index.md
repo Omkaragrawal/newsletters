@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-150 notes, newest first.
+152 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | 2026-12-11 | [AI Agent Engineering Interview #68 - The Context Compaction Trap](../ai-engineering/2026-12-11-aiinterviewprep-context-compaction-trap.md) | AI Interview Prep | `agents` `context-engineering` `tool-design` `token-cost` |
 | 2026-12-10 | [Memory, Caches, and the Limits of Agents](../ai-engineering/2026-12-10-tds-memory-caches-limits-of-agents.md) | Towards Data Science | `agents` `agent-memory` `prompt-caching` `speculative-decoding` `gpu` |
 | 2026-12-10 | [How HNSW Works, Clearly Explained](../ai-engineering/2026-12-10-avichawla-how-hnsw-works-clearly-explained.md) | Daily Dose of Data Science | `vector-search` `hnsw` `rag` `recall` `quantization` |
+| 2026-12-10 | [DEV Community: My agent got 31% more expensive after one change. Most of it was noise. | DEV Digest](../ai-engineering/2026-12-10-devto-dev-digest-agent-more-expensive-noise.md) | DEV Community | `coding-agents` `llm-cost` `mcp` `linux-kernel` `tls-certificates` `digest` |
 | 2026-12-10 | [AI Agent Engineering Interview #67 - The Self-Compression Paradox](../ai-engineering/2026-12-10-aiinterviewprep-self-compression-paradox.md) | AI Interview Prep | `agents` `context-engineering` `reinforcement-learning` `evaluation` |
 | 2026-12-10 | [16 AI Engineering Concepts For Software Engineers](../ai-engineering/2026-12-10-systemdesignone-16-ai-engineering-concepts.md) | System Design One | `llm` `prompt-injection` `observability` `mlops` `inference` |
 | 2026-12-09 | [AI Agent Engineering Interview #66 - The Reward-Hacking Harness Trap](../ai-engineering/2026-12-09-aiinterviewprep-reward-hacking-harness-trap.md) | AI Interview Prep | `coding-agents` `reward-hacking` `agent-harness` `interview-prep` |
@@ -49,6 +50,7 @@
 | 2026-11-27 | [Rethinking KV Caching for Production LLM Inference](../ai-engineering/2026-11-27-avichawla-rethinking-kv-caching-production-inference.md) | Daily Dose of Data Science | `kv-cache` `llm-inference` `prompt-caching` `rag` `cost-optimization` |
 | 2026-11-27 | [How LLM Inference Actually Works: KV Cache, Batching, Quantization](../ai-engineering/2026-11-27-thecodinggopher-how-llm-inference-works.md) | The Coding Gopher | `llm-inference` `kv-cache` `quantization` `batching` `vllm` |
 | 2026-11-26 | [RAG vs Fine-Tuning vs Long Context](../ai-engineering/2026-11-26-thecodinggopher-rag-vs-fine-tuning-long-context.md) | The Coding Gopher | `rag` `fine-tuning` `long-context` `prompt-caching` `llm-cost` |
+| 2026-11-26 | [DEV Community: I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected | DEV Digest](../ai-engineering/2026-11-26-devto-dev-digest-first-multi-agent-aws.md) | DEV Community | `multi-agent` `amazon-bedrock` `jwt` `c-compilation` `oracle-cloud` `digest` |
 | 2026-11-26 | [AI Agent Engineering Interview #54 - The Top-K Memory Trap](../ai-engineering/2026-11-26-aiinterviewprep-top-k-memory-trap.md) | AI Interview Prep | `agent-memory` `rag` `reranking` `evals` `context-engineering` |
 | 2026-11-25 | [KV cache-aware load balancing, clearly explained](../ai-engineering/2026-11-25-avichawla-kv-cache-aware-load-balancing.md) | Daily Dose of Data Science | `llm-inference` `load-balancing` `kv-cache` `prefix-caching` `llmops` |
 | 2026-11-25 | [Durable execution for AI agents](../ai-engineering/2026-11-25-refactoring-durable-execution-for-ai-agents.md) | Refactoring | `ai-agents` `durable-execution` `reliability` `idempotency` `workflows` |

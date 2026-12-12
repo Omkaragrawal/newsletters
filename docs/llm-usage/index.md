@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-42 notes, newest first.
+46 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -8,12 +8,14 @@
 | 2026-12-09 | [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](../llm-usage/2026-12-09-bytebytego-spotify-portal-reduce-claude-code-tokens.md) | ByteByteGo | `claude-code` `token-optimization` `model-routing` `hooks` `coding-agents` |
 | 2026-12-08 | [What's a 'software factory' anyway?](../llm-usage/2026-12-08-pragmaticengineer-what-is-a-software-factory.md) | The Pragmatic Engineer | `software-factory` `coding-agents` `ci-cd` `engineering-practices` |
 | 2026-12-08 | [Human Need: Flow](../llm-usage/2026-12-08-tidyfirst-human-need-flow.md) | Software Design: Tidy First? | `coding-agents` `developer-productivity` `flow` `agent-metrics` |
+| 2026-12-07 | [DEV Community: I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉 | DEV Digest](../llm-usage/2026-12-07-devto-dev-digest-necoz-github-follow-back.md) | DEV Community | `coding-agents` `data-pipelines` `post-quantum` `developer-hardware` `digest` |
 | 2026-12-07 | [Anatomy of an AI Software Factory](../llm-usage/2026-12-07-avichawla-anatomy-of-ai-software-factory.md) | Daily Dose of Data Science | `coding-agents` `claude-code` `workflows` `llm-routing` `guardrails` |
 | 2026-12-03 | [My Playbook to Turn One Repetitive Task Into Your First AI Agent (Steal These 4 Prompts)](../llm-usage/2026-12-03-abhijayvuyyuru-repetitive-task-into-ai-agent.md) | AI Action Letter (Abhijay Vuyyuru) | `agents` `prompting` `agent-skills` `definition-of-done` `workflows` |
 | 2026-12-03 | [How Ramp and Uber Build Software Factories](../llm-usage/2026-12-03-gregorojstersek-ramp-uber-software-factories.md) | Engineering Leadership (Gregor Ojstersek) | `coding-agents` `software-factory` `developer-productivity` `engineering-leadership` |
 | 2026-12-02 | [We are (still) not giving agents good context](../llm-usage/2026-12-02-refactoring-not-giving-agents-good-context.md) | Refactoring | `coding-agents` `context-engineering` `developer-productivity` `ai-adoption` |
 | 2026-12-02 | [How Ramp builds with AI](../llm-usage/2026-12-02-pragmaticengineer-how-ramp-builds-with-ai.md) | The Pragmatic Engineer | `coding-agents` `ai-code-review` `llm-cost` `inference` `engineering-culture` |
 | 2026-12-01 | [Inside Ramp's AI Transformation](../llm-usage/2026-12-01-pragmaticengineer-inside-ramps-ai-transformation.md) | The Pragmatic Engineer | `coding-agents` `ai-infrastructure` `testing` `llm-routing` `case-study` |
+| 2026-11-30 | [DEV Community: Can AI agents maintain our software architecture documentation? | DEV Digest](../llm-usage/2026-11-30-devto-dev-digest-agents-architecture-documentation.md) | DEV Community | `coding-agents` `architecture-docs` `agent-observability` `oracle-cloud` `data-engineering` `digest` |
 | 2026-11-28 | [Claude writes 90% of its team's code](../llm-usage/2026-11-28-thenewstack-548-claude-writes-90-percent-code.md) | The New Stack | `coding-agents` `code-review` `ai-assisted-development` `streaming` |
 | 2026-11-27 | [Should Models Manage Their Own Context?](../llm-usage/2026-11-27-llmsresearch-should-models-manage-own-context.md) | LLMs Research | `context-engineering` `prompt-caching` `compaction` `coding-agents` `token-costs` |
 | 2026-11-27 | [AI Agent Engineering Interview #55 - The AGENTS.md Trap](../llm-usage/2026-11-27-aiinterviewprep-agents-md-trap.md) | AI Interview Prep | `agents-md` `coding-agents` `context-engineering` `prompting` |
@@ -27,6 +29,7 @@
 | 2026-11-17 | [The Second Brain Guide: How to Stop Re-Explaining Yourself to Claude (Full Build)](../llm-usage/2026-11-17-secondbrainn-llm-wiki-second-brain-claude.md) | Second Brain | `claude-code` `context-engineering` `knowledge-base` `hooks` `agent-memory` |
 | 2026-11-17 | [How to build a Software Factory and not screw up. Part 3: Doing things right](../llm-usage/2026-11-17-softwarearchitectureweekly-software-factory-part-3-doing-things-right.md) | Software Architecture Weekly | `coding-agents` `adr` `architecture-docs` `design-review` `nestjs` |
 | 2026-11-16 | [How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS](../llm-usage/2026-11-16-lenny-how-i-ai-token-fraud-claude-code.md) | Lenny's Newsletter (How I AI) | `claude-code` `context-management` `abuse-prevention` `mcp` `model-evaluation` |
+| 2026-11-16 | [DEV Community: Stratagem #34: Derek Gave Up Acceptance Sign-Off. The AI Still Can't Tell Who Won. | DEV Digest](../llm-usage/2026-11-16-devto-dev-digest-stratagem-acceptance-sign-off.md) | DEV Community | `coding-agents` `agent-permissions` `decision-records` `css` `open-source` `digest` |
 | 2026-11-13 | [The Pulse: Details of incident.io's AI spend](../llm-usage/2026-11-13-pragmaticengineer-incident-io-ai-spend.md) | The Pragmatic Engineer | `ai-spend` `coding-agents` `engineering-productivity` `code-review` `incidents` |
 | 2026-11-11 | [When to Use Fable 5.2 vs Opus 5.5 in Claude Code (Full Tutorial)](../llm-usage/2026-11-11-peteryang-fable-vs-opus-claude-code.md) | Peter Yang (Behind the Craft) | `claude-code` `model-selection` `prompting` `coding-agents` |
 | 2026-11-11 | [The Roundup by ByteByteGo](../llm-usage/2026-11-11-bytebytego-roundup-agents-open-40-percent-prs.md) | ByteByteGo | `coding-agents` `code-review` `ai-spend` `supply-chain-security` `php` |
@@ -43,6 +46,7 @@
 | 2026-10-16 | [Taste.](../llm-usage/2026-10-16-ruben-taste-never-ask-ai-opinion.md) | Ruben Hassid | `prompting` `sycophancy` `prompt-design` `llm` |
 | 2026-10-15 | [The Pulse: new trend of building "internal vibe-coding apps" at tech companies](../llm-usage/2026-10-15-pragmaticengineer-internal-vibe-coding-apps.md) | The Pragmatic Engineer | `internal-tools` `ai-adoption` `developer-productivity` `ai-infrastructure` |
 | 2026-10-15 | [How to Build Better Software with Spec-Driven Development](../llm-usage/2026-10-15-gregorojstersek-spec-driven-development.md) | Engineering Leadership | `spec-driven-development` `ai-assisted-development` `prompting` `engineering-practices` |
+| 2026-10-15 | [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](../llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md) | DEV Community | `coding-agents` `local-llm` `browser-ai` `privacy` `burnout` `digest` |
 | 2026-10-14 | [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](../llm-usage/2026-10-14-dglearning-prompting-for-engineers.md) | Cracking the Tech Interview | `prompt-engineering` `prompting` `structured-output` `code-review` `debugging` |
 | 2026-10-13 | [How to Build a Software Factory and Not Fuck Up. Part 1: Why](../llm-usage/2026-10-13-softwarearchitectureweekly-software-factory-part-1-why.md) | Architecture Weekly | `coding-agents` `ai-assisted-development` `system-design` `engineering-practices` |
 | 2026-10-12 | [How to Use AI to Learn Faster](../llm-usage/2026-10-12-gregorojstersek-use-ai-to-learn-faster.md) | Engineering Leadership | `claude-code` `learning` `prompt-engineering` `ai-assisted-coding` |

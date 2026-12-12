@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-35 notes, newest first.
+37 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -19,6 +19,8 @@
 | 2026-11-26 | [Idempotency Keys: How Stripe Makes It Safe to Retry a Payment](../backend-apis/2026-11-26-systemdr-idempotency-keys-stripe-retry-payment.md) | System Design Interview Roadmap (systemdr) | `idempotency` `payments` `retries` `api-design` |
 | 2026-11-24 | [Day 86: Add GraphQL Support for Flexible Queries](../backend-apis/2026-11-24-sdcourse-graphql-support-flexible-queries.md) | sdcourse (System Design Course with Java) | `graphql` `rest` `n-plus-one` `dataloader` `websockets` `kafka` |
 | 2026-11-23 | [NUMA-Aware Data Structures: The Cache Line That Saves Your Multi-Core Latency](../backend-apis/2026-11-23-thebackenddevelopers-numa-aware-data-structures.md) | The Backend Developers | `performance` `numa` `concurrency` `linux` `latency` |
+| 2026-11-23 | [DEV Community: A Missing Timeout, a Synchronised Block, and 205 Stuck Threads | DEV Digest](../backend-apis/2026-11-23-devto-dev-digest-missing-timeout-stuck-threads.md) | DEV Community | `timeouts` `thread-pools` `certificate-pinning` `access-control` `android` `digest` |
+| 2026-11-19 | [DEV Community: I Tested 6 Best Web Scraping APIs So You Don't Waste Your Time | DEV Digest](../backend-apis/2026-11-19-devto-dev-digest-web-scraping-apis-tested.md) | DEV Community | `web-scraping` `code-review` `ai-refactoring` `pdf-parsing` `vscode-extensions` `digest` |
 | 2026-11-18 | [Concurrency vs Parallelism Explained: The Difference Every Backend Engineer Should Know](../backend-apis/2026-11-18-designgurus-concurrency-vs-parallelism.md) | System Design Nuggets | `concurrency` `parallelism` `threads` `event-loop` `context-switching` |
 | 2026-11-18 | [5 Biggest API Design Mistakes](../backend-apis/2026-11-18-thecodinggopher-5-biggest-api-design-mistakes.md) | The Coding Gopher | `api-design` `rest` `versioning` `pagination` `error-handling` |
 | 2026-11-17 | [What Happens When You Type a URL (2026 Edition)](../backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md) | The Coding Gopher | `networking` `dns` `http3` `quic` `tls` `cdn` |

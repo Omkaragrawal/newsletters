@@ -1,6 +1,6 @@
 # Security
 
-28 notes, newest first.
+30 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -21,6 +21,7 @@
 | 2026-11-17 | [Security Breaks in the Gaps Between Your Reviews](../security/2026-11-17-avichawla-security-gaps-between-reviews.md) | Daily Dose of Data Science | `idor` `access-control` `microservices` `code-review` `ai-agents` |
 | 2026-11-06 | [Five issues the PHP crisis has brought into view](../security/2026-11-06-secpro-five-issues-php-crisis.md) | SecPro | `vulnerability-management` `supply-chain-security` `incident-response` `php` `patching` |
 | 2026-11-06 | [Finding Every Vulnerability Made Security Harder](../security/2026-11-06-avichawla-finding-every-vulnerability-security-harder.md) | Daily Dose of Data Science | `vulnerabilities` `csrf` `code-injection` `supply-chain` `ai-code-review` |
+| 2026-11-02 | [DEV Community: Ghost in the Shell: Can a Log File Hijack an AI? | DEV Digest](../security/2026-11-02-devto-dev-digest-log-file-hijack-ai.md) | DEV Community | `prompt-injection` `dark-patterns` `javascript` `llm-code-quality` `product-design` `digest` |
 | 2026-10-30 | [The Pulse: Time to rethink software security because of AI?](../security/2026-10-30-pragmaticengineer-pulse-rethink-software-security-ai.md) | The Pragmatic Engineer | `security` `tls` `secrets-management` `patching` `vulnerability-management` `incident-response` |
 | 2026-10-30 | [PHP2Shell, packet to process](../security/2026-10-30-secpro-php2shell-packet-to-process.md) | SecPro | `php` `incident-response` `security-operations` `vulnerability-management` `patching` |
 | 2026-10-28 | [Software Supply Chains: The Backend's New Attack Surface](../security/2026-10-28-thebackenddevelopers-software-supply-chains-attack-surface.md) | The Backend Developers | `supply-chain-security` `npm` `python` `ci-cd` `secrets-management` |
@@ -32,3 +33,4 @@
 | 2026-10-18 | [Week 10: Security and Compliance](../security/2026-10-18-sdcourse-week-10-log-security-compliance.md) | System Design Course | `logging` `pii` `cryptography` `data-privacy` `kafka` `audit-log` |
 | 2026-10-16 | [How Modern Login Systems Work: SSO vs OAuth vs OIDC vs SAML](../security/2026-10-16-designgurus-sso-oauth-oidc-saml.md) | System Design Nuggets | `authentication` `authorization` `oauth` `oidc` `sessions` |
 | 2026-10-16 | [#256: FortiBleed and the reuse of stolen firewall credentials](../security/2026-10-16-secpro-256-fortibleed-stolen-firewall-credentials.md) | SecPro | `incident-response` `authentication` `hashing` `security-operations` `vulnerability-management` |
+| 2026-10-12 | [DEV Community: AI Got Better While I Was Away. Software Didn't. | DEV Digest](../security/2026-10-12-devto-dev-digest-ai-better-software-didnt.md) | DEV Community | `telegram` `command-injection` `agent-payments` `ipv6` `audit-logs` `digest` |
