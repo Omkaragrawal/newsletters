@@ -17,7 +17,7 @@ Short notes from every useful tech newsletter issue, filed by topic: Node.js and
 <span class="nb-stat"><strong>572</strong>notes</span>
 <span class="nb-stat"><strong>15</strong>topics</span>
 <span class="nb-stat"><strong>81</strong>newsletters</span>
-<span class="nb-stat"><strong>1155</strong>packages and tools</span>
+<span class="nb-stat"><strong>1297</strong>packages and tools</span>
 <span class="nb-stat"><strong>2026-10-12</strong>first note</span>
 </div>
 
@@ -301,7 +301,7 @@ The newest 12 notes. See [all notes by date](by-date.md) or [browse by tag](tags
 
 -   :material-package-variant-closed:{ .lg } **[Packages & tools](packages/index.md)**
 
-    Every library and tool the notes mention (1155), grouped by area.
+    Every library and tool the notes mention (1297), grouped by area.
 
 -   :material-lightbulb-on-outline:{ .lg } **[Concept pages](concepts/index.md)**
 

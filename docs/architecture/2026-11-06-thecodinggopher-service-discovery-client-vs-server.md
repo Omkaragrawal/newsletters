@@ -5,6 +5,7 @@ date: 2026-11-06
 topic: architecture
 tags: [service-discovery, load-balancing, service-mesh, kubernetes]
 link: "https://thecodinggopher.substack.com/p/service-discovery-client-side-vs"
+gmail_thread: "1a0d7f1753f0b883"
 ---
 
 ## Summary
@@ -20,7 +21,28 @@ Compares the two places discovery logic can live once services run on many chang
 - On Kubernetes or ECS, use the platform's discovery; build custom client-side logic only for routing needs it cannot meet.
 - Polyglot stack with advanced routing needs (retry budgets, zone awareness) across languages is exactly what a mesh is for.
 
+## Links
+
+- [Service Discovery: Client-Side vs. Server-Side](https://thecodinggopher.substack.com/p/service-discovery-client-side-vs) — The article itself, which has no outbound content links: it contrasts clients that query a registry and pick an instance with a load balancer that does it for them, explains why Kubernetes made server-side the default, and shows how sidecar meshes bring back client-side routing.
+
+## Packages and tools
+
+- [HashiCorp Consul](https://www.consul.io/) — Service registry and health-checking tool named as a common registry · area: devops-infra
+- [etcd](https://etcd.io/) — Distributed key-value store; named as a registry and as the store behind Kubernetes' service registry · area: devops-infra
+- [Apache ZooKeeper](https://zookeeper.apache.org/) — Coordination service named as a registry option · area: devops-infra
+- [Kubernetes](https://kubernetes.io/) — Container orchestrator whose Services provide server-side discovery by default · area: devops-infra
+- [kube-proxy](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/) — Per-node agent that routes traffic for a Service's virtual IP to healthy pods · area: devops-infra
+- [Netflix Eureka](https://github.com/Netflix/eureka) — Service registry from Netflix's early microservices stack, the classic client-side discovery example · area: devops-infra
+- [Netflix Ribbon](https://github.com/Netflix/ribbon) — Client-side load balancer paired with Eureka (now in maintenance) · area: http-networking
+- [Elastic Load Balancing](https://aws.amazon.com/elasticloadbalancing/) — AWS ELB/ALB, named as server-side discovery in front of EC2 or ECS fleets · area: devops-infra
+- [Amazon ECS](https://aws.amazon.com/ecs/) — AWS container orchestrator that, like Kubernetes, gives server-side discovery by default · area: devops-infra
+
 ## Worth learning next
 
 - How kube-proxy iptables/IPVS modes and EndpointSlices route Service traffic.
 - Topology-aware routing in Kubernetes to cut cross-zone traffic costs on AWS.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/service-discovery-client-side-vs
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a0d7f1753f0b883)

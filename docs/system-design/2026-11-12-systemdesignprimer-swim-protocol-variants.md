@@ -5,6 +5,7 @@ date: 2026-11-12
 topic: system-design
 tags: [distributed-systems, failure-detection, gossip, membership]
 link: "https://systemdesignprimer.substack.com/p/swim-protocol-and-variants"
+gmail_thread: "1a1d0025184b931c"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ A short scan of SWIM, the gossip-based membership and failure-detection protocol
 - False "dead" verdicts often come from an overloaded accuser processing acks late; Lifeguard has a node stretch its own timeouts when it detects it is slow, cutting false positives roughly 50x in HashiCorp's tests.
 - Know your suspect timeout: it is the trade-off between detection speed and false failovers.
 
+## Links
+
+- [SWIM Protocol and Variants](https://systemdesignprimer.substack.com/p/swim-protocol-and-variants) — The post itself, a short scan with no outbound links. It contrasts all-to-all heartbeats with SWIM's random and indirect probing and suspect state, and points to HashiCorp's Lifeguard extension; the full deep dive is still queued.
+
+## Packages and tools
+
+- [memberlist](https://github.com/hashicorp/memberlist) — HashiCorp's Go library for gossip-based membership and failure detection, built on SWIM with the Lifeguard extensions the post describes (it underpins Consul and Serf). · area: devops-infra
+
 ## Worth learning next
 
 - How Consul/Serf (memberlist) implement SWIM and Lifeguard.
 - How Kubernetes node heartbeats (Lease objects) and Kafka's KRaft controller detect failed members.
+
+## Source
+
+- Issue on the web: https://systemdesignprimer.substack.com/p/swim-protocol-and-variants
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1d0025184b931c)

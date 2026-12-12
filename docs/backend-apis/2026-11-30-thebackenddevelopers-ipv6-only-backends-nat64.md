@@ -5,6 +5,7 @@ date: 2026-11-30
 topic: backend-apis
 tags: [networking, ipv6, nat64, dns, mtu]
 link: "https://thebackenddevelopers.substack.com/p/ipv6-only-backends-the-nat64-tollbooth"
+gmail_thread: "1a22b52cb445ac04"
 ---
 
 ## Summary
@@ -20,7 +21,26 @@ With the IPv4 pool exhausted and addresses now expensive, large operators run IP
 - Applications mostly just work if they resolve with `getaddrinfo` (with `AI_ADDRCONFIG`) and try addresses in order; browsers use Happy Eyeballs (RFC 8305). Test in an IPv6-only environment to catch regressions.
 - Tooling: Jool (kernel/Netfilter, high throughput), Tayga (userspace, simpler), BIND 9 and Unbound support DNS64; cloud providers and gateways like Envoy now offer it as a managed feature.
 
+## Links
+
+- [IPv6-Only Backends: The NAT64 Tollbooth for Modern Services](https://thebackenddevelopers.substack.com/p/ipv6-only-backends-the-nat64-tollbooth) — The issue itself; its numbered citations are plain text with no URLs, so there are no outbound links. It explains NAT64 with DNS64, stateful versus stateless translation, MTU and ICMP pitfalls at the translation boundary, and why most application code needs no change.
+
+## Packages and tools
+
+- [Jool](https://jool.mx/) — Netfilter-based NAT64 and SIIT translator for Linux, the high-throughput option. · area: http-networking
+- [TAYGA](https://github.com/apalrd/tayga) — Userspace stateless NAT64 daemon, simpler to run than kernel-based translators. · area: http-networking
+- [BIND 9](https://www.isc.org/bind/) — DNS server that can synthesise AAAA records for DNS64. · area: http-networking
+- [Unbound](https://nlnetlabs.nl/projects/unbound/about/) — Recursive DNS resolver with a DNS64 module. · area: http-networking
+- [getdns](https://getdnsapi.net/) — Modern DNS resolution library named in the article. · area: http-networking
+- [Envoy](https://www.envoyproxy.io/) — Proxy and API gateway named among gateways that handle IPv6 and NAT64 setups. · area: http-networking
+- [Kong](https://konghq.com/) — API gateway named alongside Envoy. · area: http-networking
+
 ## Worth learning next
 
 - How Node.js resolves addresses (`dns.lookup` vs `dns.resolve`, `autoSelectFamily`/Happy Eyeballs in `net.connect`) on IPv6-only hosts.
 - IPv6-only subnets and NAT64/DNS64 options in AWS VPCs.
+
+## Source
+
+- Issue on the web: https://thebackenddevelopers.substack.com/p/ipv6-only-backends-the-nat64-tollbooth
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a22b52cb445ac04)

@@ -5,6 +5,7 @@ date: 2026-10-14
 topic: architecture
 tags: [design-patterns, refactoring, abstraction, payments]
 link: "https://thecodinggopher.substack.com/p/mastering-the-strategy-design-pattern"
+gmail_thread: "1a136db7a0844d35"
 ---
 
 ## Summary
@@ -19,7 +20,20 @@ The issue explains the Strategy pattern as a cure for the "God method", a single
 - Composition replaces inheritance and branching, and each strategy can be unit tested or mocked on its own.
 - Typical fits: payment providers, export formats (CSV, PDF, JSON), route calculation, and authentication methods (SAML, OAuth2, local).
 
+## Links
+
+- [Mastering the Strategy Design Pattern](https://thecodinggopher.substack.com/p/mastering-the-strategy-design-pattern) — The article itself, which has no outbound content links: it refactors a Python checkout method full of payment branches into a PaymentStrategy interface, one class per payment method and a cart that delegates to whichever strategy is set at runtime.
+
+## Packages and tools
+
+- [abc (Python standard library)](https://docs.python.org/3/library/abc.html) — Abstract base classes module; the example uses ABC and @abstractmethod to define the PaymentStrategy interface · area: utilities
+
 ## Worth learning next
 
 - Implement payment or notification providers in a Node.js/TypeScript service as strategies behind an interface, chosen from a registry map instead of a switch.
 - Compare Strategy with the Factory and Adapter patterns, which often appear together when integrating third-party APIs.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/mastering-the-strategy-design-pattern
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a136db7a0844d35)

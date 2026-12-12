@@ -5,6 +5,7 @@ date: 2026-12-10
 topic: ai-engineering
 tags: [llm, prompt-injection, observability, mlops, inference]
 link: "https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers"
+gmail_thread: "1a2604a2f005624c"
 ---
 
 ## Summary
@@ -18,7 +19,16 @@ Part 4 of a series that walks software engineers through the concepts behind rel
 - Higher throughput does not mean lower latency. Batching can raise captions or tokens per second while making each user wait longer, so measure both under realistic load.
 - Treat governance as ongoing: named owners, criteria for pausing a feature, fairness checks across user groups, and retention rules for collected data.
 
+## Links
+
+- [16 AI Engineering Concepts For Software Engineers](https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers) — The post itself, which has no outbound content links and names no specific tools; the free part explains the first seven concepts (prompt injection, interpretability, observability and tracing, MLOps, data curation, inference optimization, responsible AI) each with an analogy and a common mistake, and the KV cache through semantic search entries are for paid subscribers.
+
 ## Worth learning next
 - KV cache, speculative decoding and continuous batching in a serving engine such as vLLM
 - Hybrid retrieval (BM25 plus vector search) with query rewriting
 - OpenTelemetry semantic conventions for GenAI spans
+
+## Source
+
+- Issue on the web: https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a2604a2f005624c)

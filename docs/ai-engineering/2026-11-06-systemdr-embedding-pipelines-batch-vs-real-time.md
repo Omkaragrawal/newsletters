@@ -5,6 +5,7 @@ date: 2026-11-06
 topic: ai-engineering
 tags: [embeddings, batching, rag, inference, caching]
 link: "https://systemdr.systemdrd.com/p/embedding-generation-pipelines-batch"
+gmail_thread: "1a1aeeb0a95462df"
 ---
 
 ## Summary
@@ -21,7 +22,20 @@ Explains the first design decision for any embedding pipeline: does the workload
 - Cache embeddings for the most frequent queries (power-law traffic: ~5% of unique queries can be 40%+ of volume).
 - Failure handling differs: batch failure is a freshness problem (alert and rerun idempotently); real-time failure is an availability problem (circuit breaker, keyword-search or cached fallback). Pin tokenizer and truncation config identically across both paths.
 
+## Links
+
+- [Embedding Generation Pipelines — Batch vs. Real-Time Strategies](https://systemdr.systemdrd.com/p/embedding-generation-pipelines-batch) — The post itself, which has no outbound links. The free part contrasts the costly real-time re-embed with a batch run, explains GPU batching and micro-batching windows, and stops partway through its critical insights section.
+
+## Packages and tools
+
+- [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) — Small sentence-transformers encoder model; the post uses it to show that encoding 64 sentences at once takes about as long as one. · area: ai-llm
+
 ## Worth learning next
 
 - Building a Kafka-driven batch embedding backfill with idempotent writes to pgvector.
 - Micro-batching requests in a Node.js inference gateway with a time/size window.
+
+## Source
+
+- Issue on the web: https://systemdr.systemdrd.com/p/embedding-generation-pipelines-batch
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1aeeb0a95462df)

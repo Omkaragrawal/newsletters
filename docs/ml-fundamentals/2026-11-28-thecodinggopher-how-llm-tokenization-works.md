@@ -5,6 +5,7 @@ date: 2026-11-28
 topic: ml-fundamentals
 tags: [tokenization, bpe, llm-fundamentals, token-costs]
 link: "https://thecodinggopher.substack.com/p/how-llm-tokenization-actually-works"
+gmail_thread: "1a21ecff41c41e64"
 ---
 
 ## Summary
@@ -21,7 +22,20 @@ Explains how text becomes token ids before a model sees it, why subword tokeniza
 - Bigger vocabularies shorten sequences but enlarge embedding/output layers (200K x 4096 is ~800M parameters in input embeddings alone).
 - Budget context with the model's real tokenizer (e.g. tiktoken), not len(text)/4.
 
+## Links
+
+- [How LLM Tokenization Actually Works](https://thecodinggopher.substack.com/p/how-llm-tokenization-actually-works) — The post itself; it has no outbound content links. It follows text through splitting, id lookup and the embedding table, shows byte-pair encoding growing a vocabulary from 256 bytes by merging the most common neighbouring pair, and uses real cl100k_base and o200k_base output to explain why models miscount letters, struggle with arithmetic and charge more for non-English text.
+
+## Packages and tools
+
+- [tiktoken](https://github.com/openai/tiktoken) — OpenAI's fast BPE tokenizer library; the post shows its cl100k_base (GPT-4, GPT-3.5) and o200k_base (GPT-4o) encodings and recommends counting tokens with the real tokenizer. · area: ai-llm
+
 ## Worth learning next
 
 - Counting tokens in Node.js (js-tiktoken or provider token-count endpoints) for context budgeting and cost estimates.
 - How prompt formatting (JSON vs plain text, languages) changes token usage and cost.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/how-llm-tokenization-actually-works
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a21ecff41c41e64)

@@ -5,6 +5,7 @@ date: 2026-10-30
 topic: ai-engineering
 tags: [mcp, tool-calling, latency, caching, durable-execution, ai-agents]
 link: "https://thebackenddevelopers.substack.com/p/tool-execution-the-new-backend-bottleneck"
+gmail_thread: "1a18b21ec5d0c041"
 ---
 
 ## Summary
@@ -21,7 +22,43 @@ The issue argues that in production AI agents the slow part is no longer the mod
 - Durable execution platforms such as Temporal add state persistence, idempotent retries and sandboxing so a failed tool call doesn't restart the whole agent loop.
 - Public production benchmarks for tool round-trip times are scarce, so instrument your own pipeline and track your own p99s.
 
+## Links
+
+- [The next generation of MCP](https://blog.cloudflare.com/mcp-v2) — Cloudflare announces the 2026-07-28 MCP specification, which makes the protocol stateless by removing the required handshake and session headers so servers can run on Workers without session state. It also covers multi-round-trip elicitation, routing headers for gateways, stricter authorization, a deprecation lifecycle and SDK migration.
+- [6 Critical Challenges Facing the MCP in 2026](https://medium.com/@MattLeads/6-critical-challenges-facing-the-mcp-in-2026-06258e914402) — Lists open problems for MCP in production, such as latency, security and operations. (summary from the article)
+- [Is MCP dead in 2026? Why enterprises still need MCP](https://tyk.io/learning-center/is-mcp-dead-in-2026-why-enterprises-still-need-mcp/) — An API-gateway vendor's case that MCP still matters for enterprise tool access. (summary from the article)
+- [Best Guide to the Model Context Protocol (MCP) in 2026](https://www.200oksolutions.com/blog/best-guide-to-the-model-context-protocol-mcp-in-2026/) — A general introduction to MCP. (summary from the article)
+- [MCP went stateless: Is your AWS MCP server deployment well-architected?](https://aws.amazon.com/blogs/architecture/mcp-went-stateless-is-your-aws-mcp-server-deployment-well-architected/) — AWS explains that the July 2026 stateless MCP spec drops the initialisation handshake and session ID header, so AWS-hosted servers can usually drop sticky routing and session stores. It maps the change to the Well-Architected Agentic AI Lens and advises keeping session infrastructure until old-protocol clients are retired.
+- [Model Context Protocol: Security Risks and Mitigations](https://socprime.com/blog/mcp-security-risks-and-mitigations/) — Explains how MCP hosts, clients and servers connect assistants to tools, and the risks this opens: prompt injection, tool poisoning, token passthrough, session hijacking and excessive permissions. It recommends least-privilege scopes, tool allowlists, token validation, sandboxing and central audit logs.
+- [The State of the Model Context Protocol (MCP) Ecosystem](https://micheallanham.substack.com/p/the-state-of-the-model-context-protocol) — A newsletter survey of MCP ecosystem growth. (summary from the article)
+- [Code execution with MCP: Building more efficient agents](https://www.anthropic.com/research/code-execution-with-mcp) — Anthropic argues that loading many MCP tool definitions and passing every intermediate result through the model wastes tokens. It proposes exposing MCP servers as code APIs that agents call from a sandbox, loading only the tools needed and filtering data before it reaches the model, at the cost of needing secure sandboxing.
+- [Building AI Agents That Actually Work: A Practical Guide for 2026](https://bitpixelcoders.com/blog/building-ai-agents-that-actually-work-a-practical-guide-for-2026) — A practical guide to production agent design. (summary from the article)
+- [Mapping AI Agent Patterns to Integration Platforms: The 2026 Tutorial](https://truto.one/blog/mapping-ai-agent-patterns-to-integration-platforms-2026-tutorial/) — Maps agent patterns onto integration platforms. (summary from the article)
+- [Part 3: AI Agents at Scale: A Masterclass in Production](https://medium.com/@vinodkrane/part-3-ai-agents-at-scale-a-masterclass-in-production-d5b9414fdbe3) — Covers running agents at scale, including retries and orchestration. (summary from the article)
+- [AI agents in production: LangChain and CrewAI patterns 2026](https://daily.dev/blog/ai-agents-guide-for-developers-langchain-crewai/) — Production patterns with LangChain and CrewAI. (summary from the article)
+- [The Concurrency Mistake Hiding in Every FastAPI AI Service](https://jamwithai.substack.com/p/the-concurrency-mistake-hiding-in) — On blocking calls inside async FastAPI handlers, the kind of mistake behind the article's async I/O advice. (summary from the article)
+- [Cost Optimization on the Claude API](https://platform.claude.com/cookbook/cost-optimization-cost-optimization) — A Claude Cookbook recipe on cutting API cost, for example with caching and batching. (summary from the article)
+- [AI Agent Framework Selection Guide](https://blog.dataopslabs.com/ai-agent-framework-selection-guide) — Compares agent frameworks, behind the article's point that frameworks have settled into layers. (summary from the article)
+
+## Packages and tools
+
+- [Model Context Protocol](https://modelcontextprotocol.io/) — Open protocol for connecting agents to tools; the July 2026 revision made it stateless. · area: ai-llm
+- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) — Proxy for LLM calls with caching, rate limiting and logging. · area: ai-llm
+- [FastAPI](https://fastapi.tiangolo.com/) — Async Python web framework used for tool servers in the article's examples. · area: web-frameworks
+- [Vercel AI SDK](https://www.npmjs.com/package/ai) — TypeScript toolkit for LLM apps and tool calling. · area: ai-llm
+- [Mastra](https://www.npmjs.com/package/@mastra/core) — TypeScript agent framework named in the framework layering discussion. · area: ai-llm
+- [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) — Hosted gateway routing calls across model providers. · area: ai-llm
+- [LangGraph](https://www.langchain.com/langgraph) — Graph-based agent orchestration library from LangChain. · area: ai-llm
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — OpenAI's framework for building tool-using agents. · area: ai-llm
+- [CrewAI](https://www.crewai.com/) — Multi-agent orchestration framework. · area: ai-llm
+- [Temporal](https://temporal.io/) — Durable execution platform, recommended to make agent workflows survive failures without retry storms. · area: messaging-queues
+
 ## Worth learning next
 
 - Building an async MCP tool server in Node.js with request coalescing (single-flight) and a Redis TTL cache.
 - Durable workflows with Temporal's TypeScript SDK for retry-safe, idempotent agent tool calls.
+
+## Source
+
+- Issue on the web: https://thebackenddevelopers.substack.com/p/tool-execution-the-new-backend-bottleneck
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a18b21ec5d0c041)

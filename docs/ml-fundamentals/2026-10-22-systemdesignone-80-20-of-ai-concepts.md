@@ -5,6 +5,7 @@ date: 2026-10-22
 topic: ml-fundamentals
 tags: [llm-fundamentals, mixture-of-experts, inference-serving, llm-as-judge, dpo, distillation]
 link: "https://newsletter.systemdesign.one/p/advanced-ai-concepts-software-engineers"
+gmail_thread: "1a163f15c409ae10"
 ---
 
 ## Summary
@@ -21,7 +22,16 @@ Neo Kim's continuation of a series explaining core AI concepts for software engi
 - Distillation trains a smaller student on a teacher's outputs (optionally its full probability distribution); the student inherits the teacher's errors and only the skills it was trained on.
 - Temperature reshapes token probabilities and sampling draws from them; it is not a quality knob, so tune it per task (varied for naming, low for extraction).
 
+## Links
+
+- [The 80/20 of AI Concepts](https://newsletter.systemdesign.one/p/advanced-ai-concepts-software-engineers) — The article itself, whose free part has no outbound references: it explains mixture-of-experts, LLM serving, synthetic data, LLM-as-a-judge, DPO, distillation and temperature and sampling, each with an analogy, a common mistake and why it matters. Footnotes and the remaining concepts are for paid subscribers.
+
 ## Worth learning next
 
 - Building a small LLM-as-judge eval harness for a backend feature, with order-swapping and a human-labelled calibration set.
 - How vLLM schedules concurrent requests (continuous batching, KV cache paging).
+
+## Source
+
+- Issue on the web: https://newsletter.systemdesign.one/p/advanced-ai-concepts-software-engineers
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a163f15c409ae10)

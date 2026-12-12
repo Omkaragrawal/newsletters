@@ -5,6 +5,7 @@ date: 2026-12-11
 topic: ai-engineering
 tags: [inference, serverless, gpu, cold-start, model-serving]
 link: "https://systemdr.systemdrd.com/p/cold-start-problems-in-ml-inference"
+gmail_thread: "1a26327bf0564f1c"
 ---
 
 ## Summary
@@ -17,7 +18,24 @@ A cold start on a scaled-to-zero GPU endpoint is mostly a data-movement problem,
 - Warm: vLLM memory profiling for KV-cache sizing, torch.compile and CUDA graph capture. Skip it at startup and the first real request pays for it instead.
 - Measure your own per-phase breakdown before assuming which phase dominates.
 
+## Links
+
+- [Cold Start Problems in ML Inference: Serverless GPU Challenges](https://systemdr.systemdrd.com/p/cold-start-problems-in-ml-inference) — The post itself; its free part has no outbound reference links. It breaks a scaled-to-zero GPU cold start into boot, fetch, load and warm phases, gives rough bandwidth arithmetic for moving 14 GB of weights, cites the ServerlessLLM paper's faster checkpoint format and Google's figure for Cloud Run GPU startup, and frames every fix as paying either for idle capacity or for engineering.
+
+## Packages and tools
+
+- [vLLM](https://github.com/vllm-project/vllm) — LLM inference engine; at startup it profiles GPU memory to size the KV cache and captures CUDA graphs, which is the warm phase. · area: ai-llm
+- [PyTorch](https://pytorch.org/) — Deep learning framework; importing torch and creating the CUDA context sit in the boot phase, and torch.compile tracing in the warm phase. · area: ai-llm
+- [Safetensors](https://github.com/huggingface/safetensors) — Hugging Face's safe, memory-mappable tensor file format; it maps cleanly but still pays allocation and the host-to-device copy. · area: ai-llm
+- [ServerlessLLM](https://github.com/ServerlessLLM/ServerlessLLM) — Research system (OSDI '24) for serverless LLM serving whose loading-optimized checkpoint format loaded 3.6 to 8.2 times faster than PyTorch and Safetensors. · area: ai-llm
+- [Cloud Run](https://cloud.google.com/run) — Google's serverless container platform; Google documents that instances with an L4 GPU attached start in about 5 seconds. · area: devops-infra
+
 ## Worth learning next
 - Weight caching on local NVMe or host RAM and snapshot/restore of GPU processes
 - Min-instance and scale-to-zero trade-offs on serverless GPU platforms
 - vLLM startup options (CUDA graphs, enforce-eager) and their latency impact
+
+## Source
+
+- Issue on the web: https://systemdr.systemdrd.com/p/cold-start-problems-in-ml-inference
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a26327bf0564f1c)

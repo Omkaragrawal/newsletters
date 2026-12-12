@@ -5,6 +5,7 @@ date: 2026-10-16
 topic: ai-engineering
 tags: [llm-gateway, rate-limiting, token-bucket, llm-cost, redis, graceful-degradation]
 link: "https://systemdr.systemdrd.com/p/ai-gateway-patterns-rate-limiting"
+gmail_thread: "1a142eb07b5406ed"
 ---
 
 ## Summary
@@ -22,7 +23,22 @@ The article opens with a team whose LLM summarizer ran up a large bill in one af
 - Per-feature budgets let you degrade one runaway feature to a cached or non-LLM fallback instead of switching off the whole gateway.
 - Mirror the provider's separate requests-per-minute and tokens-per-minute limits, or you will pass your own check and still be throttled upstream.
 
+## Links
+
+- [AI Gateway Patterns: Rate Limiting and Cost Control for LLM APIs](https://systemdr.systemdrd.com/p/ai-gateway-patterns-rate-limiting) — The post itself, which has no outbound links. Its free part covers the runaway retry bill, token-weighted per-key buckets checked in Redis before calling the provider, and a cost ledger from usage metadata; the later sections are for paid subscribers.
+
+## Packages and tools
+
+- [Redis](https://redis.io/) — In-memory data store; the post keeps token-bucket state in it for a few-millisecond reject before the provider call, and suggests Redis Cluster with client-side key hashing to shard buckets at scale. · area: databases-orms
+- [Claude API](https://docs.anthropic.com/) — Anthropic's model API; the opening incident is a retry loop that sent a fresh Claude call on every webhook retry, and Anthropic is one of the example providers behind the gateway. · area: ai-llm
+- [OpenAI API](https://platform.openai.com/docs) — OpenAI's model API, named as another provider a gateway fronts, with its own requests-per-minute and tokens-per-minute limits to mirror. · area: ai-llm
+
 ## Worth learning next
 
 - Implement a token-weighted token bucket in Node.js with an atomic Redis Lua script, keyed per API key and per feature.
 - Design a cost ledger pipeline (for example events to Kafka, aggregated per team) and alerts on spend rate.
+
+## Source
+
+- Issue on the web: https://systemdr.systemdrd.com/p/ai-gateway-patterns-rate-limiting
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a142eb07b5406ed)

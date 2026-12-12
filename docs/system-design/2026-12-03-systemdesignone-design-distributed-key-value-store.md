@@ -5,6 +5,7 @@ date: 2026-12-03
 topic: system-design
 tags: [key-value-store, dynamo, quorum, consistent-hashing, lsm-tree, system-design-interview]
 link: "https://newsletter.systemdesign.one/p/key-value-store-system-design"
+gmail_thread: "1a23bdf8f01243ef"
 ---
 
 ## Summary
@@ -20,7 +21,25 @@ A guest walkthrough of the classic "design a distributed key-value store" interv
 - API details: opaque version tokens, concurrent versions returned as siblings, If-Match compare-and-swap (412 on mismatch), idempotency keys because a timeout does not mean failure, batches are not transactions.
 - Write path: commit log + memtable on each replica, ack after W=2 of 3, hinted handoff for down replicas. Read path: full value from one replica plus digest from another, Bloom filters to skip SSTables, read repair on mismatch.
 
+## Links
+
+- [System Design Interview Question: Design a Distributed Key-Value Store](https://newsletter.systemdesign.one/p/key-value-store-system-design) — The guest post itself, which has no outbound content links beyond the guest author's own channel; the free part covers requirements, estimates that size a 64-node cluster, the leaderless high-level design, the API, the data model and the write and read paths, and the hash ring, quorum, storage engine and failure-handling deep dives are for paid subscribers.
+
+## Packages and tools
+
+- [Apache Cassandra](https://cassandra.apache.org) — Leaderless wide-column store built on Dynamo ideas; its drivers use token-aware routing to skip a hop. · area: databases-orms
+- [Riak KV](https://github.com/basho/riak) — Dynamo-style store that returns concurrent versions as siblings for the client to merge. · area: databases-orms
+- [Amazon DynamoDB](https://aws.amazon.com/dynamodb/) — AWS managed key-value store, compared with Dynamo and Cassandra in the design choices. · area: databases-orms
+- [etcd](https://github.com/etcd-io/etcd) — Raft-based consistent store suggested for holding the partition map. · area: databases-orms
+- [Apache ZooKeeper](https://zookeeper.apache.org) — Coordination service offered as an alternative home for cluster metadata. · area: devops-infra
+- [gRPC](https://grpc.io) — Binary RPC over HTTP/2 used between nodes and partition-aware clients. · area: http-networking
+
 ## Worth learning next
 
 - Consistent hashing with virtual nodes and quorum math (R + W > N) and its limits for linearizability.
 - How DynamoDB's design diverged from the original Dynamo paper.
+
+## Source
+
+- Issue on the web: https://newsletter.systemdesign.one/p/key-value-store-system-design
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a23bdf8f01243ef)

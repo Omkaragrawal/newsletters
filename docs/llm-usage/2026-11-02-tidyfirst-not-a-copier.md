@@ -5,6 +5,7 @@ date: 2026-11-02
 topic: llm-usage
 tags: [coding-agents, human-in-the-loop, ai-assisted-coding, simplification]
 link: "https://newsletter.kentbeck.com/p/not-a-copier"
+gmail_thread: "1a19ca02136bf10c"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ Kent Beck responds to a product manager who wanted to treat a coding agent like 
 - Agents generate complexity they can't manage and never reduce it on their own; periodically intervene to say "not like that, this will make future changes simpler".
 - Practical rule: no substantial work gets done by setting initial conditions perfectly and pressing Go.
 
+## Links
+
+- [Not A Copier](https://newsletter.kentbeck.com/p/not-a-copier) — The post has no outbound content links apart from an advisory plug. It gives two traditional reasons (no fixed completion criteria, no fixed implementation path) and two agent reasons (agents misreport success, agents pile up complexity) for checking in on coding agents during the work.
+
 ## Worth learning next
 
 - Build checkpoints into agent workflows (small slices, tests you wrote, review of structure) instead of one long autonomous run.
 - Tidy First-style refactoring prompts to have agents reduce complexity between feature steps.
+
+## Source
+
+- Issue on the web: https://newsletter.kentbeck.com/p/not-a-copier
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a19ca02136bf10c)

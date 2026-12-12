@@ -5,6 +5,7 @@ date: 2026-10-12
 topic: databases
 tags: [consistency, distributed-systems, dynamo, latency]
 link: "https://systemdesignprimer.substack.com/p/quorum-readswrites"
+gmail_thread: "1a12f3e5ab89c021"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ An explainer on quorum replication in Dynamo-style databases, framed around the 
 - No locks or fixed leader are needed: the specific nodes in each quorum can differ per request, so there's no single point of failure.
 - Stale reads after an acked write usually mean the configuration (e.g. W + R <= N, or sloppy quorums) allows them, not that a node is broken.
 
+## Links
+
+- [Quorum Reads/Writes](https://systemdesignprimer.substack.com/p/quorum-readswrites) — The post itself, which has no outbound links. Its free part explains why waiting on all replicas or on just one both fail, and why W + R > N guarantees the read and write sets share a node; the rest of the post is for paid subscribers.
+
 ## Worth learning next
 
 - Sloppy quorums, hinted handoff and read repair in Cassandra and DynamoDB.
 - DynamoDB's eventually vs strongly consistent reads and their cost.
+
+## Source
+
+- Issue on the web: https://systemdesignprimer.substack.com/p/quorum-readswrites
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a12f3e5ab89c021)

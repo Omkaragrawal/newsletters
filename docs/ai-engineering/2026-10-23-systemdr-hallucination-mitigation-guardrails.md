@@ -5,6 +5,7 @@ date: 2026-10-23
 topic: ai-engineering
 tags: [hallucination, guardrails, rag, structured-output, verification]
 link: "https://systemdr.systemdrd.com/p/designing-for-hallucination-mitigation"
+gmail_thread: "1a166d1a0f39fc78"
 ---
 
 ## Summary
@@ -19,8 +20,17 @@ The issue opens with a contract-summary feature that cited a section that did no
 - Require every factual sentence to carry a source reference and verify programmatically that it resolves to a real chunk ID; an unresolvable citation is a hard signal.
 - A second-model verification pass typically adds 300-900 ms and roughly doubles per-request token cost, so you buy a lower hallucination rate, not immunity.
 
+## Links
+
+- [Designing for Hallucination Mitigation — Guardrails and Verification Layers](https://systemdr.systemdrd.com/p/designing-for-hallucination-mitigation) — The post itself, with no outbound links or named products. The free part describes input constraints, output grounding checks (second LLM call or NLI model) and citation checks against chunk IDs, plus their latency and cost, before the paywall.
+
 ## Worth learning next
 
 - Citation-enforced RAG output with chunk-ID validation in a Node.js service
 - NLI-based faithfulness checks versus LLM-as-judge grounding checks
 - Budgeting latency for verification layers in user-facing LLM endpoints
+
+## Source
+
+- Issue on the web: https://systemdr.systemdrd.com/p/designing-for-hallucination-mitigation
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a166d1a0f39fc78)

@@ -5,6 +5,7 @@ date: 2026-10-31
 topic: llm-usage
 tags: [claude-code, context-window, context-engineering]
 link: "https://newsletter.systemdesign.one/p/claude-code-token-usage"
+gmail_thread: "1a192b1e71a76ab1"
 ---
 
 ## Summary
@@ -20,8 +21,21 @@ A guest post (part 5 of a Claude Code series) on managing Claude Code's context 
 - For big projects, keep the root CLAUDE.md short and point to a CLAUDE.md in each folder, read only when working there. Add `.claude/rules/` files with a `paths` field so, for example, API conventions load only for API files. Auto Memory (edit with `/memory`) records what Claude learns from your corrections.
 - When a correction repeats twice, make it a rule. When a workflow repeats twice, make it a skill. Watch that the setup meant to save tokens does not start costing more than it saves.
 
+## Links
+
+- [How to Cut Your Claude Code Token Usage](https://newsletter.systemdesign.one/p/claude-code-token-usage) — The post itself, which has no outbound content links; the free part covers treating the context window as a budget, when to restart a conversation, nested CLAUDE.md files, Auto Memory, path-scoped rules and turning repeated corrections into rules and skills, while the token audit and skill comparisons are for paid subscribers.
+
+## Packages and tools
+
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) — Anthropic's agentic coding CLI; the post covers its /clear, /compact, /context and /memory commands, CLAUDE.md files and .claude/rules/ files. · area: ai-llm
+
 ## Worth learning next
 
 - Writing effective CLAUDE.md and path-scoped rules for a Node.js/TypeScript monorepo (build, test, lint commands and service boundaries).
 - Context engineering for your own LLM features: summarising and trimming conversation history and loading instructions per task.
 - Measuring token usage and cost per task when using coding agents, to compare workflows objectively.
+
+## Source
+
+- Issue on the web: https://newsletter.systemdesign.one/p/claude-code-token-usage
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a192b1e71a76ab1)

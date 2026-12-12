@@ -5,6 +5,7 @@ date: 2026-10-31
 topic: system-design
 tags: [circuit-breaker, cascading-failure, thread-pools, timeouts, resilience]
 link: "https://systemdesignprimer.substack.com/p/the-4-second-query-that-killed-a"
+gmail_thread: "1a18ff09d4f6c287"
 ---
 
 ## Summary
@@ -19,8 +20,17 @@ The post explains why a dependency that turns slow is more dangerous than one th
 - Trip on failure rate (for example over 50% in the last 10 seconds) rather than on N consecutive failures, so partial failures such as 40% errors are still caught.
 - A breaker protects the caller's resources. It works best together with tight timeouts and a meaningful fallback.
 
+## Links
+
+- [The 4-Second Query That Killed a Perfectly Healthy Service](https://systemdesignprimer.substack.com/p/the-4-second-query-that-killed-a) — The post itself, which has no outbound links or named tools. It follows a payment dependency that slows from 40 ms to 4 s and exhausts a checkout API's threads, then lays out the circuit breaker's closed, open and half-open states and rate-based tripping.
+
 ## Worth learning next
 
 - Adding circuit breakers to Node.js service calls (for example the opossum library) with AbortController timeouts and fallbacks, and exporting breaker state as metrics.
 - Outlier detection and circuit breaking at the mesh level in Kubernetes (Envoy/Istio) compared with breakers in application code.
 - Bulkheads: separate connection pools per dependency, so one slow downstream cannot use up every worker.
+
+## Source
+
+- Issue on the web: https://systemdesignprimer.substack.com/p/the-4-second-query-that-killed-a
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a18ff09d4f6c287)

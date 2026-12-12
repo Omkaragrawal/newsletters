@@ -5,6 +5,7 @@ date: 2026-10-14
 topic: cloud-aws
 tags: [interview-prep, aws, scalability, resilience, infrastructure-as-code, security]
 link: "https://blog.thecloudengineers.com/p/10-most-common-cloud-interview-questions"
+gmail_thread: "1a139c12d4283484"
 ---
 
 ## Summary
@@ -21,7 +22,22 @@ An AWS solutions architect walks through ten cloud questions that come up often 
 - Secure apps in layers: least-privilege IAM and MFA, private subnets, encryption in transit and at rest, a secrets manager, and logging and alerting.
 - For a traffic spike, check request rate, latency, errors, DB connections and queue depth first; scaling the app tier alone can overload the database, so also use caching, CDN, read replicas, connection pooling, queues and rate limiting.
 
+## Links
+
+- [10 Most Common Cloud Interview Questions (and How to Answer Them)](https://blog.thecloudengineers.com/p/10-most-common-cloud-interview-questions) — The article itself, which has no outbound content links: ten questions from cloud basics to a 10x traffic spike, each answered with a definition, why it matters, an example and the trade-off.
+
+## Packages and tools
+
+- [Terraform](https://www.terraform.io/) — Infrastructure as Code tool named as a popular IaC choice · area: devops-infra
+- [AWS CloudFormation](https://aws.amazon.com/cloudformation/) — AWS-native Infrastructure as Code service · area: devops-infra
+- [Azure Bicep](https://github.com/Azure/bicep) — Declarative IaC language for Azure resources · area: devops-infra
+
 ## Worth learning next
 
 - Practise answering the 10x traffic question for a Node.js API on AWS (ALB, ECS or EKS autoscaling, RDS read replicas, ElastiCache, SQS) out loud using the concept, why, example, trade-off structure.
 - Write Terraform for a two-AZ setup with an ALB, autoscaling group and Multi-AZ RDS to make the high-availability answer concrete.
+
+## Source
+
+- Issue on the web: https://blog.thecloudengineers.com/p/10-most-common-cloud-interview-questions
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a139c12d4283484)

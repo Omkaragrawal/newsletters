@@ -5,6 +5,7 @@ date: 2026-11-14
 topic: databases
 tags: [b-tree, lsm-tree, storage-engines, write-amplification, rocksdb]
 link: "https://thecodinggopher.substack.com/p/b-trees-vs-lsm-trees"
+gmail_thread: "1a1d6b7784301f8c"
 ---
 
 ## Summary
@@ -20,7 +21,28 @@ Compares the two storage-engine structures behind most databases. B-trees (Postg
 - LSM doesn't make writes free: cost moves into background compaction I/O and occasional latency spikes.
 - Default to B-tree databases for read-heavy OLTP with range queries and secondary indexes; pick LSM for write-heavy append-mostly data (events, metrics, logs, time series) or when storage cost dominates (e.g. MyRocks).
 
+## Links
+
+- [B-Trees vs LSM Trees](https://thecodinggopher.substack.com/p/b-trees-vs-lsm-trees) — The article itself; it has no outbound references. It walks through how B+trees update fixed-size pages in place and how LSM trees buffer writes in a memtable and merge immutable SSTables through compaction, then compares read, write and space amplification and says which workloads suit each.
+
+## Packages and tools
+
+- [PostgreSQL](https://www.postgresql.org/) — Relational database cited as a B-tree engine with 8 KB pages. · area: databases-orms
+- [MySQL](https://www.mysql.com/) — Relational database whose InnoDB engine is the article's other B-tree example, with 16 KB pages. · area: databases-orms
+- [SQLite](https://www.sqlite.org/) — Embedded database listed among the B-tree based engines. · area: databases-orms
+- [RocksDB](https://rocksdb.org/) — Embeddable LSM key-value store; the article uses its skip-list memtable, leveled compaction and bloom filters as the reference LSM design. · area: databases-orms
+- [LevelDB](https://github.com/google/leveldb) — Google's original embedded LSM key-value library that RocksDB grew out of. · area: databases-orms
+- [Apache Cassandra](https://cassandra.apache.org/) — Wide-column LSM database, cited for size-tiered compaction. · area: databases-orms
+- [ScyllaDB](https://www.scylladb.com/) — Cassandra-compatible LSM database written in C++. · area: databases-orms
+- [Bigtable](https://cloud.google.com/bigtable) — Google's wide-column store whose paper popularised the memtable plus SSTable design. · area: databases-orms
+- [MyRocks](https://github.com/facebook/mysql-5.6) — MySQL storage engine built on RocksDB, given as the example of choosing LSM to cut storage cost. · area: databases-orms
+
 ## Worth learning next
 
 - How Kafka's log-structured storage compares to LSM compaction (log compaction vs leveled compaction).
 - When to choose Cassandra/ScyllaDB or DynamoDB over Postgres for an event-heavy backend.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/b-trees-vs-lsm-trees
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1d6b7784301f8c)

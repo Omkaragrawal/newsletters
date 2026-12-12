@@ -5,6 +5,7 @@ date: 2026-12-01
 topic: ai-engineering
 tags: [agents, tool-calling, llm-apis, reliability]
 link: "https://thecodinggopher.substack.com/p/how-ai-agents-actually-work"
+gmail_thread: "1a22e42c9a91894e"
 ---
 
 ## Summary
@@ -20,7 +21,22 @@ Strips agents down to their core: an LLM in a loop that proposes tool calls, whi
 - Fixes: fewer, higher-level tools; treat descriptions as prompts; return errors as tool results instead of throwing; validate arguments and make side-effecting tools idempotent; gate dangerous actions behind human approval; cap steps, tokens and wall-clock time.
 - Use a fixed workflow when the steps are known; use an agent only when the path depends on tool results. Most "we need five agents" problems are tools that are too low-level.
 
+## Links
+
+- [How AI Agents Actually Work: Tool Calling and the Agent Loop](https://thecodinggopher.substack.com/p/how-ai-agents-actually-work) — The post itself; it has no outbound content links. It reduces an agent to a loop around one model call, shows the tool definition and tool-call message formats for Anthropic and OpenAI, explains why a stateless model makes each step re-pay for the whole history, and lists practical fixes for why long multi-step runs fail.
+
+## Packages and tools
+
+- [Anthropic Messages API tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) — Claude's tool calling, where the model returns `tool_use` blocks with `stop_reason: "tool_use"` and your code replies with `tool_result` blocks. · area: ai-llm
+- [OpenAI function calling](https://platform.openai.com/docs/guides/function-calling) — OpenAI's equivalent, where the assistant message carries a `tool_calls` entry for your code to execute. · area: ai-llm
+- [JSON Schema](https://json-schema.org/) — Schema standard used to describe each tool's arguments to the model. · area: data-validation
+
 ## Worth learning next
 
 - Writing the same loop in Node.js/TypeScript with the Anthropic or OpenAI SDK, including idempotent tool handlers.
 - Context management for long agent runs (summarisation, tool-output trimming, prompt caching).
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/how-ai-agents-actually-work
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a22e42c9a91894e)

@@ -5,6 +5,7 @@ date: 2026-11-23
 topic: backend-apis
 tags: [performance, numa, concurrency, linux, latency]
 link: "https://thebackenddevelopers.substack.com/p/numa-aware-data-structures-the-cache"
+gmail_thread: "1a20669aa393c79b"
 ---
 
 ## Summary
@@ -19,7 +20,45 @@ Explains why adding cores or moving to a big multi-socket server can leave laten
 - Pin threads (`taskset`, `sched_setaffinity`, cgroup cpusets) and bind memory together (`numactl --cpunodebind=0 --membind=0`, or `--interleave=all` for spread workloads); pinning without memory binding is pointless.
 - Tools: libnuma, jemalloc/tcmalloc/mimalloc NUMA-aware allocation, LMAX Disruptor for false-sharing-free ring buffers, and the Kubernetes Topology Manager for NUMA-aligned pods.
 
+## Links
+
+- [Non-uniform memory access](https://en.wikipedia.org/wiki/Non-uniform_memory_access) — Encyclopedia entry on NUMA, cited for why memory access cost depends on which socket a core sits on. (summary from the article)
+- [NUMA Explained: How Memory Topology Affects Server Performance in 2026](https://servermall.com/blog/numa-in-simple-terms-impact-on-performance/) — The article's main source for first-touch allocation, numactl and taskset usage, database tuning and 2026 server core counts. (summary from the article)
+- [NUMA (Non-uniform memory access) Architecture](https://medium.com/@lioie6478/numa-non-uniform-memory-access-architecture-9492b0f267e7) — A Medium explainer on NUMA nodes and interconnects. (summary from the article)
+- [NUMA Architecture: Non-Uniform Memory Access](https://kindatechnical.com/computer-architecture/numa-architecture-non-uniform-memory-access.html) — A computer-architecture tutorial on NUMA, cited for interconnects such as Infinity Fabric and UPI. (summary from the article)
+- [NUMA, Memory Hierarchy, and Cache Locality](https://lowlatencyops.com/performance/numa-and-cache-locality/) — A low-latency messaging guide showing that cache and memory latency, from about 1 ns in L1 to about 70 ns in DRAM, plus NUMA placement dominate Aeron's tail latency, so threads should be pinned to the NIC's NUMA node with hot buffers kept in L3. It notes the cache domain differs by CPU: a chiplet with its own L3 slice on AMD EPYC, closer to one socket-wide cache on Intel Xeon and AWS Graviton.
+- [NUMA, Multicore Performance, and Energy](https://jonghoon.blog/posts/numa-multicore-performance-energy/) — A blog post on NUMA effects on multicore performance and energy use. (summary from the article)
+- [Understanding NUMA: memory locality in multi-socket servers](https://server-configurator.com/learn/understanding-numa-memory-locality-in-servers) — An explainer on memory locality in multi-socket servers. (summary from the article)
+- [NUMA Memory Performance](https://docs.kernel.org/admin-guide/mm/numaperf.html) — Linux kernel documentation on how the kernel reports NUMA memory performance attributes. (summary from the article)
+- [Reducing False Sharing Risks by Reorganizing Concurrent Code Data Structures](https://www.in-com.com/blog/reducing-false-sharing-risks-by-reorganizing-concurrent-code-data-structures/) — On restructuring concurrent data to avoid false sharing. (summary from the article)
+- [Cache lines, false sharing and alignment](https://stackoverflow.com/questions/18236603/cache-lines-false-sharing-and-alignment) — A Stack Overflow question on aligning C++ data to avoid false sharing. (summary from the article)
+- [False Sharing](https://docs.kernel.org/kernel-hacking/false-sharing.html) — Kernel docs explaining false sharing, where CPUs keep reloading a cache line because a frequently written field sits next to read-mostly data, such as a refcount beside a name. They list common causes, the perf-c2c and pahole tools for finding it, and fixes such as isolating hot fields or using per-CPU counters.
+- [False Sharing and Structure Padding in C++](https://salivity.github.io/cpp/article/false-sharing-and-structure-padding-in-c) — Explains padding structs in C++ to keep hot fields on separate cache lines. (summary from the article)
+- [cpp_tutorials: false_sharing_numa.md](https://github.com/behnamasadi/cpp_tutorials/blob/master/docs/system_design/false_sharing_numa.md) — A tutorial page in a C++ repo on false sharing and NUMA. (summary from the article)
+- [NUMA Memory Access and False Sharing](https://www.mysimulator.uk/articles/numa-false-sharing/) — An interactive-style explainer of NUMA access and false sharing. (summary from the article)
+- [Multicore: Cache Coherence, False Sharing and NUMA](https://captainblue793.github.io/palak-engineering-atlas/os/32-multicore-caches-numa.html) — Study notes on cache coherence, false sharing and NUMA. (summary from the article)
+
+## Packages and tools
+
+- [numactl](https://github.com/numactl/numactl) — Linux CLI and libnuma library for NUMA memory policy and CPU binding (--membind, --cpunodebind, --interleave). · area: cli-terminal
+- [taskset](https://man7.org/linux/man-pages/man1/taskset.1.html) — util-linux command that pins a process to specific CPUs. · area: cli-terminal
+- [libnuma](https://man7.org/linux/man-pages/man3/numa.3.html) — Low-level Linux API for NUMA node binding and interleaving. · area: utilities
+- [jemalloc](https://github.com/jemalloc/jemalloc) — General-purpose allocator with arena and NUMA-related placement controls. · area: utilities
+- [tcmalloc](https://github.com/google/tcmalloc) — Google's thread-caching allocator, named for NUMA-aware allocation. · area: utilities
+- [mimalloc](https://github.com/microsoft/mimalloc) — Microsoft's compact allocator with NUMA-aware arenas. · area: utilities
+- [LMAX Disruptor](https://github.com/LMAX-Exchange/disruptor) — Java ring-buffer library designed to avoid false sharing. · area: messaging-queues
+- [Kubernetes Topology Manager](https://kubernetes.io/docs/tasks/administer-cluster/topology-manager/) — Kubelet component that aligns pod CPU and memory to NUMA nodes. · area: devops-infra
+- [numad](https://github.com/numad/numad) — Daemon that monitors NUMA topology and places processes automatically. · area: devops-infra
+- [PostgreSQL](https://www.postgresql.org/) — Database whose NUMA tuning with numactl is discussed. · area: databases-orms
+- [Redis](https://redis.io/) — In-memory store shown with numactl --interleave=all. · area: databases-orms
+- [NumPy](https://numpy.org/) — Python array library, mentioned as a bridge to native NUMA-aware code. · area: utilities
+
 ## Worth learning next
 
 - Node.js worker_threads and cluster on large hosts: process-per-core with pinning versus threads.
 - Kubernetes Topology Manager and CPU Manager static policy for latency-sensitive pods.
+
+## Source
+
+- Issue on the web: https://thebackenddevelopers.substack.com/p/numa-aware-data-structures-the-cache
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a20669aa393c79b)

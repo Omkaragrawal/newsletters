@@ -5,6 +5,7 @@ date: 2026-10-16
 topic: kafka-messaging
 tags: [transactional-outbox, event-driven, at-least-once, idempotency, cdc]
 link: "https://systemdesignprimer.substack.com/p/transactional-outbox-pattern"
+gmail_thread: "1a143d83f024d2ee"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ The lesson starts from the dual-write problem: a service that commits an order a
 - If the relay crashes after publishing but before marking a row, the event is sent again, so consumers must be idempotent.
 - The database becomes the single source of truth and the broker catches up, which removes the need for distributed transactions.
 
+## Links
+
+- [Transactional Outbox Pattern](https://systemdesignprimer.substack.com/p/transactional-outbox-pattern) — The post itself, which cites no outside sources or products. The free part walks through the dual-write problem, storing the event as a row in the same transaction, and the relay that can publish a row twice; the change data capture variant is left for a later part.
+
 ## Worth learning next
 
 - Build an outbox in a Node.js service with Postgres and a polling relay to Kafka, then replace the poller with Debezium CDC.
 - Add consumer-side deduplication (a processed-event table keyed by event id) to handle redelivery safely.
+
+## Source
+
+- Issue on the web: https://systemdesignprimer.substack.com/p/transactional-outbox-pattern
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a143d83f024d2ee)

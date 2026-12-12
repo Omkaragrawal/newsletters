@@ -5,6 +5,7 @@ date: 2026-11-09
 topic: ai-engineering
 tags: [inference, llm-serving, kv-cache, batching, prompt-caching]
 link: "https://newsletter.systemdesign.one/p/how-to-optimize-llm-inference"
+gmail_thread: "1a1bfe0bc74c5b03"
 ---
 
 ## Summary
@@ -18,6 +19,20 @@ The issue argues that faster LLM inference comes mostly from better scheduling a
 - PagedAttention stores the KV cache in fixed-size blocks tracked by a block table, cutting fragmentation and enabling shared prefix blocks; vLLM reported 2-4x throughput gains.
 - FlashAttention computes exact attention in tiles in on-chip SRAM, reducing slow HBM traffic; it does not remove the quadratic compute.
 
+## Links
+
+- [High Performance LLM Inference](https://newsletter.systemdesign.one/p/how-to-optimize-llm-inference) — The post itself, which has no outbound content links; the free part explains batching, continuous batching with iteration-level scheduling, prefix caching, request scheduling and admission control, PagedAttention and FlashAttention, and the GPU kernels section onward is for paid subscribers.
+
+## Packages and tools
+
+- [vLLM](https://github.com/vllm-project/vllm) — Open-source LLM serving engine that introduced PagedAttention and uses continuous batching; its paper reported near-zero KV-cache waste and 2 to 4 times higher throughput. · area: ai-llm
+- [FlashAttention](https://github.com/Dao-AILab/flash-attention) — Exact attention kernels that tile the computation in on-chip SRAM to cut reads and writes to GPU HBM. · area: ai-llm
+
 ## Worth learning next
 - Order prompts in your own LLM-backed Node.js services so the stable prefix is cacheable, and measure time-to-first-token before and after.
 - Run vLLM in a Docker container and watch throughput change as you vary concurrent requests and max sequence length.
+
+## Source
+
+- Issue on the web: https://newsletter.systemdesign.one/p/how-to-optimize-llm-inference
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1bfe0bc74c5b03)

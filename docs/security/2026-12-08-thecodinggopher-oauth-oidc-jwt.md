@@ -5,6 +5,7 @@ date: 2026-12-08
 topic: security
 tags: [oauth, oidc, jwt, authentication, authorization]
 link: "https://thecodinggopher.substack.com/p/oauth-vs-oidc-vs-jwt"
+gmail_thread: "1a2524f39c191c5e"
 ---
 
 ## Summary
@@ -21,8 +22,17 @@ Untangles three often-confused terms: OAuth 2.0 grants an app delegated access t
 - JWTs can't be revoked before `exp`: keep access tokens short (5-15 minutes), rotate refresh tokens on each use, or use opaque tokens plus introspection when instant revocation matters.
 - Service-to-service with no user: client credentials grant.
 
+## Links
+
+- [OAuth 2.0 vs OpenID Connect vs JWT](https://thecodinggopher.substack.com/p/oauth-vs-oidc-vs-jwt) — The post itself; it has no outbound content links. It separates OAuth 2.0 (delegated API access), OpenID Connect (login via ID tokens) and JWT (a signed token format), walks the authorization code flow with PKCE, contrasts ID and access tokens, and gives a full JWT validation checklist.
+
 ## Worth learning next
 
 - Implementing JWKS-based verification in Node.js (for example with the `jose` library) and caching keys.
 - Refresh-token rotation and reuse detection.
 - AWS Cognito or another IdP's OIDC setup for a Node.js API.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/oauth-vs-oidc-vs-jwt
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a2524f39c191c5e)

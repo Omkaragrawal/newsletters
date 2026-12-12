@@ -5,6 +5,7 @@ date: 2026-11-18
 topic: system-design
 tags: [system-design-interview, capacity-estimation, framework]
 link: "https://thecodinggopher.substack.com/p/how-to-approach-any-system-design-question"
+gmail_thread: "1a1efd4058ede32b"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ A short five-step framework for system design interviews, with a worked back-of-
 - Define endpoints (e.g. `POST /photos`, `GET /feed?cursor=`) before drawing boxes, then draw the simplest design (LB, stateless app servers, right storage per data type).
 - Spend deep-dive time on the one or two parts that break first at the estimated scale (hot keys, fan-out, slow queries).
 
+## Links
+
+- [How to Approach Any System Design Question](https://thecodinggopher.substack.com/p/how-to-approach-any-system-design-question) — The article itself; it has no outbound content links, only promotions for the author's course. It lays out a five-step interview framework (requirements, estimates, API, high-level design, deep dives) and works through a quick storage and QPS estimate to show how the numbers shape the design.
+
 ## Worth learning next
 
 - Practise capacity estimates for systems you have built (e.g. webhook ingestion pipelines).
 - Fan-out-on-write vs fan-out-on-read for feed designs.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/how-to-approach-any-system-design-question
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1efd4058ede32b)

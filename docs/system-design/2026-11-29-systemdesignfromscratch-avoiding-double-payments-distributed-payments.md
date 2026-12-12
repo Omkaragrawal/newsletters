@@ -5,6 +5,7 @@ date: 2026-11-29
 topic: system-design
 tags: [payments, idempotency, eventual-consistency, distributed-systems]
 link: "https://systemdesignfromscratch.org/p/avoiding-double-payments-in-distributed"
+gmail_thread: "1a226db6b73afac4"
 ---
 
 ## Summary
@@ -18,8 +19,24 @@ Walks through why payments go wrong in distributed systems (dropped connections,
 - Orpheus writes idempotency records to the sharded primary for strong consistency and wraps work in DB transactions.
 - Split processing into Pre-RPC (record request in DB), RPC (call the gateway, no DB work) and Post-RPC (record the response) so retries know exactly where they stopped.
 - Classify errors: 5xx/network failures are retryable, 4xx validation errors are not.
+- Orpheus is written in Java and uses lambdas to group all database work of a phase into one commit, keeping the remote gateway call outside any open transaction.
+
+## Links
+
+- [Avoiding Double Payments in a Distributed Payments System](https://medium.com/airbnb-engineering/avoiding-double-payments-in-a-distributed-payments-system-2981f6b070bb) — Airbnb's Payments team introduces Orpheus, a Java idempotency library that splits each request into pre-RPC, RPC and post-RPC phases so network calls never sit inside database transactions. Idempotency records are read from the sharded primary rather than replicas, so replica lag cannot cause a duplicate charge or payout.
+- [Avoiding double payments video](https://youtu.be/FTs9Kz2OeMw) — The author's video explanation of the same post for readers who would rather watch. (not read: failed)
+- [Read repair and eventual consistency (Volt Active Data blog)](https://www.voltactivedata.com/blog/2016/09/read-repair-solution-eventual-consistency/) — A Volt Active Data post arguing that eventual consistency causes real business damage and that read repair comes too late, because decisions may already have been made on wrong data. It suggests homing each record to one site to reduce conflicts.
+
+## Packages and tools
+
+- [Orpheus](https://medium.com/airbnb-engineering/avoiding-double-payments-in-a-distributed-payments-system-2981f6b070bb) — Airbnb's internal, general-purpose Java idempotency library for payment services (not open source); keys requests by an idempotency key and records each phase in the database. · area: utilities
 
 ## Worth learning next
 
 - Implementing an idempotency-key middleware in Node.js (Express/Fastify) backed by Postgres or Redis with request-hash checks.
 - Payment reconciliation jobs and outbox/event patterns for notifying clients of terminal payment status.
+
+## Source
+
+- Issue on the web: https://systemdesignfromscratch.org/p/avoiding-double-payments-in-distributed
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a226db6b73afac4)

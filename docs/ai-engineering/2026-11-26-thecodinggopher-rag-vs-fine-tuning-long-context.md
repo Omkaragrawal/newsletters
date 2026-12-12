@@ -5,6 +5,7 @@ date: 2026-11-26
 topic: ai-engineering
 tags: [rag, fine-tuning, long-context, prompt-caching, llm-cost]
 link: "https://thecodinggopher.substack.com/p/rag-vs-fine-tuning-vs-long-context"
+gmail_thread: "1a21483262fa766f"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Compares the three ways to give an LLM knowledge it was not trained on: retrieva
 - Prompt caching discounts repeated prefixes (typically 50-90%) but does not make long prompts free.
 - Decision rule: format or tone problems, fix the prompt then fine-tune; large or changing corpus with permissions, RAG; occasional reasoning over a bounded set, long context.
 
+## Links
+
+- [RAG vs Fine-Tuning vs Long Context](https://thecodinggopher.substack.com/p/rag-vs-fine-tuning-vs-long-context) — The article itself; it has no outbound references. It compares retrieval, fine-tuning and long context on freshness, citations, access control, cost per query and failure modes, and ends with a decision rule: fine-tune for behaviour, retrieve or stuff context for facts, and often combine them.
+
 ## Worth learning next
 
 - Prompt caching strategies to cut LLM API cost in a backend.
 - Permission-aware retrieval (tenant filters on vector search) in a multi-tenant Node.js service.
+
+## Source
+
+- Issue on the web: https://thecodinggopher.substack.com/p/rag-vs-fine-tuning-vs-long-context
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a21483262fa766f)
