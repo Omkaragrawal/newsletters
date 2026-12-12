@@ -14,10 +14,10 @@ hide:
 Short notes from every useful tech newsletter issue, filed by topic: Node.js and backend, Kafka, databases, system design, Kubernetes, cloud, and using LLMs well. Each note has a summary, the key takeaways, every linked article and the packages it mentions.
 
 <div class="nb-stats">
-<span class="nb-stat"><strong>787</strong>notes</span>
+<span class="nb-stat"><strong>908</strong>notes</span>
 <span class="nb-stat"><strong>15</strong>topics</span>
-<span class="nb-stat"><strong>83</strong>newsletters</span>
-<span class="nb-stat"><strong>2393</strong>packages and tools</span>
+<span class="nb-stat"><strong>84</strong>newsletters</span>
+<span class="nb-stat"><strong>2837</strong>packages and tools</span>
 <span class="nb-stat"><strong>2020-07-02</strong>first note</span>
 </div>
 
@@ -130,7 +130,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Releases, event loop and memory, npm supply chain, runtime tooling.
 
-    214 notes · latest 2026-12-10 · [concept page](concepts/nodejs.md)
+    335 notes · latest 2026-12-10 · [concept page](concepts/nodejs.md)
     {: .nb-meta }
 
 -   :material-api:{ .lg } **[Backend & APIs](backend-apis/index.md)**
@@ -301,7 +301,7 @@ The newest 12 notes. See [all notes by date](by-date.md) or [browse by tag](tags
 
 -   :material-package-variant-closed:{ .lg } **[Packages & tools](packages/index.md)**
 
-    Every library and tool the notes mention (2393), grouped by area.
+    Every library and tool the notes mention (2837), grouped by area.
 
 -   :material-lightbulb-on-outline:{ .lg } **[Concept pages](concepts/index.md)**
 

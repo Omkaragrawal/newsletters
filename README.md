@@ -7,7 +7,7 @@
 
 Personal knowledge base built from tech newsletters: one short note per useful issue, filed by topic. Focus: Node.js backend, Kafka, Kubernetes, Docker, cloud, system design, and using LLMs well.
 
-**787 notes** from 83 newsletters, covering 2020-07-02 to 2026-12-12, plus 2393 packages and tools.
+**908 notes** from 84 newsletters, covering 2020-07-02 to 2026-12-12, plus 2837 packages and tools.
 
 Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · [packages and tools](docs/packages/index.md)
 
@@ -19,7 +19,7 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 
 | Topic | Notes | Latest |
 |---|---|---|
-| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 214 | 2026-12-10 |
+| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 335 | 2026-12-10 |
 | [Kafka & messaging](docs/kafka-messaging/index.md) | 27 | 2026-12-08 |
 | [Kubernetes](docs/kubernetes/index.md) | 3 | 2026-12-02 |
 | [Docker & containers](docs/docker-containers/index.md) | 2 | 2026-11-21 |
