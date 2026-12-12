@@ -1,9 +1,10 @@
 # Backend, APIs & networking
 
-34 notes, newest first.
+35 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-12 | [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](../backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md) | The Coding Gopher | `http` `http2` `http3` `quic` `head-of-line-blocking` `tls` |
 | 2026-12-11 | [Idempotency Keys](../backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md) | The Coding Gopher | `idempotency` `payments` `retries` `api-design` |
 | 2026-12-10 | [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](../backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md) | The Backend Developers | `serialization` `protobuf` `avro` `json` `performance` |
 | 2026-12-09 | [Lesson 83: Handling Disconnects](../backend-apis/2026-12-09-handsonkafka-handling-websocket-disconnects.md) | Hands On Kafka | `websockets` `heartbeats` `connection-management` `idempotency` |

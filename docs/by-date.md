@@ -2,14 +2,23 @@
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-12 | [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md) | Towards Data Science | `agents` `context-engineering` `local-llms` `duckdb` `evaluation` |
+| 2026-12-12 | [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md) | The Coding Gopher | `http` `http2` `http3` `quic` `head-of-line-blocking` `tls` |
 | 2026-12-12 | [Five Principles to Tell If AI Taught You Something](engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md) | Hungry Minds | `learning` `ai-assisted-coding` `career-growth` `mentoring` |
+| 2026-12-12 | [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md) | Daily Dose of Data Science | `llm-training` `pre-training` `instruction-tuning` `rlhf` `grpo` |
 | 2026-12-11 | [This Week in AI Engineering: Your Agent Can Stop Waiting on Slow Tools](ai-engineering/2026-12-11-thecodinggopher-async-tools-slow-agent-tools.md) | The Coding Gopher | `agents` `tool-use` `claude-api` `async` |
 | 2026-12-11 | [The life of one request inside vLLM](ai-engineering/2026-12-11-avichawla-life-of-one-request-inside-vllm.md) | Daily Dose of Data Science | `vllm` `llm-inference` `continuous-batching` `kv-cache` `observability` |
 | 2026-12-11 | [On NemesIIS](security/2026-12-11-secpro-nemesiis-aspnet-code-injection.md) | SecPro | `vulnerability` `code-injection` `incident-response` `aspnet` `iis` |
 | 2026-12-11 | [Lesson 3: The Network Is Not Your Friend](system-design/2026-12-11-javatsc-network-is-not-your-friend.md) | Hands-on System Design with Java Spring Boot | `distributed-systems` `fallacies` `timeouts` `fault-injection` `retries` |
+| 2026-12-11 | [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md) | Better Engineering from Better Engineers | `job-scheduler` `cron` `exactly-once` `distributed-locks` `retries` |
 | 2026-12-11 | [Idempotency Keys](backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md) | The Coding Gopher | `idempotency` `payments` `retries` `api-design` |
+| 2026-12-11 | [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md) | Refactoring | `product-management` `build-trap` `engineering-leadership` `ai-assisted-coding` |
+| 2026-12-11 | [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md) | System Design A to Z | `system-design-interview` `url-shortener` `capacity-estimation` `read-heavy` `base62` |
+| 2026-12-11 | [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md) | Cracking the Tech Interview | `job-market` `interviews` `career-growth` `system-design` `ai-assisted-coding` |
 | 2026-12-11 | [Google Cloud Developers Newsletter - December 2026](cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md) | Google Cloud Developers Newsletter | `google-cloud` `agents` `cloud-run` `observability` `mcp` |
+| 2026-12-11 | [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md) | ByteByteGo | `ddd` `bounded-contexts` `domain-modelling` `aggregates` |
 | 2026-12-11 | [Cold Start Problems in ML Inference: Serverless GPU Challenges](ai-engineering/2026-12-11-systemdr-cold-start-serverless-gpu-inference.md) | System Design Roadmap | `inference` `serverless` `gpu` `cold-start` `model-serving` |
+| 2026-12-11 | [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md) | System Design Primer | `retries` `backoff` `jitter` `thundering-herd` `resilience` |
 | 2026-12-11 | [AI Agent Engineering Interview #68 - The Context Compaction Trap](ai-engineering/2026-12-11-aiinterviewprep-context-compaction-trap.md) | AI Interview Prep | `agents` `context-engineering` `tool-design` `token-cost` |
 | 2026-12-10 | [The Pulse: new gig offers devs $150-$250/hour to train AI models](engineering-career/2026-12-10-pragmaticengineer-pulse-devs-paid-to-train-ai-models.md) | The Pragmatic Engineer | `ai-training` `evals` `rlhf` `contracting` |
 | 2026-12-10 | [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md) | The Backend Developers | `serialization` `protobuf` `avro` `json` `performance` |

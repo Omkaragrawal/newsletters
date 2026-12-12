@@ -1,10 +1,13 @@
 # System design
 
-64 notes, newest first.
+67 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
 | 2026-12-11 | [Lesson 3: The Network Is Not Your Friend](../system-design/2026-12-11-javatsc-network-is-not-your-friend.md) | Hands-on System Design with Java Spring Boot | `distributed-systems` `fallacies` `timeouts` `fault-injection` `retries` |
+| 2026-12-11 | [Job Scheduler — System Design](../system-design/2026-12-11-betterengineers-job-scheduler-system-design.md) | Better Engineering from Better Engineers | `job-scheduler` `cron` `exactly-once` `distributed-locks` `retries` |
+| 2026-12-11 | [How to Design a URL Shortener](../system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md) | System Design A to Z | `system-design-interview` `url-shortener` `capacity-estimation` `read-heavy` `base62` |
+| 2026-12-11 | [Bounded Retries and Jitter](../system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md) | System Design Primer | `retries` `backoff` `jitter` `thundering-herd` `resilience` |
 | 2026-12-10 | [The 8 Most Important Caching Concepts](../system-design/2026-12-10-thecodinggopher-8-most-important-caching-concepts.md) | The Coding Gopher | `caching` `redis` `cache-invalidation` `thundering-herd` |
 | 2026-12-09 | [One Backend, 10 Architectures: From 100 Users to Global Scale](../system-design/2026-12-09-designgurus-one-backend-10-architectures.md) | System Design Nuggets | `scalability` `monolith` `architecture-evolution` `interview-prep` |
 | 2026-12-08 | [Lesson 2: A Seat, a Hold, and a Deadline](../system-design/2026-12-08-javatsc-seat-hold-and-deadline.md) | Hands-on System Design with Java Spring Boot | `reservations` `leases` `lazy-expiry` `domain-modelling` `testing` |

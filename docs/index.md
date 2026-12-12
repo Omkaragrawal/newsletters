@@ -2,7 +2,7 @@
 
 Personal knowledge base built from tech newsletters: one short note per useful issue, filed by topic. Focus: Node.js backend, Kafka, Kubernetes, Docker, cloud, system design, and using LLMs well.
 
-**563 notes** covering 2026-10-12 to 2026-12-12.
+**572 notes** covering 2026-10-12 to 2026-12-12.
 
 Start with the [reading queue](reading.md) (what to read next, ranked) and the [concept pages](concepts/index.md) (one synthesis page per topic).
 
@@ -18,28 +18,37 @@ Use the search box at the top, or browse [by date](by-date.md) and [by tag](tags
 | [Docker & containers](docker-containers/index.md) | 2 | 2026-11-21 |
 | [Cloud & AWS](cloud-aws/index.md) | 11 | 2026-12-11 |
 | [DevOps, CI/CD & observability](devops-observability/index.md) | 25 | 2026-12-10 |
-| [System design](system-design/index.md) | 64 | 2026-12-11 |
-| [Software architecture](architecture/index.md) | 32 | 2026-12-10 |
+| [System design](system-design/index.md) | 67 | 2026-12-11 |
+| [Software architecture](architecture/index.md) | 33 | 2026-12-11 |
 | [Databases](databases/index.md) | 26 | 2026-12-10 |
-| [Backend, APIs & networking](backend-apis/index.md) | 34 | 2026-12-11 |
+| [Backend, APIs & networking](backend-apis/index.md) | 35 | 2026-12-12 |
 | [Security](security/index.md) | 28 | 2026-12-11 |
-| [AI engineering (building with LLMs)](ai-engineering/index.md) | 149 | 2026-12-11 |
+| [AI engineering (building with LLMs)](ai-engineering/index.md) | 150 | 2026-12-12 |
 | [Using LLMs & coding agents better](llm-usage/index.md) | 42 | 2026-12-09 |
-| [ML fundamentals](ml-fundamentals/index.md) | 46 | 2026-12-10 |
-| [Engineering leadership & career](engineering-career/index.md) | 48 | 2026-12-12 |
+| [ML fundamentals](ml-fundamentals/index.md) | 47 | 2026-12-12 |
+| [Engineering leadership & career](engineering-career/index.md) | 50 | 2026-12-12 |
 
 ## Latest 30 notes
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-12 | [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md) | Towards Data Science | `agents` `context-engineering` `local-llms` `duckdb` `evaluation` |
+| 2026-12-12 | [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md) | The Coding Gopher | `http` `http2` `http3` `quic` `head-of-line-blocking` `tls` |
 | 2026-12-12 | [Five Principles to Tell If AI Taught You Something](engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md) | Hungry Minds | `learning` `ai-assisted-coding` `career-growth` `mentoring` |
+| 2026-12-12 | [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md) | Daily Dose of Data Science | `llm-training` `pre-training` `instruction-tuning` `rlhf` `grpo` |
 | 2026-12-11 | [This Week in AI Engineering: Your Agent Can Stop Waiting on Slow Tools](ai-engineering/2026-12-11-thecodinggopher-async-tools-slow-agent-tools.md) | The Coding Gopher | `agents` `tool-use` `claude-api` `async` |
 | 2026-12-11 | [The life of one request inside vLLM](ai-engineering/2026-12-11-avichawla-life-of-one-request-inside-vllm.md) | Daily Dose of Data Science | `vllm` `llm-inference` `continuous-batching` `kv-cache` `observability` |
 | 2026-12-11 | [On NemesIIS](security/2026-12-11-secpro-nemesiis-aspnet-code-injection.md) | SecPro | `vulnerability` `code-injection` `incident-response` `aspnet` `iis` |
 | 2026-12-11 | [Lesson 3: The Network Is Not Your Friend](system-design/2026-12-11-javatsc-network-is-not-your-friend.md) | Hands-on System Design with Java Spring Boot | `distributed-systems` `fallacies` `timeouts` `fault-injection` `retries` |
+| 2026-12-11 | [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md) | Better Engineering from Better Engineers | `job-scheduler` `cron` `exactly-once` `distributed-locks` `retries` |
 | 2026-12-11 | [Idempotency Keys](backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md) | The Coding Gopher | `idempotency` `payments` `retries` `api-design` |
+| 2026-12-11 | [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md) | Refactoring | `product-management` `build-trap` `engineering-leadership` `ai-assisted-coding` |
+| 2026-12-11 | [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md) | System Design A to Z | `system-design-interview` `url-shortener` `capacity-estimation` `read-heavy` `base62` |
+| 2026-12-11 | [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md) | Cracking the Tech Interview | `job-market` `interviews` `career-growth` `system-design` `ai-assisted-coding` |
 | 2026-12-11 | [Google Cloud Developers Newsletter - December 2026](cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md) | Google Cloud Developers Newsletter | `google-cloud` `agents` `cloud-run` `observability` `mcp` |
+| 2026-12-11 | [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md) | ByteByteGo | `ddd` `bounded-contexts` `domain-modelling` `aggregates` |
 | 2026-12-11 | [Cold Start Problems in ML Inference: Serverless GPU Challenges](ai-engineering/2026-12-11-systemdr-cold-start-serverless-gpu-inference.md) | System Design Roadmap | `inference` `serverless` `gpu` `cold-start` `model-serving` |
+| 2026-12-11 | [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md) | System Design Primer | `retries` `backoff` `jitter` `thundering-herd` `resilience` |
 | 2026-12-11 | [AI Agent Engineering Interview #68 - The Context Compaction Trap](ai-engineering/2026-12-11-aiinterviewprep-context-compaction-trap.md) | AI Interview Prep | `agents` `context-engineering` `tool-design` `token-cost` |
 | 2026-12-10 | [The Pulse: new gig offers devs $150-$250/hour to train AI models](engineering-career/2026-12-10-pragmaticengineer-pulse-devs-paid-to-train-ai-models.md) | The Pragmatic Engineer | `ai-training` `evals` `rlhf` `contracting` |
 | 2026-12-10 | [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md) | The Backend Developers | `serialization` `protobuf` `avro` `json` `performance` |
@@ -53,12 +62,3 @@ Use the search box at the top, or browse [by date](by-date.md) and [by tag](tags
 | 2026-12-10 | [Bytes #544: Leanning In](nodejs/2026-12-10-bytes-544-leanning-in-formal-verification.md) | Bytes | `bytes` `formal-verification` `lean` `ci` `javascript-ecosystem` |
 | 2026-12-10 | [Blue-Green Deployment: How to Ship With Zero Downtime](devops-observability/2026-12-10-betterengineers-blue-green-deployment-zero-downtime.md) | Better Engineering from Better Engineers | `deployments` `blue-green` `zero-downtime` `schema-migrations` |
 | 2026-12-10 | [AI Agent Engineering Interview #67 - The Self-Compression Paradox](ai-engineering/2026-12-10-aiinterviewprep-self-compression-paradox.md) | AI Interview Prep | `agents` `context-engineering` `reinforcement-learning` `evaluation` |
-| 2026-12-10 | [20 System Design Questions That Help You Avoid Overengineering](architecture/2026-12-10-designgurus-20-questions-avoid-overengineering.md) | System Design Nuggets | `overengineering` `design-review` `architecture-decisions` `tradeoffs` |
-| 2026-12-10 | [16 AI Engineering Concepts For Software Engineers](ai-engineering/2026-12-10-systemdesignone-16-ai-engineering-concepts.md) | System Design One | `llm` `prompt-injection` `observability` `mlops` `inference` |
-| 2026-12-10 | [12 Silent Failure Modes in Backend Systems](devops-observability/2026-12-10-designgurus-12-silent-failure-modes-backend.md) | System Design Nuggets | `monitoring` `reliability` `error-handling` `reconciliation` `alerting` |
-| 2026-12-09 | [Your Agents Need a Discord, Not a Terminal](llm-usage/2026-12-09-avichawla-agents-need-discord-not-terminal.md) | Daily Dose of Data Science | `coding-agents` `human-in-the-loop` `team-workflows` `claude-code` |
-| 2026-12-09 | [When CRUD Isn't Enough: Moving to Event Sourcing](architecture/2026-12-09-thecodinggopher-event-sourcing-vs-crud.md) | The Coding Gopher | `event-sourcing` `cqrs` `crud` `optimistic-concurrency` |
-| 2026-12-09 | [One Backend, 10 Architectures: From 100 Users to Global Scale](system-design/2026-12-09-designgurus-one-backend-10-architectures.md) | System Design Nuggets | `scalability` `monolith` `architecture-evolution` `interview-prep` |
-| 2026-12-09 | [Lesson 83: Handling Disconnects](backend-apis/2026-12-09-handsonkafka-handling-websocket-disconnects.md) | Hands On Kafka | `websockets` `heartbeats` `connection-management` `idempotency` |
-| 2026-12-09 | [JavaScript Weekly #814: Why ESLint isn't being rewritten in Rust](nodejs/2026-12-09-javascript-weekly-814-eslint-not-rust.md) | JavaScript Weekly | `javascript-weekly` `tooling` `eslint` `typescript` `testing` |
-| 2026-12-09 | [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](llm-usage/2026-12-09-bytebytego-spotify-portal-reduce-claude-code-tokens.md) | ByteByteGo | `claude-code` `token-optimization` `model-routing` `hooks` `coding-agents` |

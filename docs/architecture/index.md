@@ -1,9 +1,10 @@
 # Software architecture
 
-32 notes, newest first.
+33 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-11 | [Domain-Driven Design (DDD) Demystified](../architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md) | ByteByteGo | `ddd` `bounded-contexts` `domain-modelling` `aggregates` |
 | 2026-12-10 | [20 System Design Questions That Help You Avoid Overengineering](../architecture/2026-12-10-designgurus-20-questions-avoid-overengineering.md) | System Design Nuggets | `overengineering` `design-review` `architecture-decisions` `tradeoffs` |
 | 2026-12-09 | [When CRUD Isn't Enough: Moving to Event Sourcing](../architecture/2026-12-09-thecodinggopher-event-sourcing-vs-crud.md) | The Coding Gopher | `event-sourcing` `cqrs` `crud` `optimistic-concurrency` |
 | 2026-12-07 | [Nightmare Mode for Disks, Agent Memory That Stays True, Lakebase Read Replicas and more in Architecture Weekly #208](../architecture/2026-12-07-softwarearchitectureweekly-issue-208-disks-agent-memory-replicas.md) | Architecture Weekly | `postgres` `replication` `resilience` `agent-memory` `testing` |

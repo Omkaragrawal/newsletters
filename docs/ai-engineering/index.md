@@ -1,9 +1,10 @@
 # AI engineering (building with LLMs)
 
-149 notes, newest first.
+150 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-12 | [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](../ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md) | Towards Data Science | `agents` `context-engineering` `local-llms` `duckdb` `evaluation` |
 | 2026-12-11 | [This Week in AI Engineering: Your Agent Can Stop Waiting on Slow Tools](../ai-engineering/2026-12-11-thecodinggopher-async-tools-slow-agent-tools.md) | The Coding Gopher | `agents` `tool-use` `claude-api` `async` |
 | 2026-12-11 | [The life of one request inside vLLM](../ai-engineering/2026-12-11-avichawla-life-of-one-request-inside-vllm.md) | Daily Dose of Data Science | `vllm` `llm-inference` `continuous-batching` `kv-cache` `observability` |
 | 2026-12-11 | [Cold Start Problems in ML Inference: Serverless GPU Challenges](../ai-engineering/2026-12-11-systemdr-cold-start-serverless-gpu-inference.md) | System Design Roadmap | `inference` `serverless` `gpu` `cold-start` `model-serving` |

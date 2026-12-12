@@ -1,10 +1,12 @@
 # Engineering leadership & career
 
-48 notes, newest first.
+50 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
 | 2026-12-12 | [Five Principles to Tell If AI Taught You Something](../engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md) | Hungry Minds | `learning` `ai-assisted-coding` `career-growth` `mentoring` |
+| 2026-12-11 | [How to Escape the Build Trap — with Melissa Perri](../engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md) | Refactoring | `product-management` `build-trap` `engineering-leadership` `ai-assisted-coding` |
+| 2026-12-11 | [How to Become the Developer Companies Still Want to Hire in 2027](../engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md) | Cracking the Tech Interview | `job-market` `interviews` `career-growth` `system-design` `ai-assisted-coding` |
 | 2026-12-10 | [The Pulse: new gig offers devs $150-$250/hour to train AI models](../engineering-career/2026-12-10-pragmaticengineer-pulse-devs-paid-to-train-ai-models.md) | The Pragmatic Engineer | `ai-training` `evals` `rlhf` `contracting` |
 | 2026-12-10 | [How to Become an Engineering Multiplier](../engineering-career/2026-12-10-gregorojstersek-how-to-become-engineering-multiplier.md) | Engineering Leadership | `engineering-leadership` `tech-lead` `career-growth` `mentoring` |
 | 2026-12-08 | [Now that AI agents write most of the code, what's the role of Software Engineers?](../engineering-career/2026-12-08-gregorojstersek-role-of-engineers-when-agents-write-code.md) | Engineering Leadership | `career-growth` `leadership` `ai-assisted-development` |

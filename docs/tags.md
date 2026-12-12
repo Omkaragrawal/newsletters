@@ -1,6 +1,6 @@
 # Tags
 
-[ab-testing](#ab-testing) (1) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (3) · [adr](#adr) (2) · [agent-design](#agent-design) (4) · [agent-evals](#agent-evals) (6) · [agent-harness](#agent-harness) (10) · [agent-memory](#agent-memory) (17) · [agent-metrics](#agent-metrics) (1) · [agent-security](#agent-security) (2) · [agent-skills](#agent-skills) (4) · [agentic-rag](#agentic-rag) (4) · [agents](#agents) (33) · [agents-md](#agents-md) (3) · [ai-adoption](#ai-adoption) (11) · [ai-agents](#ai-agents) (27) · [ai-assisted-coding](#ai-assisted-coding) (4) · [ai-assisted-development](#ai-assisted-development) (9) · [ai-code-review](#ai-code-review) (3) · [ai-coding](#ai-coding) (12) · [ai-cost](#ai-cost) (4) · [ai-engineering](#ai-engineering) (1) · [ai-infrastructure](#ai-infrastructure) (3) · [ai-news](#ai-news) (2) · [ai-product](#ai-product) (1) · [ai-research](#ai-research) (4) · [ai-security](#ai-security) (2) · [ai-spend](#ai-spend) (4) · [ai-training](#ai-training) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (1) · [alignment](#alignment) (2) · [ann](#ann) (1) · [anomaly-detection](#anomaly-detection) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (10) · [api-gateway](#api-gateway) (7) · [api-security](#api-security) (1) · [apis](#apis) (1) · [architecture](#architecture) (2) · [architecture-decisions](#architecture-decisions) (4) · [architecture-docs](#architecture-docs) (1) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (3) · [aspnet](#aspnet) (1) · [async](#async) (1) · [at-least-once](#at-least-once) (3) · [audit-log](#audit-log) (1) · [authentication](#authentication) (7) · [authorization](#authorization) (9) · [avro](#avro) (4) · [aws](#aws) (12) · [aws-lambda](#aws-lambda) (5) · [b-tree](#b-tree) (2) · [background-jobs](#background-jobs) (2) · [backlog](#backlog) (1) · [backoff](#backoff) (1) · [backpressure](#backpressure) (7) · [bare-metal](#bare-metal) (1) · [batching](#batching) (8) · [benchmarking](#benchmarking) (2) · [benchmarks](#benchmarks) (1) · [bitmasks](#bitmasks) (1) · [bittorrent](#bittorrent) (1) · [bloom-filters](#bloom-filters) (2) · [blue-green](#blue-green) (2) · [bounded-queues](#bounded-queues) (2) · [bpe](#bpe) (1) · [build-caching](#build-caching) (2) · [bulkhead](#bulkhead) (1) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (8) · [cache-invalidation](#cache-invalidation) (3) · [cache-stampede](#cache-stampede) (1) · [caching](#caching) (25) · [canary-deployment](#canary-deployment) (4) · [capacity-estimation](#capacity-estimation) (3) · [capacity-planning](#capacity-planning) (3) · [career](#career) (3) · [career-growth](#career-growth) (16) · [cascading-failure](#cascading-failure) (2) · [case-study](#case-study) (22) · [cassandra](#cassandra) (1) · [cdc](#cdc) (5) · [cdn](#cdn) (4) · [chain-of-thought](#chain-of-thought) (2) · [chaos-engineering](#chaos-engineering) (2) · [checkpointing](#checkpointing) (2) · [chunking](#chunking) (2) · [ci](#ci) (5) · [ci-cd](#ci-cd) (10) · [circuit-breaker](#circuit-breaker) (7) · [classification](#classification) (6) · [claude-api](#claude-api) (1) · [claude-code](#claude-code) (12) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [clustering](#clustering) (2) · [code-injection](#code-injection) (2) · [code-quality](#code-quality) (1) · [code-review](#code-review) (23) · [coding-agents](#coding-agents) (61) · [coding-challenge](#coding-challenge) (5) · [cold-start](#cold-start) (1) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [concurrency](#concurrency) (9) · [conflict-resolution](#conflict-resolution) (4) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (4) · [consensus](#consensus) (4) · [consistency](#consistency) (12) · [consistent-hashing](#consistent-hashing) (5) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [context-engineering](#context-engineering) (15) · [context-management](#context-management) (1) · [context-switching](#context-switching) (1) · [context-window](#context-window) (3) · [continuous-batching](#continuous-batching) (3) · [contract-testing](#contract-testing) (1) · [contracting](#contracting) (1) · [control-plane](#control-plane) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (1) · [cost-optimization](#cost-optimization) (9) · [cqrs](#cqrs) (4) · [crdt](#crdt) (3) · [crewai](#crewai) (2) · [crud](#crud) (1) · [cryptography](#cryptography) (4) · [csp](#csp) (1) · [csrf](#csrf) (2) · [cvss](#cvss) (1) · [data-loss](#data-loss) (1) · [data-modeling](#data-modeling) (4) · [data-pipelines](#data-pipelines) (4) · [data-privacy](#data-privacy) (3) · [data-residency](#data-residency) (2) · [data-structures](#data-structures) (3) · [database-internals](#database-internals) (1) · [databases](#databases) (4) · [dataloader](#dataloader) (1) · [deadlocks](#deadlocks) (1) · [debugging](#debugging) (7) · [decision-making](#decision-making) (3) · [decoding](#decoding) (2) · [deduplication](#deduplication) (1) · [deepseek](#deepseek) (2) · [definition-of-done](#definition-of-done) (1) · [deliberate-practice](#deliberate-practice) (3) · [deployments](#deployments) (4) · [design-patterns](#design-patterns) (4) · [design-review](#design-review) (3) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [developer-experience](#developer-experience) (5) · [developer-productivity](#developer-productivity) (13) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (1) · [digest](#digest) (13) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (5) · [distributed-locks](#distributed-locks) (1) · [distributed-systems](#distributed-systems) (25) · [distributed-transactions](#distributed-transactions) (3) · [dns](#dns) (6) · [docker](#docker) (2) · [docker-compose](#docker-compose) (1) · [document-parsing](#document-parsing) (2) · [documentation](#documentation) (3) · [domain-modelling](#domain-modelling) (2) · [dpo](#dpo) (2) · [durability](#durability) (3) · [durable-execution](#durable-execution) (7) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (1) · [edge-computing](#edge-computing) (3) · [embeddings](#embeddings) (11) · [engineering-culture](#engineering-culture) (8) · [engineering-leadership](#engineering-leadership) (9) · [engineering-management](#engineering-management) (16) · [engineering-practices](#engineering-practices) (4) · [engineering-productivity](#engineering-productivity) (1) · [error-handling](#error-handling) (6) · [eslint](#eslint) (1) · [etcd](#etcd) (3) · [evals](#evals) (32) · [evaluation](#evaluation) (6) · [event-driven](#event-driven) (6) · [event-loop](#event-loop) (2) · [event-sourcing](#event-sourcing) (1) · [eventual-consistency](#eventual-consistency) (8) · [exactly-once](#exactly-once) (3) · [expand-contract](#expand-contract) (1) · [express](#express) (2) · [failure-detection](#failure-detection) (1) · [falkordb](#falkordb) (1) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (1) · [fanout](#fanout) (1) · [fastify](#fastify) (2) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (5) · [feature-flags](#feature-flags) (3) · [fencing-tokens](#fencing-tokens) (1) · [fetch](#fetch) (1) · [file-io](#file-io) (2) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (12) · [finops](#finops) (2) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (1) · [flow-control](#flow-control) (1) · [formal-methods](#formal-methods) (1) · [formal-verification](#formal-verification) (5) · [framework](#framework) (1) · [frameworks](#frameworks) (1) · [frontend-frameworks](#frontend-frameworks) (2) · [garbage-collection](#garbage-collection) (2) · [gguf](#gguf) (1) · [git](#git) (1) · [google-cloud](#google-cloud) (2) · [gossip](#gossip) (4) · [governance](#governance) (3) · [gpu](#gpu) (21) · [graceful-degradation](#graceful-degradation) (3) · [graph-database](#graph-database) (1) · [graph-rag](#graph-rag) (1) · [graphql](#graphql) (2) · [graphrag](#graphrag) (4) · [grpc](#grpc) (4) · [grpo](#grpo) (3) · [guardrails](#guardrails) (11) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (2) · [hashing](#hashing) (2) · [haystack](#haystack) (1) · [heartbeats](#heartbeats) (3) · [hiring](#hiring) (1) · [hmac](#hmac) (1) · [hnsw](#hnsw) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (2) · [http](#http) (4) · [http-caching](#http-caching) (2) · [http3](#http3) (2) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (6) · [hybrid-search](#hybrid-search) (4) · [id-generation](#id-generation) (1) · [idempotency](#idempotency) (25) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [import-maps](#import-maps) (1) · [incident-management](#incident-management) (1) · [incident-response](#incident-response) (17) · [incidents](#incidents) (1) · [indexing](#indexing) (5) · [inference](#inference) (14) · [inference-latency](#inference-latency) (3) · [inference-serving](#inference-serving) (4) · [influence](#influence) (5) · [infrastructure-as-code](#infrastructure-as-code) (3) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (62) · [ipv6](#ipv6) (2) · [isolation-levels](#isolation-levels) (3) · [javascript](#javascript) (7) · [javascript-ecosystem](#javascript-ecosystem) (5) · [javascript-weekly](#javascript-weekly) (5) · [job-offers](#job-offers) (1) · [json](#json) (1) · [json-rpc](#json-rpc) (2) · [json-schema](#json-schema) (1) · [jvm](#jvm) (3) · [jwt](#jwt) (4) · [kafka](#kafka) (30) · [kafka-connect](#kafka-connect) (3) · [kafka-streams](#kafka-streams) (5) · [key-management](#key-management) (1) · [key-value-store](#key-value-store) (1) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (6) · [kubernetes](#kubernetes) (17) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (28) · [langchain](#langchain) (1) · [langgraph](#langgraph) (5) · [latency](#latency) (17) · [layered-architecture](#layered-architecture) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (4) · [leadership](#leadership) (11) · [lean](#lean) (2) · [learning](#learning) (6) · [leases](#leases) (3) · [least-privilege](#least-privilege) (2) · [legacy-migration](#legacy-migration) (4) · [leveling](#leveling) (1) · [linux](#linux) (7) · [llm](#llm) (8) · [llm-apis](#llm-apis) (3) · [llm-as-judge](#llm-as-judge) (9) · [llm-cost](#llm-cost) (10) · [llm-enrichment](#llm-enrichment) (1) · [llm-evals](#llm-evals) (2) · [llm-evaluation](#llm-evaluation) (2) · [llm-fundamentals](#llm-fundamentals) (7) · [llm-gateway](#llm-gateway) (3) · [llm-inference](#llm-inference) (32) · [llm-models](#llm-models) (1) · [llm-observability](#llm-observability) (2) · [llm-routing](#llm-routing) (9) · [llm-security](#llm-security) (1) · [llm-serving](#llm-serving) (3) · [llm-testing](#llm-testing) (1) · [llm-training](#llm-training) (10) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (7) · [load-shedding](#load-shedding) (3) · [local-llms](#local-llms) (4) · [locking](#locking) (2) · [logging](#logging) (5) · [logs](#logs) (1) · [long-context](#long-context) (2) · [looped-models](#looped-models) (3) · [lora](#lora) (5) · [lost-update](#lost-update) (1) · [lsm-tree](#lsm-tree) (3) · [lsm-trees](#lsm-trees) (1) · [machine-unlearning](#machine-unlearning) (1) · [management-styles](#management-styles) (1) · [mcp](#mcp) (21) · [membership](#membership) (1) · [memory-bandwidth](#memory-bandwidth) (4) · [memory-leaks](#memory-leaks) (1) · [mentoring](#mentoring) (5) · [message-queues](#message-queues) (4) · [metrics](#metrics) (1) · [microservices](#microservices) (13) · [migration](#migration) (7) · [migrations](#migrations) (6) · [mixture-of-experts](#mixture-of-experts) (9) · [mlops](#mlops) (3) · [model-architecture](#model-architecture) (4) · [model-evaluation](#model-evaluation) (2) · [model-parallelism](#model-parallelism) (2) · [model-routing](#model-routing) (4) · [model-selection](#model-selection) (6) · [model-serving](#model-serving) (2) · [modular-monolith](#modular-monolith) (5) · [mongodb](#mongodb) (1) · [monitoring](#monitoring) (2) · [monolith](#monolith) (4) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (14) · [multi-tenancy](#multi-tenancy) (5) · [multimodal](#multimodal) (3) · [multiplier](#multiplier) (3) · [mvcc](#mvcc) (4) · [mysql](#mysql) (5) · [n-plus-one](#n-plus-one) (3) · [nat64](#nat64) (1) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (1) · [networking](#networking) (11) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [nginx](#nginx) (3) · [node-releases](#node-releases) (2) · [node-weekly](#node-weekly) (5) · [nodejs](#nodejs) (10) · [nodejs-releases](#nodejs-releases) (7) · [nosql](#nosql) (1) · [notifications](#notifications) (2) · [npm](#npm) (8) · [npm-security](#npm-security) (1) · [ntp](#ntp) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [oauth](#oauth) (3) · [object-storage](#object-storage) (1) · [observability](#observability) (18) · [oidc](#oidc) (3) · [on-call](#on-call) (2) · [oncall](#oncall) (1) · [open-models](#open-models) (4) · [open-source](#open-source) (1) · [openapi](#openapi) (1) · [opentelemetry](#opentelemetry) (3) · [optimistic-concurrency](#optimistic-concurrency) (1) · [orm](#orm) (2) · [outages](#outages) (2) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (2) · [overengineering](#overengineering) (1) · [overfitting](#overfitting) (2) · [overthinking](#overthinking) (1) · [pagination](#pagination) (2) · [pair-programming](#pair-programming) (1) · [parallelism](#parallelism) (2) · [partitioning](#partitioning) (5) · [patching](#patching) (6) · [payments](#payments) (7) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (19) · [pgvector](#pgvector) (4) · [php](#php) (3) · [pii](#pii) (2) · [pods](#pods) (1) · [polling](#polling) (1) · [portfolio](#portfolio) (1) · [positional-encoding](#positional-encoding) (1) · [post-quantum-cryptography](#post-quantum-cryptography) (2) · [postgres](#postgres) (19) · [postgresql](#postgresql) (5) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (4) · [primary-keys](#primary-keys) (1) · [privacy](#privacy) (1) · [probability](#probability) (1) · [product-thinking](#product-thinking) (1) · [productivity](#productivity) (1) · [prometheus](#prometheus) (1) · [promotion](#promotion) (3) · [prompt-caching](#prompt-caching) (14) · [prompt-design](#prompt-design) (3) · [prompt-engineering](#prompt-engineering) (3) · [prompt-injection](#prompt-injection) (8) · [prompt-optimization](#prompt-optimization) (1) · [prompting](#prompting) (10) · [protobuf](#protobuf) (1) · [protocol-design](#protocol-design) (1) · [pub-sub](#pub-sub) (3) · [pull-requests](#pull-requests) (1) · [python](#python) (3) · [q-learning](#q-learning) (1) · [qlora](#qlora) (1) · [quality](#quality) (1) · [quantization](#quantization) (10) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (1) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (4) · [quic](#quic) (3) · [quorum](#quorum) (5) · [quotas](#quotas) (1) · [raft](#raft) (3) · [rag](#rag) (38) · [rate-limiting](#rate-limiting) (11) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (1) · [read-replicas](#read-replicas) (1) · [real-time](#real-time) (1) · [reasoning](#reasoning) (1) · [reasoning-models](#reasoning-models) (2) · [rebalancing](#rebalancing) (5) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (3) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [redis](#redis) (10) · [refactoring](#refactoring) (5) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (7) · [relevance](#relevance) (1) · [reliability](#reliability) (9) · [replication](#replication) (18) · [reranking](#reranking) (5) · [reservations](#reservations) (1) · [resilience](#resilience) (14) · [rest](#rest) (3) · [retries](#retries) (12) · [retrieval](#retrieval) (7) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (3) · [rfc-7807](#rfc-7807) (1) · [rlhf](#rlhf) (7) · [rocksdb](#rocksdb) (2) · [root-cause-analysis](#root-cause-analysis) (1) · [rust](#rust) (9) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (2) · [sandboxing](#sandboxing) (3) · [scalability](#scalability) (11) · [scaling-laws](#scaling-laws) (3) · [schema-evolution](#schema-evolution) (4) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [secrets-management](#secrets-management) (8) · [security](#security) (6) · [security-news](#security-news) (3) · [security-operations](#security-operations) (3) · [security-releases](#security-releases) (9) · [self-healing](#self-healing) (1) · [self-improving-agents](#self-improving-agents) (1) · [self-play](#self-play) (1) · [semantic-caching](#semantic-caching) (2) · [semantic-layer](#semantic-layer) (1) · [serialization](#serialization) (1) · [serverless](#serverless) (5) · [service-discovery](#service-discovery) (4) · [service-mesh](#service-mesh) (2) · [sessions](#sessions) (2) · [shadow-traffic](#shadow-traffic) (2) · [sharding](#sharding) (8) · [shared-memory](#shared-memory) (1) · [sidecar](#sidecar) (1) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [sink-connector](#sink-connector) (1) · [small-models](#small-models) (2) · [softmax](#softmax) (2) · [software-factory](#software-factory) (3) · [spec-driven-development](#spec-driven-development) (3) · [speculative-decoding](#speculative-decoding) (9) · [split-brain](#split-brain) (1) · [spring-boot](#spring-boot) (1) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (2) · [sqlite](#sqlite) (4) · [sre](#sre) (3) · [sse](#sse) (1) · [staff-engineer](#staff-engineer) (3) · [staff-plus](#staff-plus) (1) · [state-management](#state-management) (1) · [state-stores](#state-stores) (1) · [statistics](#statistics) (3) · [stomp](#stomp) (1) · [storage-engines](#storage-engines) (2) · [strangler-fig](#strangler-fig) (2) · [stream-processing](#stream-processing) (1) · [streaming](#streaming) (3) · [structured-extraction](#structured-extraction) (1) · [structured-output](#structured-output) (7) · [supply-chain](#supply-chain) (4) · [supply-chain-security](#supply-chain-security) (13) · [sycophancy](#sycophancy) (2) · [system-design](#system-design) (6) · [system-design-interview](#system-design-interview) (24) · [tdd](#tdd) (2) · [team-practices](#team-practices) (3) · [team-workflows](#team-workflows) (1) · [tech-lead](#tech-lead) (5) · [technical-debt](#technical-debt) (2) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (3) · [telemetry](#telemetry) (1) · [terraform](#terraform) (2) · [test-time-compute](#test-time-compute) (3) · [testcontainers](#testcontainers) (2) · [testing](#testing) (23) · [thread-pools](#thread-pools) (4) · [threads](#threads) (2) · [threat-modeling](#threat-modeling) (1) · [three-tier-architecture](#three-tier-architecture) (1) · [throughput](#throughput) (3) · [thundering-herd](#thundering-herd) (3) · [time](#time) (1) · [timeouts](#timeouts) (5) · [tls](#tls) (7) · [token-bucket](#token-bucket) (6) · [token-cost](#token-cost) (2) · [token-costs](#token-costs) (2) · [token-optimization](#token-optimization) (1) · [tokenization](#tokenization) (5) · [tool-calling](#tool-calling) (7) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (5) · [tool-use](#tool-use) (2) · [tooling](#tooling) (7) · [tracing](#tracing) (1) · [trade-offs](#trade-offs) (7) · [tradeoffs](#tradeoffs) (1) · [transactional-outbox](#transactional-outbox) (2) · [transactions](#transactions) (1) · [transformers](#transformers) (12) · [ttl](#ttl) (2) · [two-phase-commit](#two-phase-commit) (1) · [typescript](#typescript) (10) · [uuid](#uuid) (1) · [vacuum](#vacuum) (1) · [vector-clocks](#vector-clocks) (5) · [vector-search](#vector-search) (10) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (1) · [verification](#verification) (2) · [versioning](#versioning) (1) · [video-streaming](#video-streaming) (2) · [viewstamped-replication](#viewstamped-replication) (1) · [vision-transformer](#vision-transformer) (1) · [vllm](#vllm) (9) · [voice-ai](#voice-ai) (2) · [vpc](#vpc) (2) · [vulnerabilities](#vulnerabilities) (3) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (7) · [wal](#wal) (2) · [webhooks](#webhooks) (8) · [websockets](#websockets) (15) · [worker-threads](#worker-threads) (1) · [workflows](#workflows) (4) · [world-models](#world-models) (1) · [write-amplification](#write-amplification) (3) · [zero-downtime](#zero-downtime) (4) · [zookeeper](#zookeeper) (1)
+[ab-testing](#ab-testing) (1) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (3) · [adr](#adr) (2) · [agent-design](#agent-design) (4) · [agent-evals](#agent-evals) (6) · [agent-harness](#agent-harness) (10) · [agent-memory](#agent-memory) (17) · [agent-metrics](#agent-metrics) (1) · [agent-security](#agent-security) (2) · [agent-skills](#agent-skills) (4) · [agentic-rag](#agentic-rag) (4) · [agents](#agents) (34) · [agents-md](#agents-md) (3) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (11) · [ai-agents](#ai-agents) (27) · [ai-assisted-coding](#ai-assisted-coding) (6) · [ai-assisted-development](#ai-assisted-development) (9) · [ai-code-review](#ai-code-review) (3) · [ai-coding](#ai-coding) (12) · [ai-cost](#ai-cost) (4) · [ai-engineering](#ai-engineering) (1) · [ai-infrastructure](#ai-infrastructure) (3) · [ai-news](#ai-news) (2) · [ai-product](#ai-product) (1) · [ai-research](#ai-research) (4) · [ai-security](#ai-security) (2) · [ai-spend](#ai-spend) (4) · [ai-training](#ai-training) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (1) · [alignment](#alignment) (2) · [ann](#ann) (1) · [anomaly-detection](#anomaly-detection) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (10) · [api-gateway](#api-gateway) (7) · [api-security](#api-security) (1) · [apis](#apis) (1) · [architecture](#architecture) (2) · [architecture-decisions](#architecture-decisions) (4) · [architecture-docs](#architecture-docs) (1) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (3) · [aspnet](#aspnet) (1) · [async](#async) (1) · [at-least-once](#at-least-once) (3) · [audit-log](#audit-log) (1) · [authentication](#authentication) (7) · [authorization](#authorization) (9) · [avro](#avro) (4) · [aws](#aws) (12) · [aws-lambda](#aws-lambda) (5) · [b-tree](#b-tree) (2) · [background-jobs](#background-jobs) (2) · [backlog](#backlog) (1) · [backoff](#backoff) (2) · [backpressure](#backpressure) (7) · [bare-metal](#bare-metal) (1) · [base62](#base62) (1) · [batching](#batching) (8) · [benchmarking](#benchmarking) (2) · [benchmarks](#benchmarks) (1) · [bitmasks](#bitmasks) (1) · [bittorrent](#bittorrent) (1) · [bloom-filters](#bloom-filters) (2) · [blue-green](#blue-green) (2) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (2) · [bpe](#bpe) (1) · [build-caching](#build-caching) (2) · [build-trap](#build-trap) (1) · [bulkhead](#bulkhead) (1) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (8) · [cache-invalidation](#cache-invalidation) (3) · [cache-stampede](#cache-stampede) (1) · [caching](#caching) (25) · [canary-deployment](#canary-deployment) (4) · [capacity-estimation](#capacity-estimation) (4) · [capacity-planning](#capacity-planning) (3) · [career](#career) (3) · [career-growth](#career-growth) (17) · [cascading-failure](#cascading-failure) (2) · [case-study](#case-study) (22) · [cassandra](#cassandra) (1) · [cdc](#cdc) (5) · [cdn](#cdn) (4) · [chain-of-thought](#chain-of-thought) (2) · [chaos-engineering](#chaos-engineering) (2) · [checkpointing](#checkpointing) (2) · [chunking](#chunking) (2) · [ci](#ci) (5) · [ci-cd](#ci-cd) (10) · [circuit-breaker](#circuit-breaker) (7) · [classification](#classification) (6) · [claude-api](#claude-api) (1) · [claude-code](#claude-code) (12) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [clustering](#clustering) (2) · [code-injection](#code-injection) (2) · [code-quality](#code-quality) (1) · [code-review](#code-review) (23) · [coding-agents](#coding-agents) (61) · [coding-challenge](#coding-challenge) (5) · [cold-start](#cold-start) (1) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [concurrency](#concurrency) (9) · [conflict-resolution](#conflict-resolution) (4) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (4) · [consensus](#consensus) (4) · [consistency](#consistency) (12) · [consistent-hashing](#consistent-hashing) (5) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [context-engineering](#context-engineering) (16) · [context-management](#context-management) (1) · [context-switching](#context-switching) (1) · [context-window](#context-window) (3) · [continuous-batching](#continuous-batching) (3) · [contract-testing](#contract-testing) (1) · [contracting](#contracting) (1) · [control-plane](#control-plane) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (1) · [cost-optimization](#cost-optimization) (9) · [cqrs](#cqrs) (4) · [crdt](#crdt) (3) · [crewai](#crewai) (2) · [cron](#cron) (1) · [crud](#crud) (1) · [cryptography](#cryptography) (4) · [csp](#csp) (1) · [csrf](#csrf) (2) · [cvss](#cvss) (1) · [data-loss](#data-loss) (1) · [data-modeling](#data-modeling) (4) · [data-pipelines](#data-pipelines) (4) · [data-privacy](#data-privacy) (3) · [data-residency](#data-residency) (2) · [data-structures](#data-structures) (3) · [database-internals](#database-internals) (1) · [databases](#databases) (4) · [dataloader](#dataloader) (1) · [ddd](#ddd) (1) · [deadlocks](#deadlocks) (1) · [debugging](#debugging) (7) · [decision-making](#decision-making) (3) · [decoding](#decoding) (2) · [deduplication](#deduplication) (1) · [deepseek](#deepseek) (2) · [definition-of-done](#definition-of-done) (1) · [deliberate-practice](#deliberate-practice) (3) · [deployments](#deployments) (4) · [design-patterns](#design-patterns) (4) · [design-review](#design-review) (3) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [developer-experience](#developer-experience) (5) · [developer-productivity](#developer-productivity) (13) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (1) · [digest](#digest) (13) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (5) · [distributed-locks](#distributed-locks) (2) · [distributed-systems](#distributed-systems) (25) · [distributed-transactions](#distributed-transactions) (3) · [dns](#dns) (6) · [docker](#docker) (2) · [docker-compose](#docker-compose) (1) · [document-parsing](#document-parsing) (2) · [documentation](#documentation) (3) · [domain-modelling](#domain-modelling) (3) · [dpo](#dpo) (2) · [duckdb](#duckdb) (1) · [durability](#durability) (3) · [durable-execution](#durable-execution) (7) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (1) · [edge-computing](#edge-computing) (3) · [embeddings](#embeddings) (11) · [engineering-culture](#engineering-culture) (8) · [engineering-leadership](#engineering-leadership) (10) · [engineering-management](#engineering-management) (16) · [engineering-practices](#engineering-practices) (4) · [engineering-productivity](#engineering-productivity) (1) · [error-handling](#error-handling) (6) · [eslint](#eslint) (1) · [etcd](#etcd) (3) · [evals](#evals) (32) · [evaluation](#evaluation) (7) · [event-driven](#event-driven) (6) · [event-loop](#event-loop) (2) · [event-sourcing](#event-sourcing) (1) · [eventual-consistency](#eventual-consistency) (8) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [express](#express) (2) · [failure-detection](#failure-detection) (1) · [falkordb](#falkordb) (1) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (1) · [fanout](#fanout) (1) · [fastify](#fastify) (2) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (5) · [feature-flags](#feature-flags) (3) · [fencing-tokens](#fencing-tokens) (1) · [fetch](#fetch) (1) · [file-io](#file-io) (2) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (12) · [finops](#finops) (2) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (1) · [flow-control](#flow-control) (1) · [formal-methods](#formal-methods) (1) · [formal-verification](#formal-verification) (5) · [framework](#framework) (1) · [frameworks](#frameworks) (1) · [frontend-frameworks](#frontend-frameworks) (2) · [garbage-collection](#garbage-collection) (2) · [gguf](#gguf) (1) · [git](#git) (1) · [google-cloud](#google-cloud) (2) · [gossip](#gossip) (4) · [governance](#governance) (3) · [gpu](#gpu) (21) · [graceful-degradation](#graceful-degradation) (3) · [graph-database](#graph-database) (1) · [graph-rag](#graph-rag) (1) · [graphql](#graphql) (2) · [graphrag](#graphrag) (4) · [grpc](#grpc) (4) · [grpo](#grpo) (4) · [guardrails](#guardrails) (11) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (2) · [hashing](#hashing) (2) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (1) · [heartbeats](#heartbeats) (3) · [hiring](#hiring) (1) · [hmac](#hmac) (1) · [hnsw](#hnsw) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (2) · [http](#http) (5) · [http-caching](#http-caching) (2) · [http2](#http2) (1) · [http3](#http3) (3) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (6) · [hybrid-search](#hybrid-search) (4) · [id-generation](#id-generation) (1) · [idempotency](#idempotency) (25) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [import-maps](#import-maps) (1) · [incident-management](#incident-management) (1) · [incident-response](#incident-response) (17) · [incidents](#incidents) (1) · [indexing](#indexing) (5) · [inference](#inference) (14) · [inference-latency](#inference-latency) (3) · [inference-serving](#inference-serving) (4) · [influence](#influence) (5) · [infrastructure-as-code](#infrastructure-as-code) (3) · [instruction-tuning](#instruction-tuning) (1) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (62) · [interviews](#interviews) (1) · [ipv6](#ipv6) (2) · [isolation-levels](#isolation-levels) (3) · [javascript](#javascript) (7) · [javascript-ecosystem](#javascript-ecosystem) (5) · [javascript-weekly](#javascript-weekly) (5) · [jitter](#jitter) (1) · [job-market](#job-market) (1) · [job-offers](#job-offers) (1) · [job-scheduler](#job-scheduler) (1) · [json](#json) (1) · [json-rpc](#json-rpc) (2) · [json-schema](#json-schema) (1) · [jvm](#jvm) (3) · [jwt](#jwt) (4) · [kafka](#kafka) (30) · [kafka-connect](#kafka-connect) (3) · [kafka-streams](#kafka-streams) (5) · [key-management](#key-management) (1) · [key-value-store](#key-value-store) (1) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (6) · [kubernetes](#kubernetes) (17) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (28) · [langchain](#langchain) (1) · [langgraph](#langgraph) (5) · [latency](#latency) (17) · [layered-architecture](#layered-architecture) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (4) · [leadership](#leadership) (11) · [lean](#lean) (2) · [learning](#learning) (6) · [leases](#leases) (3) · [least-privilege](#least-privilege) (2) · [legacy-migration](#legacy-migration) (4) · [leveling](#leveling) (1) · [linux](#linux) (7) · [llm](#llm) (8) · [llm-apis](#llm-apis) (3) · [llm-as-judge](#llm-as-judge) (9) · [llm-cost](#llm-cost) (10) · [llm-enrichment](#llm-enrichment) (1) · [llm-evals](#llm-evals) (2) · [llm-evaluation](#llm-evaluation) (2) · [llm-fundamentals](#llm-fundamentals) (7) · [llm-gateway](#llm-gateway) (3) · [llm-inference](#llm-inference) (32) · [llm-models](#llm-models) (1) · [llm-observability](#llm-observability) (2) · [llm-routing](#llm-routing) (9) · [llm-security](#llm-security) (1) · [llm-serving](#llm-serving) (3) · [llm-testing](#llm-testing) (1) · [llm-training](#llm-training) (11) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (7) · [load-shedding](#load-shedding) (3) · [local-llms](#local-llms) (5) · [locking](#locking) (2) · [logging](#logging) (5) · [logs](#logs) (1) · [long-context](#long-context) (2) · [looped-models](#looped-models) (3) · [lora](#lora) (5) · [lost-update](#lost-update) (1) · [lsm-tree](#lsm-tree) (3) · [lsm-trees](#lsm-trees) (1) · [machine-unlearning](#machine-unlearning) (1) · [management-styles](#management-styles) (1) · [mcp](#mcp) (21) · [membership](#membership) (1) · [memory-bandwidth](#memory-bandwidth) (4) · [memory-leaks](#memory-leaks) (1) · [mentoring](#mentoring) (5) · [message-queues](#message-queues) (4) · [metrics](#metrics) (1) · [microservices](#microservices) (13) · [migration](#migration) (7) · [migrations](#migrations) (6) · [mixture-of-experts](#mixture-of-experts) (9) · [mlops](#mlops) (3) · [model-architecture](#model-architecture) (4) · [model-evaluation](#model-evaluation) (2) · [model-parallelism](#model-parallelism) (2) · [model-routing](#model-routing) (4) · [model-selection](#model-selection) (6) · [model-serving](#model-serving) (2) · [modular-monolith](#modular-monolith) (5) · [mongodb](#mongodb) (1) · [monitoring](#monitoring) (2) · [monolith](#monolith) (4) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (14) · [multi-tenancy](#multi-tenancy) (5) · [multimodal](#multimodal) (3) · [multiplier](#multiplier) (3) · [mvcc](#mvcc) (4) · [mysql](#mysql) (5) · [n-plus-one](#n-plus-one) (3) · [nat64](#nat64) (1) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (1) · [networking](#networking) (11) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [nginx](#nginx) (3) · [node-releases](#node-releases) (2) · [node-weekly](#node-weekly) (5) · [nodejs](#nodejs) (10) · [nodejs-releases](#nodejs-releases) (7) · [nosql](#nosql) (1) · [notifications](#notifications) (2) · [npm](#npm) (8) · [npm-security](#npm-security) (1) · [ntp](#ntp) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [oauth](#oauth) (3) · [object-storage](#object-storage) (1) · [observability](#observability) (18) · [oidc](#oidc) (3) · [on-call](#on-call) (2) · [oncall](#oncall) (1) · [open-models](#open-models) (4) · [open-source](#open-source) (1) · [openapi](#openapi) (1) · [opentelemetry](#opentelemetry) (3) · [optimistic-concurrency](#optimistic-concurrency) (1) · [orm](#orm) (2) · [outages](#outages) (2) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (2) · [overengineering](#overengineering) (1) · [overfitting](#overfitting) (2) · [overthinking](#overthinking) (1) · [pagination](#pagination) (2) · [pair-programming](#pair-programming) (1) · [parallelism](#parallelism) (2) · [partitioning](#partitioning) (5) · [patching](#patching) (6) · [payments](#payments) (7) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (19) · [pgvector](#pgvector) (4) · [php](#php) (3) · [pii](#pii) (2) · [pods](#pods) (1) · [polling](#polling) (1) · [portfolio](#portfolio) (1) · [positional-encoding](#positional-encoding) (1) · [post-quantum-cryptography](#post-quantum-cryptography) (2) · [postgres](#postgres) (19) · [postgresql](#postgresql) (5) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (4) · [primary-keys](#primary-keys) (1) · [privacy](#privacy) (1) · [probability](#probability) (1) · [product-management](#product-management) (1) · [product-thinking](#product-thinking) (1) · [productivity](#productivity) (1) · [prometheus](#prometheus) (1) · [promotion](#promotion) (3) · [prompt-caching](#prompt-caching) (14) · [prompt-design](#prompt-design) (3) · [prompt-engineering](#prompt-engineering) (3) · [prompt-injection](#prompt-injection) (8) · [prompt-optimization](#prompt-optimization) (1) · [prompting](#prompting) (10) · [protobuf](#protobuf) (1) · [protocol-design](#protocol-design) (1) · [pub-sub](#pub-sub) (3) · [pull-requests](#pull-requests) (1) · [python](#python) (3) · [q-learning](#q-learning) (1) · [qlora](#qlora) (1) · [quality](#quality) (1) · [quantization](#quantization) (10) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (1) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (4) · [quic](#quic) (4) · [quorum](#quorum) (5) · [quotas](#quotas) (1) · [raft](#raft) (3) · [rag](#rag) (38) · [rate-limiting](#rate-limiting) (11) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (1) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (1) · [real-time](#real-time) (1) · [reasoning](#reasoning) (1) · [reasoning-models](#reasoning-models) (2) · [rebalancing](#rebalancing) (5) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (3) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [redis](#redis) (10) · [refactoring](#refactoring) (5) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (7) · [relevance](#relevance) (1) · [reliability](#reliability) (9) · [replication](#replication) (18) · [reranking](#reranking) (5) · [reservations](#reservations) (1) · [resilience](#resilience) (15) · [rest](#rest) (3) · [retries](#retries) (14) · [retrieval](#retrieval) (7) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (3) · [rfc-7807](#rfc-7807) (1) · [rlhf](#rlhf) (8) · [rocksdb](#rocksdb) (2) · [root-cause-analysis](#root-cause-analysis) (1) · [rust](#rust) (9) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (2) · [sandboxing](#sandboxing) (3) · [scalability](#scalability) (11) · [scaling-laws](#scaling-laws) (3) · [schema-evolution](#schema-evolution) (4) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [secrets-management](#secrets-management) (8) · [security](#security) (6) · [security-news](#security-news) (3) · [security-operations](#security-operations) (3) · [security-releases](#security-releases) (9) · [self-healing](#self-healing) (1) · [self-improving-agents](#self-improving-agents) (1) · [self-play](#self-play) (1) · [semantic-caching](#semantic-caching) (2) · [semantic-layer](#semantic-layer) (1) · [serialization](#serialization) (1) · [serverless](#serverless) (5) · [service-discovery](#service-discovery) (4) · [service-mesh](#service-mesh) (2) · [sessions](#sessions) (2) · [shadow-traffic](#shadow-traffic) (2) · [sharding](#sharding) (8) · [shared-memory](#shared-memory) (1) · [sidecar](#sidecar) (1) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [sink-connector](#sink-connector) (1) · [small-models](#small-models) (2) · [softmax](#softmax) (2) · [software-factory](#software-factory) (3) · [spec-driven-development](#spec-driven-development) (3) · [speculative-decoding](#speculative-decoding) (9) · [split-brain](#split-brain) (1) · [spring-boot](#spring-boot) (1) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (2) · [sqlite](#sqlite) (4) · [sre](#sre) (3) · [sse](#sse) (1) · [staff-engineer](#staff-engineer) (3) · [staff-plus](#staff-plus) (1) · [state-management](#state-management) (1) · [state-stores](#state-stores) (1) · [statistics](#statistics) (3) · [stomp](#stomp) (1) · [storage-engines](#storage-engines) (2) · [strangler-fig](#strangler-fig) (2) · [stream-processing](#stream-processing) (1) · [streaming](#streaming) (3) · [structured-extraction](#structured-extraction) (1) · [structured-output](#structured-output) (7) · [supply-chain](#supply-chain) (4) · [supply-chain-security](#supply-chain-security) (13) · [sycophancy](#sycophancy) (2) · [system-design](#system-design) (7) · [system-design-interview](#system-design-interview) (25) · [tdd](#tdd) (2) · [team-practices](#team-practices) (3) · [team-workflows](#team-workflows) (1) · [tech-lead](#tech-lead) (5) · [technical-debt](#technical-debt) (2) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (3) · [telemetry](#telemetry) (1) · [terraform](#terraform) (2) · [test-time-compute](#test-time-compute) (3) · [testcontainers](#testcontainers) (2) · [testing](#testing) (23) · [thread-pools](#thread-pools) (4) · [threads](#threads) (2) · [threat-modeling](#threat-modeling) (1) · [three-tier-architecture](#three-tier-architecture) (1) · [throughput](#throughput) (3) · [thundering-herd](#thundering-herd) (4) · [time](#time) (1) · [timeouts](#timeouts) (5) · [tls](#tls) (8) · [token-bucket](#token-bucket) (6) · [token-cost](#token-cost) (2) · [token-costs](#token-costs) (2) · [token-optimization](#token-optimization) (1) · [tokenization](#tokenization) (5) · [tool-calling](#tool-calling) (7) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (5) · [tool-use](#tool-use) (2) · [tooling](#tooling) (7) · [tracing](#tracing) (1) · [trade-offs](#trade-offs) (7) · [tradeoffs](#tradeoffs) (1) · [transactional-outbox](#transactional-outbox) (2) · [transactions](#transactions) (1) · [transformers](#transformers) (12) · [ttl](#ttl) (2) · [two-phase-commit](#two-phase-commit) (1) · [typescript](#typescript) (10) · [url-shortener](#url-shortener) (1) · [uuid](#uuid) (1) · [vacuum](#vacuum) (1) · [vector-clocks](#vector-clocks) (5) · [vector-search](#vector-search) (10) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (1) · [verification](#verification) (2) · [versioning](#versioning) (1) · [video-streaming](#video-streaming) (2) · [viewstamped-replication](#viewstamped-replication) (1) · [vision-transformer](#vision-transformer) (1) · [vllm](#vllm) (9) · [voice-ai](#voice-ai) (2) · [vpc](#vpc) (2) · [vulnerabilities](#vulnerabilities) (3) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (7) · [wal](#wal) (2) · [webhooks](#webhooks) (8) · [websockets](#websockets) (15) · [worker-threads](#worker-threads) (1) · [workflows](#workflows) (4) · [world-models](#world-models) (1) · [write-amplification](#write-amplification) (3) · [zero-downtime](#zero-downtime) (4) · [zookeeper](#zookeeper) (1)
 
 ## ab-testing
 
@@ -102,6 +102,7 @@
 
 ## agents
 
+- 2026-12-12 [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md)
 - 2026-12-11 [This Week in AI Engineering: Your Agent Can Stop Waiting on Slow Tools](ai-engineering/2026-12-11-thecodinggopher-async-tools-slow-agent-tools.md)
 - 2026-12-11 [Google Cloud Developers Newsletter - December 2026](cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md)
 - 2026-12-11 [AI Agent Engineering Interview #68 - The Context Compaction Trap](ai-engineering/2026-12-11-aiinterviewprep-context-compaction-trap.md)
@@ -141,6 +142,10 @@
 - 2026-12-05 [It's our most-read story of the year.](ai-engineering/2026-12-05-thenewstack-weekly-549-semantic-layer.md)
 - 2026-11-27 [AI Agent Engineering Interview #55 - The AGENTS.md Trap](llm-usage/2026-11-27-aiinterviewprep-agents-md-trap.md)
 - 2026-11-26 [Your AI Will Happily Break Prod Just to Get a Working Build.](llm-usage/2026-11-26-ipenewsletter-ai-break-prod-working-build.md)
+
+## aggregates
+
+- 2026-12-11 [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md)
 
 ## ai-adoption
 
@@ -189,6 +194,8 @@
 ## ai-assisted-coding
 
 - 2026-12-12 [Five Principles to Tell If AI Taught You Something](engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md)
+- 2026-12-11 [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md)
+- 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
 - 2026-11-02 [Not A Copier](llm-usage/2026-11-02-tidyfirst-not-a-copier.md)
 - 2026-10-19 [Making room for hard things, stories for feedback, and weekly readings!](engineering-career/2026-10-19-refactoring-room-for-hard-things-feedback-stories.md)
 - 2026-10-12 [How to Use AI to Learn Faster](llm-usage/2026-10-12-gregorojstersek-use-ai-to-learn-faster.md)
@@ -452,6 +459,7 @@
 
 ## backoff
 
+- 2026-12-11 [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md)
 - 2026-11-16 [Why Your Deep Dives Aren't Landing](system-design/2026-11-16-systemdr-why-deep-dives-arent-landing.md)
 
 ## backpressure
@@ -467,6 +475,10 @@
 ## bare-metal
 
 - 2026-12-09 [Building a bare-metal cloud provider with 48 people: Railway](cloud-aws/2026-12-09-pragmaticengineer-railway-bare-metal-cloud-provider.md)
+
+## base62
+
+- 2026-12-11 [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md)
 
 ## batching
 
@@ -506,6 +518,10 @@
 - 2026-12-10 [Blue-Green Deployment: How to Ship With Zero Downtime](devops-observability/2026-12-10-betterengineers-blue-green-deployment-zero-downtime.md)
 - 2026-11-10 [Deployment Patterns in System Design: 10 Strategies and Their Trade-offs](devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md)
 
+## bounded-contexts
+
+- 2026-12-11 [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md)
+
 ## bounded-queues
 
 - 2026-11-18 [Lesson 77: The Slow Consumer Problem](kafka-messaging/2026-11-18-handsonkafka-slow-consumer-problem-backpressure.md)
@@ -519,6 +535,10 @@
 
 - 2026-12-09 [How AI is changing CI/CD](devops-observability/2026-12-09-refactoring-how-ai-is-changing-ci-cd.md)
 - 2026-11-06 [Bytes: Parcel's Big Rust Wave](nodejs/2026-11-06-bytes-parcels-big-rust-wave.md)
+
+## build-trap
+
+- 2026-12-11 [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md)
 
 ## bulkhead
 
@@ -586,6 +606,7 @@
 
 ## capacity-estimation
 
+- 2026-12-11 [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md)
 - 2026-11-18 [How to Approach Any System Design Question](system-design/2026-11-18-thecodinggopher-approach-any-system-design-question.md)
 - 2026-11-07 [AI System Design Interview Insider 2027: Big Tech & AI Labs Preparation Guide](ai-engineering/2026-11-07-aiengineeringinsider-ai-system-design-interview-2027.md)
 - 2026-11-06 [System Design Interview: Design Live Streaming System](system-design/2026-11-06-systemdesignone-design-live-streaming-system.md)
@@ -605,6 +626,7 @@
 ## career-growth
 
 - 2026-12-12 [Five Principles to Tell If AI Taught You Something](engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md)
+- 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
 - 2026-12-10 [How to Become an Engineering Multiplier](engineering-career/2026-12-10-gregorojstersek-how-to-become-engineering-multiplier.md)
 - 2026-12-08 [Now that AI agents write most of the code, what's the role of Software Engineers?](engineering-career/2026-12-08-gregorojstersek-role-of-engineers-when-agents-write-code.md)
 - 2026-11-30 [Ex-OpenAI Eng Lead: Building Sora, IG's Algorithm, Career Growth & Promos](engineering-career/2026-11-30-ryanlpeterman-thomas-dimson-sora-ig-career.md)
@@ -959,6 +981,7 @@
 
 ## context-engineering
 
+- 2026-12-12 [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md)
 - 2026-12-11 [AI Agent Engineering Interview #68 - The Context Compaction Trap](ai-engineering/2026-12-11-aiinterviewprep-context-compaction-trap.md)
 - 2026-12-10 [AI Agent Engineering Interview #67 - The Self-Compression Paradox](ai-engineering/2026-12-10-aiinterviewprep-self-compression-paradox.md)
 - 2026-12-05 [What happens when an LLM server runs out of KV cache memory?](ai-engineering/2026-12-05-avichawla-llm-server-runs-out-of-kv-cache.md)
@@ -1046,6 +1069,10 @@
 - 2026-12-01 [Agentic AI System Design with CrewAI: Who Is Hiring, Who Uses It, and the Top 50 Interview Questions](ai-engineering/2026-12-01-aiengineeringinsider-crewai-system-design-interview-questions.md)
 - 2026-11-28 [Test Agents Using Agents](ai-engineering/2026-11-28-avichawla-test-agents-using-agents.md)
 
+## cron
+
+- 2026-12-11 [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md)
+
 ## crud
 
 - 2026-12-09 [When CRUD Isn't Enough: Moving to Event Sourcing](architecture/2026-12-09-thecodinggopher-event-sourcing-vs-crud.md)
@@ -1119,6 +1146,10 @@
 ## dataloader
 
 - 2026-11-24 [Day 86: Add GraphQL Support for Flexible Queries](backend-apis/2026-11-24-sdcourse-graphql-support-flexible-queries.md)
+
+## ddd
+
+- 2026-12-11 [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md)
 
 ## deadlocks
 
@@ -1255,6 +1286,7 @@
 
 ## distributed-locks
 
+- 2026-12-11 [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md)
 - 2026-11-20 [Leader Election Explained: Leases, Fencing Tokens and Split Brain](system-design/2026-11-20-thecodinggopher-leader-election-leases-fencing-tokens.md)
 
 ## distributed-systems
@@ -1322,6 +1354,7 @@
 
 ## domain-modelling
 
+- 2026-12-11 [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md)
 - 2026-12-08 [Lesson 2: A Seat, a Hold, and a Deadline](system-design/2026-12-08-javatsc-seat-hold-and-deadline.md)
 - 2026-10-15 [The Modular Monolith: Rediscovering the Simple Backend Architecture](architecture/2026-10-15-thebackenddevelopers-modular-monolith-rediscovered.md)
 
@@ -1329,6 +1362,10 @@
 
 - 2026-11-13 [Where RLHF actually gets expensive](ml-fundamentals/2026-11-13-newline-where-rlhf-gets-expensive.md)
 - 2026-10-22 [The 80/20 of AI Concepts](ml-fundamentals/2026-10-22-systemdesignone-80-20-of-ai-concepts.md)
+
+## duckdb
+
+- 2026-12-12 [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md)
 
 ## durability
 
@@ -1390,6 +1427,7 @@
 
 ## engineering-leadership
 
+- 2026-12-11 [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md)
 - 2026-12-10 [How to Become an Engineering Multiplier](engineering-career/2026-12-10-gregorojstersek-how-to-become-engineering-multiplier.md)
 - 2026-12-04 [Community Wisdom – December 2026](engineering-career/2026-12-04-refactoring-community-wisdom-december.md)
 - 2026-12-03 [How Ramp and Uber Build Software Factories](llm-usage/2026-12-03-gregorojstersek-ramp-uber-software-factories.md)
@@ -1486,6 +1524,7 @@
 
 ## evaluation
 
+- 2026-12-12 [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md)
 - 2026-12-10 [AI Agent Engineering Interview #67 - The Self-Compression Paradox](ai-engineering/2026-12-10-aiinterviewprep-self-compression-paradox.md)
 - 2026-11-09 [AI Agent Engineering Interview #38 - The Goodhart Machine Trap](ml-fundamentals/2026-11-09-aiinterviewprep-goodhart-machine-trap.md)
 - 2026-10-22 [Issue #145 - Regression and Classification in Machine Learning](ml-fundamentals/2026-10-22-mlpills-regression-vs-classification.md)
@@ -1524,6 +1563,7 @@
 
 ## exactly-once
 
+- 2026-12-11 [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md)
 - 2026-11-23 [Day 49 - Engagement scores that survive a crash](kafka-messaging/2026-11-23-handsonkafka-engagement-scores-survive-crash.md)
 - 2026-11-11 [Why Idempotency Keys Aren't Enough: Designing Exactly-Once Payments](system-design/2026-11-11-designgurus-exactly-once-payments-idempotency.md)
 - 2026-11-04 [When Should You Use Kafka? 12 Use Cases and When to Choose Something Simpler](kafka-messaging/2026-11-04-designgurus-when-to-use-kafka-12-use-cases.md)
@@ -1763,6 +1803,7 @@
 
 ## grpo
 
+- 2026-12-12 [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md)
 - 2026-12-03 [Training an LLM to Generate Reliable Structured Output](ai-engineering/2026-12-03-avichawla-llm-reliable-structured-output-grpo.md)
 - 2026-11-11 [16 Policy Optimization Methods for LLM Training](ml-fundamentals/2026-11-11-avichawla-16-policy-optimization-methods-llm.md)
 - 2026-10-12 [How to Train an LLM With Verifiable Rewards on SageMaker AI](ai-engineering/2026-10-12-avichawla-train-llm-verifiable-rewards-sagemaker.md)
@@ -1800,6 +1841,10 @@
 
 - 2026-11-29 [Why Use Haystack Instead of Other AI Agent Frameworks?](ai-engineering/2026-11-29-aiengineeringinsider-why-use-haystack-agent-frameworks.md)
 
+## head-of-line-blocking
+
+- 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
+
 ## heartbeats
 
 - 2026-12-09 [Lesson 83: Handling Disconnects](backend-apis/2026-12-09-handsonkafka-handling-websocket-disconnects.md)
@@ -1831,6 +1876,7 @@
 
 ## http
 
+- 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
 - 2026-12-10 [Node Weekly #651: A proposal that could double Node HTTP server throughput](nodejs/2026-12-10-node-weekly-651-batched-http-server-mode.md)
 - 2026-12-04 [How CDNs Actually Work](system-design/2026-12-04-thecodinggopher-how-cdns-actually-work.md)
 - 2026-10-17 [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md)
@@ -1841,8 +1887,13 @@
 - 2026-11-19 [CDNs: What the Edge Keeps, What It Throws Away, and How the Origin Stays Quiet](system-design/2026-11-19-systemdr-cdns-edge-caching.md)
 - 2026-10-15 [HTTP1 vs HTTP2 vs HTTP3 (Part 1)](backend-apis/2026-10-15-systemdesignone-http1-vs-http2-vs-http3-part-1.md)
 
+## http2
+
+- 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
+
 ## http3
 
+- 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
 - 2026-11-17 [What Happens When You Type a URL (2026 Edition)](backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md)
 - 2026-10-17 [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md)
 
@@ -1994,6 +2045,10 @@
 - 2026-11-12 [Infrastructure as Code - A Deep Dive](devops-observability/2026-11-12-systemdesignone-infrastructure-as-code-terraform.md)
 - 2026-10-14 [10 Most Common Cloud Interview Questions (and How to Answer Them)](cloud-aws/2026-10-14-thecloudengineers-10-common-cloud-interview-questions.md)
 
+## instruction-tuning
+
+- 2026-12-12 [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md)
+
 ## internal-tools
 
 - 2026-11-20 [Vibe Coding Has a Blind Spot](security/2026-11-20-avichawla-vibe-coding-blind-spot.md)
@@ -2064,6 +2119,10 @@
 - 2026-10-13 [AI Agent Engineering Interview #24 - The Stateless Benchmark Trap](ai-engineering/2026-10-13-aiinterviewprep-stateless-benchmark-trap.md)
 - 2026-10-12 [AI Agent Engineering Interview #23 - The Front-End Verification Trap](ai-engineering/2026-10-12-aiinterviewprep-front-end-verification-trap.md)
 
+## interviews
+
+- 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
+
 ## ipv6
 
 - 2026-11-30 [IPv6-Only Backends: The NAT64 Tollbooth for Modern Services](backend-apis/2026-11-30-thebackenddevelopers-ipv6-only-backends-nat64.md)
@@ -2101,9 +2160,21 @@
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
 
+## jitter
+
+- 2026-12-11 [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md)
+
+## job-market
+
+- 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
+
 ## job-offers
 
 - 2026-11-11 [When to Take the L5 Offer vs Wait for L6](engineering-career/2026-11-11-systemdr-take-l5-offer-vs-wait-l6.md)
+
+## job-scheduler
+
+- 2026-12-11 [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md)
 
 ## json
 
@@ -2511,6 +2582,7 @@
 
 ## llm-training
 
+- 2026-12-12 [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md)
 - 2026-12-07 [What Is Machine Unlearning And How It Works](ml-fundamentals/2026-12-07-bytebytego-what-is-machine-unlearning.md)
 - 2026-12-07 [Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O'Neill](ml-fundamentals/2026-12-07-ryanlpeterman-primer-key-concepts-ai-research.md)
 - 2026-11-13 [Where RLHF actually gets expensive](ml-fundamentals/2026-11-13-newline-where-rlhf-gets-expensive.md)
@@ -2544,6 +2616,7 @@
 
 ## local-llms
 
+- 2026-12-12 [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md)
 - 2026-12-02 [How to actually read an LLM's name](ml-fundamentals/2026-12-02-avichawla-read-llm-name-rlhf-dpo-grpo.md)
 - 2026-10-28 [Which OCR Solution Works Best for Your Documents?](ai-engineering/2026-10-28-avichawla-which-ocr-solution-works-best.md)
 - 2026-10-28 [Mac Studio vs DGX Spark vs RTX 5090](ai-engineering/2026-10-28-theaiengineer-mac-studio-dgx-spark-rtx-5090.md)
@@ -3202,6 +3275,10 @@
 - 2026-10-17 [EP229: 8 Chunking strategies for RAG-based agents](ai-engineering/2026-10-17-bytebytego-ep229-chunking-strategies-rag.md)
 - 2026-10-15 [10 Scaling Bottlenecks Every Backend Engineer Should Know](system-design/2026-10-15-designgurus-10-scaling-bottlenecks-backend.md)
 
+## pre-training
+
+- 2026-12-12 [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md)
+
 ## prefill-decode
 
 - 2026-11-18 [The next AI inference architecture, clearly explained (4x faster than GPUs)](ai-engineering/2026-11-18-avichawla-dataflow-inference-architecture-vs-gpus.md)
@@ -3224,6 +3301,10 @@
 ## probability
 
 - 2026-11-25 [Issue #149 - Probability Distributions for Data Science](ml-fundamentals/2026-11-25-mlpills-probability-distributions-data-science.md)
+
+## product-management
+
+- 2026-12-11 [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md)
 
 ## product-thinking
 
@@ -3379,6 +3460,7 @@
 
 ## quic
 
+- 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
 - 2026-11-17 [What Happens When You Type a URL (2026 Edition)](backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md)
 - 2026-10-22 [Post-Quantum TLS: Rolling Out PQC Without Breaking Your Latency Budget](security/2026-10-22-thebackenddevelopers-post-quantum-tls-latency-budget.md)
 - 2026-10-17 [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md)
@@ -3464,6 +3546,10 @@
 ## rbac
 
 - 2026-11-24 [Day 88: Permissions System - Bitwise Logic for Role Hierarchies and Overwrites](security/2026-11-24-javatsc-permissions-bitwise-role-hierarchies.md)
+
+## read-heavy
+
+- 2026-12-11 [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md)
 
 ## read-replicas
 
@@ -3595,6 +3681,7 @@
 
 ## resilience
 
+- 2026-12-11 [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md)
 - 2026-12-07 [Nightmare Mode for Disks, Agent Memory That Stays True, Lakebase Read Replicas and more in Architecture Weekly #208](architecture/2026-12-07-softwarearchitectureweekly-issue-208-disks-agent-memory-replicas.md)
 - 2026-12-05 [Retry vs. Circuit Breaker vs. Bulkhead](backend-apis/2026-12-05-thecodinggopher-retry-circuit-breaker-bulkhead.md)
 - 2026-12-03 [Retries, Timeouts, and Idempotency](backend-apis/2026-12-03-cracksystemdesign-retries-timeouts-idempotency.md)
@@ -3619,7 +3706,9 @@
 ## retries
 
 - 2026-12-11 [Lesson 3: The Network Is Not Your Friend](system-design/2026-12-11-javatsc-network-is-not-your-friend.md)
+- 2026-12-11 [Job Scheduler — System Design](system-design/2026-12-11-betterengineers-job-scheduler-system-design.md)
 - 2026-12-11 [Idempotency Keys](backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md)
+- 2026-12-11 [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md)
 - 2026-12-08 [Day 88: Client SDKs for Java, Python and JavaScript](backend-apis/2026-12-08-sdcourse-client-sdks-java-python-javascript.md)
 - 2026-12-05 [Retry vs. Circuit Breaker vs. Bulkhead](backend-apis/2026-12-05-thecodinggopher-retry-circuit-breaker-bulkhead.md)
 - 2026-12-03 [Retries, Timeouts, and Idempotency](backend-apis/2026-12-03-cracksystemdesign-retries-timeouts-idempotency.md)
@@ -3662,6 +3751,7 @@
 
 ## rlhf
 
+- 2026-12-12 [4 Stages of Training LLMs from Scratch](ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md)
 - 2026-12-10 [The Pulse: new gig offers devs $150-$250/hour to train AI models](engineering-career/2026-12-10-pragmaticengineer-pulse-devs-paid-to-train-ai-models.md)
 - 2026-12-02 [How to actually read an LLM's name](ml-fundamentals/2026-12-02-avichawla-read-llm-name-rlhf-dpo-grpo.md)
 - 2026-11-13 [Where RLHF actually gets expensive](ml-fundamentals/2026-11-13-newline-where-rlhf-gets-expensive.md)
@@ -4047,6 +4137,7 @@
 
 ## system-design
 
+- 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
 - 2026-11-24 [How to Build an AI Code Assistant](ai-engineering/2026-11-24-systemdesignone-how-to-build-ai-code-assistant.md)
 - 2026-11-10 [Deployment Patterns in System Design: 10 Strategies and Their Trade-offs](devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md)
 - 2026-11-10 [AI Engineering Manager Interview Insider & CareerRoadmap 2027](engineering-career/2026-11-10-aiengineeringinsider-ai-engineering-manager-interview-2027.md)
@@ -4056,6 +4147,7 @@
 
 ## system-design-interview
 
+- 2026-12-11 [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md)
 - 2026-12-03 [System Design Interview Question: Design a Distributed Key-Value Store](system-design/2026-12-03-systemdesignone-design-distributed-key-value-store.md)
 - 2026-12-03 [12 System Design Problems with Three Possible Solutions Each](system-design/2026-12-03-designgurus-12-problems-three-solutions.md)
 - 2026-12-02 [Replication Lag: Why Users Can't See What They Just Saved](databases/2026-12-02-systemdr-replication-lag-read-your-writes.md)
@@ -4196,6 +4288,7 @@
 
 ## thundering-herd
 
+- 2026-12-11 [Bounded Retries and Jitter](system-design/2026-12-11-systemdesignprimer-bounded-retries-and-jitter.md)
 - 2026-12-10 [The 8 Most Important Caching Concepts](system-design/2026-12-10-thecodinggopher-8-most-important-caching-concepts.md)
 - 2026-11-05 [Scaling Slack and GitHub with Maude Lemaire](system-design/2026-11-05-pragmaticengineer-scaling-slack-github-maude-lemaire.md)
 - 2026-11-05 [Cache Writes: Write-Through, Write-Back, Write-Around, and What Facebook Actually Does](system-design/2026-11-05-systemdr-cache-writes-write-through-back-around.md)
@@ -4214,6 +4307,7 @@
 
 ## tls
 
+- 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
 - 2026-12-07 [What NGINX actually Does in Production](backend-apis/2026-12-07-betterengineers-what-nginx-does-in-production.md)
 - 2026-12-07 [How the TLS Handshake Actually Works](security/2026-12-07-thecodinggopher-how-tls-handshake-works.md)
 - 2026-12-04 [The encryption panic](security/2026-12-04-hardcoded-the-encryption-panic.md)
@@ -4353,6 +4447,10 @@
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-17 [Bytes: TanStack Strikes Back](nodejs/2026-10-17-bytes-tanstack-strikes-back.md)
 - 2026-10-14 [Bytes: A Eulogy for Deno](nodejs/2026-10-14-bytes-eulogy-for-deno.md)
+
+## url-shortener
+
+- 2026-12-11 [How to Design a URL Shortener](system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md)
 
 ## uuid
 

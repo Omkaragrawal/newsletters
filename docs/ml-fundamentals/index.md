@@ -1,9 +1,10 @@
 # ML fundamentals
 
-46 notes, newest first.
+47 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-12 | [4 Stages of Training LLMs from Scratch](../ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md) | Daily Dose of Data Science | `llm-training` `pre-training` `instruction-tuning` `rlhf` `grpo` |
 | 2026-12-10 | [Does Looping a Transformer Beat Training a Bigger One at the Same Compute?](../ml-fundamentals/2026-12-10-llmsresearch-looping-transformer-vs-bigger-model.md) | LLMs Research | `transformers` `looped-models` `scaling-laws` `kv-cache` `inference` |
 | 2026-12-07 | [What Is Machine Unlearning And How It Works](../ml-fundamentals/2026-12-07-bytebytego-what-is-machine-unlearning.md) | ByteByteGo | `machine-unlearning` `privacy` `llm-training` `evals` |
 | 2026-12-07 | [Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O'Neill](../ml-fundamentals/2026-12-07-ryanlpeterman-primer-key-concepts-ai-research.md) | The Peterman Pod | `llm-training` `reinforcement-learning` `mixture-of-experts` `distillation` `context-window` |
