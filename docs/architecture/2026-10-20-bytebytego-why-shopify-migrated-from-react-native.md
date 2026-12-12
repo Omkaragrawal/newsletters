@@ -5,6 +5,7 @@ date: 2026-10-20
 topic: architecture
 tags: [migration, coding-agents, case-study, testing, architecture-decisions]
 link: "https://blog.bytebytego.com/p/why-shopify-migrated-from-react-native"
+gmail_thread: "1a159f59539339b2"
 ---
 
 ## Summary
@@ -20,7 +21,24 @@ Shopify moved to React Native in 2020 to avoid building every feature twice, to 
 - Keeping business logic independent of the UI lets it run headlessly through a CLI, so agents can drive actions and inspect state without reading screenshots, which makes verification fast.
 - Results: iOS startup dropped from about 3,200 ms to 2,400 ms, Android from about 4,400 ms to 2,200 ms, the Android app shrank from 293 MB to 184 MB, and crash-free sessions went up.
 
+## Links
+
+- [React Native is the Future of Mobile at Shopify](https://shopify.engineering/react-native-future-mobile-shopify) — Shopify's 2020 post announcing that all new mobile apps would be built in React Native, citing productivity, high code sharing between iOS and Android and reuse of web React skills, while keeping existing native apps and native hiring.
+- [Helix: The internal tools powering Shopify app's native migration](https://shopify.engineering/helix) — Shopify explains Helix, an internal toolset that keeps LLMs to a strict architecture while porting the React Native app to Swift and Kotlin, breaking each screen into small checkpoints that must pass behaviour tests, a visual review, two adversarial code reviews and engineer approval before the next begins.
+- [Migrating Shop app from React Native to native](https://shopify.engineering/shop-app-migration) — Shopify describes rebuilding the Shop app in Swift and Kotlin with AI coding agents, going from proof of concept to the app stores in about 12 weeks, with faster startup on both platforms, a smaller Android build and fewer crashing sessions, and a plan to keep both apps at feature parity.
+
+## Packages and tools
+
+- [React Native](https://reactnative.dev/) — Framework for building iOS and Android apps from one React/TypeScript codebase on top of native UI components; Shopify adopted it in 2020 and moved away from it in 2025-2026. · area: frontend-ui
+- [SwiftUI](https://developer.apple.com/xcode/swiftui/) — Apple's declarative UI framework for Swift, the iOS side of the native rewrite. · area: frontend-ui
+- [Jetpack Compose](https://developer.android.com/compose) — Android's declarative UI toolkit for Kotlin, the Android side of the native rewrite. · area: frontend-ui
+
 ## Worth learning next
 
 - Strangler-fig vs big-bang rewrites for backend services, and how to judge which fits
 - Designing headless, testable business logic so agents and tests can drive a Node.js service without a UI
+
+## Source
+
+- Issue on the web: https://blog.bytebytego.com/p/why-shopify-migrated-from-react-native
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a159f59539339b2)

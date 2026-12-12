@@ -5,6 +5,7 @@ date: 2026-11-13
 topic: system-design
 tags: [fanout, news-feed, redis, write-amplification, case-study]
 link: "https://betterengineers.substack.com/p/why-lady-gagas-tweets-broke-twitters"
+gmail_thread: "1a1d4babfff40d36"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ A case study of Twitter's home-timeline "fanout problem". It explains how the or
 - Accounts with millions of followers turn one tweet into millions of writes and delay delivery, which is what broke the model.
 - The general lesson: pick push vs pull per producer based on fan-out size; the eventual fix was a hybrid of both.
 
+## Links
+
+- [Why Lady Gaga's Tweets Broke Twitter's Architecture](https://betterengineers.substack.com/p/why-lady-gagas-tweets-broke-twitters) — The post itself, which has no outbound references. The free part explains how Twitter precomputed each home timeline in Redis by pushing tweet IDs to every follower, and why accounts with millions of followers made that push model too costly; the hybrid design is behind the paywall.
+
+## Packages and tools
+
+- [Redis](https://redis.io/) — In-memory data store; Twitter kept each user's precomputed home timeline as a Redis list of tweet IDs and read it with `LRANGE`. · area: databases-orms
+
 ## Worth learning next
 
 - Designing a news feed with hybrid fanout (push for normal users, pull-and-merge for celebrities).
 - Redis data structures for timelines and capped lists, and fanout workers on Kafka.
+
+## Source
+
+- Issue on the web: https://betterengineers.substack.com/p/why-lady-gagas-tweets-broke-twitters
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1d4babfff40d36)

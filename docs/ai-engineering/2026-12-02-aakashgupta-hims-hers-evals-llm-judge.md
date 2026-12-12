@@ -5,6 +5,7 @@ date: 2026-12-02
 topic: ai-engineering
 tags: [evals, llm-as-judge, guardrails, agents, regulated-industries]
 link: "https://www.news.aakashg.com/p/evals-llm-judge"
+gmail_thread: "1a2341f20b9e6650"
 ---
 
 ## Summary
@@ -20,7 +21,24 @@ Podcast notes with the Hims & Hers CPO on putting an AI agent in front of patien
 - Humans stay in the loop for every diagnosis and prescription; the agent hands off with an AI summary and takes the thread back. Reported early results: about 80% of conversations resolved without a human, 3x engagement (still experimental).
 - Building a judge: define expert-level violations first, then test against planted bad and good replies. Disagreements exposed both a wrong answer key and an over-strict rubric, which is the useful output of the exercise.
 
+## Links
+
+- [Full podcast episode on YouTube](https://youtu.be/OSnO198v4HA) — The interview with the Hims & Hers chief product officer about running evals on an AI agent that talks to patients. (not read: failed)
+- [Hims & Hers](https://www.himsandhershealth.com/) — The company's home page: a NYSE-listed consumer health business offering telehealth care across the US to more than 2.9 million subscribers.
+- [The new Hers app](https://news.hims.com/newsroom/hims-hers-doctor-led-ai-native-care-experience) — Press release on the rebuilt Hers app that puts members, their providers, care teams and AI in one ongoing conversation, starting with weight-loss care and a free smart scale that syncs progress data.
+
+## Packages and tools
+
+- [Git](https://git-scm.com) — Hims & Hers keeps its clinical protocols in git so changes are reviewed and versioned like code. · area: devops-infra
+- [Braintrust](https://www.braintrust.dev) — Evals platform pointed to for hands-on practice through a linked interview. · area: observability
+- [Arize](https://arize.com) — LLM observability and evals platform, also pointed to for practice. · area: observability
+
 ## Worth learning next
 
 - Implementing an LLM-as-judge guardrail in a Node.js request path with latency and fallback budgets.
 - Calibrating judges against human labels (agreement rates, false-positive review).
+
+## Source
+
+- Issue on the web: https://www.news.aakashg.com/p/evals-llm-judge
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a2341f20b9e6650)

@@ -5,6 +5,7 @@ date: 2026-10-19
 topic: ml-fundamentals
 tags: [classification, interview-prep, model-routing, evaluation]
 link: "https://aiinterviewprep.substack.com/p/advanced-nlp-interview-5-the-bigram"
+gmail_thread: "1a1548a5a2cd3ca2"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ A cheap bag-of-words sentiment filter sits in front of an expensive LLM and flag
 - Track the negation slice as its own metric: aggregate accuracy can move for unrelated reasons, which is why support caught the bug before the dashboard did.
 - If the slice is narrow, route low-margin inputs to the expensive model; if it is most of the traffic, use an order-aware model (RNN or transformer) rather than a wider bag.
 
+## Links
+
+- [Baselines and Bigrams: Simple, Good Sentiment and Topic Classification](https://aclanthology.org/P12-2018/) — ACL 2012 short paper by Sida Wang and Christopher Manning on simple baselines and bigram features for sentiment and topic classification; the anthology page holds only the metadata. The post cites it for the finding that adding bigrams improved accuracy on every sentiment dataset tested.
+
 ## Worth learning next
 
 - Cascades and confidence-based routing between cheap classifiers and LLMs
 - Slice-based evaluation for ML and LLM features
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/advanced-nlp-interview-5-the-bigram
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1548a5a2cd3ca2)

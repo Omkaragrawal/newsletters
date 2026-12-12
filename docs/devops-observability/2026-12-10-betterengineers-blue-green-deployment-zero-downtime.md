@@ -5,6 +5,7 @@ date: 2026-12-10
 topic: devops-observability
 tags: [deployments, blue-green, zero-downtime, schema-migrations]
 link: "https://betterengineers.substack.com/p/blue-green-deployment-how-to-ship"
+gmail_thread: "1a25d2783e17a24a"
 ---
 
 ## Summary
@@ -19,7 +20,20 @@ A short interview-oriented explainer on blue-green deployment: run two identical
 - Both colours usually share one database, so schema changes must use expand and contract: add new column and dual-write, switch reads, then drop the old column in a later release.
 - Rolling deploys are cheaper but mix versions and roll back slowly; canary limits blast radius; many teams combine blue-green environments with canary traffic shifting.
 
+## Links
+
+- [Blue-Green Deployment: How to Ship With Zero Downtime](https://betterengineers.substack.com/p/blue-green-deployment-how-to-ship) — The post itself, which has no outbound references. It explains running two identical production environments, deploying and testing on the idle one, then switching the load balancer, and it covers instant rollback, doubled infrastructure cost, backward-compatible schema changes and how the approach compares with rolling and canary deploys.
+
+## Packages and tools
+
+- [Redis](https://redis.io/) — In-memory store named as the shared session store, so user sessions survive the switch between the blue and green environments. · area: databases-orms
+
 ## Worth learning next
 
 - Blue-green and canary with Kubernetes (Argo Rollouts) or AWS (CodeDeploy, ALB weighted target groups).
 - Expand-contract migrations for Postgres in a Node.js service.
+
+## Source
+
+- Issue on the web: https://betterengineers.substack.com/p/blue-green-deployment-how-to-ship
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a25d2783e17a24a)

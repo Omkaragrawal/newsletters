@@ -5,6 +5,7 @@ date: 2026-10-15
 topic: ml-fundamentals
 tags: [interview-prep, classification, mlops, debugging, tokenization]
 link: "https://aiinterviewprep.substack.com/p/advanced-nlp-interview-1-the-innocent"
+gmail_thread: "1a13ffd5cb775abb"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ This interview scenario asks why a classifier's accuracy collapses overnight whe
 - Tokenizers, vocabularies and label maps ship on the app's deploy cadence without a model version bump, so version and test them with the model.
 - Reopen the model only on evidence that the input distribution changed (new language, surface or traffic), and then check coverage rather than corruption.
 
+## Links
+
+- [Advanced NLP Interview #1 - The Innocent Checkpoint](https://aiinterviewprep.substack.com/p/advanced-nlp-interview-1-the-innocent) — The post itself, which cites no outside sources. It argues that an unchanged weights file only clears the learning step, so the label map, tie-break rule and feature extractor in application code are the first places to look after an overnight accuracy drop.
+
 ## Worth learning next
 
 - Add contract tests that pin the tokenizer, vocabulary hash and label map next to each model artifact in your LLM or ML service.
 - Read about ML model monitoring and data drift detection to tell input shift apart from pipeline bugs.
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/advanced-nlp-interview-1-the-innocent
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13ffd5cb775abb)

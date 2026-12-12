@@ -5,6 +5,7 @@ date: 2026-10-13
 topic: ai-engineering
 tags: [coding-agents, agent-evals, code-quality, interview-prep]
 link: "https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-24"
+gmail_thread: "1a134ad5e5035914"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ An interview scenario: a coding agent scores well on single-issue benchmarks, bu
 - Track maintainability trends per task (static-analysis warnings, duplication, complexity, net lines added) and human cost (review time, revert rate, code rewritten within two weeks).
 - Headline answer: measure the degradation curve over many fixes, not just pass@1 on isolated issues.
 
+## Links
+
+- [AI Agent Engineering Interview #24 - The Stateless Benchmark Trap](https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-24) — The post itself; it has no outbound content links or named tools.
+
 ## Worth learning next
 
 - Mutation testing in a Node.js codebase (e.g. Stryker) as a guard on agent-written tests.
 - Tracking code-health metrics in CI to spot agent-driven drift.
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-24
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a134ad5e5035914)

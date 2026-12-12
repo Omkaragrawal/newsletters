@@ -5,6 +5,7 @@ date: 2026-11-10
 topic: engineering-career
 tags: [interview-prep, engineering-management, llm-serving, system-design]
 link: "https://aiengineeringinsider.substack.com/p/ai-engineering-manager-interview"
+gmail_thread: "1a1c41ff9573a886"
 ---
 
 ## Summary
@@ -19,6 +20,15 @@ Engineering manager interviews at AI companies now mix classic system design wit
 - People questions look for fast diagnosis and written expectations for low performers, sponsorship for high performers, and treating crunch as a signal to fix the cause.
 - Values rounds want genuine views on mission and trade-offs, such as customer trust over short-term revenue.
 
+## Links
+
+- [AI Engineering Manager Interview Insider & CareerRoadmap 2027](https://aiengineeringinsider.substack.com/p/ai-engineering-manager-interview) — The post itself; its question sources (Glassdoor, Taro, Blind, Exponent candidate reports and 20 job postings) are named but not linked, and its only links go to the author's paid guide.
+
 ## Worth learning next
 - Practice critiquing a peer's design doc out loud, ranking the top three risks with reasons.
 - Study permission-aware retrieval (filtering by user roles before results reach the LLM) for RAG systems.
+
+## Source
+
+- Issue on the web: https://aiengineeringinsider.substack.com/p/ai-engineering-manager-interview
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1c41ff9573a886)

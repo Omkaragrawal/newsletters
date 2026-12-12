@@ -5,6 +5,7 @@ date: 2026-10-17
 topic: ml-fundamentals
 tags: [softmax, classification, interview-prep, evaluation]
 link: "https://aiinterviewprep.substack.com/p/advanced-nlp-interview-3-the-softmax"
+gmail_thread: "1a14a27e0ecc4384"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ An interview scenario: a classifier auto-approves anything scoring above 0.9 aft
 - Set the gate from measured precision on a held-out split: of the inputs that would be auto-approved at this threshold, what share were actually correct.
 - Re-measure the threshold whenever the label set changes, and give the model an explicit abstain path.
 
+## Links
+
+- [A Tutorial on Energy-Based Learning (LeCun et al., 2006)](http://yann.lecun.com/exdb/publis/pdf/lecun-06.pdf) — Cited by the post as the source for the idea that energy-based models need no proper normalisation and that probabilistic models are the special case whose energies can be normalised, so a normalised score is a convenience for comparison rather than proof of correctness. (not read: failed)
+
 ## Worth learning next
 
 - Calibration methods (temperature scaling, reliability diagrams, expected calibration error)
 - Precision-at-threshold analysis for LLM-based classification and routing
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/advanced-nlp-interview-3-the-softmax
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a14a27e0ecc4384)

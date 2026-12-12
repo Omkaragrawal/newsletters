@@ -5,6 +5,7 @@ date: 2026-10-25
 topic: ai-engineering
 tags: [ai-agents, pgvector, sandboxing, mcp, architecture-decisions]
 link: "https://aiengineeringinsider.substack.com/p/650-tools-36-layers-one-map-we-stopped"
+gmail_thread: "1a1724880c0c809c"
 ---
 
 ## Summary
@@ -21,8 +22,24 @@ With more than 650 tools across 36 layers of the agentic stack and fast churn, t
 - Agents now need their own identities with scoped, short-lived tokens and policy as code; standing credentials are the most common serious mistake.
 - Put policy in code, make verification its own step, track cost per outcome (per merged PR or resolved ticket) and trace every tool call.
 
+## Links
+
+- [650+ tools. 36 layers. One map.](https://aiengineeringinsider.substack.com/p/650-tools-36-layers-one-map-we-stopped) — The post itself has no outbound content links; it explains how to sort agent tools by layer, status and best-fit workload, gives short decision lists for frameworks, vector storage, sandboxes and API versus open weights, and lists the 2026 shifts and six recurring blueprints.
+
+## Packages and tools
+
+- [pgvector](https://github.com/pgvector/pgvector) — Postgres vector search extension; the post's default if you already run Postgres and stay under about 50 million vectors. · area: databases-orms
+- [PostgreSQL](https://www.postgresql.org) — Relational database that, with pgvector, covers many agent vector-storage needs. · area: databases-orms
+- [Qdrant](https://qdrant.tech) — Open-source vector database, named as the open default when pgvector is not enough. · area: databases-orms
+- [Model Context Protocol](https://modelcontextprotocol.io) — Open protocol for giving agents tools and context; the post notes it is adding sampling and elicitation. · area: ai-llm
+
 ## Worth learning next
 
 - pgvector scaling limits and indexing (HNSW) inside an existing Postgres deployment
 - Short-lived, scoped credentials for agents and services on AWS and Kubernetes
 - Running untrusted agent code in per-task sandboxed containers
+
+## Source
+
+- Issue on the web: https://aiengineeringinsider.substack.com/p/650-tools-36-layers-one-map-we-stopped
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1724880c0c809c)

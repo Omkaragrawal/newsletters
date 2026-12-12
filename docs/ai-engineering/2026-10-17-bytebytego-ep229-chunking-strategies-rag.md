@@ -5,6 +5,7 @@ date: 2026-10-17
 topic: ai-engineering
 tags: [rag, chunking, agent-skills, postgresql, mysql]
 link: "https://blog.bytebytego.com/p/ep229-8-chunking-strategies-for-rag"
+gmail_thread: "1a14a8161d067774"
 ---
 
 ## Summary
@@ -20,7 +21,21 @@ This weekly refresher's main item lists eight chunking strategies for RAG, from 
 - Agent skills keep prompts short: the runtime sends a lightweight skills index, the model picks a skill, and only then is its SKILL.md loaded into context.
 - PostgreSQL forks a process per connection (coordinated by the postmaster), which is why connection pooling matters so much; MySQL serves connections on threads over swappable engines such as InnoDB.
 
+## Links
+
+- [How to Test Your Code (Even When AI Writes It)](https://www.youtube.com/watch?v=aVRjFZM23ak) — ByteByteGo YouTube video embedded at the top of this refresher on testing code, including code produced by AI assistants; the video page's description has no outline beyond a sponsor note, so the content is only in the video.
+
+## Packages and tools
+
+- [PostgreSQL](https://www.postgresql.org/) — Relational database written in C with a process-per-connection model coordinated by the postmaster, plus background workers for writing, vacuuming and logging. · area: databases-orms
+- [MySQL](https://www.mysql.com/) — Relational database that serves connections on threads in one server process over pluggable storage engines such as InnoDB and MyISAM. · area: databases-orms
+
 ## Worth learning next
 
 - Late chunking vs contextual retrieval for long documents
 - PgBouncer and connection pooling for Node.js services talking to PostgreSQL
+
+## Source
+
+- Issue on the web: https://blog.bytebytego.com/p/ep229-8-chunking-strategies-for-rag
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a14a8161d067774)

@@ -5,6 +5,7 @@ date: 2026-11-15
 topic: ai-engineering
 tags: [context-engineering, ai-agents, token-cost, tool-calls]
 link: "https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-44"
+gmail_thread: "1a1dcd81810670d1"
 ---
 
 ## Summary
@@ -19,8 +20,17 @@ An interview-style question about agents that mask old tool outputs to save toke
 - Replace tombstones with receipts: offload the full output to disk or an artifact store (e.g. logs/step_12.json) and leave a pointer the agent can fetch.
 - Think of context as what the model sees (prompt, paid every turn) plus what it can fetch (storage, paid only when read).
 
+## Links
+
+- [AI Agent Engineering Interview #44 - The Context Masking Trap](https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-44) — The post itself; only the free preview was readable in the email. The preview explains that replacing old tool outputs with an empty placeholder makes the agent repeat expensive calls, which adds steps and keeps cost per task flat or higher, and starts the fix: offload full outputs to storage and leave a fetchable receipt. The rest of the fix is paid-only (not read: paywall)
+
 ## Worth learning next
 
 - Context compaction strategies for long-running agents (clearing, summarising, external notes, sub-agents).
 - Storing agent tool results in S3 or a database with retrievable references.
 - Tracking cost per task in agent observability (OpenTelemetry traces with token counts).
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-44
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1dcd81810670d1)

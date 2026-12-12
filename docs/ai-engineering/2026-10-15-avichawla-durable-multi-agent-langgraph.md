@@ -5,6 +5,7 @@ date: 2026-10-15
 topic: ai-engineering
 tags: [multi-agent, langgraph, durable-execution, agent-memory, checkpointing]
 link: "https://blog.dailydoseofds.com/p/building-a-durable-multi-agent-system"
+gmail_thread: "1a13c9e7c798d40f"
 ---
 
 ## Summary
@@ -21,7 +22,26 @@ This issue promotes two new parts of the author's agent engineering course and, 
 - Not every extracted fact belongs in long-term memory: "usually prefer aisle" is a user preference, "window seat this time" is trip-scoped, and "flight delayed" is session-only.
 - Take user identity from authentication, not the request body, and enforce tenant boundaries on every endpoint.
 
+## Links
+
+### Jev for agent memory
+
+- [Graphiti](https://github.com/getzep/graphiti) — Zep's open-source Python framework for temporal context graphs that agents can query. It stores raw data as episodes, extracts entities and relationships with validity windows, and invalidates old facts rather than deleting them, so current and past state stay searchable.
+
+## Packages and tools
+
+- [LangGraph](https://github.com/langchain-ai/langgraph) — Framework for stateful agent graphs; the course parts use it for parallel specialist workers, reducer-backed shared state, checkpoints and interrupts · area: ai-llm
+- [LangSmith](https://www.langchain.com/langsmith) — LangChain's tracing and evaluation platform, used here for evaluation gates on prompt and graph changes · area: observability
+- [PostgreSQL](https://www.postgresql.org/) — Relational database used as the checkpoint store so paused agent runs survive restarts and deploys · area: databases-orms
+- [Graphiti](https://github.com/getzep/graphiti) — Temporal knowledge-graph memory library that receives only the memory candidates the classifier approves · area: ai-llm
+- [vLLM](https://github.com/vllm-project/vllm) — LLM serving engine, listed under the inference optimisation layer of the AI engineering stack · area: ai-llm
+
 ## Worth learning next
 
 - Compare LangGraph checkpoints with durable workflow engines like Temporal and decide which fits a Node.js backend that needs human approvals.
 - Design a memory schema with explicit scope and expiry fields (user, task, session) for an assistant feature.
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/building-a-durable-multi-agent-system
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13c9e7c798d40f)

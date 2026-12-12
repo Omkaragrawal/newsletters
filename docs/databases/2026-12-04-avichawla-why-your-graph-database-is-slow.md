@@ -5,6 +5,7 @@ date: 2026-12-04
 topic: databases
 tags: [graph-database, knowledge-graphs, falkordb, evals, agents]
 link: "https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa"
+gmail_thread: "1a23e0407496661f"
 ---
 
 ## Summary
@@ -21,7 +22,25 @@ Explains why pointer-chasing graph databases slow down on multi-hop queries and 
 - Tool-definition bloat: a search_tools/run_tool gateway pattern cut input tokens about 70% in a 90-tool test versus loading all tool schemas each call.
 - Multi-turn evals: test whole conversations (consistency, compliance across turns) rather than single responses, e.g. with DeepEval's conversational test cases and natural-language metrics.
 
+## Links
+
+- [FalkorDB](https://github.com/FalkorDB/FalkorDB) — Multi-tenant property graph database (SSPLv1) that stores graphs as GraphBLAS sparse matrices and answers OpenCypher queries, aimed at GraphRAG and LLM knowledge graphs; it calls itself the first queryable property graph database built on sparse matrices.
+- [DeepEval](https://github.com/confident-ai/deepeval) — Apache-2.0, Pytest-style framework for unit-testing LLM apps (agents, voice agents, chatbots, RAG) with metrics such as G-Eval and task completion; the README's newest item is a metric backed by a model that returns calibrated probabilities instead of text.
+
+## Packages and tools
+
+- [FalkorDB](https://github.com/FalkorDB/FalkorDB) — Graph database that stores graphs as sparse adjacency matrices and runs traversals as GraphBLAS linear algebra; speaks OpenCypher, supports JavaScript UDFs and many isolated graphs per instance. · area: databases-orms
+- [GraphBLAS](https://graphblas.org/) — Standard API for graph algorithms expressed as sparse linear algebra, which FalkorDB uses under the hood. · area: databases-orms
+- [Neo4j](https://neo4j.com/) — Pointer-traversal graph database used as the comparison baseline in the vendor's benchmark. · area: databases-orms
+- [DeepEval](https://github.com/confident-ai/deepeval) — Open-source LLM evaluation framework; the issue uses `ConversationalTestCase` and `ConversationalGEval` to score whole multi-turn conversations. · area: testing
+- [Redis Context Engine](https://redis.io/docs/latest/develop/ai/context-engine/) — Sponsored item: a gateway that keeps a catalog of tool definitions and exposes `search_tools` and `run_tool`, so agents load tool schemas on demand. · area: ai-llm
+
 ## Worth learning next
 
 - When to add a graph store next to Postgres/pgvector for a RAG or recommendation feature.
 - Lazy tool discovery for agents with many MCP tools to keep context small.
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a23e0407496661f)

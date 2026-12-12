@@ -5,6 +5,7 @@ date: 2026-10-22
 topic: ml-fundamentals
 tags: [transformers, interview-prep, parallelism, gpu, llm-fundamentals]
 link: "https://aiinterviewprep.substack.com/p/advanced-nlp-interview-8-the-sequential"
+gmail_thread: "1a1636b7f5d4a962"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ An interview question on why the field moved from RNNs (O(T) per sequence) to at
 - Vanishing gradients mean the RNN's "infinite context" is mostly theoretical anyway.
 - At inference, recurrence gives constant memory per new token with no growing KV cache; state-space models and linear attention drop the step nonlinearity so training can use a parallel scan.
 
+## Links
+
+- [Advanced NLP Interview #8 - The Sequential Recurrence Trap](https://aiinterviewprep.substack.com/p/advanced-nlp-interview-8-the-sequential) — The post itself, which cites no outside sources. It contrasts work and span: an RNN's O(T) chain of dependent steps cannot be parallelised during training, while attention does more total work but runs all positions at once, and linear recurrences bring back cheap decoding with parallel training.
+
 ## Worth learning next
 
 - Work/span analysis as a general tool for reasoning about parallel speedups (also applies to fan-out in backend services).
 - State-space models (Mamba) and how hybrid models cut KV cache memory.
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/advanced-nlp-interview-8-the-sequential
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1636b7f5d4a962)

@@ -5,6 +5,7 @@ date: 2026-10-14
 topic: ai-engineering
 tags: [interview-prep, ai-agents, fine-tuning, agent-design]
 link: "https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-25"
+gmail_thread: "1a13a919e4c95346"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ The question is how to train a dedicated planner model when all you have are raw
 - Turn every observation that changed course into its own example of state at step t mapped to a revised plan, so the model learns to replan.
 - Re-run the executor on generated plans and keep only those that reproduce success.
 
+## Links
+
+- [AI Agent Engineering Interview #25 - The Synthetic Planner Trap](https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-25) — The post itself, which cites no outside sources. It walks through filtering, segmenting and splitting agent logs into planner and executor datasets, then explains why a teacher that sees the whole run leaks hindsight into the plans and how causal labelling and replan-point examples fix it.
+
 ## Worth learning next
 
 - Read about hindsight relabelling and label leakage in ML datasets, which is the same issue as using future features in training data.
 - If you log agent runs from a Node.js backend, record what the agent had observed at each step so causal datasets can be built later.
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/ai-agent-engineering-interview-25
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13a919e4c95346)

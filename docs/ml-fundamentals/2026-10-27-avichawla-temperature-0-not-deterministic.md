@@ -5,6 +5,7 @@ date: 2026-10-27
 topic: ml-fundamentals
 tags: [llm-inference, floating-point, batching, vllm, evals]
 link: "https://blog.dailydoseofds.com/p/why-temperature-0-isnt-deterministic"
+gmail_thread: "1a17a7d3a1b2fb7a"
 ---
 
 ## Summary
@@ -20,7 +21,25 @@ Explains why the same prompt at temperature 0 can still give different completio
 - Cost: on Qwen3-8B with 1,000 requests, default vLLM took 26 s, a first deterministic version 55 s, an improved kernel 42 s. vLLM exposes `VLLM_BATCH_INVARIANT=1` (beta); SGLang has `--enable-deterministic-inference` (~34% slower on average).
 - It matters for reproducible evals, replaying a bad production output while debugging, and on-policy RL, not for casual chat.
 
+## Links
+
+- [Why Temperature 0 Isn't Deterministic in LLM Inference](https://blog.dailydoseofds.com/p/why-temperature-0-isnt-deterministic) — The issue itself; apart from a sponsor slot and the newsletter's own course links it has no outbound references. It traces nondeterminism at temperature 0 to batch-size-dependent reduction order in GPU kernels and presents batch-invariant kernels as the fix.
+
+## Packages and tools
+
+- [Deepgram Flux](https://deepgram.com) — Deepgram's voice model line; Flux TTS is the sponsored voice-agent item. · area: ai-llm
+- [vLLM](https://github.com/vllm-project/vllm) — Serving engine whose kernels change reduction strategy with batch size; offers a batch-invariant mode. · area: ai-llm
+- [SGLang](https://github.com/sgl-project/sglang) — Serving framework with a deterministic-inference option built on batch-invariant kernels. · area: ai-llm
+- [FlashAttention](https://github.com/Dao-AILab/flash-attention) — Attention kernels; split-KV (FlashDecoding-style) attention is one of the batch-dependent reductions. · area: ai-llm
+- [NumPy](https://numpy.org) — Used to demonstrate that floating-point addition order changes the result. · area: utilities
+- [Qwen3](https://huggingface.co/Qwen) — Model family (Qwen3-235B, Qwen3-8B) used in the nondeterminism examples. · area: ai-llm
+
 ## Worth learning next
 
 - How continuous batching in vLLM interacts with reproducibility, and when to pay for deterministic mode in eval pipelines.
 - Floating-point reduction order in general (also relevant to aggregations in databases and analytics jobs).
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/why-temperature-0-isnt-deterministic
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a17a7d3a1b2fb7a)

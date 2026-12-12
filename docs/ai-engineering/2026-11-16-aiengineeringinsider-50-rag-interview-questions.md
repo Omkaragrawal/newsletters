@@ -5,6 +5,7 @@ date: 2026-11-16
 topic: ai-engineering
 tags: [rag, interview-prep, retrieval, evals, caching, access-control]
 link: "https://aiengineeringinsider.substack.com/p/50-rag-interview-questions-reported"
+gmail_thread: "1a1e4b2a6edc0411"
 ---
 
 ## Summary
@@ -21,8 +22,23 @@ A collection of 50 RAG interview questions reported from candidate loops at larg
 - Prompt caches hit only on an exact token prefix, so put dynamic values (dates, user names) after the cache point.
 - Example 1.5 s p99 budget: 50 ms gateway, 80 ms hybrid retrieval, 100 ms rerank, about 450 ms to first token and 670 ms to decode a short answer.
 
+## Links
+
+- [50 RAG Interview Questions Reported From Real Loops (2026)](https://aiengineeringinsider.substack.com/p/50-rag-interview-questions-reported) — The post itself; it names its question sources (Glassdoor, 1point3acres, Exponent, PracHub, DataInterview, techinterview.org) without linking them, and its only links go to the author's paid guide.
+
+## Packages and tools
+
+- [ColBERT](https://github.com/stanford-futuredata/ColBERT) — Late-interaction retrieval model, named as one reranker option between a cross-encoder and an LLM. · area: ai-llm
+- [vLLM](https://github.com/vllm-project/vllm) — LLM serving engine with continuous batching and a paged KV cache, suggested for speeding up RAG inference. · area: ai-llm
+- [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) — NVIDIA's LLM inference library, the other serving option named for continuous batching and paged KV cache. · area: ai-llm
+
 ## Worth learning next
 
 - Building a permission-aware RAG ingestion pipeline in Node.js with Kafka or SQS for change events.
 - Retrieval evaluation metrics (recall@k, NDCG) and building a golden set.
 - HNSW parameters (M, ef_construction, ef_search) and their memory/latency trade-offs.
+
+## Source
+
+- Issue on the web: https://aiengineeringinsider.substack.com/p/50-rag-interview-questions-reported
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1e4b2a6edc0411)

@@ -5,6 +5,7 @@ date: 2026-12-05
 topic: ai-engineering
 tags: [llm-inference, kv-cache, latency, context-engineering]
 link: "https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs"
+gmail_thread: "1a24399f7e84226c"
 ---
 
 ## Summary
@@ -21,8 +22,21 @@ Explains how LLM serving engines behave under KV cache memory pressure: queueing
 - Context assembly: drop superseded, deleted or not-yet-valid records, dedupe, give current facts precedence, label older material as history or quoted evidence, enforce a token budget, and log what the model received for later debugging.
 - Agent deployment patterns: batch (throughput), stream (continuous pipelines), real-time API (low latency behind a load balancer), edge (on-device, privacy/offline).
 
+## Links
+
+- [What happens when an LLM server runs out of KV cache memory?](https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs) — The issue itself: walks through how a serving engine reacts when KV cache fills up (queueing new requests, dropping reusable prefix cache, preempting running ones, offloading or quantising the cache) and how each choice appears to users as slower first tokens or pauses mid-stream. Its other links point only to the sponsor and to the author's own course and articles, so none are listed here.
+
+## Packages and tools
+
+- [vLLM](https://github.com/vllm-project/vllm) — High-throughput LLM inference and serving engine, named as the serving tool whose scheduling and cache behaviour the issue describes. · area: ai-llm
+
 ## Worth learning next
 
 - vLLM scheduler settings (max sequences, PagedAttention) and how they affect TTFT.
 - Prompt structure that maximises prefix-cache hits in hosted LLM APIs.
 - Building a context assembler with provenance and validity windows for a RAG service.
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a24399f7e84226c)

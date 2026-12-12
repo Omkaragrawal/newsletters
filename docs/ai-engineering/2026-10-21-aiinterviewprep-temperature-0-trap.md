@@ -5,6 +5,7 @@ date: 2026-10-21
 topic: ai-engineering
 tags: [tool-calling, determinism, interview-prep, reliability, decoding]
 link: "https://aiinterviewprep.substack.com/p/advanced-nlp-interview-26-the-temperature"
+gmail_thread: "1a15de81ec28fdbe"
 ---
 
 ## Summary
@@ -19,7 +20,16 @@ An agent makes different tool calls on identical inputs and a teammate proposes 
 - "Identical inputs" often aren't: timestamps in the system prompt, retrieval order and earlier tool outputs all vary.
 - Instead: sample N times at temperature above 0 and route or ask a clarifying question when calls disagree (self-consistency), constrain outputs to valid schemas, gate irreversible side effects behind validation, and log prompt, model version and tool outputs for replay.
 
+## Links
+
+- [Advanced NLP Interview #7 - The Temperature 0 Trap](https://aiinterviewprep.substack.com/p/advanced-nlp-interview-26-the-temperature) — The post itself, which cites no outside sources. It explains why greedy decoding makes a wrong tool choice consistent rather than correct, why batching breaks determinism on GPUs, and why disagreement across samples should be used as an uncertainty signal.
+
 ## Worth learning next
 
 - Batch-invariant inference and why LLM outputs vary across runs
 - Self-consistency sampling as an uncertainty signal for agent actions
+
+## Source
+
+- Issue on the web: https://aiinterviewprep.substack.com/p/advanced-nlp-interview-26-the-temperature
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a15de81ec28fdbe)

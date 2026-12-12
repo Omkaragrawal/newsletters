@@ -5,6 +5,7 @@ date: 2026-10-22
 topic: engineering-career
 tags: [career-growth, promotion, technical-writing, influence]
 link: "https://newsletter.bigtechcareers.com/p/doing-great-work-is-not-enough"
+gmail_thread: "1a16491e87477971"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ A practical guide to making your contributions visible, built around an engineer
 - Self-review example: "migrated 40 services off the legacy queue across three teams with zero customer incidents, removing ~30% of on-call pages" beats "led the queue migration".
 - Habits: a five-minute Friday impact log, capture the baseline before fixing something, credit collaborators by name, and ask partner teams to share feedback with your manager.
 
+## Links
+
+- [Doing Great Work Isn't Enough. Here's How to Get It Recognized.](https://newsletter.bigtechcareers.com/p/doing-great-work-is-not-enough) — The article itself: explains why managers miss much of an engineer's impact, shows how to describe work at the activity, output and impact levels with example updates for 1:1s, team channels, senior leaders and self-reviews, and suggests a weekly impact log. It has no outbound content links.
+
 ## Worth learning next
 
 - Instrumenting baselines (deploy failure rate, p99 latency, on-call page counts) before starting backend improvements so impact can be quantified.
 - Writing promotion documents and STAR stories for senior backend interviews.
+
+## Source
+
+- Issue on the web: https://newsletter.bigtechcareers.com/p/doing-great-work-is-not-enough
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a16491e87477971)

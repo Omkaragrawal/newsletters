@@ -5,6 +5,7 @@ date: 2026-10-31
 topic: ai-engineering
 tags: [rag, vector-search, retrieval, speculative-decoding, inference]
 link: "https://blog.dailydoseofds.com/p/rag-vs-vectorless-rag-clearly-explained"
+gmail_thread: "1a18e7bf1c1afc22"
 ---
 
 ## Summary
@@ -20,8 +21,24 @@ The main piece explains where similarity-based RAG fails on long, structured doc
 - Costs: every hop is an LLM call, so latency is higher. Building a tree can take 2–5 minutes of LLM calls per document. It only helps when documents have real structure. Use trees for filings, contracts and manuals, and vectors for lots of short, unrelated text.
 - Speculative decoding: a cheap drafter proposes tokens and the main model checks them in one pass. Weaver, a single 56.7M-parameter layer, picks drafts left to right and builds a tree of continuations, giving about 7.5 tokens per pass of the main model.
 
+## Links
+
+- [Trees from Marginals: Autoregressive drafting with factorized priors](https://arxiv.org/abs/2607.06763) — The Weaver paper. It adds a small adapter on top of a parallel (factorized) drafter that builds proposal trees from the drafter's top-K options while restoring dependencies between positions, and with rollback-free verification and tuned GPU kernels it reports a 4.08x speedup over standard decoding and about 16% over a DFlash baseline.
+
+## Packages and tools
+
+- [Uzu](https://github.com/trymirai/uzu) — Mirai's inference engine for Apple Silicon; ships DFlash plus Weaver and ran Qwen3.5 9B at 92.1 tok/s on an M5 MacBook Pro, installed with brew install mirai. · area: ai-llm
+- [Weaver](https://huggingface.co/trymirai/weaver) — 56.7M-parameter single-layer adapter that picks among DFlash candidates left to right and grows a verification tree. · area: ai-llm
+- [DFlash](https://arxiv.org/abs/2602.06036) — Block-diffusion drafter that guesses all draft positions in parallel for speculative decoding. · area: ai-llm
+- [PageIndex](https://github.com/VectifyAI/PageIndex) — Most popular open-source vectorless RAG implementation; builds a table-of-contents tree with summaries and lets an LLM navigate it. · area: ai-llm
+
 ## Worth learning next
 
 - Building a hybrid retriever in a Node.js RAG service: a vector search first pass, then LLM-guided navigation of document structure for long PDFs.
 - RAG evaluation: measuring retrieval accuracy, cost per 1,000 queries and latency on your own question set before choosing an approach.
 - How speculative decoding is configured in serving engines such as vLLM, and when draft-model speedups survive batching.
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/rag-vs-vectorless-rag-clearly-explained
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a18e7bf1c1afc22)

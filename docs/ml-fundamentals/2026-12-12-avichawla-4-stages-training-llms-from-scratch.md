@@ -5,6 +5,7 @@ date: 2026-12-12
 topic: ml-fundamentals
 tags: [llm-training, pre-training, instruction-tuning, rlhf, grpo]
 link: "https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e"
+gmail_thread: "1a26771bb2f9b6b4"
 ---
 
 ## Summary
@@ -20,8 +21,22 @@ A visual overview of how a randomly initialised model becomes a useful assistant
 - Sponsored but useful idea: when an agent skill repeats daily, moving coordination from the model into code (typed steps, model calls only where judgment is needed) cut one code-review run from about 4.6M to about 506K tokens in the vendor's own test.
 - Sponsored but useful idea: business rules in a system prompt can be overridden by a confident user message; enforcing rules as policies checked against the draft reply before it is sent is sturdier.
 
+## Links
+
+- [4 Stages of Training LLMs from Scratch](https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e) — The issue itself: a visual walk from a randomly initialised model through pre-training, instruction fine-tuning, preference fine-tuning with RLHF and PPO, and reasoning fine-tuning with verifiable rewards such as GRPO. Its other links go to the two sponsors and to the author's own courses and articles, so none are listed.
+
+## Packages and tools
+
+- [Swamp](https://github.com/systeminit/swamp) — Sponsored item: open-source tool that lets a coding agent turn a repeated skill into a workflow of typed steps, calling a model only where judgment is needed, with vault secrets, versioned run history and runs from CLI, schedule or API. · area: ai-llm
+- [Parlant](https://github.com/emcie-co/parlant) — Sponsored item: open-source engine that enforces support-agent rules as policies checked against each draft reply instead of relying on the system prompt. · area: ai-llm
+
 ## Worth learning next
 
 - Compare SFT, DPO and GRPO by the data and machinery each needs.
 - Where RLVR applies to backend work: unit tests and type checks as verifiable rewards for code models.
 - Guardrails outside the prompt: validating LLM replies against policies before they reach users.
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a26771bb2f9b6b4)

@@ -5,6 +5,7 @@ date: 2026-12-03
 topic: ai-engineering
 tags: [structured-output, grpo, reinforcement-learning, fine-tuning, json-schema]
 link: "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897"
+gmail_thread: "1a23936d04a948d8"
 ---
 
 ## Summary
@@ -21,7 +22,25 @@ Shows why supervised fine-tuning plateaus on structured output (it learns to loo
 - Pattern generalises to anything checkable in code: SQL that parses, API response shapes, tool calls, linter-passing code.
 - Knowledge distillation trains a smaller student to match a teacher's output distribution (KL divergence loss), trading a little accuracy for faster inference.
 
+## Links
+
+- [fw-ai/cookbook](https://github.com/fw-ai/cookbook) — Fireworks AI's collection of ready-to-run recipes for training models on its platform (reinforcement learning, preference optimisation and supervised fine-tuning), with Training API recipes, evaluation packages and agent skills for coding assistants; the issue points to it as the Training API docs.
+- [grpo-finetuning-qwen3 (ai-engineering-hub)](https://github.com/patchy631/ai-engineering-hub/tree/main/grpo-finetuning-qwen3) — The issue's companion code for the Qwen3-8B structured-output run: reward function, training config, dataset builder and evaluation script. (not read: failed)
+
+## Packages and tools
+
+- [Fireworks AI](https://fireworks.ai/) — Managed platform whose Training API runs the GRPO loop (GPU provisioning, forward and backward passes, checkpoints, weight sync to inference) and whose serverless endpoint hosts the tuned model. · area: ai-llm
+- [Fireworks cookbook](https://github.com/fw-ai/cookbook) — Recipes for the Fireworks Training API, including the `rl_loop` recipe used for the GRPO run. · area: ai-llm
+- [jsonschema](https://pypi.org/project/jsonschema/) — Python JSON Schema validator used inside the reward function to check types, required fields and nested rules. · area: data-validation
+- [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) — Open-weights base model fine-tuned for invoice JSON extraction (62% to 82% schema-valid). · area: ai-llm
+- [Beacon](https://github.com/Asymptote-Labs/agent-beacon) — Sponsored item: open-source guardrail tool from Asymptote Labs that learns from risky coding-agent actions (Claude Code, Codex, Cursor) and turns them into blocking rules. · area: security
+
 ## Worth learning next
 
 - Provider-side structured outputs / constrained decoding vs fine-tuning, and validating LLM JSON with zod in Node.js.
 - Verifiable-reward RL concepts (GRPO vs PPO) at an explainer level.
+
+## Source
+
+- Issue on the web: https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a23936d04a948d8)
