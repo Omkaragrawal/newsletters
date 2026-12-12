@@ -4,7 +4,7 @@ Personal knowledge base built from tech newsletters: one short note per useful i
 
 **572 notes** covering 2026-10-12 to 2026-12-12.
 
-Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · wiki site: https://learn.omkaragrawal.dev
+Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · [packages and tools](docs/packages/index.md) · wiki site: https://learn.omkaragrawal.dev
 
 Browse: [all notes by date](docs/by-date.md) · [tags](docs/tags.md) · conventions in [CONTRIBUTING.md](CONTRIBUTING.md).
 

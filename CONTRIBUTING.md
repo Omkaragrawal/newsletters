@@ -13,12 +13,14 @@ CONTRIBUTING.md        this file
 mkdocs.yml             wiki site (Material theme + search), published to GitHub Pages
 .github/workflows/pages.yml  builds the site and deploys it on every push to main
 scripts/build_index.py regenerates every index file from note frontmatter
+                       and the packages index from Packages and tools sections
 scripts/build_reading.py     rebuilds READING.md and picks the daily reading list
 docs/
   index.md             site home (generated)
   reading.md           site copy of READING.md (generated)
   by-date.md           every note, newest first (generated)
   tags.md              every tag with its notes (generated)
+  packages/index.md    every package and tool mentioned, by area (generated)
   CNAME                custom domain for the site (learn.omkaragrawal.dev)
   concepts/
     index.md           list of concept pages
@@ -76,6 +78,7 @@ date: 2026-12-11
 topic: system-design
 tags: [caching, redis, scalability]
 link: "https://example.substack.com/p/post-slug"
+gmail_thread: "1a2611fb9584cdd7"
 ---
 
 ## Summary
@@ -86,10 +89,25 @@ Two to five sentences, in your own words, on what the issue covers.
 
 - Concrete, reusable points (patterns, numbers, trade-offs, commands).
 
+## Links
+
+- [Title of the linked article](https://example.com/clean/path) — One or two
+  sentences, in your own words, on what the linked page itself says.
+- [Another article](https://example.org/post) — ... (not read: paywall)
+
+## Packages and tools
+
+- [hono](https://www.npmjs.com/package/hono) — Small multi-runtime web framework; v5 is ESM only. · area: web-frameworks
+
 ## Worth learning next
 
 - One to three follow-up topics to study, tied to the reader's stack
   (Node.js backend, Kafka, Kubernetes, Docker, AWS, system design, LLMs).
+
+## Source
+
+- Issue on the web: https://example.substack.com/p/post-slug
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a2611fb9584cdd7)
 ```
 
 Rules for frontmatter:
@@ -103,10 +121,56 @@ Rules for frontmatter:
   (for example `https://<name>.substack.com/p/<slug>`). If the email only has
   tracking or redirect links, leave it as `""`. Never paste tracking links,
   unsubscribe links or links carrying tokens.
+- `gmail_thread`: the Gmail thread id of the email (16 hex characters). It
+  only opens for the reader's own account. Leave it out if the email can't be found.
 
 Digest newsletters (Node Weekly, JavaScript Weekly, The New Stack, Towards Data
 Science weekly mails) get one note per issue covering the items that matter,
 not one note per link.
+
+## Links, packages and sources
+
+Every note must let the reader go deeper, so it carries every content link
+in the issue, not just a summary.
+
+- Read the whole issue. Prefer the public web version (`link`) because its
+  links are clean; for Cooperpress digests (Node Weekly, JavaScript Weekly,
+  Frontend Focus...) the web archive links go straight to the article. Use
+  the email body (Gmail `get_thread`) when there is no web version.
+- **Links**: one bullet per content link, in the issue's order: articles,
+  blog posts, talks, docs, PRs, issues, discussions, papers, case studies.
+  Format: `- [Title](clean URL) — summary`. You may group them under `###`
+  sub-headings that mirror the issue's own sections (for example
+  `### In brief`, `### Elsewhere`). For a single-article post, list the
+  article's own references and further reading here.
+- Open each linked page and write the summary in your own words from the
+  page itself (Firecrawl `scrape` with `formats: ["summary"]`, or WebFetch;
+  for github.com pages use WebFetch, because Firecrawl returns very large
+  extra payloads there). If the page is paywalled, blocked or fails, keep
+  the link, summarise the newsletter's own blurb in your words, and end the
+  bullet with `(not read: paywall)` or `(not read: failed)`.
+- Clean every URL: resolve tracking redirects to the final article, drop
+  query strings that only track (`utm_*`, `ref`, `mc_cid`, `source`, ...)
+  and keep the ones the page needs (`?v=` on YouTube, `#anchor`s).
+- Never include: sponsor slots, ads, classifieds, job listings, "view in
+  browser", unsubscribe, manage-subscription, referral, sign-in or account
+  links, social share buttons, or any link carrying a personal token. Never
+  open those links either.
+- **Packages and tools**: one bullet per npm package, library, framework,
+  CLI, service or dev tool the issue mentions, even in one-liners. Format:
+  `- [name](URL) — what it does (and what changed, if it's a release) · area: <area>`.
+  Link the npm page (`https://www.npmjs.com/package/<name>`) for npm
+  packages, otherwise the project's repo or homepage. `<area>` is one of:
+  `runtime`, `web-frameworks`, `http-networking`, `databases-orms`,
+  `data-validation`, `testing`, `build-tooling`, `cli-terminal`, `security`,
+  `observability`, `messaging-queues`, `ai-llm`, `devops-infra`,
+  `frontend-ui`, `utilities`. `scripts/build_index.py` reads these lines to
+  build `docs/packages/index.md`, so keep the format exact.
+- **Source**: the issue's web URL (when there is one) and the Gmail link
+  `https://mail.google.com/mail/u/0/#all/<gmail_thread>`. Omit a line you
+  can't fill.
+- Omit the Links or Packages and tools section only when the issue truly
+  has none.
 
 ## What to file and what to skip
 
@@ -193,8 +257,12 @@ concept page, add it to the nav and to `docs/concepts/index.md`.
 ## Daily run checklist
 
 1. Search the inbox for newsletter mail received since the newest `date` in `docs/by-date.md`.
-2. Triage with the rules above; read each kept issue's full body.
-3. Write one note per issue with the template, in the right topic folder.
+2. Triage with the rules above; read each kept issue's full body (web
+   version first, email body otherwise) and note its Gmail thread id.
+3. Write one note per issue with the template, in the right topic folder,
+   following "Links, packages and sources": every content link with a
+   summary of the linked page, every package or tool with its area, and the
+   Source section.
 4. Update the concept pages for the new notes (see "Concept pages").
 5. Run `python3 scripts/build_index.py`.
 6. Run `python3 scripts/build_reading.py --pick 5 --new-since <first date filed

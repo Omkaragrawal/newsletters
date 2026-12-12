@@ -4,7 +4,7 @@ Personal knowledge base built from tech newsletters: one short note per useful i
 
 **572 notes** covering 2026-10-12 to 2026-12-12.
 
-Start with the [reading queue](reading.md) (what to read next, ranked) and the [concept pages](concepts/index.md) (one synthesis page per topic).
+Start with the [reading queue](reading.md) (what to read next, ranked) and the [concept pages](concepts/index.md) (one synthesis page per topic). Every package and tool mentioned is in the [packages index](packages/index.md).
 
 Use the search box at the top, or browse [by date](by-date.md) and [by tag](tags.md).
 
