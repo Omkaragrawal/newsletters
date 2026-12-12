@@ -24,24 +24,24 @@ This issue argues that in the agent era a devtool's adoption is mostly a distrib
 
 ### From the workshop
 
-- [Official MCP Registry](https://registry.modelcontextprotocol.io/) — The Model Context Protocol project's own directory of MCP servers, one of the places agents look for tools. (not read: failed)
-- [Glama MCP servers](https://glama.ai/mcp/servers) — A large third-party catalogue of MCP servers. (not read: failed)
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/) — The Model Context Protocol project's own searchable directory of MCP servers, listing recently updated servers with links to its GitHub repo, docs and API reference.
+- [Glama MCP servers](https://glama.ai/mcp/servers) — Glama's browsable directory of more than 140,000 open-source MCP servers, filterable by language, hosting type, category and author, with quality and maintenance ratings for each.
 - [PulseMCP](https://www.pulsemcp.com/) — Another directory that tracks and lists MCP servers. (not read: failed)
-- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — A community-curated GitHub list of MCP servers. (not read: failed)
+- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — A popular, MIT-licensed community list on GitHub that collects MCP servers by category, with translations of the README into several languages.
 
 ### The agent-ready checklist
 
-- [GitHub secret scanning partner program](https://docs.github.com/en/code-security/secret-scanning/secret-scanning-partnership-program/secret-scanning-partner-program) — GitHub's docs on how service providers register their token formats so leaked keys are detected and reported automatically. (not read: failed)
-- [Standard Webhooks](https://www.standardwebhooks.com/) — An open specification for webhook payloads and signatures, recommended so agents write correct verification code. (not read: failed)
+- [GitHub secret scanning partner program](https://docs.github.com/en/code-security/secret-scanning/secret-scanning-partnership-program/secret-scanning-partner-program) — GitHub's guide for service providers who want their token formats detected in public repositories and npm packages: how to enrol, define token patterns, and build an endpoint that verifies GitHub's signed alerts.
+- [Standard Webhooks](https://www.standardwebhooks.com/) — The home of an open-source specification and set of libraries for sending webhooks securely and consistently, covering signatures and protection against spoofing, replay and SSRF attacks.
 
 ### Bits and bytes
 
-- [Optimizing top-K aggregation (Snowflake)](https://www.snowflake.com/en/engineering-blog/optimizing-top-k-aggregation-snowflake/) — Snowflake engineers describe skipping data chunks that cannot reach the top results of a GROUP BY query, for about 1.6x faster queries and over 70% less work. (not read: failed)
-- [Claude Code User-Agent header reportedly leaks users' email](https://letsdatascience.com/news/claude-code-user-agent-header-reportedly-leaks-users-email-a-eeed2fe2) — Report on a bug claim that Claude Code put account email addresses into the User-Agent of outgoing web requests. (not read: failed)
-- [New controls for website owners (Google)](https://blog.google/products-and-platforms/products/search/new-controls-website-owners/) — Google's post on letting sites opt out of AI Overviews and AI Mode, which the issue notes may cost search visibility with little data to judge the trade. (not read: failed)
-- [Megaspeed executive with close ties to Jensen Huang suspected of spying for China](https://www.datacenterdynamics.com/en/news/megaspeed-exec-with-close-ties-to-nvidia-ceo-jensen-huang-suspected-of-spying-for-china/) — DatacenterDynamics on US intelligence linking a former executive at an Nvidia customer, close to Huang, to Chinese intelligence; Nvidia says no secrets were exposed. (not read: failed)
-- [Modern Java at Stripe: language upgrades as a service](https://stripe.dev/blog/modern-java-at-stripe-language-upgrades-as-a-service) — Stripe's write-up of AutoJDK, which maps dependencies in its JVM monorepo, opens reviewable upgrade pull requests and uses agents to fix compatibility breaks. (not read: failed)
-- [Discord is ditching Electron for a faster, lighter app](https://www.windowscentral.com/microsoft/microsoft-teams/discord-is-ditching-electron-and-the-result-is-a-faster-app-that-uses-less-ram) — Windows Central on Discord's Rust rewrite, with the new Windows app reportedly using about 290MB of RAM instead of 1GB or more. (not read: failed)
+- [Optimizing top-K aggregation (Snowflake)](https://www.snowflake.com/en/engineering-blog/optimizing-top-k-aggregation-snowflake/) — Snowflake engineers explain how Top-K queries that sort by a grouping key can drop groups that cannot make the final result before aggregating them, using a Top-K heap and pruning table scans to cut I/O.
+- [Claude Code User-Agent header reportedly leaks users' email](https://letsdatascience.com/news/claude-code-user-agent-header-reportedly-leaks-users-email-a-eeed2fe2) — Let's Data Science reports a GitHub issue claiming Claude Code put the account email address in the User-Agent header of web search requests, with follow-up comments on whether a fix blocks it; Anthropic had not confirmed the cause.
+- [New controls for website owners (Google)](https://blog.google/products-and-platforms/products/search/new-controls-website-owners/) — Google's Search blog post announcing a Search Console setting that lets sites control how their content appears in AI Overviews and AI Mode, noting that opting out means no traffic from those features, plus new reports on which pages appear in AI answers.
+- [Megaspeed executive with close ties to Jensen Huang suspected of spying for China](https://www.datacenterdynamics.com/en/news/megaspeed-exec-with-close-ties-to-nvidia-ceo-jensen-huang-suspected-of-spying-for-china/) — DatacenterDynamics reports that US, Singapore and Taiwan officials are investigating a Megaspeed executive with ties to Nvidia's CEO over suspected work for the Chinese state, a claim Jensen Huang called groundless.
+- [Modern Java at Stripe: language upgrades as a service](https://stripe.dev/blog/modern-java-at-stripe-language-upgrades-as-a-service) — Stripe explains AutoJDK, a system that continuously finds which build targets in its JVM monorepo can move to a newer Java version, opens small reviewable pull requests, and uses agents to fix routine CI failures.
+- [Discord is ditching Electron for a faster, lighter app](https://www.windowscentral.com/microsoft/microsoft-teams/discord-is-ditching-electron-and-the-result-is-a-faster-app-that-uses-less-ram) — Windows Central reports that Discord is rebuilding its desktop app in Rust to replace Electron, with a demo showing faster startup, and explains why Electron apps tend to use a lot of memory.
 
 ## Packages and tools
 

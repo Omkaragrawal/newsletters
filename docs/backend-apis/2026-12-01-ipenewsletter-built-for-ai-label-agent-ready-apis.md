@@ -25,8 +25,8 @@ Argues that vague "built for AI agents" positioning leads coding agents to wire 
 
 ### From The Workshop
 
-- [Nylas pricing](https://www.nylas.com/pricing/) — Pricing for Nylas, which the article groups with AgentMail as tools that let autonomous agents receive and reply to email, unlike a send-only app email API. (summary from the article)
-- [Resend pricing](https://resend.com/pricing) — Resend's plans; the article notes it mixes outbound sending with inboxes and inbound webhooks, and that its free tier caps sends at 100 a day despite 3,000 a month. (summary from the article)
+- [Nylas pricing](https://www.nylas.com/pricing/) — Nylas's pricing page, where every plan bundles its email, calendar, notetaker and agent inbox APIs, running from a free tier through $15 Essentials and $49 Pro to custom Enterprise contracts.
+- [Resend pricing](https://resend.com/pricing) — Resend's pricing page, listing Free (3,000 emails a month), Pro at $20, Scale at $90 and a custom Enterprise tier, plus add-ons such as dedicated IPs and pay-as-you-go charges for overage emails, automation runs and extra inboxes.
 - [How to use the Notify MCP](https://notify.cx/docs/how-to-use-notifycx-mcp) — Docs for installing the notifycx-mcp server in IDE agents such as Cursor and Claude Code to send mail, set up domains, webhooks, logs and keys, with a clear note that application and CI code should use the SDK or plain fetch instead.
 - [Agent bootstrap without the dashboard](https://notify.cx/docs/agent-bootstrap-no-dashboard) — Explains how an agent can create or recover an API key from a 6-digit email code the user pastes into chat, then add a sending domain, show the DNS records to publish, verify and send; the key is shown only once.
 - [Cheapest email API for side projects (2026)](https://notify.cx/blog/cheapest-email-api-for-side-projects-2026) — Compares list prices of eight transactional email APIs at 1k to 50k emails a month as of November 2026, concluding Notify's paid plan is among the cheapest managed options in the 3k to 10k range and AWS SES is cheapest overall if you can run it.

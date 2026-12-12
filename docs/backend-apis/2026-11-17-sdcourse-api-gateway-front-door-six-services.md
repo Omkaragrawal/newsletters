@@ -25,7 +25,7 @@ A course instalment that puts a Spring Boot API gateway in front of a Kafka-base
 
 - [log-platform-day85 (GitHub)](https://github.com/sysdr/sdc-java-p/tree/main/day85/log-platform-day85) — The lesson's Spring Boot gateway project with start, stop, cleanup, demo-traffic, load-test and smoke-test scripts, run with Docker Compose alongside Kafka, Redis, Postgres, Prometheus and Grafana. (not read: failed)
 - [Working Code Demo (YouTube)](https://www.youtube.com/watch?v=gYm9eqhN7iM) — The embedded demo video of the gateway in front of the six services. (not read: failed)
-- [RFC 7807: Problem Details for HTTP APIs](https://www.rfc-editor.org/rfc/rfc7807) — The standard the gateway uses to return every error as an application/problem+json body, extended with a trace ID. (summary from the article)
+- [RFC 7807: Problem Details for HTTP APIs](https://www.rfc-editor.org/rfc/rfc7807) — The 2016 IETF standard defining a JSON "problem detail" object served as application/problem+json, so HTTP APIs can report errors in a common format instead of inventing their own; it has since been replaced by RFC 9457.
 
 ## Packages and tools
 

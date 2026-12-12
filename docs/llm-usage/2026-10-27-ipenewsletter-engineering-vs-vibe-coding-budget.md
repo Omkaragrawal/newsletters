@@ -25,23 +25,23 @@ An indie team's notes on deciding how much engineering rigour each piece of code
 
 ### From the workshop
 
-- [Building effective agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic's guide to agent design for production, linked as the reference for stricter controls such as idempotency and deterministic checks in customer-facing pipelines. (not read: failed)
-- [Momentum as an AI moat (a16z)](https://a16z.com/momentum-as-ai-moat/) — Andreessen Horowitz argues that once code generation is a commodity, momentum and distribution become the lasting advantage. (not read: failed)
+- [Building effective agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic's guide to building reliable LLM agents with simple, composable patterns, separating fixed workflows from model-directed agents and walking through prompt chaining, routing, parallelisation, orchestrator-workers and evaluator-optimizer.
+- [Momentum as an AI moat (a16z)](https://a16z.com/momentum-as-ai-moat/) — An a16z partner argues that consumer AI has no lasting moat yet because models change so fast, so launch speed, traction and distribution matter most, with examples of tactics such as hackathons and building in public.
 
 ### The agent-ready checklist
 
-- [The CLI Spec](https://cli-agent-spec.github.io/) — A specification for command-line tools that agents can drive, including non-interactive flags in place of prompts. (not read: failed)
-- [Agent-Native CLI principles](https://agentfirstcli.github.io/) — Principles for building CLIs that work for agents in background terminals. (not read: failed)
-- [Command Line Interface Guidelines](https://clig.dev/) — A widely cited open guide to CLI design, including machine-readable output modes. (not read: failed)
-- [Don't rewrite your CLI for agents (Microsoft)](https://developer.microsoft.com/blog/dont-rewrite-your-cli-for-agents/) — Guidance on adapting existing CLIs for agents, for example with JSON output. (not read: failed)
-- [RFC 8628: OAuth 2.0 Device Authorization Grant](https://www.rfc-editor.org/rfc/rfc8628) — The standard for signing in on devices without a local browser, which the issue recommends for CLIs used in cloud sandboxes. (not read: failed)
+- [The CLI Spec](https://cli-agent-spec.github.io/) — A specification for command-line tools that agents can call reliably, listing dozens of failure modes such as hanging prompts and unsafe retries, with requirements, JSON schemas and a conformance kit to prevent them.
+- [Agent-Native CLI principles](https://agentfirstcli.github.io/) — A set of 16 principles for CLIs that work for both people and agents, covering structured output, semantic exit codes, non-interactive behaviour, idempotent operations, machine-readable help and safety.
+- [Command Line Interface Guidelines](https://clig.dev/) — An open guide to designing command-line programs for humans first while still composing well with other tools, with practical advice on help text, output, flags, interactivity, configuration and errors.
+- [Don't rewrite your CLI for agents (Microsoft)](https://developer.microsoft.com/blog/dont-rewrite-your-cli-for-agents/) — A Microsoft developer blog experiment finding that agents were more accurate and much cheaper using a CLI's normal flags than a single JSON payload, so it advises keeping argument-based CLIs and offering JSON only as an extra.
+- [RFC 8628: OAuth 2.0 Device Authorization Grant](https://www.rfc-editor.org/rfc/rfc8628) — The IETF standard for the OAuth 2.0 device flow, where a device with no usable browser shows a short code and URL, the user approves on another device such as a phone, and the device polls until sign-in completes.
 
 ### Bits and bytes
 
 - [PHP security releases, 21 October 2026](https://www.php.net/archive/2026.php#2026-10-21-5) — PHP's notice of the releases that fix the two PHP2Shell remote code execution bugs and its advice that updating is the only full fix.
 - [The internet goes on high alert after discovery of 8 compromised TLS certs](https://arstechnica.com/security/2026/10/the-internet-goes-on-high-alert-after-discovery-of-8-compromised-tls-certs/) — Ars Technica on eMudhra revoking eight intermediate CA certificates whose private keys were tiny numbers. (not read: failed)
 - [eMudhra exits global digital certificates business](https://www.reuters.com/legal/litigation/indian-firm-emudhra-exits-global-digital-certificates-business-after-2026-10-22/) — Reuters on the certificate authority leaving the business after the incident. (not read: failed)
-- [Node.js October 2026 security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases) — The Node.js project's notice of patched critical CVEs released the same day. (not read: failed)
+- [Node.js October 2026 security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases) — The Node.js project's notice of security releases for the 22.x, 24.x and 26.x lines, fixing high-severity issues including a TLS hostname check bypass and a Brotli decoder memory bug, plus dependency updates, and listing the versions to upgrade to.
 - [Anthropic donates Agent Skills to the Agentic AI Foundation](https://mixed-news.com/en/anthropic-agent-skills-agentic-ai-foundation/) — Report on Anthropic handing the SKILL.md standard for packaging agent knowledge and workflows to the Linux Foundation's agentic AI group. (not read: failed)
 - [DeepSeek opens its in-house search engine to developers](https://www.searchenginejournal.com/deepseek-opens-its-in-house-search-engine-to-developers/) — Search Engine Journal on DeepSeek's new Search API and its unexplained claim to filter "GEO manipulation". (not read: failed)
 - [Major US banks are locking out AI agents that log in with customer credentials](https://the-decoder.com/major-us-banks-are-locking-out-ai-agents-that-log-in-with-customer-credentials/) — Report on large banks blocking or limiting third-party agents after finding them inside customer accounts. (not read: failed)

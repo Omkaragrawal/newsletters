@@ -23,7 +23,7 @@ Podcast takeaways from Railway's founder on how a team of under 50 runs its own 
 
 ## Links
 
-- [Ramp Rate top 100](https://ramp.com/ramp-rate-top-100) — Ramp's ranking of fast-growing startups by revenue from its spend data, where Railway placed 11th. (summary from the article)
+- [Ramp Rate top 100](https://ramp.com/ramp-rate-top-100) — Ramp's 2026 ranking of the 100 fastest-growing software vendors by the change in share of US businesses paying for them on its platform, led by Anthropic, with Railway at number 11.
 - [Central Station](https://station.railway.com/) — Railway's public support forum, run more like Stack Overflow than a ticket queue. (summary from the article)
 - [Getting to Yes](https://www.amazon.com/dp/0395631246/) — Classic book on principled negotiation, one of the guest's recommendations. (summary from the article)
 - [Designing Data-Intensive Applications](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/) — Martin Kleppmann's book on the trade-offs behind databases, replication and stream processing, recommended in the episode. (summary from the article)

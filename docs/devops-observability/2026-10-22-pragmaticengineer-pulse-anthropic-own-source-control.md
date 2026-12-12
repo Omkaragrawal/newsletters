@@ -24,12 +24,12 @@ A free Pulse excerpt on why Anthropic moved its monorepo off Git onto an interna
 ## Links
 
 - [Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control) — Anthropic's own write-up: merges grew from about 2,500 to over 30,000 a day, so it replaced Git with Scion, a server-centric system that stores changesets on the server, relies on content-addressed tiered caching and sparse or virtual checkouts, and cut infrastructure CPU and memory needs about 200x versus its Git mirrors. A footnote now credits Meta's Mononoke and its Bonsai data model.
-- [Perforce](https://en.wikipedia.org/wiki/Perforce) — Wikipedia entry for the centralised version control system Google used in its early years before building Piper (summary from the article)
+- [Perforce](https://en.wikipedia.org/wiki/Perforce) — Wikipedia's entry on Perforce Software, the Minneapolis company founded in 1995 whose first product was a version control system for large codebases and which has since grown through acquisitions into testing, lifecycle and planning tools.
 - [Sapling at scale](https://sapling-scm.com/docs/scale/overview/) — Sapling's documentation on how it handles monorepos with tens of millions of files and commits and tens of thousands of contributors, the performance work behind that, and "commit cloud" backing up commits automatically.
 - [Anthropic on GitHub](https://github.com/anthropics) — Anthropic's public GitHub organisation, where its community resources (skills, plugins, the Claude Code public repo) still live after the monorepo left Git (summary from the article)
 - [Anthropic copied Mononoke (follow-up)](https://sunshowers.io/posts/anthropic-mononoke-2/) — The Mononoke creator's follow-up post arguing Scion deliberately copied Mononoke, including the Bonsai changeset model, and that the real problem is the missing credit; it notes Anthropic added attribution after the Hacker News discussion.
 - [Mononoke Bonsai data model](https://github.com/facebook/sapling/blob/79071c2a3ea20c36ed71332608535e5801101bba/eden/mononoke/mononoke_types/serialization/bonsai.thrift#L50) — The Thrift definition of Mononoke's Bonsai changeset, the data model Scion is said to closely resemble (summary from the article)
-- [Anthropic's added attribution](https://www.anthropic.com/research/redesigning-source-control#footnote-2) — The footnote Anthropic added to its post crediting Mononoke, only after the public complaint (summary from the article)
+- [Anthropic's added attribution](https://www.anthropic.com/research/redesigning-source-control#footnote-2) — A footnote in Anthropic's post on building its Scion version control system, clarifying that its reference to Sapling means Meta's server component Mononoke and crediting Mononoke with pioneering techniques Scion uses, notably the Bonsai data model.
 
 ## Packages and tools
 

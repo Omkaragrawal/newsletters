@@ -24,7 +24,7 @@ The lead story recaps the week of PHP2Shell, two critical unauthenticated remote
 
 ### PHP2Shell
 
-- [Usage statistics of PHP for websites](https://w3techs.com/technologies/details/pl-php) — W3Techs' survey figures for PHP, which the issue uses to say PHP runs on roughly 70% of websites. (not read: failed)
+- [Usage statistics of PHP for websites](https://w3techs.com/technologies/details/pl-php) — W3Techs' live usage figures for PHP as a server-side language, about two-thirds of sites whose backend is known, with the split across PHP versions, trend charts and examples of well-known PHP sites.
 - [PHP warns admins of two critical flaws, emergency patches coming tomorrow](https://www.bleepingcomputer.com/news/security/php-warns-admins-of-two-critical-flaws-emergency-patches-coming-tomorrow/) — BleepingComputer's report of the PHP team's advance notice of two flaws rated 9.2 that reach back to PHP 5.4. (not read: failed)
 - [Attack surface reduction (Anthropic research)](https://www.anthropic.com/research/attack-surface-reduction) — Anthropic's write-up of running Claude over about 5 million lines of code in 25 open-source projects and finding 493 issues. (not read: failed)
 - [PHP news archive, 21 October 2026](https://www.php.net/archive/2026.php#2026-10-21-5) — PHP's official notice of the 8.5.12, 8.4.27, 8.3.36 and 8.2.35 releases. They fix two remote code execution bugs, one caused by memory corruption when running out of memory and one by stale global state, and the notice says no workaround fully protects you, so update.

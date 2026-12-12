@@ -24,17 +24,17 @@ This podcast write-up with Uber Distinguished Engineer Uday Kiran Medisetty cove
 
 ## Links
 
-- [Podcast episode on YouTube](https://www.youtube.com/watch?v=MDUYSMJmi8A) — The full conversation with Uday Kiran Medisetty, with chapters on DevPods, building for agents, the MCP gateway, the agent skills repo, code review and the changing engineer role. (not read: failed)
+- [Podcast episode on YouTube](https://www.youtube.com/watch?v=MDUYSMJmi8A) — Pragmatic Engineer episode page with Uber Distinguished Engineer Uday Kiran Medisetty on how Uber's developer tooling grew from pre-AI systems to agents wired into code, internal services and engineering knowledge, covering background agents, code review changes, token costs and how productivity is measured, with chapter timestamps.
 
 ### Takeaways
-- [Chronosphere](https://chronosphere.io/) — Observability company built on top of M3DB after Uber open-sourced the metrics store. (not read: failed)
-- [Temporal](https://temporal.io/) — Durable workflow platform that grew out of Uber's open-sourced Cadence engine. (not read: failed)
+- [Chronosphere](https://chronosphere.io/) — Homepage of Chronosphere, an observability platform for Kubernetes and microservices with a telemetry pipeline for collecting and routing data; it notes the company is now part of Palo Alto Networks.
+- [Temporal](https://temporal.io/) — Homepage of Temporal, the open-source durable execution platform whose workflows save state at each step so they can resume after failures, available self-hosted or as Temporal Cloud.
 
 ### References
-- [Bazel](https://opensource.google/projects/bazel) — Google's open-source build system, which comes up in the episode's testing discussion. (not read: failed)
-- [Instinct](https://instinct.com) — Listed among the products mentioned in the episode; the write-up gives no details. (not read: failed)
+- [Bazel](https://opensource.google/projects/bazel) — Google Open Source page for Bazel, the build system Google uses internally for fast, correct builds of client and server software, with extensible custom build rules and links to rule sets for Go, Rust and Apple platforms.
+- [Instinct](https://instinct.com) — Product page for Instinct, a personal assistant you reach by text, phone, messaging apps or its mobile apps that books reservations, reschedules appointments, tracks flights and pays bills, asking for approval before purchases.
 - [Muse](https://ai.meta.com/muse) — Meta's model family, listed among the products mentioned in the episode without further detail. (not read: failed)
-- [Grok Bot](https://x.ai/bot) — xAI product listed among the products mentioned in the episode without further detail. (not read: failed)
+- [Grok Bot](https://grok.com/product/bot) — Product page for Grok Bot, xAI's AI teammates that work inside Slack, Teams and video calls, each with its own cloud computer, teachable workflows and approval gates before sending, spending or deleting.
 
 ## Packages and tools
 

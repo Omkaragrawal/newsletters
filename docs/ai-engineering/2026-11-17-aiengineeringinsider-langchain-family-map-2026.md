@@ -36,7 +36,7 @@ A map of eight "Lang*" tools as of November 2026: what each does, who maintains 
 - [Introducing LangExtract (Google Developers Blog)](https://developers.googleblog.com/en/introducing-langextract-a-gemini-powered-information-extraction-library/) — Google's July 2025 launch of an open-source Python library that turns unstructured text into structured data, maps every extracted value to exact character offsets, and uses few-shot examples and chunking.
 - [IBM to acquire DataStax (The New Stack)](https://thenewstack.io/ibm-to-acquire-datastax-to-boost-watsonx-ai-development/) — News that IBM would buy DataStax and fold its Cassandra database and the Langflow low-code tool into watsonx.
 - [Langflow 1.9 release](https://langflow.org/blog/langflow-1-9) — Release post for Langflow 1.9 with an in-app assistant, a terminal toolkit for versioning and deploying flows, and MCP support for IDEs and coding agents.
-- [Langflow MCP integration](https://www.langflow.org/blog/introducing-mcp-integration-in-langflow) — Langflow's post on MCP support, which the article cites to show flows can both call MCP servers and be exposed as MCP tools. (summary from the article)
+- [Langflow MCP integration](https://www.langflow.org/blog/introducing-mcp-integration-in-langflow) — Langflow's 2025 announcement that it now works both as an MCP client, using existing MCP servers as agent tools, and as an MCP server that exposes your flows as tools and your files as resources to clients like Claude Desktop.
 
 ## Packages and tools
 

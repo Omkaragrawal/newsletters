@@ -22,11 +22,11 @@ An interview with Sean Allen, a Pony language contributor who works on software 
 
 ## Links
 
-- [Sense/Net](https://williamgibson.fandom.com/wiki/Sense/Net) — Fan wiki entry for the media corporation in William Gibson's Neuromancer, which gave a company in Sean's career its name (summary from the article)
-- [CoRecursive podcast](https://corecursive.com/) — The software podcast where Sean previously discussed what makes code beautiful (summary from the article)
+- [Sense/Net](https://williamgibson.fandom.com/wiki/Sense/Net) — A William Gibson wiki entry on Sense/Net, the Neuromancer media consortium whose data library held the Dixie Flatline construct and which dominated the SimStim entertainment business.
+- [CoRecursive podcast](https://corecursive.com/) — The homepage of CoRecursive, Adam Gordon Bell's podcast where each guest tells the story behind a piece of software, with episodes on topics like the birth of Unix and the history of SQLite.
 - [How do I know it's working?](https://www.seantallen.com/posts/how-do-i-know-its-working/) — Sean argues that tests are only one means to the real goal of knowing a system works, so he designs around that question and prefers strong type systems that make whole classes of bugs impossible to write.
-- [Jepsen](https://jepsen.io/) — Kyle Kingsbury's distributed-systems testing work, which made workload-driven correctness checks of databases famous (summary from the article)
-- [Surfing Complexity](https://surfingcomplexity.blog/) — Lorin Hochstein's blog, praised for its detailed breakdowns of public incidents (summary from the article)
+- [Jepsen](https://jepsen.io/) — The homepage of Jepsen, which tests distributed databases, queues and consensus systems against their documented safety claims, publishes free analyses and maintains an open-source testing library.
+- [Surfing Complexity](https://surfingcomplexity.blog/) — Lorin Hochstein's blog on software, complex systems and incident analysis, with posts dissecting public outages and how safety measures and redundancy can create new failure modes.
 
 ## Packages and tools
 
