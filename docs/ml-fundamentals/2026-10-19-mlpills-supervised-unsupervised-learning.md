@@ -5,6 +5,7 @@ date: 2026-10-19
 topic: ml-fundamentals
 tags: [classification, clustering, overfitting, anomaly-detection, evaluation]
 link: "https://mlpills.substack.com/p/issue-144-supervised-and-unsupervised"
+gmail_thread: "1a1536bc512580b1"
 ---
 
 ## Summary
@@ -20,7 +21,18 @@ A fundamentals issue contrasting supervised learning (learning from inputs with 
 - PCA can project many features to two for plotting, but keeps only part of the variance; Isolation Forest flags points that are easy to isolate, and a high anomaly score is a reason to investigate, not a verdict.
 - Before a project, write down the question and the evidence that would convince you the result is useful.
 
+## Links
+
+- [Decision tree video](https://www.youtube.com/watch?v=xJffv0bK0v4) — The author's video on decision trees, linked where the issue explains how a deep tree keeps adding rules until it memorises the training data. (not read: failed)
+- [Supervised Learning and Overfitting](https://www.youtube.com/watch?v=Mwf9LBasyxQ) — Companion video that uses real datasets to show how model complexity changes performance, why overfitting happens and how cross-validation helps pick a model. (not read: failed)
+- [Unsupervised Learning with Real Data](https://www.youtube.com/watch?v=cK_JutRR8M4) — Companion video on a wine dataset covering feature scaling, K-means clustering with labels held back, PCA from 13 features down to two, and Isolation Forest anomaly detection. (not read: failed)
+
 ## Worth learning next
 
 - Time-based cross-validation and leakage pitfalls in production ML features
 - Anomaly detection on service metrics (Isolation Forest vs simple statistical baselines)
+
+## Source
+
+- Issue on the web: https://mlpills.substack.com/p/issue-144-supervised-and-unsupervised
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1536bc512580b1)

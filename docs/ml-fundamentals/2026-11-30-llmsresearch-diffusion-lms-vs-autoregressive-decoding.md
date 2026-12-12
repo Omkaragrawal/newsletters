@@ -5,6 +5,7 @@ date: 2026-11-30
 topic: ml-fundamentals
 tags: [inference, diffusion-models, speculative-decoding, gpu, throughput]
 link: "https://llmsresearch.substack.com/p/when-are-diffusion-language-models"
+gmail_thread: "1a22c8f73ba7be36"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ Diffusion language models commit many tokens per forward pass, and headline numb
 - Roofline rule for a dense model on an H100 (ridge about 295 FLOPs/byte): diffusion beats batched autoregressive decoding only while batch < 295 x tau / L (tau = tokens committed per pass, L = block length); for MoE multiply by roughly total/active parameters.
 - The cleanest results use diffusion to draft and an autoregressive pass to verify.
 
+## Links
+
+- [When Are Diffusion Language Models Actually Faster Than Autoregressive Decoding?](https://llmsresearch.substack.com/p/when-are-diffusion-language-models) — The article itself, which has no outbound links: it checks headline diffusion-LM speeds (DiffusionGemma, Clover-35B, Lafa, DiffResearch) against batch size, baseline strength and task, and derives a roofline rule for when batched autoregressive decoding catches up.
+
+## Packages and tools
+
+- [Hugging Face Transformers](https://github.com/huggingface/transformers) — Model library whose plain greedy generation served as the slow autoregressive baseline in the Lafa and DiffResearch speed claims. · area: ai-llm
+
 ## Worth learning next
 
 - Roofline analysis and why LLM decode is memory-bound; how continuous batching in vLLM/TGI changes the economics.
 - Speculative decoding and multi-token prediction as options when self-hosting models.
+
+## Source
+
+- Issue on the web: https://llmsresearch.substack.com/p/when-are-diffusion-language-models
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a22c8f73ba7be36)

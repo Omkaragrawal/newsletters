@@ -5,6 +5,7 @@ date: 2026-10-20
 topic: system-design
 tags: [recommendation-systems, incident-response, circuit-breaker, graceful-degradation, search]
 link: "https://sdcourse.substack.com/p/day-81-a-recommendation-system-for"
+gmail_thread: "1a1589ba15a37d2b"
 ---
 
 ## Summary
@@ -20,7 +21,21 @@ Day 81 of the hands-on Java system design course builds a service that suggests 
 - Engineer accept/reject feedback updates a confidence score, so poor suggestions fade over time.
 - The recommendation panel sits behind a circuit breaker so it returns empty instead of hanging the incident view.
 
+## Links
+
+- [Day 81: A Recommendation System for Troubleshooting](https://sdcourse.substack.com/p/day-81-a-recommendation-system-for) — The lesson itself; the free part frames incident recommendations as a retrieval problem and defends content-based filtering and 12 hand-built features over collaborative filtering and embeddings, then stops at a paywall before the implementation.
+
+## Packages and tools
+
+- [BERT](https://github.com/google-research/bert) — Named as the 768-dimension embedding model the lesson avoids because its similarity scores are hard to explain in an incident review. · area: ai-llm
+- [Jira](https://www.atlassian.com/software/jira) — Mentioned as one of the places where past incident fixes get buried and lost. · area: utilities
+
 ## Worth learning next
 
 - Cosine-similarity search with pgvector, and when to move to approximate nearest neighbour indexes
 - Circuit breakers and fallbacks for non-critical UI dependencies in a Node.js gateway
+
+## Source
+
+- Issue on the web: https://sdcourse.substack.com/p/day-81-a-recommendation-system-for
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1589ba15a37d2b)

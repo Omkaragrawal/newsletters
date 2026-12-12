@@ -5,6 +5,7 @@ date: 2026-12-04
 topic: ml-fundamentals
 tags: [world-models, ai-research, reinforcement-learning, agents]
 link: "https://llmsresearch.substack.com/p/what-is-a-world-model-and-why-is"
+gmail_thread: "1a24140da44ca8e0"
 ---
 
 ## Summary
@@ -21,7 +22,16 @@ A plain-language explainer of "world models", a term that appeared in about 122 
 - The "inside your chatbot" question: whether LLMs build internal world models from text alone (e.g. the Othello board-representation study) is still debated.
 - Why now: text data is largely exhausted, video models got good enough, and cheap simulators are valuable for training agents; there is also plenty of rebranding.
 
+## Links
+
+- [What Is a World Model, and Why Is Everyone Suddenly Building One?](https://llmsresearch.substack.com/p/what-is-a-world-model-and-why-is) — The article itself, which links to no outside sources apart from a sponsor slot: it defines a world model as a predictor of what happens after an action, traces the idea from Craik (1943) to Ha and Schmidhuber (2018), and sorts current work into five kinds.
+
 ## Worth learning next
 
 - LLM-simulated environments for testing your own agents (mock tools/APIs) before giving them real access.
 - Reinforcement learning basics (environment, policy, reward) as background for agent training papers.
+
+## Source
+
+- Issue on the web: https://llmsresearch.substack.com/p/what-is-a-world-model-and-why-is
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a24140da44ca8e0)

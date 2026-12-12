@@ -5,6 +5,7 @@ date: 2026-10-21
 topic: ai-engineering
 tags: [rag, embeddings, hybrid-search, reranking, evals]
 link: "https://mlpills.substack.com/p/an-animated-guide-to-rag-how-ai-finds"
+gmail_thread: "1a15e69005860eb1"
 ---
 
 ## Summary
@@ -20,7 +21,20 @@ A companion post to an animated video that follows one question ("How many vacat
 - Hybrid search (semantic plus keyword) helps with exact names, codes and jargon; reranking takes a second, closer look at candidate passages.
 - Evaluate separately: did retrieval find the needed evidence, and did generation answer accurately from it? This shows whether the problem is in preparation, search or the final response.
 
+## Links
+
+- [Animated RAG walkthrough video](https://www.youtube.com/watch?v=SjciX4kjeNE) — The companion video the post is built around: it follows the vacation-days question through indexing, retrieval and generation, includes a short Python and LangChain example, and discusses where RAG fits next to long context and fine-tuning. (not read: failed)
+
+## Packages and tools
+
+- [LangChain](https://github.com/langchain-ai/langchain) — Framework for building LLM applications; used for the compact RAG example in the video and the author's written walkthrough. · area: ai-llm
+
 ## Worth learning next
 
 - Building hybrid search (BM25 plus vectors) with Postgres full-text search and pgvector
 - A retrieval-recall eval set for a RAG service, tracked separately from answer quality
+
+## Source
+
+- Issue on the web: https://mlpills.substack.com/p/an-animated-guide-to-rag-how-ai-finds
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a15e69005860eb1)

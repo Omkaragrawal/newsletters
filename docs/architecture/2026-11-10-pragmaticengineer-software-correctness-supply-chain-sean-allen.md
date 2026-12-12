@@ -5,6 +5,7 @@ date: 2026-11-10
 topic: architecture
 tags: [testing, isolation-levels, distributed-systems, supply-chain-security, technical-debt]
 link: "https://newsletter.pragmaticengineer.com/p/software-correctness"
+gmail_thread: "1a1c6022ebe15ab9"
 ---
 
 ## Summary
@@ -19,7 +20,28 @@ An interview with Sean Allen, a Pony language contributor who works on software 
 - Quality should be built in from the start with feedback loops, not added as late CI "gates"; tech debt often never has to be repaid because popular systems get rewritten.
 - There is no simple fix for supply chain attacks, because popular language ecosystems assume packages can be trusted.
 
+## Links
+
+- [Sense/Net](https://williamgibson.fandom.com/wiki/Sense/Net) — Fan wiki entry for the media corporation in William Gibson's Neuromancer, which gave a company in Sean's career its name (summary from the article)
+- [CoRecursive podcast](https://corecursive.com/) — The software podcast where Sean previously discussed what makes code beautiful (summary from the article)
+- [How do I know it's working?](https://www.seantallen.com/posts/how-do-i-know-its-working/) — Sean argues that tests are only one means to the real goal of knowing a system works, so he designs around that question and prefers strong type systems that make whole classes of bugs impossible to write.
+- [Jepsen](https://jepsen.io/) — Kyle Kingsbury's distributed-systems testing work, which made workload-driven correctness checks of databases famous (summary from the article)
+- [Surfing Complexity](https://surfingcomplexity.blog/) — Lorin Hochstein's blog, praised for its detailed breakdowns of public incidents (summary from the article)
+
+## Packages and tools
+
+- [Pony](https://www.ponylang.io/) — Actor-model programming language with a capabilities-based type system for data-race-free concurrency; Sean is a core contributor · area: runtime
+- [Jepsen](https://github.com/jepsen-io/jepsen) — Framework for testing distributed databases for consistency bugs under faults · area: testing
+- [Antithesis](https://antithesis.com/) — Deterministic simulation testing platform where Sean works on software correctness · area: testing
+- [Rust](https://www.rust-lang.org/) — Systems language cited for a type system that rules out whole classes of bugs · area: runtime
+- [OCaml](https://ocaml.org/) — ML-family language mentioned in the discussion of languages built for correctness · area: runtime
+
 ## Worth learning next
 - Property-based testing in Node.js with fast-check, including stateful model-based tests for a service or queue.
 - Writing a Bank Test-style isolation check against Postgres or MySQL and comparing isolation levels.
 - Discriminated unions with exhaustive switch checks in TypeScript to make illegal states unrepresentable.
+
+## Source
+
+- Issue on the web: https://newsletter.pragmaticengineer.com/p/software-correctness
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1c6022ebe15ab9)

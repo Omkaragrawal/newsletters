@@ -4,7 +4,8 @@ source: "newline (fullstack.io)"
 date: 2026-11-13
 topic: ml-fundamentals
 tags: [rlhf, dpo, llm-training, alignment]
-link: ""
+link: "https://www.newline.co/@Dipen/examples-of-reinforcement-learning-in-llm-apps-from-rlhf-to-safer-business-outputs--8aa0f102"
+gmail_thread: "1a1d465df870e015"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Walks through the RLHF pipeline (SFT, human preference pairs, reward model, PPO)
 - Pick RLHF to tune the reward surface, encode complex refusal policies or chase shifting rules; pick DPO to start fast with a stable target.
 - Neither method teaches facts; a model can learn persuasive but wrong answers, so customer-facing bots still need retrieval, eval sets and monitoring.
 
+## Links
+
+- [Examples of Reinforcement Learning in LLM Apps: From RLHF to Safer Business Outputs](https://www.newline.co/@Dipen/examples-of-reinforcement-learning-in-llm-apps-from-rlhf-to-safer-business-outputs--8aa0f102) — The full newline article behind this email; the public page shows only its introduction, which argues that aligning a model to human preferences can matter as much as its size, and it has no outbound links.
+
 ## Worth learning next
 
 - When fine-tuning (SFT/DPO) is worth it versus prompting plus RAG for a backend LLM feature.
 - RLAIF and AI-judged preference data, and their failure modes.
+
+## Source
+
+- Issue on the web: https://www.newline.co/@Dipen/examples-of-reinforcement-learning-in-llm-apps-from-rlhf-to-safer-business-outputs--8aa0f102
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1d465df870e015)

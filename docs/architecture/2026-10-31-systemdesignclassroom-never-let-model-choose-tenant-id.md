@@ -5,6 +5,7 @@ date: 2026-10-31
 topic: architecture
 tags: [multi-tenancy, postgresql, authorization, rag, security]
 link: "https://newsletter.systemdesignclassroom.com/p/never-let-the-model-choose-the-tenant-id"
+gmail_thread: "1a191c8250d2bc5c"
 ---
 
 ## Summary
@@ -21,8 +22,17 @@ The post starts from a real multi-tenant SaaS leak: a refactor moved the tenant 
 - Run cross-tenant break-in tests in CI (log in as A, request every resource of B, including exports and jobs). Put the tenant rules in your coding assistant's instructions, and back them with lint or CI checks.
 - Leaks also happen around the database: caches (the 2023 ChatGPT cache bug), job queues, logs, search, storage, vector stores (OWASP LLM08) and agent tools.
 
+## Links
+
+- [Never Let the Model Choose the tenant_id](https://newsletter.systemdesignclassroom.com/p/never-let-the-model-choose-the-tenant-id) — The article itself, which has no outbound references. It walks from a refactor that leaked every tenant's invoices to how AI assistants, RAG retrieval and agents widen tenant leaks, and argues for pool, bridge and silo tiers with isolation enforced in the database and bound to the authenticated caller.
+
 ## Worth learning next
 
 - PostgreSQL row-level security with a Node.js pool: setting `app.tenant_id` with `SET LOCAL` inside each transaction, and testing that policies cannot be bypassed.
 - Tenant-scoped retrieval in RAG: metadata filters and per-tenant namespaces in vector databases, enforced on the server before ranking.
 - Designing MCP or agent tools that take the tenant from the authenticated session rather than from model-generated arguments.
+
+## Source
+
+- Issue on the web: https://newsletter.systemdesignclassroom.com/p/never-let-the-model-choose-the-tenant-id
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a191c8250d2bc5c)

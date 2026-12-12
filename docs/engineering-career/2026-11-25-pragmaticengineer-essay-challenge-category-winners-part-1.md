@@ -5,6 +5,7 @@ date: 2026-11-25
 topic: engineering-career
 tags: [ai-coding, code-review, engineering-management, coding-agents]
 link: "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge"
+gmail_thread: "1a20f026b75dfb55"
 ---
 
 ## Summary
@@ -20,7 +21,93 @@ Excerpts from winning and runner-up essays in an essay competition on how buildi
 - Small teams describe a split between a few people maintaining the "agentic factory" (CI, data-fetching patterns, design system, dev environments, scheduled agents) and everyone else turning loose specs into features in planning mode.
 - A solo builder's extreme workflow (no specs, no reviews, product-level understanding only) shows what is possible without coordination overhead, and why it does not transfer directly to multi-person orgs.
 
+## Links
+
+### Category 1: what happens when AI writes all the code
+
+- [An engineering manager's crazy year](https://www.manager.dev/newsletter/an-engineering-manager-s-crazy-year) — Winning essay by Anton Zaides, an engineering manager at HoneyBook, on rebuilding his team's workflow three times in a year: classic engineering, then vibe coding, then an in-house AI assistant. Dropping code reviews hurt quality and the team moved off its internal AI tooling to a single-repo setup, which he uses to argue that managers must stay hands-on with code.
+- [Machinists, not tailors](https://pauldambra.dev/2026/10/machinists-not-tailors.html) — Runner-up essay by Paul D'Ambra arguing engineers are becoming "software machinists", with examples of PostHog's deep review agents (summary from the article)
+- [Enjoying software engineering in the age of AI](https://kirahowe.com/2026/oct/20/enjoying-software-engineering-in-the-age-of-ai) — Runner-up essay by Kira Howe on learning to enjoy working alongside AI (summary from the article)
+- [Development evolutions at Devolutions](https://devolutions.net/blog/development-evolutions-at-devolutions/) — Runner-up essay by Marc-André Moreau on how Devolutions became AI-native, including a large migration (summary from the article)
+- [The heart is not flat](https://treatwell.engineering/the-heart-is-not-flat-39ac9a8ce036) — Runner-up essay by Carlo Beschi listing sixteen AI-driven changes in how Treatwell builds software (summary from the article)
+- [From rowing to steering: one year of AI-assisted engineering](https://www.xeo360.com/blog/from-rowing-to-steering-one-year-of-ai-assisted-engineering) — Runner-up essay by Bruno Felix with commit volume and CI data from a year of shifting from writing code to steering agents (summary from the article)
+- [Rebuilding our deterministic tax engine for an AI-native world](https://www.getsphere.com/blog/tax-engine) — Shout-out essay by David Nisenbaum on Sphere rebuilding its tax engine with agents while keeping it deterministic (summary from the article)
+- [A year of contrasts: how software engineering is changing at Pulumi](https://leviblackstone.com/writing/a-year-of-contrasts/) — Shout-out essay by Levi Blackstone on how work at Pulumi changed (summary from the article)
+- [Gradually, then suddenly: from "learn to code" to "coding is solved" and back again](https://www.linkedin.com/pulse/gradually-suddenly-from-learn-code-coding-solved-back-marcell-dietl-hx3ce) — Shout-out essay by Marcell Dietl on why non-functional requirements still need engineers (summary from the article)
+- [What a small team with old code can do with AI (and what it can't, yet)](https://medium.com/@theengineeringcriterion/what-a-small-team-with-old-code-can-do-with-ai-and-what-it-cant-yet-23a273537fb7) — Shout-out essay by Ygor Cardoso on applying AI to a legacy codebase with a small team (summary from the article)
+- [AI transformed the work at Homie](https://abdulosman.com/writing/how-we-use-ai-at-work/) — Shout-out essay by Abdul Osman on rewriting Homie's backend with AI (summary from the article)
+- [The return of a software engineer](https://theknowledgeworker.substack.com/p/the-return-of-a-software-engineer) — Shout-out essay by Victor Zhang on returning to hands-on coding with AI (summary from the article)
+- [10x what?](https://kmaliszewski9.github.io/ai/2026/10/21/10x-what.html) — Shout-out essay by Krzysztof Maliszewski surveying 40 Coralogix engineers on what AI actually multiplied (summary from the article)
+
+### Category 2: solo builders and tiny teams
+
+- [I'm a 100x engineer now!](https://veszelovszki.com/a/tpe/) — Winning essay by David Veszelovszki, who says AI made him roughly 100x faster building the Cmdr macOS file manager, so he spends his time on product and quality while agents write code behind automated checks instead of his reviews. He argues humans should own all user-facing content and is candid about the risks of broad agent access and lost sleep.
+- [Sourcegraph public snapshot](https://github.com/sourcegraph/sourcegraph-public-snapshot) — The archived public Sourcegraph repository David used as a lines-of-code baseline (summary from the article)
+- [Cmdr language and commit graph](https://gitstrata.com/github.com/vdavid/cmdr) — Live gitstrata graph of Cmdr's commits and languages over time (summary from the article)
+- [Cmdr changelog](https://getcmdr.com/changelog/) — Cmdr's changelog, cited for its 1,674 entries (summary from the article)
+- [The AI vampire](https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163) — Steve Yegge's essay on how AI-assisted coding makes sleep feel costly (summary from the article)
+- [Cmdr issues closed on 1 October](https://github.com/vdavid/cmdr/issues?q=is:issue+state:closed+closed:2026-10-01) — The 42 GitHub issues David closed in a single day (summary from the article)
+- [State of engineering 2026](https://mayhul.com/posts/state-of-engineering-2026/) — Runner-up essay by Mayhul Arora on Heartbeat's four-person agentic team and its dev tooling and CI bottlenecks (summary from the article)
+- [How software engineering is changing](https://joshuawarren.com/blog/how-software-engineering-is-changing/) — Runner-up essay by Joshua Warren on running an AI-native "software factory" at Blend Supply (summary from the article)
+- [Sure-why-not-driven development](https://drippa.ai/writing/sure-why-not-driven-development) — Shout-out essay by Marius Maaland on a three-person startup where all code is AI-generated (summary from the article)
+- [Building Bencher in 2026: open source, bootstrapped and agent-pilled](https://bencher.dev/learn/engineering/building-bencher-ai-agents-2026/) — Shout-out essay by Everett Pompeii on building the Bencher benchmarking platform with agents (summary from the article)
+- [I don't miss coding. I missed building](https://parentnode.substack.com/p/i-dont-miss-coding-i-missed-building) — Shout-out essay by Leslie Nguyen on building a personal finance app (summary from the article)
+- [I am the bottleneck. We are](https://bluemind-software.ro/en/i-am-the-bottleneck-we-are/) — Shout-out essay by Bogdan Deaky arguing requirements, not code, are now the bottleneck (summary from the article)
+- [Two years of change: how AI reshaped software engineering at a small company](https://cucumbersome.net/two-years-of-change-how-ai-reshaped-software-engineering-at-a-small-company) — Shout-out essay by Michal Gutowski on solo development at a bootstrapped company (summary from the article)
+- [Great product engineering in the AI era](https://aniravi.com/posts/great-product-engineering-in-the-ai-era/) — Shout-out essay by Anirudh Ravichandra on choosing the right tools as a product engineer (summary from the article)
+- [Building an in-browser MMO trading card game alone](https://battlerlegacytcg.com/blog/building_a_browser_mmo_tcg_alone) — Shout-out essay by Elijah Lee on building an Elixir-based multiplayer game solo (summary from the article)
+- [Engineering with concept art](https://www.wrot.pub/1361f396f268469984f71bbe521215e7) — Shout-out essay by Caer Mistral Sanders on building custom tooling as a solo founder (summary from the article)
+- [How I vibe coded a communication app for my nonverbal child](https://extelligence.substack.com/p/how-software-is-changing) — Shout-out essay by Andrew Peterson on building an app for his son (summary from the article)
+
+### Category 3: reflections on AI
+
+- [The new core skills](https://blog.jacobstechtavern.com/p/the-new-core-skills) — Winning essay by Jacob Bartlett, an iOS engineer at Granola, on a year of running parallel coding agents with verification steps. He argues code is cheap and cognition is the bottleneck, so the key skills are system design, judging what to delegate and managing "knowledge debt".
+- [How software engineering is changing](https://www.dfilipes.dev/posts/how-software-engineering-is-changing/) — Runner-up essay by Daniel Silva on AI as a tool that still needs human taste and practice (summary from the article)
+- [A fountain of slop](https://bencohen.substack.com/p/a-fountain-of-slop) — Runner-up essay by Ben Cohen on software engineering as identity and what has not changed (summary from the article)
+- [How software engineering is changing at F-Secure](https://oliinyk.dev/blog/how-software-engineering-is-changing-at-f-secure/) — Runner-up essay by Max Oliinyk on starting a career as a new grad with AI tools (summary from the article)
+- [Fawziyah A: essay on AI and early-career engineers](https://fawziyahcodes.com/essays/ai-dead/) — Runner-up essay by Fawziyah A on reasons for hope and learning faster with AI early in a career (summary from the article)
+- [How software engineering at Hinge has changed](https://www.bitlog.com/2026/10/23/how-software-engineering-at-hinge-has-changed/) — Shout-out essay by Jacob Voytko on engineering changes at Hinge (summary from the article)
+- [What AI mustn't take from us](https://jachymdvorak.substack.com/p/what-ai-mustnt-take-from-us) — Shout-out essay by Jachym Dvorak on engineering practices worth protecting (summary from the article)
+- [Software engineering in the LLM funhouse](https://engineeringmaturity.substack.com/p/software-engineering-in-the-llm-funhouse) — Shout-out essay by Robert Lopez on going back to first principles (summary from the article)
+- [How checking the math I didn't write is going](https://blog.siawayforward.com/posts/ai-changing-engineering-landscape/) — Shout-out essay by Sia Seko on how data engineering work is changing (summary from the article)
+- [Back to coding after AI](https://vlzda.wtf/2026/10/22/back-to-coding-after-ai/) — Shout-out essay by Vitor Louzada on returning to coding (summary from the article)
+- [In a world of clankers, be a connoisseur](https://www.linkedin.com/pulse/world-clankers-connoisseur-duncan-macquarrie-ezk6e) — Shout-out essay by Duncan MacQuarrie on the hidden costs of AI adoption (summary from the article)
+- [The times they are a-changin': software engineering in the age of agents](https://docs.google.com/document/d/1yF7eeLRlySOxQg3YNuJTjiKZ0jzujk1OaRwESb9LZwI/edit) — Shout-out essay by Emma Gaubert on broadening engineering skills (summary from the article)
+- [On the impact of artificial intelligence on my job and engineering identity](https://tinybigtheory.substack.com/p/on-the-impact-of-artificial-intelligence) — Shout-out essay by Jakub Niemiec on AI's downsides for engineers (summary from the article)
+- [5 new types of failures in AI-native development](https://carlyrector.substack.com/p/5-new-types-of-failures-in-ai-native) — Shout-out essay by Carly Rector on failure modes from leading AI-native projects (summary from the article)
+- [Building a ladder of love (and trust)](https://x.com/maanas/status/2114720498105954689) — Shout-out post by Maanas Sathaye on gradually trusting agents with larger work (summary from the article)
+- [Outsource the work, not the thinking](https://docs.google.com/document/d/1njy8qEX57V3ExOzG4lLO1aIbvQx6m9pnX4I6c6ll13Y/edit) — Shout-out essay by Sara Spagnoletto on opening many more PRs with Antigravity while keeping the thinking human (summary from the article)
+- [The work is changing](https://christinacodes.dev/writing/the-work-is-changing/) — Shout-out essay by Christina Martinez on non-engineers shipping code (summary from the article)
+- [Claude, the new kid in town](https://davekiss.com/blog/claude-the-new-kid-in-town/) — Shout-out essay by Dave Kiss on how Claude changed engineering at Mux (summary from the article)
+
+## Packages and tools
+
+- [Eve](https://vercel.com/eve) — Vercel tool that Anton Zaides' team switched to · area: ai-llm
+- [Weave](https://weaveos.com/) — Engineering analytics tool used for the output charts in Anton Zaides' essay · area: observability
+- [Cmdr](https://getcmdr.com/) — David Veszelovszki's macOS file manager, built mostly by agents · area: utilities
+- [Prvw](https://getprvw.com) — Another of David Veszelovszki's agent-built projects · area: utilities
+- [mtp-rs](https://github.com/vdavid/mtp-rs) — Rust library for the Media Transfer Protocol by David Veszelovszki · area: utilities
+- [smb2](https://github.com/vdavid/smb2) — SMB2 client library project by David Veszelovszki · area: http-networking
+- [gitstrata](https://gitstrata.com/github.com/vdavid/gitstrata) — Tool that charts a repository's commit and language history · area: devops-infra
+- [Oh My Pi](https://github.com/can1357/oh-my-pi) — Agent harness that Joshua Warren built his software factory on · area: ai-llm
+- [Bencher](https://bencher.dev/) — Open-source continuous benchmarking platform · area: testing
+- [Codas](https://www.codas.dev/) — Markdown-like data format Caer Mistral Sanders built · area: utilities
+- [Wrot](https://www.wrot.pub/) — Writing and publishing tool built by Caer Mistral Sanders · area: utilities
+- [Claude Code](https://www.npmjs.com/package/@anthropic-ai/claude-code) — Anthropic's coding agent, the most common tool across the essays · area: ai-llm
+- [GitHub Copilot](https://github.com/features/copilot) — AI coding assistant named in several essays · area: ai-llm
+- [Google Antigravity](https://antigravity.google/) — Google's agentic coding IDE, used in Sara Spagnoletto's essay · area: ai-llm
+- [Lovable](https://lovable.dev/) — AI app builder named in the solo-builder essays · area: ai-llm
+- [Google AI Studio](https://aistudio.google.com/) — Google's browser tool for prototyping with Gemini models · area: ai-llm
+- [Figma](https://www.figma.com/) — Design tool named in the essays · area: frontend-ui
+- [Elixir](https://elixir-lang.org/) — Functional language Elijah Lee built his MMO card game in · area: runtime
+- [Flutter](https://flutter.dev/) — Cross-platform UI toolkit named in the essays · area: frontend-ui
+
 ## Worth learning next
 
 - Designing a review and verification process for agent-written code on a backend team (who reviews, what is automated).
 - Running parallel coding-agent sessions safely: separate checkouts, verification steps, CI gates.
+
+## Source
+
+- Issue on the web: https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a20f026b75dfb55)

@@ -5,6 +5,7 @@ date: 2026-10-27
 topic: llm-usage
 tags: [claude-code, workflows, context-engineering, prompting]
 link: "https://mlpills.substack.com/p/issue-146-build-your-first-ai-workflow"
+gmail_thread: "1a17d1ae0a92f10e"
 ---
 
 ## Summary
@@ -20,7 +21,21 @@ A practical guide to turning a recurring AI-assisted task into a repeatable Clau
 - Prefer verifiable criteria ("label invented examples", "every key claim has a source") over vague ones ("write a good explanation").
 - Evidence rules worth reusing: separate sourced facts from interpretation, never invent citations or numbers, keep drafts separate from approved files and ask before overwriting.
 
+## Links
+
+- [Claude Code workflow video](https://www.youtube.com/watch?v=ymjt2hXvBwg) — The visual walkthrough embedded at the top of the issue that builds the research-brief workflow step by step. (not read: failed)
+- [How Claude remembers your project](https://code.claude.com/docs/en/memory) — Claude Code's documentation on persistent instructions: CLAUDE.md (or AGENTS.md) files you write at project, user or organisation scope, path-scoped rules in .claude/rules/, and auto memory that Claude writes itself from your corrections, plus troubleshooting when instructions are ignored.
+
+## Packages and tools
+
+- [Claude Code](https://www.npmjs.com/package/@anthropic-ai/claude-code) — Anthropic's agentic coding CLI, started with `claude` in the project folder; it reads CLAUDE.md and the workflow files the issue sets up. · area: ai-llm
+
 ## Worth learning next
 
 - Applying the same workflow-file pattern to engineering chores (release notes, incident write-ups, dependency upgrade PRs) in a Node.js repo.
 - Claude Code skills and slash commands as the next step beyond a plain workflow markdown file.
+
+## Source
+
+- Issue on the web: https://mlpills.substack.com/p/issue-146-build-your-first-ai-workflow
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a17d1ae0a92f10e)

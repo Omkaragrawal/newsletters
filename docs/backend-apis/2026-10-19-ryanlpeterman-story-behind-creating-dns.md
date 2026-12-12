@@ -5,6 +5,7 @@ date: 2026-10-19
 topic: backend-apis
 tags: [dns, networking, caching, distributed-systems, ttl]
 link: "https://www.developing.dev/p/e071-paul-mockapetris"
+gmail_thread: "1a1544ede5ad7980"
 ---
 
 ## Summary
@@ -21,7 +22,34 @@ A podcast transcript in which Paul Mockapetris, the inventor of DNS, explains ho
 - DNS hosting is drifting to a few large providers because running it has become complex; for big companies, faster resolution means more revenue.
 - The original DNS RFCs (1983) predate the IETF (first met in 1986); RFCs now range from informational notes to standards-track documents with heavy process.
 
+## Links
+
+- [The Story Behind Creating DNS | Paul Mockapetris (YouTube)](https://www.youtube.com/watch?v=LT4iVeUoL18) — Video version of the roughly 54-minute interview, where Mockapetris walks through why he built DNS, the design choices behind it and how he got into computing.
+- [Domain Name System (Wikipedia)](https://en.wikipedia.org/wiki/Domain_Name_System) — Reference article on the distributed naming service that turns domain names into IP addresses; it credits Mockapetris with the design, introduced in November 1983 and specified in RFCs 1034 and 1035, running on port 53 over UDP and TCP.
+- [ARPANET (Wikipedia)](https://en.wikipedia.org/wiki/ARPANET) — Describes the US Defense Department network started in 1969, the first wide-area packet-switched network with distributed control, whose TCP/IP technology became the Internet's base before it was retired in 1990. Its growing host count is what made one shared hosts file unworkable.
+- [Massachusetts Institute of Technology (Wikipedia)](https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology) — Article on the private research university in Cambridge, Massachusetts, founded in 1861, including its Media Lab founded in 1985; Mockapetris studied physics there and worked with the Architecture Machine Group that became the Media Lab.
+- [Name server (Wikipedia)](https://en.wikipedia.org/wiki/Name_server) — Explains that a name server answers directory lookups by turning names into identifiers such as IP addresses, either as an authoritative server for its zones or as a recursive resolver that caches answers for a set time. In the interview, the first DNS question is always which name server to ask.
+- [Table d'hôte (Wikipedia)](https://en.wikipedia.org/wiki/Table_d'h%C3%B4te) — Explains the restaurant set menu offered at a fixed price, named after the host's shared table at French inns. The newsletter's auto-linker attached it to "host table", so it has nothing to do with the old Internet hosts file.
+- [Root name server (Wikipedia)](https://en.wikipedia.org/wiki/Root_name_server) — Explains that root servers answer for the root zone and refer queries on to each top-level domain's servers; there are 13 logical identities (a to m), a limit from old UDP packet sizes, but anycast spreads them over about 1,950 physical instances. Mockapetris notes there were three at launch.
+- [Bitcoin (Wikipedia)](https://en.wikipedia.org/wiki/Bitcoin) — Article on the cryptocurrency, linked from a joke that early insiders could have hoarded domain names or mined Bitcoin on an old laptop. (summary from the article)
+- [Anguilla (Wikipedia)](https://en.wikipedia.org/wiki/Anguilla) — Overview of the small British Overseas Territory in the Caribbean; it notes that .ai domain fees brought in about US$39 million in 2024, roughly a quarter of government revenue, which is Mockapetris's example of how odd country-code domain economics got.
+- [Artificial intelligence (Wikipedia)](https://en.wikipedia.org/wiki/Artificial_intelligence) — Article on AI, linked where he compares today's hype with the AI wave he saw in the mid-1980s that faded. (summary from the article)
+- [Request for Comments (Wikipedia)](https://en.wikipedia.org/wiki/Request_for_Comments) — Describes the numbered memo series, mostly published by the IETF, which began with RFC 1 in April 1969; each RFC carries one status (informational, experimental, best current practice, standards track or historic) and is never edited after publication. He recalls the early DNS RFCs being simply written and posted.
+- [Internet Engineering Task Force (Wikipedia)](https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force) — Describes the volunteer standards body behind protocols such as TCP/IP, run by working groups on rough consensus and running code, under the Internet Society since 1993; its first meeting was in January 1986 with 21 researchers, three years after the DNS spec.
+- [IBM (Wikipedia)](https://en.wikipedia.org/wiki/IBM) — Article on the Armonk-based technology company founded in 1911, tracing it from punch-card tabulators and mainframes to cloud, AI and quantum work; as a student Mockapetris had a part-time job there with near-unlimited use of a big machine.
+- [Large language model (Wikipedia)](https://en.wikipedia.org/wiki/Large_language_model) — Article on LLMs, linked where he describes modern AI as brute-force trial and error that still gets results. (summary from the article)
+- [SoftBank Group (Wikipedia)](https://en.wikipedia.org/wiki/SoftBank_Group) — Article on the Tokyo investment holding company founded by Masayoshi Son in 1981 as a software distributor, whose 2017 Vision Fund is described as the largest tech-focused venture fund; he tells a story about introducing SoftBank to a startup and how differently such investors think about scale.
+
+## Packages and tools
+
+- [Cloudflare](https://www.cloudflare.com/) — Named as one of the hyperscalers that now host a growing share of the world's DNS, a centralization trend he regrets. · area: http-networking
+
 ## Worth learning next
 
 - How recursive resolvers, TTLs and negative caching interact with Node.js `dns.lookup` versus `dns.resolve`
 - DNS-based service discovery and failover on AWS Route 53 and in Kubernetes CoreDNS
+
+## Source
+
+- Issue on the web: https://www.developing.dev/p/e071-paul-mockapetris
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1544ede5ad7980)

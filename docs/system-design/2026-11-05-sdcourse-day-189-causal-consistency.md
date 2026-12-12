@@ -5,6 +5,7 @@ date: 2026-11-05
 topic: system-design
 tags: [consistency, vector-clocks, replication, distributed-systems]
 link: "https://sdcourse.substack.com/p/day-189-causal-consistency-preserving-837"
+gmail_thread: "1a1ab2f00c9ba813"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Day 189 of the distributed log-processing course builds a five-node key-value st
 - Don't trust a client's dependency context blindly: a node must hold a write until it has actually received the writes it depends on, or other readers could see the reply before the post.
 - Systems like Slack and Discord use causal ordering for threads and audit trails while letting unrelated channels interleave.
 
+## Links
+
+- [Day 189: Causal Consistency — Preserving Cause and Effect Across a Cluster](https://sdcourse.substack.com/p/day-189-causal-consistency-preserving-837) — The lesson itself; the free part explains happened-before with vector clocks, shows the delivery check, and describes holding writes in a pending buffer until their dependencies arrive, then stops at a paywall after the architecture.
+
 ## Worth learning next
 
 - How Kafka's per-partition ordering can provide causal order when related events share a key.
 - MongoDB causally consistent sessions or similar database features.
+
+## Source
+
+- Issue on the web: https://sdcourse.substack.com/p/day-189-causal-consistency-preserving-837
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1ab2f00c9ba813)

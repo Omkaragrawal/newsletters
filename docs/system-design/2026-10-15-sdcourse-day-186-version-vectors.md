@@ -5,6 +5,7 @@ date: 2026-10-15
 topic: system-design
 tags: [vector-clocks, conflict-resolution, dynamo, replication, eventual-consistency]
 link: "https://sdcourse.substack.com/p/day-186-version-vectors-untangling"
+gmail_thread: "1a13ec514a6c1ae7"
 ---
 
 ## Summary
@@ -21,7 +22,24 @@ This lesson in the log-processing course tackles what happens when two nodes acc
 - Clients send back the version context they read, so the server knows what history the new write has seen.
 - Retries routed to a different node during a brief partition are a common way such conflicts arise.
 
+## Links
+
+- [Day 186: Version Vectors — Untangling Who Wrote What, When](https://sdcourse.substack.com/p/day-186-version-vectors-untangling) — The lesson itself; the free part explains why last-write-wins loses data, how version vectors compare and merge, and the three-part architecture (vector logic, a sibling-keeping store, a conflict API), then stops at a paywall before the build steps.
+
+## Packages and tools
+
+- [FastAPI](https://fastapi.tiangolo.com/) — Serves the conflict API: PUT with a client context vector, GET returning one value or siblings, and POST /resolve. · area: web-frameworks
+- [SQLite](https://www.sqlite.org/) — Storage for versioned values and siblings, run in WAL mode like the earlier lessons. · area: databases-orms
+- [Riak](https://github.com/basho/riak) — Key-value store cited as a production user of version vectors with sibling values. · area: databases-orms
+- [Voldemort](https://github.com/voldemort/voldemort) — LinkedIn's Dynamo-style key-value store, another cited user of the same conflict-detection pattern. · area: databases-orms
+- [Amazon DynamoDB](https://aws.amazon.com/dynamodb/) — Mentioned as having used the Dynamo-style approach early on before relying on other conflict handling. · area: databases-orms
+
 ## Worth learning next
 
 - Compare version vectors with CRDTs, which merge automatically, and with the conditional writes DynamoDB uses today.
 - Think about where concurrent writes can happen in your own services (multi-region writes, retries to different pods) and whether last-write-wins is acceptable there.
+
+## Source
+
+- Issue on the web: https://sdcourse.substack.com/p/day-186-version-vectors-untangling
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13ec514a6c1ae7)

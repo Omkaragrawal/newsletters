@@ -5,6 +5,7 @@ date: 2026-11-12
 topic: backend-apis
 tags: [webhooks, circuit-breaker, hmac, timeouts, fault-isolation]
 link: "https://javatsc.substack.com/p/day-85-bot-ecosystem-designing-the"
+gmail_thread: "1a1cd6f09b088f2a"
 ---
 
 ## Summary
@@ -20,7 +21,25 @@ Designs the outbound side of a chat platform's bot API: webhooks for events and 
 - Sign webhooks with HMAC-SHA256 over timestamp + raw body (the Stripe/GitHub shape) and reject old timestamps to block replays.
 - Monitor per-bot circuit state, ack vs deferred vs timeout rates, tail (not mean) delivery latency, and deferred acks that never get a follow-up. Consider per-bot in-flight limits in addition to breakers.
 
+## Links
+
+- [discord-flux-p: day85](https://github.com/sysdr/discord-flux-p/tree/main/day85) — Companion code for the lesson: per-bot circuit breakers held in a BotRegistry, an interaction gateway enforcing a 3-second socket read timeout with deferred follow-ups, HMAC-signed webhooks with replay checks, a good bot and a configurable flaky bot, and a load generator. (not read: failed)
+
+## Packages and tools
+
+- [Spring Boot](https://spring.io/projects/spring-boot) — Java application framework the course contrasts against (each lesson opens with a "Spring Boot trap"). · area: web-frameworks
+- [OpenJDK](https://openjdk.org/) — The open-source Java platform; the labs need a JDK (Java 21+ for the Discord course, JDK 25 for TicketFlow), not just a JRE. · area: runtime
+- [Apache Maven](https://maven.apache.org/) — Java build and dependency tool (3.9+) that the setup and build scripts call. · area: build-tooling
+- [JUnit](https://junit.org/) — Java unit-testing framework; the lesson's verify script runs a JUnit suite. · area: testing
+- [curl](https://curl.se/) — Command-line HTTP client used by the verification script. · area: cli-terminal
+- [Python](https://www.python.org/) — python3 is used by the lesson's verification script. · area: runtime
+
 ## Worth learning next
 
 - Building a webhook delivery service in Node.js with per-tenant queues, retries and HMAC signing.
 - Persisting in-flight interaction/webhook state so it survives restarts.
+
+## Source
+
+- Issue on the web: https://javatsc.substack.com/p/day-85-bot-ecosystem-designing-the
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1cd6f09b088f2a)

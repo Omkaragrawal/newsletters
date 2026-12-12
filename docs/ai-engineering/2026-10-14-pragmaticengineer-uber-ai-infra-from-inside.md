@@ -5,6 +5,7 @@ date: 2026-10-14
 topic: ai-engineering
 tags: [llm-gateway, coding-agents, ai-spend, code-review, developer-productivity, case-study]
 link: "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside"
+gmail_thread: "1a13b6705767b33e"
 ---
 
 ## Summary
@@ -21,7 +22,40 @@ This podcast write-up with Uber Distinguished Engineer Uday Kiran Medisetty cove
 - Engineering work shifts towards building good context for agents, multitasking across parallel tasks, and verifying output.
 - Years of investment in dev environments, service registries and tracing made the agent tooling fast to build: what helps engineers also helps agents.
 
+## Links
+
+- [Podcast episode on YouTube](https://www.youtube.com/watch?v=MDUYSMJmi8A) — The full conversation with Uday Kiran Medisetty, with chapters on DevPods, building for agents, the MCP gateway, the agent skills repo, code review and the changing engineer role. (not read: failed)
+
+### Takeaways
+- [Chronosphere](https://chronosphere.io/) — Observability company built on top of M3DB after Uber open-sourced the metrics store. (not read: failed)
+- [Temporal](https://temporal.io/) — Durable workflow platform that grew out of Uber's open-sourced Cadence engine. (not read: failed)
+
+### References
+- [Bazel](https://opensource.google/projects/bazel) — Google's open-source build system, which comes up in the episode's testing discussion. (not read: failed)
+- [Instinct](https://instinct.com) — Listed among the products mentioned in the episode; the write-up gives no details. (not read: failed)
+- [Muse](https://ai.meta.com/muse) — Meta's model family, listed among the products mentioned in the episode without further detail. (not read: failed)
+- [Grok Bot](https://x.ai/bot) — xAI product listed among the products mentioned in the episode without further detail. (not read: failed)
+
+## Packages and tools
+
+- [M3DB](https://github.com/m3db/m3) — Uber's open-sourced distributed metrics database, built because no vendor handled its load · area: observability
+- [Cadence](https://github.com/cadence-workflow/cadence) — Uber's open-sourced durable workflow engine for long-running, multi-day flows · area: devops-infra
+- [Temporal](https://temporal.io/) — Workflow platform derived from Cadence · area: devops-infra
+- [Chronosphere](https://chronosphere.io/) — Observability platform built on M3DB · area: observability
+- [Claude Code](https://www.npmjs.com/package/@anthropic-ai/claude-code) — Anthropic's terminal coding agent, one of the harnesses Uber's wrapper supports · area: ai-llm
+- [Codex](https://github.com/openai/codex) — OpenAI's coding agent CLI, another supported harness · area: ai-llm
+- [OpenCode](https://opencode.ai/) — Open-source terminal coding agent, also supported by Uber's harness wrapper · area: ai-llm
+- [Jaeger](https://www.jaegertracing.io/) — Distributed tracing system whose data helped build Uber's routing and context graph for agents · area: observability
+- [Bazel](https://bazel.build/) — Google's build system, discussed in the context of testing at scale · area: build-tooling
+- [Apache Thrift](https://thrift.apache.org/) — RPC and IDL framework; Uber's existing Thrift registry sped up its MCP gateway · area: http-networking
+- [Protocol Buffers](https://protobuf.dev/) — Schema and serialisation format whose registry was also reused for the MCP gateway · area: http-networking
+
 ## Worth learning next
 
 - Put an LLM gateway (for example LiteLLM or a small Node.js proxy) in front of model calls in your services to centralise keys, retries, logging and cost per team.
 - Look at Temporal (the successor to Cadence) for durable multi-step workflows that would otherwise need hand-built Kafka consumers and retry state.
+
+## Source
+
+- Issue on the web: https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a13b6705767b33e)

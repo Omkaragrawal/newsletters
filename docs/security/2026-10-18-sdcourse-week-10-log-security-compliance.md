@@ -5,6 +5,7 @@ date: 2026-10-18
 topic: security
 tags: [logging, pii, cryptography, data-privacy, kafka, audit-log]
 link: "https://sdcourse.substack.com/p/week-10-security-and-compliance"
+gmail_thread: "1a14e4a1e410b7f4"
 ---
 
 ## Summary
@@ -21,8 +22,27 @@ This course week treats logs as "a database of secrets": emails in stack traces,
 - Write audit records in their own transaction so a failed action can't roll back the record of that failure.
 - GDPR erasure applies to logs too; bolt-on scrubbers, cron deletes and audit logs tend to conflict unless designed together.
 
+## Links
+
+- [Week 10: Security and Compliance](https://sdcourse.substack.com/p/week-10-security-and-compliance) — The lesson itself; the free part makes the case that logs leak secrets, argues for redaction and envelope encryption at ingest, and explains the AES-GCM, blind-index and single-writer audit-ledger choices before a paywall cuts the retention, erasure and export sections.
+
+## Packages and tools
+
+- [Spring Boot](https://spring.io/projects/spring-boot) — Framework for the single-jar log platform that can run against real infrastructure or fully in-process. · area: web-frameworks
+- [Apache Kafka](https://kafka.apache.org/) — Log transport that should only ever see redacted, encrypted events; the audit ledger uses one partition for a total order. · area: messaging-queues
+- [Redis](https://redis.io/) — One of the backing services the platform runs against. · area: databases-orms
+- [PostgreSQL](https://www.postgresql.org/) — Holds the hash-chained audit ledger and refuses modifications to it. · area: databases-orms
+- [Docker](https://www.docker.com/) — Optional; the platform can also run with no Docker at all. · area: devops-infra
+- [Kibana](https://www.elastic.co/kibana) — Named as the typical log dashboard whose users can read every secret a log contains. · area: observability
+- [Datadog Sensitive Data Scanner](https://www.datadoghq.com/product/sensitive-data-scanner/) — Cited as the same scrub-at-intake approach the lesson takes. · area: security
+
 ## Worth learning next
 
 - Envelope encryption with AWS KMS data keys in a Node.js service
 - Structured log redaction at the logger level (for example pino redact paths)
 - Tamper-evident hash-chained audit tables in PostgreSQL
+
+## Source
+
+- Issue on the web: https://sdcourse.substack.com/p/week-10-security-and-compliance
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a14e4a1e410b7f4)

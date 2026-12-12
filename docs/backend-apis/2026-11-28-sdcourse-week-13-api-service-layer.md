@@ -5,6 +5,7 @@ date: 2026-11-28
 topic: backend-apis
 tags: [api-gateway, rate-limiting, webhooks, multi-tenancy, idempotency]
 link: "https://sdcourse.substack.com/p/week-13-api-and-service-layer"
+gmail_thread: "1a220dc579a22cdc"
 ---
 
 ## Summary
@@ -19,8 +20,28 @@ A course lesson that builds the public API layer for a log platform: a Spring Bo
 - Batch ingest supports PARTIAL (per-item statuses, often HTTP 207) and ATOMIC (all-or-nothing) semantics, with idempotency replay.
 - Webhooks are rows in a deliveries table processed by a worker (PENDING to IN_FLIGHT to DELIVERED or DEAD) with signed payloads, so customer endpoint latency never blocks ingest.
 
+## Links
+
+- [Week 13: API and Service Layer](https://sdcourse.substack.com/p/week-13-api-and-service-layer) — The lesson itself, which has no outbound links; the free preview explains the gateway contract, cost-weighted rate limits, batch consistency modes and queued webhooks, and the rest is for paid subscribers.
+
+## Packages and tools
+
+- [Spring Boot](https://spring.io/projects/spring-boot) — Java framework for the public API gateway · area: web-frameworks
+- [GraphQL](https://graphql.org) — Query API offered beside REST · area: web-frameworks
+- [Apache Kafka](https://kafka.apache.org) — Internal transport clients never touch directly · area: messaging-queues
+- [Redis](https://redis.io) — Holds the distributed token buckets · area: databases-orms
+- [Lua](https://www.lua.org) — Scripting language for the atomic Redis rate-limit script · area: utilities
+- [PostgreSQL](https://www.postgresql.org) — Stores quotas, usage and the webhook deliveries table · area: databases-orms
+- [Amazon CloudWatch Logs](https://aws.amazon.com/cloudwatch/) — Cited as a comparable hosted log API · area: observability
+- [Datadog](https://www.datadoghq.com) — Cited as a comparable hosted log platform · area: observability
+
 ## Worth learning next
 
 - Implementing a cost-weighted token bucket in Node.js with Redis Lua scripts.
 - An outbox-style webhook delivery worker with HMAC signatures, retries and dead-lettering.
 - HTTP 207 Multi-Status responses for partial batch APIs.
+
+## Source
+
+- Issue on the web: https://sdcourse.substack.com/p/week-13-api-and-service-layer
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a220dc579a22cdc)

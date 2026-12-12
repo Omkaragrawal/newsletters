@@ -5,6 +5,7 @@ date: 2026-10-23
 topic: backend-apis
 tags: [notifications, rate-limiting, token-bucket, retries, bounded-queues]
 link: "https://javatsc.substack.com/p/day-80-push-notifications-queuing"
+gmail_thread: "1a1666f940c0f5cf"
 ---
 
 ## Summary
@@ -20,8 +21,30 @@ This lesson of the Discord-in-Java course covers sending push notifications thro
 - Make dead-lettering visible and countable; a silently dropped notification becomes an unexplainable support ticket.
 - Monitor the 429 rate under normal traffic, dead letters by reason, queue rejections and device-token removal spikes, since each points to a different cause.
 
+## Links
+
+- [discord-flux-p: day80](https://github.com/sysdr/discord-flux-p/tree/main/day80) — Companion code for the lesson: the gateway that only enqueues PushJobs, a bounded dispatch queue, a fixed worker pool paced by a token bucket, hand-rolled APNs and FCM stub servers, a dashboard and a load generator that reproduces the naive versus throttled burst numbers. (not read: failed)
+
+## Packages and tools
+
+- [Apple Push Notification service](https://developer.apple.com/documentation/usernotifications) — Apple's push delivery service; the lesson mirrors its 410 Gone (dead token) and 429 (slow down) semantics. · area: messaging-queues
+- [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) — Google's push delivery service; 404 NOT_FOUND marks an unregistered token and 429 means throttle. · area: messaging-queues
+- [Spring Boot](https://spring.io/projects/spring-boot) — Java application framework the course contrasts against (each lesson opens with a "Spring Boot trap"). · area: web-frameworks
+- [OpenJDK](https://openjdk.org/) — The open-source Java platform; the labs need a JDK (Java 21+ for the Discord course, JDK 25 for TicketFlow), not just a JRE. · area: runtime
+- [Apache Maven](https://maven.apache.org/) — Java build and dependency tool (3.9+) that the setup and build scripts call. · area: build-tooling
+- [JUnit](https://junit.org/) — Java unit-testing framework; the lesson's verify script runs a JUnit suite. · area: testing
+- [VisualVM](https://visualvm.github.io/) — JVM monitoring and profiling GUI listed as a prerequisite for watching the worker pool. · area: observability
+- [JConsole](https://docs.oracle.com/javase/8/docs/technotes/guides/management/jconsole.html) — JMX console bundled with the JDK, an alternative to VisualVM for the lab. · area: observability
+- [curl](https://curl.se/) — Command-line HTTP client used by the verification script. · area: cli-terminal
+- [Python](https://www.python.org/) — python3 is used by the lesson's verification script. · area: runtime
+
 ## Worth learning next
 
 - Client-side rate limiting for third-party APIs in Node.js (bottleneck-style limiters, token buckets)
 - Retry with backoff and jitter, and how retries amplify load on an overloaded dependency
 - Building a persistent dead-letter queue with Kafka for failed notification jobs
+
+## Source
+
+- Issue on the web: https://javatsc.substack.com/p/day-80-push-notifications-queuing
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1666f940c0f5cf)

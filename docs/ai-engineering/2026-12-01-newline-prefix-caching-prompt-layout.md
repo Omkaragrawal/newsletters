@@ -4,7 +4,8 @@ source: "newline"
 date: 2026-12-01
 topic: ai-engineering
 tags: [prefix-caching, vllm, kv-cache, prompt-design, inference-latency]
-link: ""
+link: "https://www.newline.co/@Dipen/optimizing-llm-performance-with-prefix-caching--ff1eb6fe"
+gmail_thread: "1a2314f11a7aa821"
 ---
 
 ## Summary
@@ -19,7 +20,21 @@ Explains how prefix caching in LLM serving engines like vLLM reuses the key-valu
 - Reported impact: time to first token for a ~10K-token prompt on Qwen3-32B dropped from 4.3 s cold to 0.6 s cached.
 - Verify with `enable_prefix_caching=True`, timing a cold and a warm request capped at one output token; in production track both request hit rate and the fraction of input tokens served from cache, and watch cache pollution from one-off prompts and duplicate blocks under load.
 
+## Links
+
+- [Optimizing LLM Performance with Prefix Caching](https://www.newline.co/@Dipen/optimizing-llm-performance-with-prefix-caching--ff1eb6fe) — The full newline article behind this email; the public preview says reusing cached attention state for shared prompt openings cuts time to first token and cost, and that cache memory grows with context length. It has no outbound links.
+
+## Packages and tools
+
+- [vLLM](https://github.com/vllm-project/vllm) — LLM serving engine whose block-based prefix caching (enable_prefix_caching=True) reuses KV states for identical prompt openings · area: ai-llm
+- [Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) — Open-weight model used in the reported cold versus warm cache timing (4.3 s versus 0.6 s to first token on a ~10,000-token prompt) · area: ai-llm
+
 ## Worth learning next
 
 - Prompt caching on hosted APIs (Anthropic and OpenAI cache breakpoints and pricing) and how to structure Node.js prompt builders to keep prefixes stable.
 - KV cache memory sizing and paged attention in vLLM for self-hosted inference.
+
+## Source
+
+- Issue on the web: https://www.newline.co/@Dipen/optimizing-llm-performance-with-prefix-caching--ff1eb6fe
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a2314f11a7aa821)

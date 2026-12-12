@@ -5,6 +5,7 @@ date: 2026-10-27
 topic: llm-usage
 tags: [coding-agents, tooling, developer-experience, nodejs, security-releases]
 link: "https://ipenewsletter.substack.com/p/engineering-vs-vibe-coding-where-to-spend-your-budget"
+gmail_thread: "1a17cb3d28f3264c"
 ---
 
 ## Summary
@@ -20,7 +21,59 @@ An indie team's notes on deciding how much engineering rigour each piece of code
 - Concurrent Puppeteer on Node: giving each tab its own browser context raised throughput ~3.3x at 50 tabs (suspected shared HTTP-cache contention).
 - Same-week emergency patches: PHP RCEs (PHP2Shell, no fixes for 8.1 and older), Node.js critical CVEs, and an Indian CA revoking intermediates whose private keys were tiny integers.
 
+## Links
+
+### From the workshop
+
+- [Building effective agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic's guide to agent design for production, linked as the reference for stricter controls such as idempotency and deterministic checks in customer-facing pipelines. (not read: failed)
+- [Momentum as an AI moat (a16z)](https://a16z.com/momentum-as-ai-moat/) — Andreessen Horowitz argues that once code generation is a commodity, momentum and distribution become the lasting advantage. (not read: failed)
+
+### The agent-ready checklist
+
+- [The CLI Spec](https://cli-agent-spec.github.io/) — A specification for command-line tools that agents can drive, including non-interactive flags in place of prompts. (not read: failed)
+- [Agent-Native CLI principles](https://agentfirstcli.github.io/) — Principles for building CLIs that work for agents in background terminals. (not read: failed)
+- [Command Line Interface Guidelines](https://clig.dev/) — A widely cited open guide to CLI design, including machine-readable output modes. (not read: failed)
+- [Don't rewrite your CLI for agents (Microsoft)](https://developer.microsoft.com/blog/dont-rewrite-your-cli-for-agents/) — Guidance on adapting existing CLIs for agents, for example with JSON output. (not read: failed)
+- [RFC 8628: OAuth 2.0 Device Authorization Grant](https://www.rfc-editor.org/rfc/rfc8628) — The standard for signing in on devices without a local browser, which the issue recommends for CLIs used in cloud sandboxes. (not read: failed)
+
+### Bits and bytes
+
+- [PHP security releases, 21 October 2026](https://www.php.net/archive/2026.php#2026-10-21-5) — PHP's notice of the releases that fix the two PHP2Shell remote code execution bugs and its advice that updating is the only full fix.
+- [The internet goes on high alert after discovery of 8 compromised TLS certs](https://arstechnica.com/security/2026/10/the-internet-goes-on-high-alert-after-discovery-of-8-compromised-tls-certs/) — Ars Technica on eMudhra revoking eight intermediate CA certificates whose private keys were tiny numbers. (not read: failed)
+- [eMudhra exits global digital certificates business](https://www.reuters.com/legal/litigation/indian-firm-emudhra-exits-global-digital-certificates-business-after-2026-10-22/) — Reuters on the certificate authority leaving the business after the incident. (not read: failed)
+- [Node.js October 2026 security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases) — The Node.js project's notice of patched critical CVEs released the same day. (not read: failed)
+- [Anthropic donates Agent Skills to the Agentic AI Foundation](https://mixed-news.com/en/anthropic-agent-skills-agentic-ai-foundation/) — Report on Anthropic handing the SKILL.md standard for packaging agent knowledge and workflows to the Linux Foundation's agentic AI group. (not read: failed)
+- [DeepSeek opens its in-house search engine to developers](https://www.searchenginejournal.com/deepseek-opens-its-in-house-search-engine-to-developers/) — Search Engine Journal on DeepSeek's new Search API and its unexplained claim to filter "GEO manipulation". (not read: failed)
+- [Major US banks are locking out AI agents that log in with customer credentials](https://the-decoder.com/major-us-banks-are-locking-out-ai-agents-that-log-in-with-customer-credentials/) — Report on large banks blocking or limiting third-party agents after finding them inside customer accounts. (not read: failed)
+- [TorchTPU: running PyTorch natively on TPUs](https://developers.googleblog.com/en/torchtpu-running-pytorch-natively-on-tpus-at-google-scale/) — Google's announcement of an open-source PyTorch backend for TPUs, with custom kernels, a compile cache, torch.compile support and distributed training. (not read: failed)
+
+## Packages and tools
+
+- [nodemailer](https://www.npmjs.com/package/nodemailer) — Node.js email client library; it can keep working with a managed relay's SMTP credentials instead of being replaced · area: http-networking
+- [Amazon SES](https://aws.amazon.com/ses/) — AWS's email sending service, one of the models' top three picks · area: http-networking
+- [Resend](https://www.npmjs.com/package/resend) — Transactional email API client, one of the models' top three picks · area: http-networking
+- [Postmark](https://www.npmjs.com/package/postmark) — Transactional email API client, one of the models' top three picks · area: http-networking
+- [Puppeteer](https://www.npmjs.com/package/puppeteer) — Headless Chrome automation for Node.js; a featured post found a separate browser context per tab sped up concurrent work about 3.3x · area: testing
+- [Lovable](https://lovable.dev) — AI app builder that runs agents in cloud sandboxes · area: ai-llm
+- [Bolt](https://bolt.new) — AI app builder in the browser · area: ai-llm
+- [Base44](https://base44.com) — AI app builder named among the tools that took over the prompt-to-app market · area: ai-llm
+- [Replit](https://replit.com) — Cloud IDE with an AI app-building agent · area: ai-llm
+- [Claude Code](https://code.claude.com) — Anthropic's coding agent, whose background terminals cannot answer interactive prompts · area: ai-llm
+- [Cursor](https://cursor.com) — AI code editor, also unable to answer interactive prompts in background terminals · area: ai-llm
+- [Vercel](https://vercel.com) — Serverless hosting platform where outbound SMTP is awkward, so HTTP email APIs fit better · area: devops-infra
+- [Cloudflare Workers](https://workers.cloudflare.com) — Edge runtime that favours stateless HTTP calls over SMTP connections · area: devops-infra
+- [AWS Lambda](https://aws.amazon.com/lambda/) — Serverless functions where persistent SMTP pools are a poor fit · area: devops-infra
+- [PHP](https://www.php.net) — Patched two actively exploited remote code execution flaws; versions 8.1 and older get no fix · area: runtime
+- [Node.js](https://nodejs.org) — Shipped patches for critical CVEs the same week · area: runtime
+- [Agent Skills](https://github.com/anthropics/skills) — The SKILL.md format for giving agents packaged knowledge and workflows, now under the Linux Foundation · area: ai-llm
+- [TorchTPU](https://developers.googleblog.com/en/torchtpu-running-pytorch-natively-on-tpus-at-google-scale/) — New open-source (Apache 2.0) PyTorch backend for Google TPUs · area: ai-llm
+
 ## Worth learning next
 
 - Designing Node.js CLIs that are safe for agents: idempotent init, `--json`, non-interactive auth via device flow.
 - Email delivery pipelines: SES with bounce/complaint SNS webhooks feeding a suppression list.
+
+## Source
+
+- Issue on the web: https://ipenewsletter.substack.com/p/engineering-vs-vibe-coding-where-to-spend-your-budget
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a17cb3d28f3264c)

@@ -5,6 +5,7 @@ date: 2026-12-03
 topic: system-design
 tags: [two-phase-commit, distributed-transactions, consistency, partitioning]
 link: "https://sdcourse.substack.com/p/day-193-cross-partition-transactions"
+gmail_thread: "1a23b0dacaad5e4f"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ A course lesson on making a multi-key write all-or-nothing across partitions wit
 - The crashes that matter: a participant dying after voting YES (must honour the promise on restart) and a coordinator dying after deciding (participants hold locks until the decision is recovered).
 - Example invariant workload: moving quota between tiers while the total stays fixed.
 
+## Links
+
+- [Day 193: Cross-Partition Transactions](https://sdcourse.substack.com/p/day-193-cross-partition-transactions) — The lesson itself, which has no outbound links; the free preview explains two-phase commit (credited to Jim Gray's 1978 notes) and the decision-log commit point, and the recovery and dashboard parts are for paid subscribers.
+
 ## Worth learning next
 
 - Why most microservice systems use sagas and the transactional outbox instead of 2PC, and when 2PC is still right.
 - How Postgres `PREPARE TRANSACTION` works and its operational risks (orphaned prepared transactions).
+
+## Source
+
+- Issue on the web: https://sdcourse.substack.com/p/day-193-cross-partition-transactions
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a23b0dacaad5e4f)

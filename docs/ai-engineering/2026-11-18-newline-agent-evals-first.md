@@ -4,7 +4,8 @@ source: "newline"
 date: 2026-11-18
 topic: ai-engineering
 tags: [ai-agents, evals, llm-as-judge, ci, observability]
-link: ""
+link: "https://www.newline.co/@Dipen/how-to-build-ai-agents-write-evals-first-code-second--e25819a8"
+gmail_thread: "1a1ee93562d0f3b9"
 ---
 
 ## Summary
@@ -20,7 +21,16 @@ Argues that an agent's polite final answer is a weak signal: it can hide retry l
 - Gate CI on pass rate only once scoring is stable; quarantine flaky or ambiguous cases with a note instead of deleting them, to keep the baseline valid.
 - Turn production guardrail hits (latency or token budgets exceeded) into new eval cases.
 
+## Links
+
+- [How to Build AI Agents: Write Evals First, Code Second](https://www.newline.co/@Dipen/how-to-build-ai-agents-write-evals-first-code-second--e25819a8) — The full newline article behind this email; the public preview says to build a small eval set from real failures before adding agent complexity and to organise evals in a five-column grid, and it has no outbound links.
+
 ## Worth learning next
 
 - Building a trace-based eval harness for a Node.js agent with OpenTelemetry spans per tool call.
 - Idempotency keys on agent tool calls to prevent duplicate side effects.
+
+## Source
+
+- Issue on the web: https://www.newline.co/@Dipen/how-to-build-ai-agents-write-evals-first-code-second--e25819a8
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a1ee93562d0f3b9)

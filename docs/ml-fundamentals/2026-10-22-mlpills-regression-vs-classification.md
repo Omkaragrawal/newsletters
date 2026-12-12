@@ -5,6 +5,7 @@ date: 2026-10-22
 topic: ml-fundamentals
 tags: [classification, evaluation, model-evaluation, statistics]
 link: "https://mlpills.substack.com/p/issue-145-regression-and-classification"
+gmail_thread: "1a162c010b7fcf3b"
 ---
 
 ## Summary
@@ -19,7 +20,17 @@ A fundamentals issue on the difference between regression (predicting a quantity
 - Accuracy misleads with imbalanced classes (1% fraud means "always genuine" scores 99%); use precision, recall, and check calibration if the probabilities themselves drive decisions.
 - Zero-heavy targets (many customers spend nothing) can be modelled as a two-part model: a purchase classifier times a spend regressor for buyers.
 
+## Links
+
+- [Regression vs classification explainer video](https://www.youtube.com/watch?v=4vjsQ_PMuT8) — The video embedded at the top of the issue that explains the difference between predicting a quantity and predicting a category. (not read: failed)
+- [Supervised Learning and Overfitting](https://www.youtube.com/watch?v=Mwf9LBasyxQ) — The author's broader introduction to how models learn from labelled examples and why strong training results may not carry over to new data. (not read: failed)
+
 ## Worth learning next
 
 - Precision/recall trade-offs and threshold tuning for a fraud or anomaly flag in a payments backend.
 - Probability calibration (reliability curves) before using model scores in business rules.
+
+## Source
+
+- Issue on the web: https://mlpills.substack.com/p/issue-145-regression-and-classification
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a162c010b7fcf3b)

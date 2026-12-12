@@ -5,6 +5,7 @@ date: 2026-12-07
 topic: ml-fundamentals
 tags: [llm-training, reinforcement-learning, mixture-of-experts, distillation, context-window]
 link: "https://www.developing.dev/p/e078-charlie-oneill"
+gmail_thread: "1a250d372b690def"
 ---
 
 ## Summary
@@ -21,7 +22,28 @@ A podcast transcript where a co-head of model training at an inference company g
 - Effective context length is limited by quadratic attention cost, KV cache memory traffic, and scarce truly long training sequences; models train at ~16K tokens and extend gradually.
 - Off-policy imitation (SFT) on an already-formed model causes catastrophic forgetting; on-policy RL is far less destructive, which matters for continual learning.
 
+## Links
+
+- [Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O'Neill (YouTube)](https://www.youtube.com/watch?v=dyeea15BcH8) — Video version of the primer on LLM training stages, RL on verifiable tasks, attention and FlashAttention, mixture-of-experts, distillation, context length and continual learning. (not read: failed)
+- [OpenAI (Wikipedia)](https://en.wikipedia.org/wiki/OpenAI) — Article on the AI lab founded as a nonprofit in 2015, now a public benefit corporation behind ChatGPT, the GPT models and Codex; the episode cites GPT-3 as proof that scale kept paying off and notes that ChatGPT's early writing style revealed where its human preference labels came from.
+- [Geoffrey Hinton (Wikipedia)](https://en.wikipedia.org/wiki/Geoffrey_Hinton) — Biography of the neural-network pioneer who helped popularise backpropagation in a 1986 paper and won the 2018 Turing Award and 2024 Nobel Prize in Physics; the episode credits him with the backpropagation idea still used to update weights.
+- [DeepSeek (Wikipedia)](https://en.wikipedia.org/wiki/DeepSeek) — Article on the Chinese AI lab founded in 2023 and owned by the hedge fund High-Flyer, known for open-weight models such as R1 and the V-series and for its mixture-of-experts work; O'Neill praises its co-design of model shape with the hardware it runs on.
+- [Anthropic (Wikipedia)](https://en.wikipedia.org/wiki/Anthropic) — Article on the AI company founded in 2021 by former OpenAI staff including Dario and Daniela Amodei, maker of the Claude models and Claude Code; the episode discusses how a lab can distil a strong internal model into its released ones using both tokens and probabilities.
+
+## Packages and tools
+
+- [PyTorch](https://pytorch.org/) — The framework he uses to explain what a model is: a script defining the forward pass, with weights loaded at runtime. · area: ai-llm
+- [FlashAttention](https://github.com/Dao-AILab/flash-attention) — Tiled attention kernel that splits the attention computation into blocks to cut memory traffic, explained in the attention section. · area: ai-llm
+- [@anthropic-ai/claude-code](https://www.npmjs.com/package/@anthropic-ai/claude-code) — Coding agent he cites when talking about how compaction made long sessions practical. · area: ai-llm
+- [Cursor](https://cursor.com/) — AI code editor, his example of a vertical product that a frontier lab can later compete with directly. · area: ai-llm
+- [Baseten](https://www.baseten.co/) — Inference platform where he is co-head of model training. · area: ai-llm
+
 ## Worth learning next
 
 - KV cache size and attention cost as drivers of LLM API pricing and latency for long prompts.
 - When to use fine-tuning or distillation vs prompting and RAG in a product.
+
+## Source
+
+- Issue on the web: https://www.developing.dev/p/e078-charlie-oneill
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a250d372b690def)

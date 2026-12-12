@@ -5,6 +5,7 @@ date: 2026-12-02
 topic: ml-fundamentals
 tags: [mixture-of-experts, llm, inference, model-architecture]
 link: "https://llmsresearch.substack.com/p/what-is-mixture-of-experts"
+gmail_thread: "1a236cedace147b6"
 ---
 
 ## Summary
@@ -21,7 +22,16 @@ A plain-language explainer of mixture-of-experts (MoE) models: the feed-forward 
 - Catch 2: routers collapse onto favourite experts; fixes include auxiliary load-balancing losses or DeepSeek's per-expert bias nudging. Overflowing tokens may skip a layer's experts.
 - Name decoding: Qwen3-235B-A22B means 235B total, 22B active; Mixtral 8x7B is about 47B total, 13B active.
 
+## Links
+
+- [What Is Mixture of Experts?](https://llmsresearch.substack.com/p/what-is-mixture-of-experts) — The article itself, which links to no outside sources apart from a sponsor slot: a plain-language walk through routers, experts, total versus active parameters, the memory and load-balancing catches, and how to read MoE model names.
+
 ## Worth learning next
 
 - How MoE affects self-hosting choices (GPU memory sizing, expert parallelism in vLLM).
 - Comparing cost/latency of MoE vs dense models behind your LLM API calls.
+
+## Source
+
+- Issue on the web: https://llmsresearch.substack.com/p/what-is-mixture-of-experts
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a236cedace147b6)

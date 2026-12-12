@@ -5,6 +5,7 @@ date: 2026-10-30
 topic: system-design
 tags: [system-design, interview-prep, distributed-systems, resilience, caching]
 link: "https://pragmaticengineers.substack.com/p/28-system-design-concepts-to-learn"
+gmail_thread: "1a18c99e5f29f276"
 ---
 
 ## Summary
@@ -21,8 +22,24 @@ A reference of 28 system design concepts, each explained as the failure it preve
 - Sagas replace cross-service ACID with local transactions plus compensating actions, run by orchestration or choreography.
 - Resilience: rate limiting needs a fail-open or fail-closed decision for when its store is down. Circuit breakers need a fallback. Backoff needs jitter. Timeouts need a budget across the call chain. Bulkheads split pools per dependency, and graceful degradation keeps nice-to-have features off the critical path.
 
+## Links
+
+- [28 System Design Concepts to Learn](https://pragmaticengineers.substack.com/p/28-system-design-concepts-to-learn) — The post's only outbound links point to the author's companion newsletter, so this bullet stands for the article itself: 28 concepts grouped into scaling, data, consistency, messaging and resilience, each framed as the failure it prevents, how it works and the follow-up question interviewers ask.
+
+## Packages and tools
+
+- [Redis](https://redis.io/) — In-memory store named for shared session state, distributed locks and rate-limit counters. · area: databases-orms
+- [Memcached](https://memcached.org/) — Distributed cache named as a consistent-hashing user. · area: databases-orms
+- [Apache ZooKeeper](https://zookeeper.apache.org/) — Coordination service used for leader election, quorum and distributed locks. · area: devops-infra
+- [etcd](https://etcd.io/) — Raft-based key-value store named for consensus and leases. · area: devops-infra
+
 ## Worth learning next
 
 - Kafka delivery semantics in practice: producer idempotence, transactions and idempotent consumers in Node.js (KafkaJS) for effectively-exactly-once processing.
 - Resilience in Node.js services: timeouts with AbortController, retries with jittered backoff, and a circuit-breaker library such as opossum.
 - Running leader election and distributed locks on Kubernetes using etcd-backed Lease objects.
+
+## Source
+
+- Issue on the web: https://pragmaticengineers.substack.com/p/28-system-design-concepts-to-learn
+- Email: [open in Gmail](https://mail.google.com/mail/u/0/#all/1a18c99e5f29f276)
