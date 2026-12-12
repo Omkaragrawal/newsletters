@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-165 notes, newest first.
+214 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -31,6 +31,54 @@
 | 2026-10-15 | [Node Weekly #644: The NodeConf EU 2026 talks are online](../nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md) | Node Weekly | `node-weekly` `nodejs-releases` `aws-lambda` `websockets` `performance` |
 | 2026-10-14 | [Bytes: A Eulogy for Deno](../nodejs/2026-10-14-bytes-eulogy-for-deno.md) | Bytes | `bytes` `nodejs` `javascript-ecosystem` `typescript` |
 | 2026-10-13 | [Ryan Dahl: 'Why reimplement Node? It works.'](../nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md) | JavaScript Weekly | `javascript-weekly` `nodejs` `nodejs-releases` `aws-lambda` `security-releases` `websockets` |
+| 2024-06-25 | [Node Weekly #537: Should Node make ES modules easier to use?](../nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md) | Node Weekly | `node-weekly` `es-modules` `nodejs-releases` `set-methods` `rate-limiting` `state-of-js` |
+| 2024-06-18 | [Node Weekly #536: A snapshot of what's new in Node](../nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md) | Node Weekly | `node-weekly` `nodejs-releases` `snapshot-testing` `npm` `dual-publishing` `regex-security` |
+| 2024-06-11 | [Node Weekly #535: Leaky timeouts](../nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md) | Node Weekly | `node-weekly` `memory-leaks` `testing` `ipc` `uuid` `feature-flags` |
+| 2024-06-04 | [Node Weekly #534: The newest Node.js runtime features](../nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md) | Node Weekly | `node-weekly` `nodejs-features` `performance-hooks` `testing` `llm` `worker-threads` |
+| 2024-05-21 | [Node Weekly #533: The Node.js Advocacy Ambassador program?](../nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md) | Node Weekly | `node-weekly` `nodejs-releases` `pagination` `background-jobs` `web-scraping` `documentation` |
+| 2024-05-14 | [Node Weekly #532: Running other processes from Node, but better](../nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md) | Node Weekly | `node-weekly` `child-processes` `hot-module-replacement` `graphql` `server-sent-events` `nodejs-releases` |
+| 2024-05-07 | [Node Weekly #531: Node 22.1, now with even more performance](../nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md) | Node Weekly | `node-weekly` `nodejs-releases` `version-managers` `express` `authentication` `bun` |
+| 2024-04-30 | [Node Weekly #530: Node.js 22 has entered the building](../nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md) | Node Weekly | `node-weekly` `nodejs-releases` `node-22` `es-modules` `typescript` `v8` |
+| 2024-04-23 | [Node Weekly #529: node --run send_newsletter](../nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md) | Node Weekly | `node-weekly` `streams` `task-runner` `pnpm` `oauth` `edge-computing` |
+| 2024-04-16 | [Node Weekly #528: What Node's contributors have been discussing](../nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md) | Node Weekly | `node-weekly` `collaboration-summit` `profiling` `security-releases` `cli-tools` `performance` |
+| 2024-04-09 | [Node Weekly #527: zx 8.0 for better Node scripting](../nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md) | Node Weekly | `node-weekly` `shell-scripting` `security-releases` `bun` `deno` `testing` |
+| 2024-03-26 | [Node Weekly #526: Node gets a redesign (and a documentary)](../nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md) | Node Weekly | `node-weekly` `nodejs-website` `npm` `corepack` `postgres` `performance` |
+| 2024-03-19 | [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](../nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md) | Node Weekly | `node-weekly` `es-modules` `typescript` `worker-threads` `data-validation` `deno` |
+| 2024-03-12 | [Node Weekly #524: Node 21.7 and TypeScript 5.4](../nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md) | Node Weekly | `node-weekly` `nodejs-releases` `typescript` `cli-tools` `supply-chain-security` `benchmarking` |
+| 2024-03-05 | [Node Weekly #523: A new (small) Express.js release appears](../nodejs/2024-03-05-node-weekly-523-new-small-express-release.md) | Node Weekly | `node-weekly` `express` `jsr` `package-registries` `orm` `webassembly` |
+| 2024-02-20 | [Node Weekly #521: To npm, or not to (include) npm?](../nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md) | Node Weekly | `node-weekly` `corepack` `npm` `security-releases` `vector-search` `shell-scripting` |
+| 2024-02-06 | [Node Weekly #520: An open SaaS boilerplate app](../nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md) | Node Weekly | `node-weekly` `web-frameworks` `cli-tools` `supply-chain-security` `vector-search` `security-releases` |
+| 2024-01-30 | [Node Weekly #519: Adonis v6](../nodejs/2024-01-30-node-weekly-519-adonis-v6.md) | Node Weekly | `node-weekly` `web-frameworks` `npm` `supply-chain-security` `typescript` `git-hooks` |
+| 2024-01-23 | [Node Weekly #518: Neural network chess](../nodejs/2024-01-23-node-weekly-518-neural-network-chess.md) | Node Weekly | `node-weekly` `api-design` `cryptography` `testing` `npm` `environment-variables` |
+| 2024-01-16 | [Node Weekly #517: npm by the numbers](../nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md) | Node Weekly | `node-weekly` `npm` `nodejs-releases` `benchmarking` `testing` `memory-leaks` |
+| 2024-01-09 | [Node Weekly #516: The latest npm registry shenanigans](../nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `benchmarking` `orm` `linting` |
+| 2023-12-19 | [Node Weekly #515: The ten top Node Weekly links of 2023](../nodejs/2023-12-19-node-weekly-515-top-links-2023.md) | Node Weekly | `node-weekly` `year-in-review` `best-practices` `performance` `debugging` `testing` |
+| 2023-12-12 | [Node Weekly #514: V8's garbage collection and three JIT compilers](../nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md) | Node Weekly | `node-weekly` `v8` `garbage-collection` `configuration` `regex` `vscode` |
+| 2023-12-05 | [Node Weekly #513: 100,000 stars within reach for Node](../nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md) | Node Weekly | `node-weekly` `nodejs-releases` `electron` `biome` `playwright` `pnpm` |
+| 2023-11-28 | [Node Weekly #512: Issue 2 to the power of 9](../nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md) | Node Weekly | `node-weekly` `nodejs-releases` `websockets` `bun` `aws` `authentication` |
+| 2023-11-21 | [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](../nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md) | Node Weekly | `node-weekly` `aws-lambda` `typescript` `es-modules` `serverless` `v8` |
+| 2023-11-14 | [Node Weekly #510: Milo: A new HTTP parser for Node?](../nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md) | Node Weekly | `node-weekly` `cli-apps` `http-parser` `bun` `test-runner` `code-formatting` |
+| 2023-11-07 | [Node Weekly #509: Sizing up your images with Sindre](../nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md) | Node Weekly | `node-weekly` `security` `image-processing` `langchain` `deno` `heroku` |
+| 2023-10-31 | [Node Weekly #508: ES module autodetection coming to Node](../nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md) | Node Weekly | `node-weekly` `es-modules` `nodejs-releases` `lts` `npm-security` `express` |
+| 2023-10-24 | [Node Weekly #507: Taking Node to the JVM](../nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md) | Node Weekly | `node-weekly` `java-interop` `yarn` `release-lines` `npm-scripts` `image-processing` |
+| 2023-10-17 | [Node Weekly #506: Node.js 21 released](../nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md) | Node Weekly | `node-weekly` `nodejs-releases` `event-loop` `performance` `llm` `security-releases` |
+| 2023-10-10 | [Node Weekly #505: Testing perfection for Node?](../nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md) | Node Weekly | `node-weekly` `testing` `cms` `benchmarks` `security` `cli-apps` |
+| 2023-10-03 | [Node Weekly #504: Node 20 gets faster, approaches LTS status](../nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md) | Node Weekly | `node-weekly` `npm-provenance` `npm-security` `nodejs-releases` `compression` `orm` |
+| 2023-09-26 | [Node Weekly #503: Polyfills gone rogue](../nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md) | Node Weekly | `node-weekly` `polyfills` `dependencies` `github-actions` `fetch-api` `orm` |
+| 2023-09-19 | [Node Weekly #502: Does Node need a mascot of its own?](../nodejs/2023-09-19-node-weekly-502-node-need-mascot.md) | Node Weekly | `node-weekly` `nodejs-releases` `bun` `security` `sqlite` `testing` |
+| 2023-09-12 | [Node Weekly #501: You can run GitHub Gists with npx](../nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md) | Node Weekly | `node-weekly` `bun` `runtimes` `orm` `node-16-eol` `job-queues` |
+| 2023-09-05 | [Node Weekly #500: Node v20.6.0 released with .env support](../nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md) | Node Weekly | `node-weekly` `dotenv` `nodejs-releases` `rust` `docker` `node-16-eol` |
+| 2023-08-29 | [Node Weekly #499: .env support coming to Node](../nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md) | Node Weekly | `node-weekly` `dotenv` `docker` `security-releases` `reference-architecture` `openai` |
+| 2023-08-08 | [Node Weekly #498: Let's create some dependency graphs](../nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md) | Node Weekly | `node-weekly` `dependency-graphs` `testing` `security-releases` `image-processing` `electron` |
+| 2023-08-01 | [Node Weekly #497: Opening up the Node.js toolbox](../nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md) | Node Weekly | `node-weekly` `package-discovery` `v8` `cli-apps` `npm-security` `full-stack-frameworks` |
+| 2023-07-25 | [Node Weekly #496: The Node.js best practices list gets a 2023 update](../nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md) | Node Weekly | `node-weekly` `best-practices` `nodejs-releases` `npm-security` `cli-apps` `llm` |
+| 2023-07-18 | [Node Weekly #495: Automating code updates with codemods](../nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md) | Node Weekly | `node-weekly` `codemods` `prisma` `package-managers` `test-runner` `security` |
+| 2023-07-11 | [Node Weekly #494: Simple tests for dark scenarios](../nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md) | Node Weekly | `node-weekly` `testing` `mock-timers` `vector-databases` `npm-security` `worker-threads` |
+| 2023-07-04 | [Node Weekly #493: Deno wants us to ditch CommonJS](../nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md) | Node Weekly | `node-weekly` `es-modules` `commonjs` `npm-security` `test-runner` `regex` |
+| 2023-06-27 | [Node Weekly #492: Why Node permissions are experimental for now](../nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md) | Node Weekly | `node-weekly` `permission-model` `security-releases` `sql-query-builder` `e2e-testing` |
+| 2023-06-20 | [Node Weekly #491: Getting under Node's skin](../nodejs/2023-06-20-node-weekly-491-getting-under-nodes-skin.md) | Node Weekly | `node-weekly` `security-releases` `event-loop` `supply-chain-security` `worker-threads` |
+| 2023-06-13 | [Node Weekly #490: Let's get debugging](../nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md) | Node Weekly | `node-weekly` `debugging` `nodejs-releases` `server-sent-events` `github-actions` |
+| 2023-06-06 | [Node Weekly #489: Hands on with Node's new built-in test runner](../nodejs/2023-06-06-node-weekly-489-hands-on-built-in-test-runner.md) | Node Weekly | `node-weekly` `test-runner` `node-modules` `supply-chain-security` `opentelemetry` |
 | 2023-05-30 | [Node Weekly #488: All the ways to use Postgres from Node](../nodejs/2023-05-30-node-weekly-488-ways-to-use-postgres-from-node.md) | Node Weekly | `node-weekly` `postgres` `orm` `fastify` `http-security` |
 | 2023-05-23 | [Node Weekly #487: Node.js 20 is fast(er)](../nodejs/2023-05-23-node-weekly-487-nodejs-20-is-faster.md) | Node Weekly | `node-weekly` `performance` `benchmarks` `supply-chain-security` `sql` |
 | 2023-05-16 | [Node Weekly #486: MS's new tool for digging deep into V8](../nodejs/2023-05-16-node-weekly-486-ms-tool-digging-into-v8.md) | Node Weekly | `node-weekly` `performance` `v8` `testing` `messaging-queues` |
@@ -52,6 +100,7 @@
 | 2023-01-19 | [Node Weekly #470: We're going on a memory leak hunt](../nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md) | Node Weekly | `node-weekly` `memory-leaks` `debugging` `background-jobs` `blue-green` |
 | 2023-01-12 | [Node Weekly #469: Comparing Node.js job schedulers](../nodejs/2023-01-12-node-weekly-469-comparing-nodejs-job-schedulers.md) | Node Weekly | `node-weekly` `nodejs-releases` `job-scheduler` `background-jobs` `npm` |
 | 2023-01-05 | [Node Weekly #468: Music to our ears](../nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md) | Node Weekly | `node-weekly` `nodejs` `sqlite` `npm` `desktop-apps` |
+| 2022-12-15 | [Node Weekly #467: The best of Node Weekly in 2022](../nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md) | Node Weekly | `node-weekly` `year-in-review` `best-practices` `testing` `supply-chain-security` |
 | 2022-12-08 | [Node Weekly #466: The official npm site gets a code explorer](../nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `prisma` `testing` `openai` |
 | 2022-12-01 | [Node Weekly #465: Lots of Electron news](../nodejs/2022-12-01-node-weekly-465-lots-of-electron-news.md) | Node Weekly | `node-weekly` `electron` `nodejs-releases` `aws-lambda` `sandboxing` |
 | 2022-11-24 | [Node Weekly #464: An npm package naming pitfall](../nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md) | Node Weekly | `node-weekly` `aws-lambda` `npm` `testing` `sqlite` |

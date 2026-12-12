@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-53 notes, newest first.
+54 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -14,6 +14,7 @@
 | 2026-12-04 | [Community Wisdom – December 2026](../engineering-career/2026-12-04-refactoring-community-wisdom-december.md) | Refactoring | `engineering-leadership` `simplification` `ai-agents` `team-practices` |
 | 2026-12-03 | [The Pulse: Is Amazon's writing culture collapsing because of AI?](../engineering-career/2026-12-03-pragmaticengineer-amazon-writing-culture-ai.md) | The Pragmatic Engineer | `engineering-culture` `technical-writing` `ai-adoption` `decision-making` |
 | 2026-12-01 | [How to Learn a New Tech Stack Without Watching 40 Hours of Tutorials](../engineering-career/2026-12-01-dglearning-learn-new-tech-stack-build-first.md) | Cracking the Tech Interview | `learning` `new-tech-stack` `documentation` `deliberate-practice` |
+| 2026-12-01 | [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](../engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md) | DEV Community | `ai-code-review` `coding-agents` `burnout` `agent-evals` `multi-agent` `digest` |
 | 2026-11-30 | [Human PRs, repetitions, and weekly readings!](../engineering-career/2026-11-30-refactoring-human-prs-repetitions-weekly-readings.md) | Refactoring | `code-review` `ai-coding` `developer-productivity` `pull-requests` |
 | 2026-11-30 | [Ex-OpenAI Eng Lead: Building Sora, IG's Algorithm, Career Growth & Promos](../engineering-career/2026-11-30-ryanlpeterman-thomas-dimson-sora-ig-career.md) | Developing Dev | `career-growth` `recommendation-systems` `influence` `ai-coding` |
 | 2026-11-29 | [How to Expand Your Leadership Range as an Engineering Leader](../engineering-career/2026-11-29-gregorojstersek-expand-leadership-range.md) | Engineering Leadership | `leadership` `engineering-management` `management-styles` |

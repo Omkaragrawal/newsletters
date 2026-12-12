@@ -1,6 +1,6 @@
 # Tags
 
-[ab-testing](#ab-testing) (1) · [abortcontroller](#abortcontroller) (1) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (4) · [admin-panels](#admin-panels) (1) · [adr](#adr) (2) · [agent-design](#agent-design) (4) · [agent-evals](#agent-evals) (6) · [agent-harness](#agent-harness) (10) · [agent-memory](#agent-memory) (17) · [agent-metrics](#agent-metrics) (1) · [agent-observability](#agent-observability) (1) · [agent-payments](#agent-payments) (1) · [agent-permissions](#agent-permissions) (1) · [agent-security](#agent-security) (3) · [agent-skills](#agent-skills) (4) · [agentic-rag](#agentic-rag) (4) · [agents](#agents) (34) · [agents-md](#agents-md) (3) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (11) · [ai-agents](#ai-agents) (27) · [ai-assisted-coding](#ai-assisted-coding) (6) · [ai-assisted-development](#ai-assisted-development) (9) · [ai-code-review](#ai-code-review) (3) · [ai-coding](#ai-coding) (13) · [ai-collaboration](#ai-collaboration) (1) · [ai-cost](#ai-cost) (4) · [ai-engineering](#ai-engineering) (1) · [ai-infrastructure](#ai-infrastructure) (3) · [ai-news](#ai-news) (2) · [ai-product](#ai-product) (1) · [ai-productivity](#ai-productivity) (1) · [ai-refactoring](#ai-refactoring) (1) · [ai-research](#ai-research) (4) · [ai-security](#ai-security) (2) · [ai-spend](#ai-spend) (4) · [ai-training](#ai-training) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (1) · [alignment](#alignment) (2) · [amazon-bedrock](#amazon-bedrock) (1) · [android](#android) (1) · [ann](#ann) (1) · [anomaly-detection](#anomaly-detection) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (10) · [api-documentation](#api-documentation) (1) · [api-gateway](#api-gateway) (7) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (1) · [apis](#apis) (1) · [architecture](#architecture) (3) · [architecture-decisions](#architecture-decisions) (4) · [architecture-docs](#architecture-docs) (2) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (3) · [aspnet](#aspnet) (1) · [async](#async) (1) · [async-await](#async-await) (1) · [async-hooks](#async-hooks) (3) · [at-least-once](#at-least-once) (3) · [ats-parsing](#ats-parsing) (1) · [audit-log](#audit-log) (1) · [audit-logs](#audit-logs) (1) · [authentication](#authentication) (10) · [authorization](#authorization) (11) · [automation](#automation) (1) · [avro](#avro) (4) · [aws](#aws) (12) · [aws-lambda](#aws-lambda) (16) · [b-tree](#b-tree) (2) · [background-jobs](#background-jobs) (4) · [backlog](#backlog) (1) · [backoff](#backoff) (2) · [backpressure](#backpressure) (7) · [backups](#backups) (1) · [bare-metal](#bare-metal) (1) · [base62](#base62) (1) · [batching](#batching) (8) · [benchmarking](#benchmarking) (4) · [benchmarks](#benchmarks) (2) · [best-practices](#best-practices) (1) · [binary-formats](#binary-formats) (1) · [bitmasks](#bitmasks) (1) · [bittorrent](#bittorrent) (1) · [bloom-filters](#bloom-filters) (2) · [blue-green](#blue-green) (3) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (2) · [bpe](#bpe) (1) · [browser-ai](#browser-ai) (1) · [browser-automation](#browser-automation) (4) · [build-caching](#build-caching) (2) · [build-trap](#build-trap) (1) · [bulkhead](#bulkhead) (1) · [bun](#bun) (3) · [burnout](#burnout) (1) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (8) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (3) · [cache-stampede](#cache-stampede) (1) · [caching](#caching) (25) · [canary-deployment](#canary-deployment) (4) · [capacity-estimation](#capacity-estimation) (4) · [capacity-planning](#capacity-planning) (3) · [career](#career) (3) · [career-growth](#career-growth) (17) · [cascading-failure](#cascading-failure) (2) · [case-study](#case-study) (22) · [cassandra](#cassandra) (1) · [cdc](#cdc) (5) · [cdn](#cdn) (4) · [certificate-pinning](#certificate-pinning) (1) · [chain-of-thought](#chain-of-thought) (2) · [chaos-engineering](#chaos-engineering) (2) · [checkpointing](#checkpointing) (2) · [child-process](#child-process) (1) · [child-processes](#child-processes) (1) · [chunking](#chunking) (2) · [ci](#ci) (5) · [ci-cd](#ci-cd) (11) · [circuit-breaker](#circuit-breaker) (7) · [circuit-breakers](#circuit-breakers) (1) · [classification](#classification) (6) · [claude-api](#claude-api) (1) · [claude-code](#claude-code) (12) · [cli](#cli) (2) · [cli-tools](#cli-tools) (11) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [cloudflare-workers](#cloudflare-workers) (1) · [clustering](#clustering) (2) · [cockroachdb](#cockroachdb) (1) · [code-coverage](#code-coverage) (1) · [code-injection](#code-injection) (3) · [code-quality](#code-quality) (1) · [code-review](#code-review) (24) · [coding-agents](#coding-agents) (66) · [coding-challenge](#coding-challenge) (5) · [cold-start](#cold-start) (2) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (1) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [concurrency](#concurrency) (9) · [conference-talks](#conference-talks) (1) · [conflict-resolution](#conflict-resolution) (4) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (4) · [consensus](#consensus) (4) · [consistency](#consistency) (12) · [consistent-hashing](#consistent-hashing) (5) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [context-engineering](#context-engineering) (16) · [context-management](#context-management) (1) · [context-switching](#context-switching) (1) · [context-window](#context-window) (3) · [continuous-batching](#continuous-batching) (3) · [contract-testing](#contract-testing) (1) · [contracting](#contracting) (1) · [control-plane](#control-plane) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (1) · [corepack](#corepack) (1) · [cost-optimization](#cost-optimization) (9) · [cqrs](#cqrs) (4) · [crdt](#crdt) (3) · [crewai](#crewai) (2) · [cron](#cron) (2) · [crud](#crud) (1) · [crypto](#crypto) (1) · [cryptography](#cryptography) (4) · [csp](#csp) (1) · [csrf](#csrf) (2) · [css](#css) (1) · [cvss](#cvss) (1) · [dark-patterns](#dark-patterns) (1) · [data-engineering](#data-engineering) (1) · [data-loss](#data-loss) (1) · [data-modeling](#data-modeling) (4) · [data-pipelines](#data-pipelines) (5) · [data-privacy](#data-privacy) (3) · [data-processing](#data-processing) (1) · [data-residency](#data-residency) (2) · [data-structures](#data-structures) (3) · [data-validation](#data-validation) (1) · [database-internals](#database-internals) (1) · [databases](#databases) (6) · [dataloader](#dataloader) (1) · [ddd](#ddd) (1) · [deadlocks](#deadlocks) (1) · [debugging](#debugging) (11) · [decision-making](#decision-making) (3) · [decision-records](#decision-records) (1) · [decoding](#decoding) (2) · [deduplication](#deduplication) (1) · [deepseek](#deepseek) (2) · [definition-of-done](#definition-of-done) (1) · [deliberate-practice](#deliberate-practice) (3) · [deno](#deno) (8) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (2) · [dependency-management](#dependency-management) (1) · [deployments](#deployments) (4) · [design-patterns](#design-patterns) (4) · [design-review](#design-review) (3) · [desktop-apps](#desktop-apps) (2) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [developer-experience](#developer-experience) (5) · [developer-hardware](#developer-hardware) (1) · [developer-productivity](#developer-productivity) (13) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (1) · [digest](#digest) (29) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (5) · [distributed-locks](#distributed-locks) (2) · [distributed-systems](#distributed-systems) (25) · [distributed-transactions](#distributed-transactions) (3) · [dns](#dns) (6) · [docker](#docker) (9) · [docker-compose](#docker-compose) (1) · [docker-desktop](#docker-desktop) (1) · [document-parsing](#document-parsing) (2) · [documentation](#documentation) (3) · [domain-modelling](#domain-modelling) (3) · [dpo](#dpo) (2) · [duckdb](#duckdb) (1) · [durability](#durability) (3) · [durable-execution](#durable-execution) (8) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [edge-computing](#edge-computing) (3) · [electron](#electron) (10) · [embeddings](#embeddings) (11) · [end-of-life](#end-of-life) (2) · [engineering-culture](#engineering-culture) (8) · [engineering-leadership](#engineering-leadership) (10) · [engineering-management](#engineering-management) (16) · [engineering-practices](#engineering-practices) (4) · [engineering-productivity](#engineering-productivity) (1) · [error-handling](#error-handling) (8) · [es-modules](#es-modules) (6) · [eslint](#eslint) (1) · [esm](#esm) (5) · [etcd](#etcd) (3) · [evals](#evals) (32) · [evaluation](#evaluation) (7) · [event-driven](#event-driven) (6) · [event-loop](#event-loop) (5) · [event-sourcing](#event-sourcing) (1) · [eventual-consistency](#eventual-consistency) (8) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [express](#express) (8) · [failure-detection](#failure-detection) (1) · [falkordb](#falkordb) (1) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (1) · [fanout](#fanout) (1) · [fastify](#fastify) (9) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (5) · [feature-flags](#feature-flags) (4) · [fencing-tokens](#fencing-tokens) (1) · [fetch](#fetch) (1) · [fetch-api](#fetch-api) (3) · [file-io](#file-io) (2) · [file-system](#file-system) (1) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (12) · [finops](#finops) (2) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (1) · [flow-control](#flow-control) (1) · [formal-methods](#formal-methods) (1) · [formal-verification](#formal-verification) (5) · [framework](#framework) (1) · [frameworks](#frameworks) (2) · [frontend-frameworks](#frontend-frameworks) (2) · [fuzzing](#fuzzing) (1) · [garbage-collection](#garbage-collection) (3) · [gguf](#gguf) (1) · [git](#git) (1) · [github-actions](#github-actions) (2) · [google-cloud](#google-cloud) (2) · [google-sheets](#google-sheets) (1) · [gossip](#gossip) (4) · [governance](#governance) (3) · [gpu](#gpu) (21) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (1) · [graph-database](#graph-database) (1) · [graph-rag](#graph-rag) (1) · [graphql](#graphql) (5) · [graphrag](#graphrag) (4) · [grpc](#grpc) (7) · [grpo](#grpo) (4) · [guardrails](#guardrails) (11) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (2) · [hapi](#hapi) (2) · [hashing](#hashing) (2) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (1) · [headless-cms](#headless-cms) (1) · [heartbeats](#heartbeats) (3) · [hiring](#hiring) (1) · [hmac](#hmac) (1) · [hnsw](#hnsw) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (2) · [http](#http) (5) · [http-caching](#http-caching) (2) · [http-client](#http-client) (2) · [http-clients](#http-clients) (2) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (2) · [http3](#http3) (3) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (6) · [hybrid-search](#hybrid-search) (4) · [id-generation](#id-generation) (1) · [idempotency](#idempotency) (25) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [import-maps](#import-maps) (1) · [incident-management](#incident-management) (1) · [incident-response](#incident-response) (17) · [incidents](#incidents) (1) · [indexing](#indexing) (5) · [inference](#inference) (14) · [inference-latency](#inference-latency) (3) · [inference-serving](#inference-serving) (4) · [influence](#influence) (5) · [infrastructure-as-code](#infrastructure-as-code) (3) · [instruction-tuning](#instruction-tuning) (1) · [integration-testing](#integration-testing) (1) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (62) · [interviews](#interviews) (1) · [ipv6](#ipv6) (3) · [isolation-levels](#isolation-levels) (3) · [javascript](#javascript) (8) · [javascript-ecosystem](#javascript-ecosystem) (5) · [javascript-weekly](#javascript-weekly) (5) · [jitter](#jitter) (1) · [job-market](#job-market) (1) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (7) · [job-scheduler](#job-scheduler) (2) · [job-scheduling](#job-scheduling) (3) · [json](#json) (1) · [json-rpc](#json-rpc) (2) · [json-schema](#json-schema) (1) · [junior-developers](#junior-developers) (1) · [jvm](#jvm) (3) · [jwt](#jwt) (6) · [kafka](#kafka) (33) · [kafka-connect](#kafka-connect) (3) · [kafka-streams](#kafka-streams) (5) · [key-management](#key-management) (1) · [key-value-store](#key-value-store) (1) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (6) · [kubernetes](#kubernetes) (19) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (28) · [langchain](#langchain) (1) · [langgraph](#langgraph) (5) · [latency](#latency) (17) · [layered-architecture](#layered-architecture) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (4) · [leadership](#leadership) (11) · [lean](#lean) (2) · [learning](#learning) (6) · [leases](#leases) (3) · [least-privilege](#least-privilege) (2) · [legacy-migration](#legacy-migration) (4) · [leveling](#leveling) (1) · [linux](#linux) (7) · [linux-kernel](#linux-kernel) (1) · [llm](#llm) (8) · [llm-apis](#llm-apis) (3) · [llm-as-judge](#llm-as-judge) (9) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (11) · [llm-enrichment](#llm-enrichment) (1) · [llm-evals](#llm-evals) (2) · [llm-evaluation](#llm-evaluation) (2) · [llm-fundamentals](#llm-fundamentals) (7) · [llm-gateway](#llm-gateway) (3) · [llm-inference](#llm-inference) (32) · [llm-models](#llm-models) (1) · [llm-observability](#llm-observability) (2) · [llm-routing](#llm-routing) (9) · [llm-security](#llm-security) (1) · [llm-serving](#llm-serving) (3) · [llm-testing](#llm-testing) (1) · [llm-training](#llm-training) (11) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (7) · [load-shedding](#load-shedding) (3) · [load-testing](#load-testing) (1) · [local-ai](#local-ai) (2) · [local-llm](#local-llm) (1) · [local-llms](#local-llms) (5) · [locking](#locking) (2) · [logging](#logging) (12) · [logs](#logs) (1) · [long-context](#long-context) (2) · [looped-models](#looped-models) (3) · [lora](#lora) (5) · [lost-update](#lost-update) (1) · [low-code](#low-code) (1) · [lsm-tree](#lsm-tree) (3) · [lsm-trees](#lsm-trees) (1) · [lts](#lts) (1) · [lts-releases](#lts-releases) (2) · [machine-unlearning](#machine-unlearning) (1) · [management-styles](#management-styles) (1) · [mcp](#mcp) (22) · [membership](#membership) (1) · [memory-bandwidth](#memory-bandwidth) (4) · [memory-leaks](#memory-leaks) (3) · [memory-limits](#memory-limits) (1) · [mentoring](#mentoring) (5) · [message-queues](#message-queues) (5) · [messaging-queues](#messaging-queues) (1) · [metrics](#metrics) (1) · [microservices](#microservices) (13) · [migration](#migration) (7) · [migrations](#migrations) (6) · [mixture-of-experts](#mixture-of-experts) (9) · [mlops](#mlops) (3) · [model-architecture](#model-architecture) (4) · [model-evaluation](#model-evaluation) (2) · [model-parallelism](#model-parallelism) (2) · [model-routing](#model-routing) (4) · [model-selection](#model-selection) (6) · [model-serving](#model-serving) (2) · [modular-monolith](#modular-monolith) (5) · [mongodb](#mongodb) (5) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (3) · [monolith](#monolith) (4) · [monorepos](#monorepos) (2) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (15) · [multi-tenancy](#multi-tenancy) (6) · [multimodal](#multimodal) (3) · [multiplier](#multiplier) (3) · [mvcc](#mvcc) (4) · [mysql](#mysql) (5) · [n-plus-one](#n-plus-one) (3) · [n8n](#n8n) (1) · [nat64](#nat64) (1) · [native-addons](#native-addons) (5) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (4) · [networking](#networking) (11) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [nextjs](#nextjs) (1) · [nginx](#nginx) (3) · [node-18](#node-18) (2) · [node-fetch](#node-fetch) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (2) · [node-releases](#node-releases) (2) · [node-weekly](#node-weekly) (143) · [nodejs](#nodejs) (11) · [nodejs-core](#nodejs-core) (2) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (53) · [nosql](#nosql) (1) · [notifications](#notifications) (2) · [npm](#npm) (37) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (1) · [npm-security](#npm-security) (8) · [ntp](#ntp) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [oauth](#oauth) (5) · [object-storage](#object-storage) (1) · [observability](#observability) (19) · [oidc](#oidc) (3) · [on-call](#on-call) (2) · [oncall](#oncall) (1) · [onnx](#onnx) (1) · [open-models](#open-models) (4) · [open-source](#open-source) (2) · [open-source-debugging](#open-source-debugging) (1) · [openai](#openai) (1) · [openapi](#openapi) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (5) · [optimistic-concurrency](#optimistic-concurrency) (1) · [oracle-cloud](#oracle-cloud) (2) · [orm](#orm) (8) · [orms](#orms) (4) · [outages](#outages) (2) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (2) · [overengineering](#overengineering) (1) · [overfitting](#overfitting) (2) · [overthinking](#overthinking) (1) · [package-managers](#package-managers) (1) · [packaging](#packaging) (1) · [pagination](#pagination) (2) · [pair-programming](#pair-programming) (1) · [parallelism](#parallelism) (2) · [partitioning](#partitioning) (5) · [patching](#patching) (6) · [payments](#payments) (7) · [pdf-parsing](#pdf-parsing) (1) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (23) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-profiling](#performance-profiling) (1) · [pgvector](#pgvector) (4) · [phishing](#phishing) (1) · [php](#php) (4) · [pii](#pii) (2) · [playwright](#playwright) (2) · [pods](#pods) (1) · [polling](#polling) (1) · [portfolio](#portfolio) (1) · [positional-encoding](#positional-encoding) (1) · [post-quantum](#post-quantum) (1) · [post-quantum-cryptography](#post-quantum-cryptography) (2) · [postgres](#postgres) (30) · [postgresql](#postgresql) (5) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (4) · [primary-keys](#primary-keys) (1) · [prisma](#prisma) (3) · [privacy](#privacy) (2) · [probability](#probability) (1) · [process-management](#process-management) (1) · [product-design](#product-design) (1) · [product-management](#product-management) (1) · [product-thinking](#product-thinking) (1) · [productivity](#productivity) (1) · [profiling](#profiling) (1) · [prometheus](#prometheus) (1) · [promotion](#promotion) (3) · [prompt-caching](#prompt-caching) (14) · [prompt-design](#prompt-design) (3) · [prompt-engineering](#prompt-engineering) (3) · [prompt-injection](#prompt-injection) (10) · [prompt-optimization](#prompt-optimization) (1) · [prompting](#prompting) (10) · [property-based-testing](#property-based-testing) (1) · [protestware](#protestware) (1) · [protobuf](#protobuf) (1) · [protocol-design](#protocol-design) (1) · [pub-sub](#pub-sub) (3) · [public-speaking](#public-speaking) (1) · [pull-requests](#pull-requests) (1) · [puppeteer](#puppeteer) (2) · [python](#python) (4) · [q-learning](#q-learning) (1) · [qlora](#qlora) (1) · [quality](#quality) (1) · [quantization](#quantization) (10) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (1) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (4) · [quic](#quic) (4) · [quorum](#quorum) (5) · [quotas](#quotas) (1) · [rabbitmq](#rabbitmq) (1) · [race-conditions](#race-conditions) (1) · [raft](#raft) (3) · [rag](#rag) (38) · [rate-limiting](#rate-limiting) (12) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (1) · [react](#react) (1) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (1) · [real-time](#real-time) (1) · [reasoning](#reasoning) (1) · [reasoning-models](#reasoning-models) (2) · [rebalancing](#rebalancing) (5) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (3) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [redis](#redis) (11) · [redis-streams](#redis-streams) (1) · [refactoring](#refactoring) (5) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (7) · [relevance](#relevance) (1) · [reliability](#reliability) (9) · [remix](#remix) (1) · [replication](#replication) (18) · [reranking](#reranking) (5) · [reservations](#reservations) (1) · [resilience](#resilience) (15) · [resiliency](#resiliency) (1) · [rest](#rest) (3) · [resumes](#resumes) (1) · [retries](#retries) (14) · [retrieval](#retrieval) (7) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (3) · [rfc-7807](#rfc-7807) (1) · [rlhf](#rlhf) (8) · [rocksdb](#rocksdb) (2) · [root-cause-analysis](#root-cause-analysis) (1) · [row-level-security](#row-level-security) (1) · [runtime-validation](#runtime-validation) (1) · [rust](#rust) (19) · [rust-addons](#rust-addons) (1) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (2) · [sandboxing](#sandboxing) (5) · [scalability](#scalability) (12) · [scaling-laws](#scaling-laws) (3) · [schema-evolution](#schema-evolution) (4) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [schema-validation](#schema-validation) (1) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [secrets-management](#secrets-management) (8) · [security](#security) (13) · [security-news](#security-news) (3) · [security-operations](#security-operations) (3) · [security-releases](#security-releases) (27) · [self-healing](#self-healing) (1) · [self-improving-agents](#self-improving-agents) (1) · [self-play](#self-play) (1) · [semantic-caching](#semantic-caching) (2) · [semantic-layer](#semantic-layer) (1) · [serialization](#serialization) (2) · [server-sent-events](#server-sent-events) (1) · [serverless](#serverless) (19) · [service-discovery](#service-discovery) (4) · [service-mesh](#service-mesh) (2) · [sessions](#sessions) (2) · [shadow-traffic](#shadow-traffic) (2) · [sharding](#sharding) (8) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (2) · [sidecar](#sidecar) (1) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [sink-connector](#sink-connector) (1) · [small-models](#small-models) (2) · [softmax](#softmax) (2) · [software-factory](#software-factory) (3) · [spec-driven-development](#spec-driven-development) (3) · [speculative-decoding](#speculative-decoding) (9) · [split-brain](#split-brain) (1) · [spring-boot](#spring-boot) (1) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (6) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (7) · [sre](#sre) (3) · [sse](#sse) (1) · [staff-engineer](#staff-engineer) (3) · [staff-plus](#staff-plus) (1) · [state-management](#state-management) (1) · [state-stores](#state-stores) (1) · [static-analysis](#static-analysis) (1) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (3) · [stomp](#stomp) (1) · [storage-engines](#storage-engines) (2) · [strangler-fig](#strangler-fig) (2) · [stream-processing](#stream-processing) (1) · [streaming](#streaming) (3) · [streams](#streams) (2) · [structured-extraction](#structured-extraction) (1) · [structured-output](#structured-output) (7) · [supply-chain](#supply-chain) (4) · [supply-chain-security](#supply-chain-security) (37) · [sycophancy](#sycophancy) (2) · [system-design](#system-design) (7) · [system-design-interview](#system-design-interview) (25) · [task-runners](#task-runners) (1) · [tdd](#tdd) (2) · [team-practices](#team-practices) (3) · [team-workflows](#team-workflows) (1) · [tech-lead](#tech-lead) (5) · [technical-debt](#technical-debt) (2) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (3) · [telegram](#telegram) (1) · [telemetry](#telemetry) (1) · [terraform](#terraform) (2) · [test-time-compute](#test-time-compute) (3) · [testcontainers](#testcontainers) (2) · [testing](#testing) (42) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-modeling](#threat-modeling) (1) · [three-tier-architecture](#three-tier-architecture) (1) · [throughput](#throughput) (3) · [thundering-herd](#thundering-herd) (4) · [time](#time) (1) · [timeouts](#timeouts) (7) · [tls](#tls) (9) · [tls-certificates](#tls-certificates) (1) · [token-bucket](#token-bucket) (6) · [token-cost](#token-cost) (2) · [token-costs](#token-costs) (2) · [token-optimization](#token-optimization) (1) · [tokenization](#tokenization) (5) · [tool-calling](#tool-calling) (7) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (5) · [tool-use](#tool-use) (2) · [tooling](#tooling) (7) · [top-level-await](#top-level-await) (1) · [tracing](#tracing) (1) · [trade-offs](#trade-offs) (7) · [tradeoffs](#tradeoffs) (1) · [transactional-outbox](#transactional-outbox) (2) · [transactions](#transactions) (1) · [transformers](#transformers) (12) · [ttl](#ttl) (2) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (1) · [typescript](#typescript) (25) · [typescript-esm](#typescript-esm) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [url-parsing](#url-parsing) (1) · [url-shortener](#url-shortener) (1) · [uuid](#uuid) (1) · [v8](#v8) (7) · [vacuum](#vacuum) (1) · [validation](#validation) (1) · [vector-clocks](#vector-clocks) (5) · [vector-search](#vector-search) (11) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (1) · [verification](#verification) (2) · [version-managers](#version-managers) (1) · [versioning](#versioning) (1) · [video-streaming](#video-streaming) (2) · [viewstamped-replication](#viewstamped-replication) (1) · [vision-transformer](#vision-transformer) (1) · [vllm](#vllm) (9) · [voice-ai](#voice-ai) (2) · [vpc](#vpc) (2) · [vscode-extensions](#vscode-extensions) (1) · [vulnerabilities](#vulnerabilities) (3) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (7) · [wal](#wal) (2) · [watch-mode](#watch-mode) (1) · [web-apis](#web-apis) (1) · [web-frameworks](#web-frameworks) (5) · [web-pki](#web-pki) (1) · [web-scraping](#web-scraping) (4) · [web-streams](#web-streams) (3) · [web-workers](#web-workers) (1) · [webassembly](#webassembly) (2) · [webcontainers](#webcontainers) (1) · [webhooks](#webhooks) (8) · [webpack](#webpack) (1) · [websockets](#websockets) (17) · [wintercg](#wintercg) (1) · [worker-threads](#worker-threads) (7) · [workflows](#workflows) (4) · [world-models](#world-models) (1) · [write-amplification](#write-amplification) (3) · [yarn](#yarn) (1) · [year-in-review](#year-in-review) (2) · [zero-downtime](#zero-downtime) (4) · [zookeeper](#zookeeper) (1) · [zx](#zx) (1)
+[ab-testing](#ab-testing) (1) · [abortcontroller](#abortcontroller) (2) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (4) · [admin-panels](#admin-panels) (1) · [adr](#adr) (2) · [agent-design](#agent-design) (4) · [agent-evals](#agent-evals) (7) · [agent-harness](#agent-harness) (10) · [agent-memory](#agent-memory) (17) · [agent-metrics](#agent-metrics) (1) · [agent-observability](#agent-observability) (1) · [agent-payments](#agent-payments) (1) · [agent-permissions](#agent-permissions) (1) · [agent-security](#agent-security) (5) · [agent-skills](#agent-skills) (4) · [agentic-rag](#agentic-rag) (4) · [agents](#agents) (34) · [agents-md](#agents-md) (3) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (12) · [ai-agents](#ai-agents) (28) · [ai-assisted-coding](#ai-assisted-coding) (6) · [ai-assisted-development](#ai-assisted-development) (9) · [ai-code-review](#ai-code-review) (5) · [ai-coding](#ai-coding) (14) · [ai-collaboration](#ai-collaboration) (2) · [ai-cost](#ai-cost) (4) · [ai-engineering](#ai-engineering) (1) · [ai-infrastructure](#ai-infrastructure) (3) · [ai-news](#ai-news) (2) · [ai-product](#ai-product) (1) · [ai-productivity](#ai-productivity) (1) · [ai-refactoring](#ai-refactoring) (1) · [ai-research](#ai-research) (4) · [ai-security](#ai-security) (2) · [ai-spend](#ai-spend) (4) · [ai-testing](#ai-testing) (1) · [ai-training](#ai-training) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (1) · [alignment](#alignment) (2) · [amazon-bedrock](#amazon-bedrock) (1) · [android](#android) (1) · [ann](#ann) (1) · [anomaly-detection](#anomaly-detection) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (11) · [api-documentation](#api-documentation) (1) · [api-gateway](#api-gateway) (7) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (1) · [apis](#apis) (1) · [architecture](#architecture) (3) · [architecture-decisions](#architecture-decisions) (4) · [architecture-docs](#architecture-docs) (2) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (3) · [aspnet](#aspnet) (1) · [async](#async) (1) · [async-await](#async-await) (1) · [async-hooks](#async-hooks) (3) · [at-least-once](#at-least-once) (3) · [ats-parsing](#ats-parsing) (1) · [audit-log](#audit-log) (1) · [audit-logs](#audit-logs) (1) · [authentication](#authentication) (12) · [authorization](#authorization) (11) · [automation](#automation) (1) · [avro](#avro) (4) · [aws](#aws) (14) · [aws-lambda](#aws-lambda) (17) · [azure](#azure) (1) · [b-tree](#b-tree) (2) · [background-jobs](#background-jobs) (6) · [backlog](#backlog) (1) · [backoff](#backoff) (2) · [backpressure](#backpressure) (7) · [backups](#backups) (1) · [bare-metal](#bare-metal) (1) · [base62](#base62) (1) · [batching](#batching) (8) · [benchmarking](#benchmarking) (7) · [benchmarks](#benchmarks) (4) · [best-practices](#best-practices) (4) · [binary-formats](#binary-formats) (1) · [biome](#biome) (1) · [bitmasks](#bitmasks) (1) · [bittorrent](#bittorrent) (1) · [bloom-filters](#bloom-filters) (2) · [blue-green](#blue-green) (3) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (2) · [bpe](#bpe) (1) · [browser-ai](#browser-ai) (1) · [browser-automation](#browser-automation) (4) · [build-caching](#build-caching) (2) · [build-trap](#build-trap) (1) · [bulkhead](#bulkhead) (1) · [bun](#bun) (9) · [burnout](#burnout) (2) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (8) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (3) · [cache-stampede](#cache-stampede) (1) · [caching](#caching) (25) · [canary-deployment](#canary-deployment) (4) · [capacity-estimation](#capacity-estimation) (4) · [capacity-planning](#capacity-planning) (3) · [career](#career) (4) · [career-growth](#career-growth) (17) · [cascading-failure](#cascading-failure) (2) · [case-study](#case-study) (22) · [cassandra](#cassandra) (1) · [cdc](#cdc) (5) · [cdn](#cdn) (4) · [certificate-pinning](#certificate-pinning) (1) · [chain-of-thought](#chain-of-thought) (2) · [chaos-engineering](#chaos-engineering) (2) · [checkpointing](#checkpointing) (2) · [child-process](#child-process) (1) · [child-processes](#child-processes) (2) · [chunking](#chunking) (2) · [ci](#ci) (5) · [ci-cd](#ci-cd) (11) · [circuit-breaker](#circuit-breaker) (7) · [circuit-breakers](#circuit-breakers) (1) · [classification](#classification) (6) · [claude-api](#claude-api) (1) · [claude-code](#claude-code) (12) · [cli](#cli) (2) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (14) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [cloudflare-workers](#cloudflare-workers) (1) · [clustering](#clustering) (2) · [cms](#cms) (1) · [cockroachdb](#cockroachdb) (1) · [code-coverage](#code-coverage) (1) · [code-formatting](#code-formatting) (1) · [code-injection](#code-injection) (3) · [code-quality](#code-quality) (1) · [code-review](#code-review) (24) · [codemods](#codemods) (1) · [coding-agents](#coding-agents) (71) · [coding-challenge](#coding-challenge) (5) · [cold-start](#cold-start) (2) · [collaboration-summit](#collaboration-summit) (1) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (2) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [compression](#compression) (1) · [concurrency](#concurrency) (9) · [conference-talks](#conference-talks) (1) · [configuration](#configuration) (1) · [conflict-resolution](#conflict-resolution) (4) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (4) · [consensus](#consensus) (4) · [consistency](#consistency) (12) · [consistent-hashing](#consistent-hashing) (5) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [context-engineering](#context-engineering) (16) · [context-management](#context-management) (1) · [context-switching](#context-switching) (1) · [context-window](#context-window) (3) · [continuous-batching](#continuous-batching) (3) · [contract-testing](#contract-testing) (1) · [contracting](#contracting) (1) · [control-plane](#control-plane) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (1) · [corepack](#corepack) (3) · [cost-optimization](#cost-optimization) (9) · [cqrs](#cqrs) (4) · [crdt](#crdt) (3) · [crewai](#crewai) (2) · [cron](#cron) (2) · [crud](#crud) (1) · [crypto](#crypto) (1) · [cryptography](#cryptography) (5) · [csp](#csp) (1) · [csrf](#csrf) (2) · [css](#css) (1) · [cvss](#cvss) (1) · [dark-patterns](#dark-patterns) (1) · [data-engineering](#data-engineering) (2) · [data-loss](#data-loss) (1) · [data-modeling](#data-modeling) (4) · [data-pipelines](#data-pipelines) (5) · [data-privacy](#data-privacy) (3) · [data-processing](#data-processing) (1) · [data-residency](#data-residency) (2) · [data-structures](#data-structures) (3) · [data-validation](#data-validation) (2) · [database-internals](#database-internals) (1) · [databases](#databases) (6) · [dataloader](#dataloader) (1) · [ddd](#ddd) (1) · [deadlocks](#deadlocks) (1) · [debugging](#debugging) (14) · [decision-making](#decision-making) (3) · [decision-records](#decision-records) (1) · [decoding](#decoding) (2) · [deduplication](#deduplication) (1) · [deepseek](#deepseek) (2) · [definition-of-done](#definition-of-done) (1) · [deliberate-practice](#deliberate-practice) (3) · [deno](#deno) (11) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (3) · [dependency-graphs](#dependency-graphs) (1) · [dependency-management](#dependency-management) (2) · [deployments](#deployments) (4) · [design-patterns](#design-patterns) (4) · [design-review](#design-review) (3) · [desktop-apps](#desktop-apps) (2) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [developer-experience](#developer-experience) (5) · [developer-hardware](#developer-hardware) (1) · [developer-productivity](#developer-productivity) (13) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (1) · [digest](#digest) (38) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (5) · [distributed-locks](#distributed-locks) (2) · [distributed-systems](#distributed-systems) (25) · [distributed-transactions](#distributed-transactions) (3) · [dns](#dns) (6) · [docker](#docker) (11) · [docker-compose](#docker-compose) (1) · [docker-desktop](#docker-desktop) (1) · [document-parsing](#document-parsing) (2) · [documentation](#documentation) (4) · [domain-modelling](#domain-modelling) (3) · [dotenv](#dotenv) (2) · [dpo](#dpo) (2) · [dual-publishing](#dual-publishing) (1) · [duckdb](#duckdb) (1) · [durability](#durability) (3) · [durable-execution](#durable-execution) (8) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [edge-computing](#edge-computing) (5) · [electron](#electron) (12) · [embeddings](#embeddings) (11) · [end-of-life](#end-of-life) (2) · [engineering-culture](#engineering-culture) (8) · [engineering-leadership](#engineering-leadership) (10) · [engineering-management](#engineering-management) (16) · [engineering-practices](#engineering-practices) (4) · [engineering-productivity](#engineering-productivity) (1) · [environment-variables](#environment-variables) (1) · [error-handling](#error-handling) (8) · [es-modules](#es-modules) (12) · [eslint](#eslint) (1) · [esm](#esm) (5) · [etcd](#etcd) (3) · [evals](#evals) (32) · [evaluation](#evaluation) (7) · [event-driven](#event-driven) (6) · [event-loop](#event-loop) (7) · [event-sourcing](#event-sourcing) (1) · [eventual-consistency](#eventual-consistency) (8) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [express](#express) (11) · [failure-detection](#failure-detection) (1) · [falkordb](#falkordb) (1) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (1) · [fanout](#fanout) (1) · [fastify](#fastify) (9) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (5) · [feature-flags](#feature-flags) (5) · [fencing-tokens](#fencing-tokens) (1) · [fetch](#fetch) (1) · [fetch-api](#fetch-api) (4) · [file-io](#file-io) (2) · [file-system](#file-system) (1) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (13) · [finops](#finops) (2) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (1) · [flow-control](#flow-control) (1) · [formal-methods](#formal-methods) (1) · [formal-verification](#formal-verification) (5) · [framework](#framework) (1) · [frameworks](#frameworks) (2) · [frontend-frameworks](#frontend-frameworks) (2) · [full-stack-frameworks](#full-stack-frameworks) (1) · [fuzzing](#fuzzing) (1) · [garbage-collection](#garbage-collection) (4) · [gguf](#gguf) (1) · [git](#git) (2) · [git-hooks](#git-hooks) (1) · [github-actions](#github-actions) (4) · [google-cloud](#google-cloud) (2) · [google-sheets](#google-sheets) (1) · [gossip](#gossip) (4) · [governance](#governance) (3) · [gpu](#gpu) (21) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (1) · [graph-database](#graph-database) (1) · [graph-rag](#graph-rag) (1) · [graphql](#graphql) (6) · [graphrag](#graphrag) (4) · [grounding](#grounding) (1) · [grpc](#grpc) (7) · [grpo](#grpo) (4) · [guardrails](#guardrails) (11) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (2) · [hapi](#hapi) (2) · [hashing](#hashing) (2) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (1) · [headless-cms](#headless-cms) (1) · [heartbeats](#heartbeats) (3) · [heroku](#heroku) (1) · [hiring](#hiring) (1) · [hmac](#hmac) (1) · [hnsw](#hnsw) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (2) · [hot-module-replacement](#hot-module-replacement) (1) · [http](#http) (5) · [http-caching](#http-caching) (2) · [http-client](#http-client) (2) · [http-clients](#http-clients) (2) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (2) · [http3](#http3) (3) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (7) · [hybrid-search](#hybrid-search) (4) · [id-generation](#id-generation) (1) · [idempotency](#idempotency) (26) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [image-processing](#image-processing) (3) · [import-maps](#import-maps) (1) · [incident-management](#incident-management) (1) · [incident-response](#incident-response) (17) · [incidents](#incidents) (1) · [indexing](#indexing) (5) · [inference](#inference) (14) · [inference-latency](#inference-latency) (3) · [inference-serving](#inference-serving) (4) · [influence](#influence) (5) · [infrastructure-as-code](#infrastructure-as-code) (3) · [instruction-tuning](#instruction-tuning) (1) · [integration-testing](#integration-testing) (2) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (62) · [interviews](#interviews) (1) · [ipc](#ipc) (1) · [ipv6](#ipv6) (3) · [isolation-levels](#isolation-levels) (3) · [java-interop](#java-interop) (1) · [javascript](#javascript) (8) · [javascript-ecosystem](#javascript-ecosystem) (5) · [javascript-weekly](#javascript-weekly) (5) · [jitter](#jitter) (1) · [job-market](#job-market) (1) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (9) · [job-scheduler](#job-scheduler) (2) · [job-scheduling](#job-scheduling) (3) · [json](#json) (1) · [json-rpc](#json-rpc) (2) · [json-schema](#json-schema) (1) · [jsr](#jsr) (1) · [junior-developers](#junior-developers) (1) · [jvm](#jvm) (3) · [jwt](#jwt) (6) · [kafka](#kafka) (33) · [kafka-connect](#kafka-connect) (3) · [kafka-streams](#kafka-streams) (5) · [key-management](#key-management) (1) · [key-value-store](#key-value-store) (1) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (6) · [kubernetes](#kubernetes) (19) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (28) · [langchain](#langchain) (2) · [langgraph](#langgraph) (5) · [latency](#latency) (17) · [layered-architecture](#layered-architecture) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (4) · [leadership](#leadership) (11) · [lean](#lean) (2) · [learning](#learning) (6) · [leases](#leases) (3) · [least-privilege](#least-privilege) (2) · [legacy-code](#legacy-code) (2) · [legacy-migration](#legacy-migration) (4) · [leveling](#leveling) (1) · [linting](#linting) (1) · [linux](#linux) (7) · [linux-kernel](#linux-kernel) (1) · [llm](#llm) (11) · [llm-apis](#llm-apis) (3) · [llm-as-judge](#llm-as-judge) (9) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (12) · [llm-enrichment](#llm-enrichment) (1) · [llm-evals](#llm-evals) (2) · [llm-evaluation](#llm-evaluation) (2) · [llm-fundamentals](#llm-fundamentals) (7) · [llm-gateway](#llm-gateway) (3) · [llm-inference](#llm-inference) (32) · [llm-models](#llm-models) (1) · [llm-observability](#llm-observability) (2) · [llm-routing](#llm-routing) (9) · [llm-security](#llm-security) (1) · [llm-serving](#llm-serving) (3) · [llm-testing](#llm-testing) (1) · [llm-training](#llm-training) (11) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (7) · [load-shedding](#load-shedding) (3) · [load-testing](#load-testing) (1) · [local-ai](#local-ai) (2) · [local-llm](#local-llm) (4) · [local-llms](#local-llms) (5) · [locking](#locking) (2) · [logging](#logging) (12) · [logs](#logs) (1) · [long-context](#long-context) (2) · [looped-models](#looped-models) (3) · [lora](#lora) (5) · [lost-update](#lost-update) (1) · [low-code](#low-code) (1) · [lsm-tree](#lsm-tree) (3) · [lsm-trees](#lsm-trees) (1) · [lts](#lts) (2) · [lts-releases](#lts-releases) (2) · [machine-unlearning](#machine-unlearning) (1) · [management-styles](#management-styles) (1) · [mcp](#mcp) (23) · [membership](#membership) (1) · [memory-bandwidth](#memory-bandwidth) (4) · [memory-leaks](#memory-leaks) (5) · [memory-limits](#memory-limits) (1) · [mentoring](#mentoring) (5) · [message-queues](#message-queues) (5) · [messaging-queues](#messaging-queues) (1) · [metrics](#metrics) (1) · [microservices](#microservices) (13) · [migration](#migration) (7) · [migrations](#migrations) (6) · [mixture-of-experts](#mixture-of-experts) (9) · [mlops](#mlops) (3) · [mock-timers](#mock-timers) (1) · [model-architecture](#model-architecture) (4) · [model-distillation](#model-distillation) (1) · [model-evaluation](#model-evaluation) (2) · [model-parallelism](#model-parallelism) (2) · [model-routing](#model-routing) (4) · [model-selection](#model-selection) (6) · [model-serving](#model-serving) (2) · [modular-monolith](#modular-monolith) (6) · [mongodb](#mongodb) (5) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (3) · [monolith](#monolith) (4) · [monorepos](#monorepos) (2) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (18) · [multi-tenancy](#multi-tenancy) (6) · [multimodal](#multimodal) (3) · [multiplier](#multiplier) (3) · [mvcc](#mvcc) (4) · [mysql](#mysql) (5) · [n-plus-one](#n-plus-one) (3) · [n8n](#n8n) (1) · [nat64](#nat64) (1) · [native-addons](#native-addons) (5) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (4) · [networking](#networking) (11) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [nextjs](#nextjs) (1) · [nginx](#nginx) (3) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (2) · [node-releases](#node-releases) (2) · [node-weekly](#node-weekly) (192) · [nodejs](#nodejs) (12) · [nodejs-core](#nodejs-core) (2) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (70) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (1) · [notifications](#notifications) (2) · [npm](#npm) (44) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-provenance](#npm-provenance) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (2) · [npm-security](#npm-security) (14) · [ntp](#ntp) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [oauth](#oauth) (6) · [object-storage](#object-storage) (1) · [observability](#observability) (19) · [oidc](#oidc) (3) · [on-call](#on-call) (2) · [oncall](#oncall) (1) · [onnx](#onnx) (1) · [open-models](#open-models) (4) · [open-source](#open-source) (3) · [open-source-debugging](#open-source-debugging) (1) · [openai](#openai) (2) · [openapi](#openapi) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (7) · [optimistic-concurrency](#optimistic-concurrency) (1) · [oracle-cloud](#oracle-cloud) (2) · [orm](#orm) (13) · [orms](#orms) (4) · [outages](#outages) (2) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (2) · [overengineering](#overengineering) (1) · [overfitting](#overfitting) (2) · [overthinking](#overthinking) (1) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (2) · [package-registries](#package-registries) (1) · [packaging](#packaging) (1) · [pagination](#pagination) (3) · [pair-programming](#pair-programming) (1) · [parallelism](#parallelism) (2) · [partitioning](#partitioning) (5) · [patching](#patching) (6) · [payments](#payments) (7) · [pdf-parsing](#pdf-parsing) (1) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (27) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (1) · [permission-model](#permission-model) (1) · [pgvector](#pgvector) (4) · [phishing](#phishing) (1) · [php](#php) (4) · [pii](#pii) (2) · [playwright](#playwright) (3) · [pnpm](#pnpm) (2) · [pods](#pods) (1) · [polling](#polling) (1) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (1) · [positional-encoding](#positional-encoding) (1) · [post-quantum](#post-quantum) (1) · [post-quantum-cryptography](#post-quantum-cryptography) (2) · [postgres](#postgres) (31) · [postgresql](#postgresql) (5) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (4) · [primary-keys](#primary-keys) (1) · [prisma](#prisma) (4) · [privacy](#privacy) (2) · [probability](#probability) (1) · [process-management](#process-management) (1) · [product-design](#product-design) (1) · [product-management](#product-management) (1) · [product-thinking](#product-thinking) (1) · [productivity](#productivity) (1) · [profiling](#profiling) (2) · [prometheus](#prometheus) (1) · [promotion](#promotion) (3) · [prompt-caching](#prompt-caching) (14) · [prompt-design](#prompt-design) (3) · [prompt-engineering](#prompt-engineering) (3) · [prompt-injection](#prompt-injection) (12) · [prompt-optimization](#prompt-optimization) (1) · [prompting](#prompting) (10) · [property-based-testing](#property-based-testing) (1) · [protestware](#protestware) (1) · [protobuf](#protobuf) (1) · [protocol-design](#protocol-design) (1) · [pub-sub](#pub-sub) (3) · [public-speaking](#public-speaking) (1) · [pull-requests](#pull-requests) (1) · [puppeteer](#puppeteer) (2) · [python](#python) (4) · [q-learning](#q-learning) (1) · [qlora](#qlora) (1) · [quality](#quality) (1) · [quantization](#quantization) (10) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (1) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (4) · [quic](#quic) (4) · [quorum](#quorum) (5) · [quotas](#quotas) (1) · [rabbitmq](#rabbitmq) (1) · [race-conditions](#race-conditions) (1) · [raft](#raft) (3) · [rag](#rag) (39) · [rate-limiting](#rate-limiting) (13) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (1) · [react](#react) (1) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (1) · [real-time](#real-time) (1) · [reasoning](#reasoning) (1) · [reasoning-models](#reasoning-models) (2) · [rebalancing](#rebalancing) (5) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (3) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [redis](#redis) (11) · [redis-streams](#redis-streams) (1) · [refactoring](#refactoring) (5) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (2) · [regex-security](#regex-security) (1) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (7) · [release-lines](#release-lines) (1) · [relevance](#relevance) (1) · [reliability](#reliability) (9) · [remix](#remix) (1) · [replication](#replication) (18) · [reranking](#reranking) (5) · [reservations](#reservations) (1) · [resilience](#resilience) (15) · [resiliency](#resiliency) (1) · [rest](#rest) (3) · [resumes](#resumes) (1) · [retries](#retries) (14) · [retrieval](#retrieval) (7) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (3) · [rfc-7807](#rfc-7807) (1) · [rlhf](#rlhf) (8) · [rocksdb](#rocksdb) (2) · [root-cause-analysis](#root-cause-analysis) (1) · [row-level-security](#row-level-security) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (1) · [rust](#rust) (20) · [rust-addons](#rust-addons) (1) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (2) · [sandboxing](#sandboxing) (6) · [scalability](#scalability) (12) · [scaling-laws](#scaling-laws) (3) · [schema-evolution](#schema-evolution) (4) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [schema-validation](#schema-validation) (1) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [secrets-management](#secrets-management) (8) · [security](#security) (17) · [security-news](#security-news) (3) · [security-operations](#security-operations) (3) · [security-releases](#security-releases) (36) · [self-healing](#self-healing) (1) · [self-improving-agents](#self-improving-agents) (1) · [self-play](#self-play) (1) · [semantic-caching](#semantic-caching) (2) · [semantic-layer](#semantic-layer) (2) · [serialization](#serialization) (2) · [server-sent-events](#server-sent-events) (3) · [serverless](#serverless) (20) · [service-discovery](#service-discovery) (4) · [service-mesh](#service-mesh) (2) · [sessions](#sessions) (2) · [set-methods](#set-methods) (1) · [shadow-traffic](#shadow-traffic) (2) · [sharding](#sharding) (8) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (4) · [sidecar](#sidecar) (1) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [sink-connector](#sink-connector) (1) · [small-models](#small-models) (2) · [snapshot-testing](#snapshot-testing) (1) · [softmax](#softmax) (2) · [software-factory](#software-factory) (3) · [spec-driven-development](#spec-driven-development) (5) · [speculative-decoding](#speculative-decoding) (9) · [split-brain](#split-brain) (1) · [spring-boot](#spring-boot) (1) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (6) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (10) · [sre](#sre) (3) · [sse](#sse) (1) · [staff-engineer](#staff-engineer) (3) · [staff-plus](#staff-plus) (1) · [state-management](#state-management) (1) · [state-of-js](#state-of-js) (1) · [state-stores](#state-stores) (1) · [static-analysis](#static-analysis) (1) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (3) · [stomp](#stomp) (1) · [storage-engines](#storage-engines) (2) · [strangler-fig](#strangler-fig) (2) · [stream-processing](#stream-processing) (1) · [streaming](#streaming) (3) · [streams](#streams) (3) · [structured-extraction](#structured-extraction) (1) · [structured-output](#structured-output) (7) · [supply-chain](#supply-chain) (4) · [supply-chain-security](#supply-chain-security) (46) · [sycophancy](#sycophancy) (2) · [system-design](#system-design) (7) · [system-design-interview](#system-design-interview) (25) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tdd](#tdd) (2) · [team-practices](#team-practices) (3) · [team-workflows](#team-workflows) (1) · [tech-lead](#tech-lead) (5) · [technical-debt](#technical-debt) (2) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (3) · [telegram](#telegram) (1) · [telemetry](#telemetry) (1) · [terraform](#terraform) (2) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (3) · [testcontainers](#testcontainers) (2) · [testing](#testing) (55) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-modeling](#threat-modeling) (1) · [three-tier-architecture](#three-tier-architecture) (1) · [throughput](#throughput) (3) · [thundering-herd](#thundering-herd) (4) · [time](#time) (1) · [timeouts](#timeouts) (7) · [tls](#tls) (9) · [tls-certificates](#tls-certificates) (1) · [token-bucket](#token-bucket) (6) · [token-cost](#token-cost) (2) · [token-costs](#token-costs) (2) · [token-optimization](#token-optimization) (1) · [tokenization](#tokenization) (5) · [tool-calling](#tool-calling) (7) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (5) · [tool-use](#tool-use) (2) · [tooling](#tooling) (7) · [top-level-await](#top-level-await) (1) · [tracing](#tracing) (1) · [trade-offs](#trade-offs) (7) · [tradeoffs](#tradeoffs) (1) · [transactional-outbox](#transactional-outbox) (2) · [transactions](#transactions) (1) · [transformers](#transformers) (12) · [ttl](#ttl) (2) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (1) · [typescript](#typescript) (30) · [typescript-esm](#typescript-esm) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [url-parsing](#url-parsing) (1) · [url-shortener](#url-shortener) (1) · [uuid](#uuid) (2) · [v8](#v8) (11) · [vacuum](#vacuum) (1) · [validation](#validation) (1) · [vector-clocks](#vector-clocks) (5) · [vector-databases](#vector-databases) (1) · [vector-search](#vector-search) (13) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (1) · [verification](#verification) (2) · [version-managers](#version-managers) (2) · [versioning](#versioning) (1) · [video-streaming](#video-streaming) (2) · [viewstamped-replication](#viewstamped-replication) (1) · [vision-transformer](#vision-transformer) (1) · [vllm](#vllm) (9) · [voice-ai](#voice-ai) (2) · [vpc](#vpc) (2) · [vscode](#vscode) (1) · [vscode-extensions](#vscode-extensions) (1) · [vulnerabilities](#vulnerabilities) (3) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (7) · [wal](#wal) (2) · [watch-mode](#watch-mode) (1) · [web-apis](#web-apis) (1) · [web-frameworks](#web-frameworks) (7) · [web-pki](#web-pki) (1) · [web-scraping](#web-scraping) (5) · [web-streams](#web-streams) (3) · [web-workers](#web-workers) (1) · [webassembly](#webassembly) (3) · [webcontainers](#webcontainers) (1) · [webhooks](#webhooks) (8) · [webpack](#webpack) (1) · [websockets](#websockets) (18) · [wintercg](#wintercg) (1) · [worker-threads](#worker-threads) (11) · [workflows](#workflows) (4) · [world-models](#world-models) (1) · [write-amplification](#write-amplification) (3) · [yarn](#yarn) (2) · [year-in-review](#year-in-review) (4) · [zero-downtime](#zero-downtime) (4) · [zookeeper](#zookeeper) (1) · [zx](#zx) (1)
 
 ## ab-testing
 
@@ -8,6 +8,7 @@
 
 ## abortcontroller
 
+- 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 - 2021-10-21 [Node Weekly #410: Node v17 released](nodejs/2021-10-21-node-weekly-410-node-v17-released.md)
 
 ## abstraction
@@ -46,6 +47,7 @@
 
 ## agent-evals
 
+- 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-11-28 [Your Self-Improving Agent Can't Tell If It Improved](ai-engineering/2026-11-28-llmsresearch-self-improving-agent-cant-tell.md)
 - 2026-11-28 [Test Agents Using Agents](ai-engineering/2026-11-28-avichawla-test-agents-using-agents.md)
 - 2026-11-08 [AI Agent Engineering Interview #36 - The Greenfield Brief Trap](ai-engineering/2026-11-08-aiinterviewprep-greenfield-brief-trap.md)
@@ -105,6 +107,8 @@
 ## agent-security
 
 - 2026-11-20 [The Chase outage and the trust we're placing in AI](security/2026-11-20-secpro-chase-outage-trust-in-ai.md)
+- 2026-11-17 [DEV Community: LLM game costs, a sick-day bell, Netflix's AI rollout, and more!](llm-usage/2026-11-17-devto-dev-digest-llm-game-costs-netflix-ai.md)
+- 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
 - 2026-10-27 [DEV Community: Don't Be a Proxy Between Me and Your AI | DEV Digest](engineering-career/2026-10-27-devto-dev-digest-dont-be-proxy-ai.md)
 - 2026-10-17 [Why Argon's price won't stay noble](ai-engineering/2026-10-17-thenewstack-weekly-542-argon-price-scion.md)
 
@@ -174,6 +178,7 @@
 - 2026-12-03 [The Pulse: Is Amazon's writing culture collapsing because of AI?](engineering-career/2026-12-03-pragmaticengineer-amazon-writing-culture-ai.md)
 - 2026-12-02 [We are (still) not giving agents good context](llm-usage/2026-12-02-refactoring-not-giving-agents-good-context.md)
 - 2026-11-23 [How AWS's Tech Lead Works and Uses AI](engineering-career/2026-11-23-gregorojstersek-aws-tech-lead-uses-ai.md)
+- 2026-11-17 [DEV Community: LLM game costs, a sick-day bell, Netflix's AI rollout, and more!](llm-usage/2026-11-17-devto-dev-digest-llm-game-costs-netflix-ai.md)
 - 2026-11-10 [State of the tech job market: late 2026](engineering-career/2026-11-10-lenny-state-tech-job-market-late-2026.md)
 - 2026-11-03 [How Adobe's Tech Lead Works and Uses AI](engineering-career/2026-11-03-gregorojstersek-adobe-tech-lead-uses-ai.md)
 - 2026-11-02 [Process migrations, shared skills, and weekly readings!](engineering-career/2026-11-02-refactoring-process-migrations-shared-skills.md)
@@ -201,6 +206,7 @@
 - 2026-11-13 [AI Agent Engineering Interview #42 - The Closed-Loop Evaluation Trap](ai-engineering/2026-11-13-aiinterviewprep-closed-loop-evaluation-trap.md)
 - 2026-11-12 [AI Agent Engineering Interview #41 - The Context-Blind Agent Trap](ai-engineering/2026-11-12-aiinterviewprep-context-blind-agent-trap.md)
 - 2026-11-10 [Pages in Grok Bot, clearly explained](ai-engineering/2026-11-10-avichawla-pages-grok-bot-local-video-search.md)
+- 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
 - 2026-11-10 [AI Agent Engineering Interview #39 - The Zero-Gradient Trap](ai-engineering/2026-11-10-aiinterviewprep-zero-gradient-trap.md)
 - 2026-11-09 [Multi-Agent Systems Interview Prep: 14 Questions and How Senior Engineers Answer Them](ai-engineering/2026-11-09-aiengineeringinsider-multi-agent-interview-14-questions.md)
 - 2026-11-09 [How I AI: How this founder built a better Duolingo with Codex](llm-usage/2026-11-09-lenny-how-i-ai-better-duolingo-codex.md)
@@ -237,8 +243,10 @@
 ## ai-code-review
 
 - 2026-12-02 [How Ramp builds with AI](llm-usage/2026-12-02-pragmaticengineer-how-ramp-builds-with-ai.md)
+- 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-11-06 [Finding Every Vulnerability Made Security Harder](security/2026-11-06-avichawla-finding-every-vulnerability-security-harder.md)
 - 2026-10-18 [The Sequence Radar - Issue #953: Last Week in AI: The Future Has Payment Terms](ai-engineering/2026-10-18-thesequence-radar-953-payment-terms.md)
+- 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 
 ## ai-coding
 
@@ -255,9 +263,11 @@
 - 2026-11-10 [Companies That Let You Use AI in Interviews and What They're Testing](engineering-career/2026-11-10-dglearning-companies-ai-in-interviews.md)
 - 2026-11-09 [Customer work, answers, and readings!](engineering-career/2026-11-09-refactoring-customer-work-answers-readings.md)
 - 2026-11-05 [DEV Community: I shipped my biggest project ever and felt… nothing | DEV Digest](databases/2026-11-05-devto-dev-digest-shipped-biggest-project-nothing.md)
+- 2026-10-31 [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md)
 
 ## ai-collaboration
 
+- 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
 - 2026-10-27 [DEV Community: Don't Be a Proxy Between Me and Your AI | DEV Digest](engineering-career/2026-10-27-devto-dev-digest-dont-be-proxy-ai.md)
 
 ## ai-cost
@@ -313,6 +323,10 @@
 - 2026-10-20 [What's the ROI of software engineers' spending on AI?](engineering-career/2026-10-20-pragmaticengineer-roi-of-ai-spending.md)
 - 2026-10-14 [Uber’s AI infra, from the inside](ai-engineering/2026-10-14-pragmaticengineer-uber-ai-infra-from-inside.md)
 
+## ai-testing
+
+- 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
+
 ## ai-training
 
 - 2026-12-10 [The Pulse: new gig offers devs $150-$250/hour to train AI models](engineering-career/2026-12-10-pragmaticengineer-pulse-devs-paid-to-train-ai-models.md)
@@ -367,6 +381,7 @@
 - 2026-11-03 [Indie Developers Have Leverage. Here's How to Use It.](backend-apis/2026-11-03-ipenewsletter-indie-developers-leverage-agent-ready.md)
 - 2026-10-20 [Your Next User Is a Coding Agent. Will It Pick Your Product?](backend-apis/2026-10-20-ipenewsletter-next-user-is-a-coding-agent.md)
 - 2026-10-15 [How to Design a Good MCP Server](ai-engineering/2026-10-15-refactoring-how-to-design-good-mcp-server.md)
+- 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
 
 ## api-documentation
 
@@ -472,6 +487,8 @@
 - 2026-10-20 [Your Next User Is a Coding Agent. Will It Pick Your Product?](backend-apis/2026-10-20-ipenewsletter-next-user-is-a-coding-agent.md)
 - 2026-10-16 [How Modern Login Systems Work: SSO vs OAuth vs OIDC vs SAML](security/2026-10-16-designgurus-sso-oauth-oidc-saml.md)
 - 2026-10-16 [#256: FortiBleed and the reuse of stolen firewall credentials](security/2026-10-16-secpro-256-fortibleed-stolen-firewall-credentials.md)
+- 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
+- 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
 - 2023-03-23 [Node Weekly #479: Node.js challengers gaining ground](nodejs/2023-03-23-node-weekly-479-nodejs-challengers-gaining-ground.md)
 - 2022-10-13 [Node Weekly #458: ✂️ Cutting away the unused parts of your project](nodejs/2022-10-13-node-weekly-458-cutting-unused-parts-project.md)
 - 2021-05-13 [Node Weekly #388: A ready-to-launch Node user and auth system](nodejs/2021-05-13-node-weekly-388-node-user-auth-system.md)
@@ -510,11 +527,13 @@
 - 2026-11-12 [Infrastructure as Code - A Deep Dive](devops-observability/2026-11-12-systemdesignone-infrastructure-as-code-terraform.md)
 - 2026-11-07 [Egress Economics: Why Cloud Exit Fees Are the New Vendor Lock-In](cloud-aws/2026-11-07-thebackenddevelopers-egress-economics-cloud-lock-in.md)
 - 2026-11-06 [System Design Interview: Design Live Streaming System](system-design/2026-11-06-systemdesignone-design-live-streaming-system.md)
+- 2026-11-03 [DEV Community: A haunted log file, AI beyond code, defining "better" code, and more!](llm-usage/2026-11-03-devto-dev-digest-haunted-log-better-code.md)
 - 2026-11-02 [How BMW Migrated 24.5M Cars](cloud-aws/2026-11-02-hungrymindsdev-how-bmw-migrated-24m-cars.md)
 - 2026-10-22 [AWS vs GCP vs Azure: 9 Areas Every Backend Engineer Should Understand](cloud-aws/2026-10-22-designgurus-aws-vs-gcp-vs-azure.md)
 - 2026-10-21 [Lambda Web Functions: Is AWS Finally Making Lambda Web-Native?](cloud-aws/2026-10-21-thecloudengineers-lambda-web-functions.md)
 - 2026-10-14 [10 Most Common Cloud Interview Questions (and How to Answer Them)](cloud-aws/2026-10-14-thecloudengineers-10-common-cloud-interview-questions.md)
 - 2026-10-12 [How to Train an LLM With Verifiable Rewards on SageMaker AI](ai-engineering/2026-10-12-avichawla-train-llm-verifiable-rewards-sagemaker.md)
+- 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
 
 ## aws-lambda
 
@@ -523,6 +542,7 @@
 - 2026-10-21 [Lambda Web Functions: Is AWS Finally Making Lambda Web-Native?](cloud-aws/2026-10-21-thecloudengineers-lambda-web-functions.md)
 - 2026-10-15 [Node Weekly #644: The NodeConf EU 2026 talks are online](nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
+- 2023-11-21 [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md)
 - 2022-12-01 [Node Weekly #465: Lots of Electron news](nodejs/2022-12-01-node-weekly-465-lots-of-electron-news.md)
 - 2022-11-24 [Node Weekly #464: An npm package naming pitfall](nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md)
 - 2022-09-22 [Node Weekly #455: The Node testing framework we were sleeping on](nodejs/2022-09-22-node-weekly-455-node-testing-framework-sleeping.md)
@@ -535,6 +555,10 @@
 - 2021-02-11 [Node Weekly #375: S3 + Lambda + Node = Easy video thumbnailing](nodejs/2021-02-11-node-weekly-375-s3-lambda-video-thumbnails.md)
 - 2021-02-04 [Node Weekly #374: npm 7 is ready for the big time](nodejs/2021-02-04-node-weekly-374-npm-7-ready.md)
 
+## azure
+
+- 2026-10-31 [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md)
+
 ## b-tree
 
 - 2026-11-14 [B-Trees vs LSM Trees](databases/2026-11-14-thecodinggopher-b-trees-vs-lsm-trees.md)
@@ -542,8 +566,10 @@
 
 ## background-jobs
 
+- 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-11-28 [Coding Challenge #148 - Developer Signal](nodejs/2026-11-28-codingchallenges-148-developer-signal.md)
 - 2026-10-15 [10 Scaling Bottlenecks Every Backend Engineer Should Know](system-design/2026-10-15-designgurus-10-scaling-bottlenecks-backend.md)
+- 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 - 2023-01-19 [Node Weekly #470: We're going on a memory leak hunt](nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md)
 - 2023-01-12 [Node Weekly #469: Comparing Node.js job schedulers](nodejs/2023-01-12-node-weekly-469-comparing-nodejs-job-schedulers.md)
 
@@ -593,21 +619,33 @@
 
 - 2026-11-23 [AI Agent Engineering Interview #51 - The Kernel Timing Trap](ml-fundamentals/2026-11-23-aiinterviewprep-kernel-timing-trap.md)
 - 2026-11-03 [12 Optimizers for Training Neural Networks, clearly explained!](ml-fundamentals/2026-11-03-avichawla-12-optimizers-training-neural-networks.md)
+- 2024-03-12 [Node Weekly #524: Node 21.7 and TypeScript 5.4](nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md)
+- 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
+- 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
 - 2022-09-01 [Node Weekly #452: The ins and outs of 'bin' scripts](nodejs/2022-09-01-node-weekly-452-ins-outs-bin-scripts.md)
 - 2020-07-30 [Node Weekly #349: Building command line apps with React, Node and Ink](nodejs/2020-07-30-node-weekly-349-cli-apps-react-ink.md)
 
 ## benchmarks
 
 - 2026-11-28 [Your Self-Improving Agent Can't Tell If It Improved](ai-engineering/2026-11-28-llmsresearch-self-improving-agent-cant-tell.md)
+- 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
+- 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
 - 2023-05-23 [Node Weekly #487: Node.js 20 is fast(er)](nodejs/2023-05-23-node-weekly-487-nodejs-20-is-faster.md)
 
 ## best-practices
 
+- 2023-12-19 [Node Weekly #515: The ten top Node Weekly links of 2023](nodejs/2023-12-19-node-weekly-515-top-links-2023.md)
+- 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
+- 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2020-12-17 [Node Weekly #369: The top Node best practices, ORMs, and tools of 2020](nodejs/2020-12-17-node-weekly-369-top-node-best-practices-2020.md)
 
 ## binary-formats
 
 - 2020-09-03 [Node Weekly #354: The art of working with low level formats in Node](nodejs/2020-09-03-node-weekly-354-low-level-formats-node.md)
+
+## biome
+
+- 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
 
 ## bitmasks
 
@@ -667,12 +705,19 @@
 
 ## bun
 
+- 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
+- 2024-04-09 [Node Weekly #527: zx 8.0 for better Node scripting](nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md)
+- 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
+- 2023-11-14 [Node Weekly #510: Milo: A new HTTP parser for Node?](nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md)
+- 2023-09-19 [Node Weekly #502: Does Node need a mascot of its own?](nodejs/2023-09-19-node-weekly-502-node-need-mascot.md)
+- 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
 - 2022-08-25 [Node Weekly #451: Popular Node.js practices to reconsider](nodejs/2022-08-25-node-weekly-451-nodejs-practices-to-reconsider.md)
 - 2022-07-28 [Node Weekly #448: Using Rust to build Node modules](nodejs/2022-07-28-node-weekly-448-rust-to-build-node-modules.md)
 - 2022-07-07 [Node Weekly #445: All's shell that ends shell.](nodejs/2022-07-07-node-weekly-445-alls-shell-that-ends-shell.md)
 
 ## burnout
 
+- 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-10-15 [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md)
 
 ## business-continuity
@@ -757,6 +802,7 @@
 - 2026-11-25 [I Analysed 753 AWS Job Descriptions. Here's What They Want.](cloud-aws/2026-11-25-thecloudengineers-753-aws-job-descriptions.md)
 - 2026-11-16 [Software engineering after code becomes cheap with Satya Nadella](engineering-career/2026-11-16-pragmaticengineer-software-engineering-code-becomes-cheap.md)
 - 2026-11-10 [State of the tech job market: late 2026](engineering-career/2026-11-10-lenny-state-tech-job-market-late-2026.md)
+- 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
 
 ## career-growth
 
@@ -852,6 +898,7 @@
 
 ## child-processes
 
+- 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
 - 2022-03-03 [Node Weekly #427: Using 'execa' to run other processes](nodejs/2022-03-03-node-weekly-427-running-commands-with-execa.md)
 
 ## chunking
@@ -928,8 +975,18 @@
 - 2023-03-16 [Node Weekly #478: Shell-free scripting from Node](nodejs/2023-03-16-node-weekly-478-shell-free-scripting-node.md)
 - 2023-03-09 [Node Weekly #477: Taking flight with Feathers 5](nodejs/2023-03-09-node-weekly-477-taking-flight-feathers-5.md)
 
+## cli-apps
+
+- 2023-11-14 [Node Weekly #510: Milo: A new HTTP parser for Node?](nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md)
+- 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
+- 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
+- 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
+
 ## cli-tools
 
+- 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
+- 2024-03-12 [Node Weekly #524: Node 21.7 and TypeScript 5.4](nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md)
+- 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
 - 2022-10-13 [Node Weekly #458: ✂️ Cutting away the unused parts of your project](nodejs/2022-10-13-node-weekly-458-cutting-unused-parts-project.md)
 - 2022-06-23 [Node Weekly #443: Node.js in the stream.](nodejs/2022-06-23-node-weekly-443-web-streams-in-node.md)
 - 2022-06-16 [Node Weekly #442: Node 16 to duck out early in September 2023](nodejs/2022-06-16-node-weekly-442-node-16-early-eol.md)
@@ -960,6 +1017,10 @@
 - 2026-11-21 [K-means vs. E-means, clearly explained](ml-fundamentals/2026-11-21-avichawla-k-means-vs-e-means.md)
 - 2026-10-19 [Issue #144 - Supervised and Unsupervised Learning Explained](ml-fundamentals/2026-10-19-mlpills-supervised-unsupervised-learning.md)
 
+## cms
+
+- 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
+
 ## cockroachdb
 
 - 2021-09-16 [Node Weekly #405: Boarding the Fastify train](nodejs/2021-09-16-node-weekly-405-boarding-fastify-train.md)
@@ -967,6 +1028,10 @@
 ## code-coverage
 
 - 2021-07-29 [Node Weekly #399: Using Google Drive as a CMS?](nodejs/2021-07-29-node-weekly-399-google-drive-as-cms.md)
+
+## code-formatting
+
+- 2023-11-14 [Node Weekly #510: Milo: A new HTTP parser for Node?](nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md)
 
 ## code-injection
 
@@ -1005,6 +1070,10 @@
 - 2026-10-14 [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](llm-usage/2026-10-14-dglearning-prompting-for-engineers.md)
 - 2026-10-14 [A Model Decision Is Only as Safe as the System That Executes It](ai-engineering/2026-10-14-avichawla-model-decision-safe-as-system.md)
 
+## codemods
+
+- 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
+
 ## coding-agents
 
 - 2026-12-10 [DEV Community: My agent got 31% more expensive after one change. Most of it was noise. | DEV Digest](ai-engineering/2026-12-10-devto-dev-digest-agent-more-expensive-noise.md)
@@ -1019,8 +1088,10 @@
 - 2026-12-03 [How Ramp and Uber Build Software Factories](llm-usage/2026-12-03-gregorojstersek-ramp-uber-software-factories.md)
 - 2026-12-02 [We are (still) not giving agents good context](llm-usage/2026-12-02-refactoring-not-giving-agents-good-context.md)
 - 2026-12-02 [How Ramp builds with AI](llm-usage/2026-12-02-pragmaticengineer-how-ramp-builds-with-ai.md)
+- 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
 - 2026-12-01 [Inside Ramp's AI Transformation](llm-usage/2026-12-01-pragmaticengineer-inside-ramps-ai-transformation.md)
 - 2026-12-01 [How Your "Built for AI" Label Is Actually Screwing You Over.](backend-apis/2026-12-01-ipenewsletter-built-for-ai-label-agent-ready-apis.md)
+- 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-11-30 [DEV Community: Can AI agents maintain our software architecture documentation? | DEV Digest](llm-usage/2026-11-30-devto-dev-digest-agents-architecture-documentation.md)
 - 2026-11-29 [AI Agent Engineering Interview #56 - The Line-Range Edit Trap](ai-engineering/2026-11-29-aiinterviewprep-line-range-edit-trap.md)
 - 2026-11-28 [Claude writes 90% of its team's code](llm-usage/2026-11-28-thenewstack-548-claude-writes-90-percent-code.md)
@@ -1059,12 +1130,15 @@
 - 2026-11-04 [How Anthropic Redesigned Source Control](architecture/2026-11-04-bytebytego-how-anthropic-redesigned-source-control.md)
 - 2026-11-03 [Indie Developers Have Leverage. Here's How to Use It.](backend-apis/2026-11-03-ipenewsletter-indie-developers-leverage-agent-ready.md)
 - 2026-11-03 [How software engineering is changing: a tale of two eras](llm-usage/2026-11-03-pragmaticengineer-tale-of-two-eras.md)
+- 2026-11-03 [CODE Magazine: CODE Connections Issue 27: New issue, new editor](llm-usage/2026-11-03-codemag-connections-27-new-editor.md)
 - 2026-11-03 [Bytes #535: The CSS ballot for Interop 2027](nodejs/2026-11-03-bytes-535-css-ballot-interop-2027.md)
 - 2026-11-02 [Not A Copier](llm-usage/2026-11-02-tidyfirst-not-a-copier.md)
 - 2026-11-02 [Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub](architecture/2026-11-02-ryanlpeterman-port-codebase-to-rust-stephen-toub.md)
 - 2026-10-31 [Bytes: The masculine urge to multiplex everything](nodejs/2026-10-31-bytes-534-agent-terminal-multiplexing.md)
 - 2026-10-27 [Engineering vs. Vibe-Coding: Where to Spend Your Budget](llm-usage/2026-10-27-ipenewsletter-engineering-vs-vibe-coding-budget.md)
+- 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
 - 2026-10-22 [The Pulse: Anthropic builds its own source control system](devops-observability/2026-10-22-pragmaticengineer-pulse-anthropic-own-source-control.md)
+- 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
 - 2026-10-20 [Your Next User Is a Coding Agent. Will It Pick Your Product?](backend-apis/2026-10-20-ipenewsletter-next-user-is-a-coding-agent.md)
 - 2026-10-20 [Why Shopify Migrated From React Native](architecture/2026-10-20-bytebytego-why-shopify-migrated-from-react-native.md)
 - 2026-10-15 [How an AI Bug Hunter Works](ai-engineering/2026-10-15-theaiengineer-how-ai-bug-hunter-works.md)
@@ -1087,12 +1161,17 @@
 - 2026-12-11 [Cold Start Problems in ML Inference: Serverless GPU Challenges](ai-engineering/2026-12-11-systemdr-cold-start-serverless-gpu-inference.md)
 - 2023-03-02 [Node Weekly #476: Playing in the sandbox](nodejs/2023-03-02-node-weekly-476-playing-in-the-sandbox.md)
 
+## collaboration-summit
+
+- 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
+
 ## command-injection
 
 - 2026-10-12 [DEV Community: AI Got Better While I Was Away. Software Didn't. | DEV Digest](security/2026-10-12-devto-dev-digest-ai-better-software-didnt.md)
 
 ## commonjs
 
+- 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
 - 2020-08-06 [Node Weekly #350: The difference between CommonJS and ES modules with Node](nodejs/2020-08-06-node-weekly-350-commonjs-es-modules-difference.md)
 
 ## compaction
@@ -1103,6 +1182,10 @@
 
 - 2026-11-23 [GitHub Rebuilt Git Storage Around One Idea: Only the Pointer Needs Consensus](system-design/2026-11-23-bytesizeddesign-github-git-storage-pointer-consensus.md)
 - 2026-10-27 [Wait-Free Algorithms: High-Concurrency Design Without Traditional Locking](system-design/2026-10-27-systemdesignprimer-wait-free-algorithms.md)
+
+## compression
+
+- 2023-10-03 [Node Weekly #504: Node 20 gets faster, approaches LTS status](nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md)
 
 ## concurrency
 
@@ -1119,6 +1202,10 @@
 ## conference-talks
 
 - 2022-06-30 [Node Weekly #444: Should Node.js support Web Workers?](nodejs/2022-06-30-node-weekly-444-node-support-web-workers.md)
+
+## configuration
+
+- 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
 
 ## conflict-resolution
 
@@ -1244,6 +1331,8 @@
 
 ## corepack
 
+- 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
+- 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
 - 2021-09-09 [Node Weekly #404: Node gets a built-in package manager manager (not a typo)](nodejs/2021-09-09-node-weekly-404-built-in-package-manager-manager.md)
 
 ## cost-optimization
@@ -1295,6 +1384,7 @@
 - 2026-12-05 [Coding Challenge #149 - BLAKE3 Hash](security/2026-12-05-codingchallenges-149-blake3-hash.md)
 - 2026-12-04 [The encryption panic](security/2026-12-04-hardcoded-the-encryption-panic.md)
 - 2026-10-18 [Week 10: Security and Compliance](security/2026-10-18-sdcourse-week-10-log-security-compliance.md)
+- 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
 
 ## csp
 
@@ -1319,6 +1409,7 @@
 
 ## data-engineering
 
+- 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
 - 2026-11-30 [DEV Community: Can AI agents maintain our software architecture documentation? | DEV Digest](llm-usage/2026-11-30-devto-dev-digest-agents-architecture-documentation.md)
 
 ## data-loss
@@ -1363,6 +1454,7 @@
 
 ## data-validation
 
+- 2024-03-19 [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md)
 - 2021-11-25 [Node Weekly #415: 7 ways to improve Node performance](nodejs/2021-11-25-node-weekly-415-ways-improve-node-performance.md)
 
 ## database-internals
@@ -1392,6 +1484,7 @@
 
 ## debugging
 
+- 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
 - 2026-11-26 [The Backend Engineer's On-Call Guide: 12 Incidents and How to Handle Them](devops-observability/2026-11-26-designgurus-backend-on-call-guide-12-incidents.md)
 - 2026-11-19 [10 Distributed Systems Failures: Symptoms, Debugging Steps, and Fixes](devops-observability/2026-11-19-designgurus-debugging-distributed-systems-failures.md)
 - 2026-10-29 [Advanced NLP Interview #14 - The Silent LaTeX Extraction Trap](ml-fundamentals/2026-10-29-aiinterviewprep-silent-latex-extraction-trap.md)
@@ -1399,6 +1492,8 @@
 - 2026-10-20 [How to debug in the age of AI, How to build a Software Factory, Redesigning Source Control at Anthropic and more](architecture/2026-10-20-softwarearchitectureweekly-205-debug-ai-code-source-control.md)
 - 2026-10-15 [Advanced NLP Interview #1 - The Innocent Checkpoint](ml-fundamentals/2026-10-15-aiinterviewprep-innocent-checkpoint.md)
 - 2026-10-14 [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](llm-usage/2026-10-14-dglearning-prompting-for-engineers.md)
+- 2023-12-19 [Node Weekly #515: The ten top Node Weekly links of 2023](nodejs/2023-12-19-node-weekly-515-top-links-2023.md)
+- 2023-06-13 [Node Weekly #490: Let's get debugging](nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md)
 - 2023-03-16 [Node Weekly #478: Shell-free scripting from Node](nodejs/2023-03-16-node-weekly-478-shell-free-scripting-node.md)
 - 2023-01-19 [Node Weekly #470: We're going on a memory leak hunt](nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md)
 - 2022-04-21 [Node Weekly #434: Node.js 18 released](nodejs/2022-04-21-node-weekly-434-node-18-released.md)
@@ -1440,6 +1535,9 @@
 
 ## deno
 
+- 2024-04-09 [Node Weekly #527: zx 8.0 for better Node scripting](nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md)
+- 2024-03-19 [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md)
+- 2023-11-07 [Node Weekly #509: Sizing up your images with Sindre](nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md)
 - 2023-03-23 [Node Weekly #479: Node.js challengers gaining ground](nodejs/2023-03-23-node-weekly-479-nodejs-challengers-gaining-ground.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
 - 2022-08-25 [Node Weekly #451: Popular Node.js practices to reconsider](nodejs/2022-08-25-node-weekly-451-nodejs-practices-to-reconsider.md)
@@ -1455,11 +1553,17 @@
 
 ## dependencies
 
+- 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
 - 2022-09-01 [Node Weekly #452: The ins and outs of 'bin' scripts](nodejs/2022-09-01-node-weekly-452-ins-outs-bin-scripts.md)
 - 2021-07-01 [Node Weekly #395: A little look back..](nodejs/2021-07-01-node-weekly-395-little-look-back.md)
 
+## dependency-graphs
+
+- 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
+
 ## dependency-management
 
+- 2026-11-17 [DEV Community: LLM game costs, a sick-day bell, Netflix's AI rollout, and more!](llm-usage/2026-11-17-devto-dev-digest-llm-game-costs-netflix-ai.md)
 - 2021-05-06 [Node Weekly #387: RIP Node.js 10](nodejs/2021-05-06-node-weekly-387-rip-node-10.md)
 
 ## deployments
@@ -1535,32 +1639,41 @@
 ## digest
 
 - 2026-12-10 [DEV Community: My agent got 31% more expensive after one change. Most of it was noise. | DEV Digest](ai-engineering/2026-12-10-devto-dev-digest-agent-more-expensive-noise.md)
+- 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-12-07 [DEV Community: I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉 | DEV Digest](llm-usage/2026-12-07-devto-dev-digest-necoz-github-follow-back.md)
 - 2026-12-03 [DEV Community: Scanning Tread Wear Indicators: Two ONNX Detectors (Grid + Heatmap) | DEV Digest](databases/2026-12-03-devto-dev-digest-tread-wear-onnx-detectors.md)
+- 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-11-30 [How Anthropic Migrated Its API to Rust Without Downtime](architecture/2026-11-30-hungrymindsdev-anthropic-api-rust-migration.md)
 - 2026-11-30 [DEV Community: Can AI agents maintain our software architecture documentation? | DEV Digest](llm-usage/2026-11-30-devto-dev-digest-agents-architecture-documentation.md)
 - 2026-11-26 [DEV Community: I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected | DEV Digest](ai-engineering/2026-11-26-devto-dev-digest-first-multi-agent-aws.md)
+- 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
 - 2026-11-23 [How to Scale LLM Inference](ai-engineering/2026-11-23-hungrymindsdev-how-to-scale-llm-inference.md)
 - 2026-11-23 [DEV Community: A Missing Timeout, a Synchronised Block, and 205 Stuck Threads | DEV Digest](backend-apis/2026-11-23-devto-dev-digest-missing-timeout-stuck-threads.md)
 - 2026-11-19 [DEV Community: I Tested 6 Best Web Scraping APIs So You Don't Waste Your Time | DEV Digest](backend-apis/2026-11-19-devto-dev-digest-web-scraping-apis-tested.md)
+- 2026-11-17 [DEV Community: LLM game costs, a sick-day bell, Netflix's AI rollout, and more!](llm-usage/2026-11-17-devto-dev-digest-llm-game-costs-netflix-ai.md)
 - 2026-11-16 [DEV Community: Stratagem #34: Derek Gave Up Acceptance Sign-Off. The AI Still Can't Tell Who Won. | DEV Digest](llm-usage/2026-11-16-devto-dev-digest-stratagem-acceptance-sign-off.md)
 - 2026-11-12 [DEV Community: Ultimate AI Roast! 😂😹 | DEV Digest](engineering-career/2026-11-12-devto-dev-digest-ultimate-ai-roast.md)
+- 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
 - 2026-11-09 [Small Contributions Matter Too | DEV Digest](llm-usage/2026-11-09-devto-dev-digest-small-contributions.md)
 - 2026-11-09 [Shopify runs 1,700 mobile tests in 4 minutes](devops-observability/2026-11-09-hungrymindsdev-shopify-1700-mobile-tests.md)
 - 2026-11-06 [Weekly Dose #25 - AI Security Just Entered a New Era](ai-engineering/2026-11-06-mlpills-weekly-dose-25-ai-security-new-era.md)
 - 2026-11-05 [DEV Community: I shipped my biggest project ever and felt… nothing | DEV Digest](databases/2026-11-05-devto-dev-digest-shipped-biggest-project-nothing.md)
+- 2026-11-03 [DEV Community: A haunted log file, AI beyond code, defining "better" code, and more!](llm-usage/2026-11-03-devto-dev-digest-haunted-log-better-code.md)
 - 2026-11-02 [How BMW Migrated 24.5M Cars](cloud-aws/2026-11-02-hungrymindsdev-how-bmw-migrated-24m-cars.md)
 - 2026-11-02 [DEV Community: Ghost in the Shell: Can a Log File Hijack an AI? | DEV Digest](security/2026-11-02-devto-dev-digest-log-file-hijack-ai.md)
 - 2026-10-30 [Weekly Dose #24 - Claude Duet Arrives as Google Raises the Coding Bar](ai-engineering/2026-10-30-mlpills-weekly-dose-24-claude-duet-gemini-carbon.md)
 - 2026-10-29 [DEV Community: I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔 | DEV Digest](nodejs/2026-10-29-devto-dev-digest-typescript-validation-libraries.md)
+- 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
 - 2026-10-27 [DEV Community: Don't Be a Proxy Between Me and Your AI | DEV Digest](engineering-career/2026-10-27-devto-dev-digest-dont-be-proxy-ai.md)
 - 2026-10-25 [The Sequence Radar - Issue #958: Last Week in AI: Cheap Intelligence, Expensive Ambitions](ai-engineering/2026-10-25-thesequence-radar-958-cheap-intelligence.md)
 - 2026-10-22 [DEV Community: How to Become a Tech Conference Speaker (And Why You Might Regret It) | DEV Digest](engineering-career/2026-10-22-devto-dev-digest-tech-conference-speaker.md)
+- 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
 - 2026-10-20 [How to debug in the age of AI, How to build a Software Factory, Redesigning Source Control at Anthropic and more](architecture/2026-10-20-softwarearchitectureweekly-205-debug-ai-code-source-control.md)
 - 2026-10-19 [What was your win this week?! | DEV Digest](docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md)
 - 2026-10-18 [The Sequence Radar - Issue #953: Last Week in AI: The Future Has Payment Terms](ai-engineering/2026-10-18-thesequence-radar-953-payment-terms.md)
 - 2026-10-17 [Why Argon's price won't stay noble](ai-engineering/2026-10-17-thenewstack-weekly-542-argon-price-scion.md)
 - 2026-10-15 [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md)
+- 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 - 2026-10-12 [DEV Community: AI Got Better While I Was Away. Software Didn't. | DEV Digest](security/2026-10-12-devto-dev-digest-ai-better-software-didnt.md)
 - 2026-10-12 [Airbnb Tested DB Migrations With Real Production Traffic](databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md)
 
@@ -1628,6 +1741,8 @@
 
 - 2026-11-21 [EP234: Docker vs Kubernetes](docker-containers/2026-11-21-bytebytego-ep234-docker-vs-kubernetes.md)
 - 2026-10-19 [What was your win this week?! | DEV Digest](docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md)
+- 2023-09-05 [Node Weekly #500: Node v20.6.0 released with .env support](nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md)
+- 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
 - 2022-10-20 [Node Weekly #459: Node 19 released](nodejs/2022-10-20-node-weekly-459-node-19-released.md)
 - 2022-10-06 [Node Weekly #457: Digging into dependencies with npm query](nodejs/2022-10-06-node-weekly-457-dependencies-with-npm-query.md)
 - 2022-08-04 [Node Weekly #449: A new way to query your dependencies.](nodejs/2022-08-04-node-weekly-449-new-way-query-dependencies.md)
@@ -1654,6 +1769,7 @@
 - 2026-12-01 [How to Learn a New Tech Stack Without Watching 40 Hours of Tutorials](engineering-career/2026-12-01-dglearning-learn-new-tech-stack-build-first.md)
 - 2026-11-03 [How Adobe's Tech Lead Works and Uses AI](engineering-career/2026-11-03-gregorojstersek-adobe-tech-lead-uses-ai.md)
 - 2026-10-12 [Knowledge capturing, human relationships, and weekly readings!](engineering-career/2026-10-12-refactoring-knowledge-capturing-human-relationships.md)
+- 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 
 ## domain-modelling
 
@@ -1661,10 +1777,19 @@
 - 2026-12-08 [Lesson 2: A Seat, a Hold, and a Deadline](system-design/2026-12-08-javatsc-seat-hold-and-deadline.md)
 - 2026-10-15 [The Modular Monolith: Rediscovering the Simple Backend Architecture](architecture/2026-10-15-thebackenddevelopers-modular-monolith-rediscovered.md)
 
+## dotenv
+
+- 2023-09-05 [Node Weekly #500: Node v20.6.0 released with .env support](nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md)
+- 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
+
 ## dpo
 
 - 2026-11-13 [Where RLHF actually gets expensive](ml-fundamentals/2026-11-13-newline-where-rlhf-gets-expensive.md)
 - 2026-10-22 [The 80/20 of AI Concepts](ml-fundamentals/2026-10-22-systemdesignone-80-20-of-ai-concepts.md)
+
+## dual-publishing
+
+- 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
 
 ## duckdb
 
@@ -1700,14 +1825,22 @@
 - 2021-11-25 [Node Weekly #415: 7 ways to improve Node performance](nodejs/2021-11-25-node-weekly-415-ways-improve-node-performance.md)
 - 2020-08-06 [Node Weekly #350: The difference between CommonJS and ES modules with Node](nodejs/2020-08-06-node-weekly-350-commonjs-es-modules-difference.md)
 
+## e2e-testing
+
+- 2023-06-27 [Node Weekly #492: Why Node permissions are experimental for now](nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md)
+
 ## edge-computing
 
 - 2026-12-07 [Edge SQL: Querying the Planet's Growing Data Gravity](databases/2026-12-07-thebackenddevelopers-edge-sql-data-gravity.md)
+- 2026-10-31 [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md)
 - 2026-10-26 [The Edge Database Revolution: Why the Backend Is Going Global](databases/2026-10-26-thebackenddevelopers-edge-database-revolution.md)
 - 2026-10-19 [How D1 Manages Millions Of Databases At The Edge](databases/2026-10-19-hungrymindsdev-d1-millions-of-databases-edge.md)
+- 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
 
 ## electron
 
+- 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
+- 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
 - 2022-12-01 [Node Weekly #465: Lots of Electron news](nodejs/2022-12-01-node-weekly-465-lots-of-electron-news.md)
 - 2022-08-04 [Node Weekly #449: A new way to query your dependencies.](nodejs/2022-08-04-node-weekly-449-new-way-query-dependencies.md)
 - 2022-03-31 [Node Weekly #431: A roundup of what's new in Node.js core](nodejs/2022-03-31-node-weekly-431-whats-new-node-core.md)
@@ -1792,6 +1925,10 @@
 
 - 2026-11-13 [The Pulse: Details of incident.io's AI spend](llm-usage/2026-11-13-pragmaticengineer-incident-io-ai-spend.md)
 
+## environment-variables
+
+- 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
+
 ## error-handling
 
 - 2026-12-10 [12 Silent Failure Modes in Backend Systems](devops-observability/2026-12-10-designgurus-12-silent-failure-modes-backend.md)
@@ -1805,6 +1942,12 @@
 
 ## es-modules
 
+- 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
+- 2024-04-30 [Node Weekly #530: Node.js 22 has entered the building](nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md)
+- 2024-03-19 [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md)
+- 2023-11-21 [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md)
+- 2023-10-31 [Node Weekly #508: ES module autodetection coming to Node](nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md)
+- 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
 - 2022-05-26 [Node Weekly #439: TypeScript 4.7 supports ES modules in Node.js](nodejs/2022-05-26-node-weekly-439-typescript-4-7-esm.md)
 - 2022-05-05 [Node Weekly #436: Node's new CLI test runner](nodejs/2022-05-05-node-weekly-436-node-cli-test-runner.md)
 - 2022-02-24 [Node Weekly #426: Node gains HTTPS module import support](nodejs/2022-02-24-node-weekly-426-https-module-imports.md)
@@ -1888,6 +2031,8 @@
 
 - 2026-12-03 [Why Node's event loop monitor can miss a 3-second stall](nodejs/2026-12-03-node-weekly-event-loop-monitor-misses-stall.md)
 - 2026-11-18 [Concurrency vs Parallelism Explained: The Difference Every Backend Engineer Should Know](backend-apis/2026-11-18-designgurus-concurrency-vs-parallelism.md)
+- 2023-10-17 [Node Weekly #506: Node.js 21 released](nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md)
+- 2023-06-20 [Node Weekly #491: Getting under Node's skin](nodejs/2023-06-20-node-weekly-491-getting-under-nodes-skin.md)
 - 2023-05-09 [Node Weekly #485: Getting recursive with Node 20.1](nodejs/2023-05-09-node-weekly-485-getting-recursive-node-20-1.md)
 - 2022-09-08 [Node Weekly #453: Using ML to rewrite a test suite to Playwright](nodejs/2022-09-08-node-weekly-453-ml-rewrite-tests-playwright.md)
 - 2020-12-10 [Node Weekly #368: Spelunking Node's event loop](nodejs/2020-12-10-node-weekly-368-spelunking-node-event-loop.md)
@@ -1922,6 +2067,9 @@
 
 - 2026-11-19 [Node Weekly #648: Time-travel debugging for Node](nodejs/2026-11-19-node-weekly-648-time-travel-debugging.md)
 - 2026-10-21 [Lambda Web Functions: Is AWS Finally Making Lambda Web-Native?](cloud-aws/2026-10-21-thecloudengineers-lambda-web-functions.md)
+- 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
+- 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
+- 2023-10-31 [Node Weekly #508: ES module autodetection coming to Node](nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md)
 - 2023-02-16 [Node Weekly #474: Automatic integration tests for Express apps](nodejs/2023-02-16-node-weekly-474-automatic-integration-tests-express.md)
 - 2022-06-02 [Node Weekly #440: util.parseArgs arrives in Node 18.3](nodejs/2022-06-02-node-weekly-440-util-parseargs-node-18-3.md)
 - 2022-02-17 [Node Weekly #425: Express 5 now in beta](nodejs/2022-02-17-node-weekly-425-express-5-beta.md)
@@ -1988,6 +2136,7 @@
 - 2026-11-29 [Graceful Service Degradation Patterns](system-design/2026-11-29-thecodinggopher-graceful-service-degradation-patterns.md)
 - 2026-11-21 [Week 19 : Application Integration](devops-observability/2026-11-21-sdcourse-week-19-application-integration.md)
 - 2026-11-18 [Software factories and code reviews with Harjot Gill](llm-usage/2026-11-18-pragmaticengineer-software-factories-code-reviews-harjot-gill.md)
+- 2024-06-11 [Node Weekly #535: Leaky timeouts](nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md)
 - 2021-03-18 [Node Weekly #380: What does the next decade look like for Node?](nodejs/2021-03-18-node-weekly-380-next-decade-for-node.md)
 
 ## fencing-tokens
@@ -2000,6 +2149,7 @@
 
 ## fetch-api
 
+- 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
 - 2022-04-28 [Node Weekly #435: Now Node 16 gets the Fetch API too](nodejs/2022-04-28-node-weekly-435-node-16-gets-fetch.md)
 - 2022-02-17 [Node Weekly #425: Express 5 now in beta](nodejs/2022-02-17-node-weekly-425-express-5-beta.md)
 - 2022-02-03 [Node Weekly #423: That's so fetch](nodejs/2022-02-03-node-weekly-423-fetch-comes-to-node.md)
@@ -2025,6 +2175,7 @@
 - 2026-12-03 [How to Fine-Tune an LLM with Unsloth: A Simple, Practical Guide](ai-engineering/2026-12-03-aiengineeringinsider-fine-tune-llm-unsloth.md)
 - 2026-11-26 [RAG vs Fine-Tuning vs Long Context](ai-engineering/2026-11-26-thecodinggopher-rag-vs-fine-tuning-long-context.md)
 - 2026-11-16 [How Instacart Uses LLMs to Make People Buy More](ai-engineering/2026-11-16-bytebytego-instacart-llms-query-understanding.md)
+- 2026-10-31 [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md)
 - 2026-10-20 [98% GPU Utilization and a 6x Speedup Left on the Table](ml-fundamentals/2026-10-20-bytesizeddesign-98-percent-gpu-utilization-6x-speedup.md)
 - 2026-10-17 [Run Jev Inside an Open Agent Harness](ai-engineering/2026-10-17-avichawla-jev-decision-model-agent-harness.md)
 - 2026-10-16 [Advanced NLP Interview #2 - The State-of-the-Art Mandate](ml-fundamentals/2026-10-16-aiinterviewprep-state-of-the-art-mandate.md)
@@ -2084,6 +2235,10 @@
 - 2026-11-21 [Bytes: Solid 2.0 is thriving](nodejs/2026-11-21-bytes-540-solid-2-thriving.md)
 - 2026-10-17 [Bytes: TanStack Strikes Back](nodejs/2026-10-17-bytes-tanstack-strikes-back.md)
 
+## full-stack-frameworks
+
+- 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
+
 ## fuzzing
 
 - 2022-09-01 [Node Weekly #452: The ins and outs of 'bin' scripts](nodejs/2022-09-01-node-weekly-452-ins-outs-bin-scripts.md)
@@ -2092,6 +2247,7 @@
 
 - 2026-11-30 [Day 90: Post-Mortem & Future - What Breaks Next, and Discord's Move to Rust](backend-apis/2026-11-30-javatsc-gc-pressure-discord-rust-move.md)
 - 2026-10-20 [How to debug in the age of AI, How to build a Software Factory, Redesigning Source Control at Anthropic and more](architecture/2026-10-20-softwarearchitectureweekly-205-debug-ai-code-source-control.md)
+- 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
 - 2021-09-23 [Node Weekly #406: Electron 15.0 and Node v16.10.0](nodejs/2021-09-23-node-weekly-406-electron-15-node-16-10.md)
 
 ## gguf
@@ -2100,10 +2256,17 @@
 
 ## git
 
+- 2026-11-03 [CODE Magazine: CODE Connections Issue 27: New issue, new editor](llm-usage/2026-11-03-codemag-connections-27-new-editor.md)
 - 2026-10-23 [30 Git Commands Every Engineer Should Know (And the Mental Model Behind Them)](devops-observability/2026-10-23-designgurus-30-git-commands-mental-model.md)
+
+## git-hooks
+
+- 2024-01-30 [Node Weekly #519: Adonis v6](nodejs/2024-01-30-node-weekly-519-adonis-v6.md)
 
 ## github-actions
 
+- 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
+- 2023-06-13 [Node Weekly #490: Let's get debugging](nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md)
 - 2022-05-26 [Node Weekly #439: TypeScript 4.7 supports ES modules in Node.js](nodejs/2022-05-26-node-weekly-439-typescript-4-7-esm.md)
 - 2021-12-02 [Node Weekly #416: One dev's journey from Node to Rust](nodejs/2021-12-02-node-weekly-416-dev-journey-node-to-rust.md)
 
@@ -2175,6 +2338,7 @@
 
 - 2026-11-24 [Day 86: Add GraphQL Support for Flexible Queries](backend-apis/2026-11-24-sdcourse-graphql-support-flexible-queries.md)
 - 2026-11-09 [Beyond REST: 8 API Communication Patterns and Their Trade-offs](backend-apis/2026-11-09-designgurus-8-api-communication-patterns.md)
+- 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
 - 2022-06-09 [Node Weekly #441: A big week for Fastify](nodejs/2022-06-09-node-weekly-441-fastify-4-released.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
 - 2021-02-11 [Node Weekly #375: S3 + Lambda + Node = Easy video thumbnailing](nodejs/2021-02-11-node-weekly-375-s3-lambda-video-thumbnails.md)
@@ -2185,6 +2349,10 @@
 - 2026-11-19 [How GraphRAG Works - A Deep Dive](ai-engineering/2026-11-19-systemdesignone-how-graphrag-works.md)
 - 2026-11-16 [Issue #148 - Classic RAG vs GraphRAG vs Agentic RAG](ai-engineering/2026-11-16-mlpills-classic-rag-vs-graphrag-agentic.md)
 - 2026-10-25 [How CUDA Graph Replay Cuts Inference Overhead](ai-engineering/2026-10-25-avichawla-cuda-graph-replay-inference-overhead.md)
+
+## grounding
+
+- 2026-11-03 [CODE Magazine: CODE Connections Issue 27: New issue, new editor](llm-usage/2026-11-03-codemag-connections-27-new-editor.md)
 
 ## grpc
 
@@ -2255,6 +2423,10 @@
 - 2026-10-24 [Coding Challenge #142 - Software KVM](backend-apis/2026-10-24-codingchallenges-142-software-kvm.md)
 - 2026-10-19 [How D1 Manages Millions Of Databases At The Edge](databases/2026-10-19-hungrymindsdev-d1-millions-of-databases-edge.md)
 
+## heroku
+
+- 2023-11-07 [Node Weekly #509: Sizing up your images with Sindre](nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md)
+
 ## hiring
 
 - 2026-10-28 [Is LeetCode Dead? What's the Alternative?](engineering-career/2026-10-28-gregorojstersek-is-leetcode-dead-alternatives.md)
@@ -2278,6 +2450,10 @@
 - 2026-11-24 [How to Prevent Hot Keys and Hot Partitions in Distributed Systems](system-design/2026-11-24-designgurus-prevent-hot-keys-hot-partitions.md)
 - 2026-11-06 [How Slack Scaled MySQL to 2.3 Million Queries Per Second](databases/2026-11-06-betterengineers-slack-scaled-mysql-vitess.md)
 
+## hot-module-replacement
+
+- 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
+
 ## http
 
 - 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
@@ -2300,6 +2476,10 @@
 
 - 2022-03-31 [Node Weekly #431: A roundup of what's new in Node.js core](nodejs/2022-03-31-node-weekly-431-whats-new-node-core.md)
 - 2022-01-20 [Node Weekly #421: Eleventy 1.0](nodejs/2022-01-20-node-weekly-421-eleventy-1-0.md)
+
+## http-parser
+
+- 2023-11-14 [Node Weekly #510: Milo: A new HTTP parser for Node?](nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md)
 
 ## http-performance
 
@@ -2329,6 +2509,7 @@
 - 2026-12-09 [Your Agents Need a Discord, Not a Terminal](llm-usage/2026-12-09-avichawla-agents-need-discord-not-terminal.md)
 - 2026-11-23 [Build a Local Agentic RAG Support Desk: A Practical Walkthrough](ai-engineering/2026-11-23-aiengineeringinsider-local-agentic-rag-support-desk.md)
 - 2026-11-08 [AI Agent Engineering Interview #36 - The Greenfield Brief Trap](ai-engineering/2026-11-08-aiinterviewprep-greenfield-brief-trap.md)
+- 2026-11-03 [DEV Community: A haunted log file, AI beyond code, defining "better" code, and more!](llm-usage/2026-11-03-devto-dev-digest-haunted-log-better-code.md)
 - 2026-11-02 [Not A Copier](llm-usage/2026-11-02-tidyfirst-not-a-copier.md)
 - 2026-10-23 [Build a Jev-powered Agentic RAG](ai-engineering/2026-10-23-avichawla-jev-powered-agentic-rag.md)
 - 2026-10-21 [The Next Step After Karpathy's Agentic Engineering](ai-engineering/2026-10-21-avichawla-resumable-agents-idempotent-side-effects.md)
@@ -2349,6 +2530,7 @@
 - 2026-12-11 [Idempotency Keys](backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md)
 - 2026-12-09 [Lesson 83: Handling Disconnects](backend-apis/2026-12-09-handsonkafka-handling-websocket-disconnects.md)
 - 2026-12-08 [Day 88: Client SDKs for Java, Python and JavaScript](backend-apis/2026-12-08-sdcourse-client-sdks-java-python-javascript.md)
+- 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-12-03 [Retries, Timeouts, and Idempotency](backend-apis/2026-12-03-cracksystemdesign-retries-timeouts-idempotency.md)
 - 2026-12-01 [Day 33: Sink Connector Development](kafka-messaging/2026-12-01-handsonkafka-sink-connector-development.md)
 - 2026-12-01 [Apache Kafka for AI Engineer: Event-Driven Architecture for Multi-Agent Systems](kafka-messaging/2026-12-01-aiengineeringinsider-kafka-event-driven-multi-agent.md)
@@ -2383,6 +2565,12 @@
 ## image-generation
 
 - 2026-11-13 [Scaling Stable Diffusion: Architecture for Image Generation Systems](ai-engineering/2026-11-13-systemdr-scaling-stable-diffusion-architecture.md)
+
+## image-processing
+
+- 2023-11-07 [Node Weekly #509: Sizing up your images with Sindre](nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md)
+- 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
+- 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
 
 ## import-maps
 
@@ -2474,6 +2662,7 @@
 
 ## integration-testing
 
+- 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
 - 2021-08-05 [Node Weekly #400: NestJS explained in 100 seconds](nodejs/2021-08-05-node-weekly-400-nestjs-explained-100-seconds.md)
 
 ## internal-tools
@@ -2550,6 +2739,10 @@
 
 - 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
 
+## ipc
+
+- 2024-06-11 [Node Weekly #535: Leaky timeouts](nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md)
+
 ## ipv6
 
 - 2026-11-30 [IPv6-Only Backends: The NAT64 Tollbooth for Modern Services](backend-apis/2026-11-30-thebackenddevelopers-ipv6-only-backends-nat64.md)
@@ -2561,6 +2754,10 @@
 - 2026-11-23 [Isolation Levels Explained: The 5 Anomalies Every Engineer Should Know](databases/2026-11-23-thecodinggopher-isolation-levels-five-anomalies.md)
 - 2026-11-12 [How Postgres MVCC Actually Works](databases/2026-11-12-thecodinggopher-how-postgres-mvcc-works.md)
 - 2026-11-10 [Software correctness & supply chain security, with Sean Allen](architecture/2026-11-10-pragmaticengineer-software-correctness-supply-chain-sean-allen.md)
+
+## java-interop
+
+- 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
 
 ## javascript
 
@@ -2603,6 +2800,8 @@
 
 ## job-queues
 
+- 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
+- 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
 - 2022-11-10 [Node Weekly #462: It's all about security](nodejs/2022-11-10-node-weekly-462-its-all-about-security.md)
 - 2022-08-11 [Node Weekly #450: Native modules become 'built-ins'](nodejs/2022-08-11-node-weekly-450-native-modules-become-built-ins.md)
 - 2022-08-04 [Node Weekly #449: A new way to query your dependencies.](nodejs/2022-08-04-node-weekly-449-new-way-query-dependencies.md)
@@ -2634,6 +2833,10 @@
 ## json-schema
 
 - 2026-12-03 [Training an LLM to Generate Reliable Structured Output](ai-engineering/2026-12-03-avichawla-llm-reliable-structured-output-grpo.md)
+
+## jsr
+
+- 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
 
 ## junior-developers
 
@@ -2790,6 +2993,7 @@
 ## langchain
 
 - 2026-11-17 [LangChain, LangGraph, LangSmith, LangServe, Langflow, Langfuse, LangMem and LangExtract](ai-engineering/2026-11-17-aiengineeringinsider-langchain-family-map-2026.md)
+- 2023-11-07 [Node Weekly #509: Sizing up your images with Sindre](nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md)
 
 ## langgraph
 
@@ -2874,6 +3078,11 @@
 - 2026-11-25 [Your AI Agent Works. That Doesn't Make It Safe](security/2026-11-25-aiengineeringinsider-secure-and-govern-ai-agents.md)
 - 2026-10-26 [GitOps Deep Dive: How ArgoCD Works](kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md)
 
+## legacy-code
+
+- 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
+- 2026-11-03 [CODE Magazine: CODE Connections Issue 27: New issue, new editor](llm-usage/2026-11-03-codemag-connections-27-new-editor.md)
+
 ## legacy-migration
 
 - 2026-11-25 [The Strangler Fig Design Pattern](architecture/2026-11-25-thecodinggopher-strangler-fig-design-pattern.md)
@@ -2884,6 +3093,10 @@
 ## leveling
 
 - 2026-11-11 [When to Take the L5 Offer vs Wait for L6](engineering-career/2026-11-11-systemdr-take-l5-offer-vs-wait-l6.md)
+
+## linting
+
+- 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
 
 ## linux
 
@@ -2909,6 +3122,9 @@
 - 2026-10-26 [AI vs ML vs Deep Learning vs LLMs](ml-fundamentals/2026-10-26-pragmaticengineers-ai-vs-ml-vs-deep-learning-vs-llms.md)
 - 2026-10-21 [LLM Prompt Caching Versus Semantic Caching](ai-engineering/2026-10-21-bytebytego-prompt-caching-vs-semantic-caching.md)
 - 2026-10-16 [Taste.](llm-usage/2026-10-16-ruben-taste-never-ask-ai-opinion.md)
+- 2024-06-04 [Node Weekly #534: The newest Node.js runtime features](nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md)
+- 2023-10-17 [Node Weekly #506: Node.js 21 released](nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md)
+- 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
 
 ## llm-apis
 
@@ -2938,6 +3154,7 @@
 - 2026-12-02 [How Ramp builds with AI](llm-usage/2026-12-02-pragmaticengineer-how-ramp-builds-with-ai.md)
 - 2026-11-26 [RAG vs Fine-Tuning vs Long Context](ai-engineering/2026-11-26-thecodinggopher-rag-vs-fine-tuning-long-context.md)
 - 2026-11-21 [$81 billion](llm-usage/2026-11-21-thenewstack-weekly-547-81-billion.md)
+- 2026-11-17 [DEV Community: LLM game costs, a sick-day bell, Netflix's AI rollout, and more!](llm-usage/2026-11-17-devto-dev-digest-llm-game-costs-netflix-ai.md)
 - 2026-11-13 [Weekly Dose #26 - Cheaper Agents, Faster Gemini, and AI That Verifies Real Code](ai-engineering/2026-11-13-mlpills-weekly-dose-26-cheaper-agents.md)
 - 2026-11-10 [This Free Claude Skill Makes 100 Agents Fight So You Never See a Bad Response](llm-usage/2026-11-10-abhijayvuyyuru-claude-arena-skill-tournament.md)
 - 2026-11-10 [Spotify's Claude Code Token Trick, Tested: The Real Savings](llm-usage/2026-11-10-aibyaakash-spotify-claude-code-token-trick-tested.md)
@@ -3091,7 +3308,10 @@
 
 ## local-llm
 
+- 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
+- 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
 - 2026-10-15 [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md)
+- 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 
 ## local-llms
 
@@ -3164,6 +3384,7 @@
 
 ## lts
 
+- 2023-10-31 [Node Weekly #508: ES module autodetection coming to Node](nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md)
 - 2020-10-29 [Node Weekly #362: 'Node.js 15 makes 7 of my packages obsolete. This is a good thing.'](nodejs/2020-10-29-node-weekly-362-node-15-packages-obsolete.md)
 
 ## lts-releases
@@ -3190,6 +3411,7 @@
 - 2026-11-14 [The Only Way to Debug AI Agents at Scale](ai-engineering/2026-11-14-systemdesignone-debug-ai-agents-at-scale.md)
 - 2026-11-10 [The Hidden Gatekeepers of the AI Agent Ecosystem](backend-apis/2026-11-10-ipenewsletter-hidden-gatekeepers-ai-agent-ecosystem.md)
 - 2026-11-07 [Your agent pulled the night shift. Who clocks it out?](ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md)
+- 2026-11-03 [DEV Community: A haunted log file, AI beyond code, defining "better" code, and more!](llm-usage/2026-11-03-devto-dev-digest-haunted-log-better-code.md)
 - 2026-10-31 [EP231: AI Terms You Need to Know](ai-engineering/2026-10-31-bytebytego-ep231-ai-terms-you-need-to-know.md)
 - 2026-10-30 [Tool Execution: The New Backend Bottleneck for AI Agents](ai-engineering/2026-10-30-thebackenddevelopers-tool-execution-backend-bottleneck.md)
 - 2026-10-28 [How Uber Built A Gateway For AI Agents To Access Tools](ai-engineering/2026-10-28-bytebytego-uber-mcp-gateway-for-ai-agents.md)
@@ -3218,6 +3440,8 @@
 ## memory-leaks
 
 - 2026-11-11 [Lesson 75: Topic Subscriptions](kafka-messaging/2026-11-11-handsonkafka-lesson-75-topic-subscriptions.md)
+- 2024-06-11 [Node Weekly #535: Leaky timeouts](nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md)
+- 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
 - 2023-01-19 [Node Weekly #470: We're going on a memory leak hunt](nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md)
 - 2022-07-07 [Node Weekly #445: All's shell that ends shell.](nodejs/2022-07-07-node-weekly-445-alls-shell-that-ends-shell.md)
 
@@ -3302,12 +3526,20 @@
 - 2026-11-22 [MLOps, AIOps & AI Observability Roadmap, System Design & Insider](ai-engineering/2026-11-22-aiengineeringinsider-mlops-aiops-observability-roadmap.md)
 - 2026-10-15 [Advanced NLP Interview #1 - The Innocent Checkpoint](ml-fundamentals/2026-10-15-aiinterviewprep-innocent-checkpoint.md)
 
+## mock-timers
+
+- 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
+
 ## model-architecture
 
 - 2026-12-02 [What Is Mixture of Experts?](ml-fundamentals/2026-12-02-llmsresearch-what-is-mixture-of-experts.md)
 - 2026-11-02 [How Nvidia's New Nemotron Model Works](ml-fundamentals/2026-11-02-bytebytego-how-nvidia-nemotron-model-works.md)
 - 2026-10-18 [Advanced NLP Interview #4 - The Two-Slot Swap](ml-fundamentals/2026-10-18-aiinterviewprep-two-slot-swap.md)
 - 2026-10-12 [How to Build Models Without Language, with Logical Intelligence](ml-fundamentals/2026-10-12-bytebytego-build-models-without-language.md)
+
+## model-distillation
+
+- 2026-10-31 [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md)
 
 ## model-evaluation
 
@@ -3342,6 +3574,7 @@
 
 ## modular-monolith
 
+- 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-11-27 [Git for 5,000 Agents, OpenAI's Performance Factory, Traffic Mix Matters and more in Architecture Weekly #207](architecture/2026-11-27-softwarearchitectureweekly-207-git-5000-agents.md)
 - 2026-10-30 [Modular Monolith Architecture: 20 Principles for Keeping Modules Independent](architecture/2026-10-30-designgurus-modular-monolith-20-principles.md)
 - 2026-10-26 [The 10 Architecture Patterns Behind Every System Design Interview Answer](architecture/2026-10-26-designgurus-10-architecture-patterns-system-design-interview.md)
@@ -3387,16 +3620,19 @@
 ## multi-agent
 
 - 2026-12-03 [November Must-Reads: GraphRAG, Codebases, and Agents](ai-engineering/2026-12-03-tds-november-must-reads-graphrag-agents.md)
+- 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-12-01 [Agentic AI System Design with CrewAI: Who Is Hiring, Who Uses It, and the Top 50 Interview Questions](ai-engineering/2026-12-01-aiengineeringinsider-crewai-system-design-interview-questions.md)
 - 2026-11-26 [DEV Community: I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected | DEV Digest](ai-engineering/2026-11-26-devto-dev-digest-first-multi-agent-aws.md)
 - 2026-11-13 [How Top AI Teams Scale to 1,000+ Agents](ai-engineering/2026-11-13-avichawla-scale-1000-agents-shared-memory.md)
 - 2026-11-10 [This Free Claude Skill Makes 100 Agents Fight So You Never See a Bad Response](llm-usage/2026-11-10-abhijayvuyyuru-claude-arena-skill-tournament.md)
 - 2026-11-10 [How GitHub Used AI to Port Copilot From TypeScript to Rust in Record Time](ai-engineering/2026-11-10-bytebytego-github-copilot-typescript-to-rust.md)
+- 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
 - 2026-11-09 [Multi-Agent Systems Interview Prep: 14 Questions and How Senior Engineers Answer Them](ai-engineering/2026-11-09-aiengineeringinsider-multi-agent-interview-14-questions.md)
 - 2026-11-09 [How LinkedIn Uses AI to Review 40,000 Pull Requests a Week](ai-engineering/2026-11-09-bytebytego-linkedin-ai-review-40000-prs.md)
 - 2026-11-07 [EP232: 6 Frequently Used Orchestration Frameworks in an AI system](ai-engineering/2026-11-07-bytebytego-ep232-orchestration-frameworks-ai.md)
 - 2026-10-28 [Which OCR Solution Works Best for Your Documents?](ai-engineering/2026-10-28-avichawla-which-ocr-solution-works-best.md)
 - 2026-10-28 [Meta's Smartest Agent Was the Problem. The Dumb One Fixed It](ai-engineering/2026-10-28-bytesizeddesign-meta-thin-orchestrator-agent.md)
+- 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
 - 2026-10-27 [AI SRE: what is it, how could it change on-call – and does it work?](devops-observability/2026-10-27-pragmaticengineer-ai-sre-on-call.md)
 - 2026-10-20 [Agents 2.0 is here!](ai-engineering/2026-10-20-avichawla-agents-2-uzu-continuous-batching.md)
 - 2026-10-17 [AI Agents: What They Are, How They Work, When to Use Them](ai-engineering/2026-10-17-dglearning-ai-agents-what-how-when.md)
@@ -3505,14 +3741,27 @@
 - 2026-10-20 [Load Balancing Algorithms: How They Work, When to Use Each, and What the Choice Actually Changes](system-design/2026-10-20-designgurus-load-balancing-algorithms.md)
 - 2026-10-15 [HTTP1 vs HTTP2 vs HTTP3 (Part 1)](backend-apis/2026-10-15-systemdesignone-http1-vs-http2-vs-http3-part-1.md)
 
+## node-16-eol
+
+- 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
+- 2023-09-05 [Node Weekly #500: Node v20.6.0 released with .env support](nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md)
+
 ## node-18
 
 - 2022-04-28 [Node Weekly #435: Now Node 16 gets the Fetch API too](nodejs/2022-04-28-node-weekly-435-node-16-gets-fetch.md)
 - 2022-04-21 [Node Weekly #434: Node.js 18 released](nodejs/2022-04-21-node-weekly-434-node-18-released.md)
 
+## node-22
+
+- 2024-04-30 [Node Weekly #530: Node.js 22 has entered the building](nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md)
+
 ## node-fetch
 
 - 2021-09-02 [Node Weekly #403: Running a Node app with Google Cloud Spanner](nodejs/2021-09-02-node-weekly-403-node-app-cloud-spanner.md)
+
+## node-modules
+
+- 2023-06-06 [Node Weekly #489: Hands on with Node's new built-in test runner](nodejs/2023-06-06-node-weekly-489-hands-on-built-in-test-runner.md)
 
 ## node-protocol-imports
 
@@ -3535,6 +3784,54 @@
 - 2026-11-05 [Node Weekly #646: Node 27's first alpha brings breaking changes](nodejs/2026-11-05-node-weekly-646-node-27-first-alpha.md)
 - 2026-10-29 [Node Weekly #645: Node security releases to fix a Brotli flaw](nodejs/2026-10-29-node-weekly-645-brotli-security-node-26-lts.md)
 - 2026-10-15 [Node Weekly #644: The NodeConf EU 2026 talks are online](nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md)
+- 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
+- 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
+- 2024-06-11 [Node Weekly #535: Leaky timeouts](nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md)
+- 2024-06-04 [Node Weekly #534: The newest Node.js runtime features](nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md)
+- 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
+- 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
+- 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
+- 2024-04-30 [Node Weekly #530: Node.js 22 has entered the building](nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md)
+- 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
+- 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
+- 2024-04-09 [Node Weekly #527: zx 8.0 for better Node scripting](nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md)
+- 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
+- 2024-03-19 [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md)
+- 2024-03-12 [Node Weekly #524: Node 21.7 and TypeScript 5.4](nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md)
+- 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
+- 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
+- 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
+- 2024-01-30 [Node Weekly #519: Adonis v6](nodejs/2024-01-30-node-weekly-519-adonis-v6.md)
+- 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
+- 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
+- 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
+- 2023-12-19 [Node Weekly #515: The ten top Node Weekly links of 2023](nodejs/2023-12-19-node-weekly-515-top-links-2023.md)
+- 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
+- 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
+- 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
+- 2023-11-21 [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md)
+- 2023-11-14 [Node Weekly #510: Milo: A new HTTP parser for Node?](nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md)
+- 2023-11-07 [Node Weekly #509: Sizing up your images with Sindre](nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md)
+- 2023-10-31 [Node Weekly #508: ES module autodetection coming to Node](nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md)
+- 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
+- 2023-10-17 [Node Weekly #506: Node.js 21 released](nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md)
+- 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
+- 2023-10-03 [Node Weekly #504: Node 20 gets faster, approaches LTS status](nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md)
+- 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
+- 2023-09-19 [Node Weekly #502: Does Node need a mascot of its own?](nodejs/2023-09-19-node-weekly-502-node-need-mascot.md)
+- 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
+- 2023-09-05 [Node Weekly #500: Node v20.6.0 released with .env support](nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md)
+- 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
+- 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
+- 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
+- 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
+- 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
+- 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
+- 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
+- 2023-06-27 [Node Weekly #492: Why Node permissions are experimental for now](nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md)
+- 2023-06-20 [Node Weekly #491: Getting under Node's skin](nodejs/2023-06-20-node-weekly-491-getting-under-nodes-skin.md)
+- 2023-06-13 [Node Weekly #490: Let's get debugging](nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md)
+- 2023-06-06 [Node Weekly #489: Hands on with Node's new built-in test runner](nodejs/2023-06-06-node-weekly-489-hands-on-built-in-test-runner.md)
 - 2023-05-30 [Node Weekly #488: All the ways to use Postgres from Node](nodejs/2023-05-30-node-weekly-488-ways-to-use-postgres-from-node.md)
 - 2023-05-23 [Node Weekly #487: Node.js 20 is fast(er)](nodejs/2023-05-23-node-weekly-487-nodejs-20-is-faster.md)
 - 2023-05-16 [Node Weekly #486: MS's new tool for digging deep into V8](nodejs/2023-05-16-node-weekly-486-ms-tool-digging-into-v8.md)
@@ -3556,6 +3853,7 @@
 - 2023-01-19 [Node Weekly #470: We're going on a memory leak hunt](nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md)
 - 2023-01-12 [Node Weekly #469: Comparing Node.js job schedulers](nodejs/2023-01-12-node-weekly-469-comparing-nodejs-job-schedulers.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
+- 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-12-01 [Node Weekly #465: Lots of Electron news](nodejs/2022-12-01-node-weekly-465-lots-of-electron-news.md)
 - 2022-11-24 [Node Weekly #464: An npm package naming pitfall](nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md)
@@ -3686,12 +3984,17 @@
 - 2026-10-24 [Bytes: Pouring One Out for PHP](security/2026-10-24-bytes-532-pouring-one-out-for-php.md)
 - 2026-10-14 [Bytes: A Eulogy for Deno](nodejs/2026-10-14-bytes-eulogy-for-deno.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
+- 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
 
 ## nodejs-core
 
 - 2022-04-14 [Node Weekly #433: Wild wild property access](nodejs/2022-04-14-node-weekly-433-wild-wild-property-paths.md)
 - 2022-03-31 [Node Weekly #431: A roundup of what's new in Node.js core](nodejs/2022-03-31-node-weekly-431-whats-new-node-core.md)
+
+## nodejs-features
+
+- 2024-06-04 [Node Weekly #534: The newest Node.js runtime features](nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md)
 
 ## nodejs-frameworks
 
@@ -3714,6 +4017,23 @@
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-15 [Node Weekly #644: The NodeConf EU 2026 talks are online](nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
+- 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
+- 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
+- 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
+- 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
+- 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
+- 2024-04-30 [Node Weekly #530: Node.js 22 has entered the building](nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md)
+- 2024-03-12 [Node Weekly #524: Node 21.7 and TypeScript 5.4](nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md)
+- 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
+- 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
+- 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
+- 2023-10-31 [Node Weekly #508: ES module autodetection coming to Node](nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md)
+- 2023-10-17 [Node Weekly #506: Node.js 21 released](nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md)
+- 2023-10-03 [Node Weekly #504: Node 20 gets faster, approaches LTS status](nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md)
+- 2023-09-19 [Node Weekly #502: Does Node need a mascot of its own?](nodejs/2023-09-19-node-weekly-502-node-need-mascot.md)
+- 2023-09-05 [Node Weekly #500: Node v20.6.0 released with .env support](nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md)
+- 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
+- 2023-06-13 [Node Weekly #490: Let's get debugging](nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md)
 - 2023-05-09 [Node Weekly #485: Getting recursive with Node 20.1](nodejs/2023-05-09-node-weekly-485-getting-recursive-node-20-1.md)
 - 2023-04-18 [Node Weekly #482: Node v20 released](nodejs/2023-04-18-node-weekly-482-node-v20-released.md)
 - 2023-04-11 [Node Weekly #481: The state of Node.js in 2023](nodejs/2023-04-11-node-weekly-481-state-of-nodejs-2023.md)
@@ -3761,6 +4081,10 @@
 - 2020-07-23 [Node Weekly #348: Node 14.6.0, V8 8.5, and Microsoft's new Node course](nodejs/2020-07-23-node-weekly-348-node-14-6-v8-8-5.md)
 - 2020-07-02 [Node Weekly #345: Node 14.5, how to use all the new Node 14 features, and bye bye Hapi?](nodejs/2020-07-02-node-weekly-345-node-14-5-hapi.md)
 
+## nodejs-website
+
+- 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
+
 ## nosql
 
 - 2026-12-04 [MongoDB or DynamoDB? 6 Scenarios That Show When to Use Each](databases/2026-12-04-designgurus-mongodb-vs-dynamodb-scenarios.md)
@@ -3780,6 +4104,13 @@
 - 2026-11-04 [JavaScript Weekly #809: What Claude spends building with 12 JavaScript stacks](nodejs/2026-11-04-javascript-weekly-809-ai-cost-of-js-frameworks.md)
 - 2026-10-28 [Software Supply Chains: The Backend's New Attack Surface](security/2026-10-28-thebackenddevelopers-software-supply-chains-attack-surface.md)
 - 2026-10-27 [Rebuilding the original GTA engine in JavaScript](nodejs/2026-10-27-javascript-weekly-808-gta-engine-typescript-7-1.md)
+- 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
+- 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
+- 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
+- 2024-01-30 [Node Weekly #519: Adonis v6](nodejs/2024-01-30-node-weekly-519-adonis-v6.md)
+- 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
+- 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
+- 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
 - 2023-03-30 [Node Weekly #480: Optimizing npm script performance](nodejs/2023-03-30-node-weekly-480-optimizing-npm-script-performance.md)
 - 2023-01-12 [Node Weekly #469: Comparing Node.js job schedulers](nodejs/2023-01-12-node-weekly-469-comparing-nodejs-job-schedulers.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
@@ -3827,6 +4158,10 @@
 
 - 2022-02-24 [Node Weekly #426: Node gains HTTPS module import support](nodejs/2022-02-24-node-weekly-426-https-module-imports.md)
 
+## npm-provenance
+
+- 2023-10-03 [Node Weekly #504: Node 20 gets faster, approaches LTS status](nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md)
+
 ## npm-registries
 
 - 2022-02-17 [Node Weekly #425: Express 5 now in beta](nodejs/2022-02-17-node-weekly-425-express-5-beta.md)
@@ -3837,11 +4172,18 @@
 
 ## npm-scripts
 
+- 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
 
 ## npm-security
 
 - 2026-11-26 [node:sqlite marked stable](nodejs/2026-11-26-node-weekly-649-node-sqlite-stable.md)
+- 2023-10-31 [Node Weekly #508: ES module autodetection coming to Node](nodejs/2023-10-31-node-weekly-508-esm-autodetection-coming-node.md)
+- 2023-10-03 [Node Weekly #504: Node 20 gets faster, approaches LTS status](nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md)
+- 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
+- 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
+- 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
+- 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
 - 2023-04-18 [Node Weekly #482: Node v20 released](nodejs/2023-04-18-node-weekly-482-node-v20-released.md)
 - 2023-04-11 [Node Weekly #481: The state of Node.js in 2023](nodejs/2023-04-11-node-weekly-481-state-of-nodejs-2023.md)
 - 2023-03-23 [Node Weekly #479: Node.js challengers gaining ground](nodejs/2023-03-23-node-weekly-479-nodejs-challengers-gaining-ground.md)
@@ -3873,6 +4215,7 @@
 - 2026-12-08 [OAuth 2.0 vs OpenID Connect vs JWT](security/2026-12-08-thecodinggopher-oauth-oidc-jwt.md)
 - 2026-10-24 [EP230: RAG vs Agentic RAG](ai-engineering/2026-10-24-bytebytego-ep230-rag-vs-agentic-rag.md)
 - 2026-10-16 [How Modern Login Systems Work: SSO vs OAuth vs OIDC vs SAML](security/2026-10-16-designgurus-sso-oauth-oidc-saml.md)
+- 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
 - 2021-10-21 [Node Weekly #410: Node v17 released](nodejs/2021-10-21-node-weekly-410-node-v17-released.md)
 - 2020-09-17 [Node Weekly #356: Important Node security releases for 10.x, 12.x, and 14.x](nodejs/2020-09-17-node-weekly-356-security-releases-10-12-14.md)
 
@@ -3931,6 +4274,7 @@
 ## open-source
 
 - 2026-11-16 [DEV Community: Stratagem #34: Derek Gave Up Acceptance Sign-Off. The AI Still Can't Tell Who Won. | DEV Digest](llm-usage/2026-11-16-devto-dev-digest-stratagem-acceptance-sign-off.md)
+- 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
 - 2026-11-09 [Small Contributions Matter Too | DEV Digest](llm-usage/2026-11-09-devto-dev-digest-small-contributions.md)
 
 ## open-source-debugging
@@ -3939,6 +4283,7 @@
 
 ## openai
 
+- 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 
 ## openapi
@@ -3953,9 +4298,11 @@
 
 ## opentelemetry
 
+- 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-11-14 [The Only Way to Debug AI Agents at Scale](ai-engineering/2026-11-14-systemdesignone-debug-ai-agents-at-scale.md)
 - 2026-10-29 [Node Weekly #645: Node security releases to fix a Brotli flaw](nodejs/2026-10-29-node-weekly-645-brotli-security-node-26-lts.md)
 - 2026-10-20 [Your Next User Is a Coding Agent. Will It Pick Your Product?](backend-apis/2026-10-20-ipenewsletter-next-user-is-a-coding-agent.md)
+- 2023-06-06 [Node Weekly #489: Hands on with Node's new built-in test runner](nodejs/2023-06-06-node-weekly-489-hands-on-built-in-test-runner.md)
 - 2022-08-25 [Node Weekly #451: Popular Node.js practices to reconsider](nodejs/2022-08-25-node-weekly-451-nodejs-practices-to-reconsider.md)
 - 2021-09-09 [Node Weekly #404: Node gets a built-in package manager manager (not a typo)](nodejs/2021-09-09-node-weekly-404-built-in-package-manager-manager.md)
 
@@ -3972,6 +4319,11 @@
 
 - 2026-11-25 [Bytes #541: Feeding Your Agents Raw SQL](databases/2026-11-25-bytes-feeding-your-agents-raw-sql.md)
 - 2026-11-05 [Scaling Slack and GitHub with Maude Lemaire](system-design/2026-11-05-pragmaticengineer-scaling-slack-github-maude-lemaire.md)
+- 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
+- 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
+- 2023-10-03 [Node Weekly #504: Node 20 gets faster, approaches LTS status](nodejs/2023-10-03-node-weekly-504-node-20-faster-lts.md)
+- 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
+- 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
 - 2023-05-30 [Node Weekly #488: All the ways to use Postgres from Node](nodejs/2023-05-30-node-weekly-488-ways-to-use-postgres-from-node.md)
 - 2023-03-16 [Node Weekly #478: Shell-free scripting from Node](nodejs/2023-03-16-node-weekly-478-shell-free-scripting-node.md)
 - 2021-03-25 [Node Weekly #381: A Node ORM roundup](nodejs/2021-03-25-node-weekly-381-node-orm-roundup.md)
@@ -4013,9 +4365,18 @@
 
 - 2026-11-17 [Why Thinking More Can Make an LLM Dumb](llm-usage/2026-11-17-bytebytego-why-thinking-more-makes-llm-dumb.md)
 
+## package-discovery
+
+- 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
+
 ## package-managers
 
+- 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
 - 2020-09-03 [Node Weekly #354: The art of working with low level formats in Node](nodejs/2020-09-03-node-weekly-354-low-level-formats-node.md)
+
+## package-registries
+
+- 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
 
 ## packaging
 
@@ -4025,6 +4386,7 @@
 
 - 2026-11-18 [5 Biggest API Design Mistakes](backend-apis/2026-11-18-thecodinggopher-5-biggest-api-design-mistakes.md)
 - 2026-11-17 [Day 85: The API Gateway Problem — Putting a Front Door on Six Services](backend-apis/2026-11-17-sdcourse-api-gateway-front-door-six-services.md)
+- 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 
 ## pair-programming
 
@@ -4091,6 +4453,10 @@
 - 2026-10-17 [Bytes: TanStack Strikes Back](nodejs/2026-10-17-bytes-tanstack-strikes-back.md)
 - 2026-10-15 [Node Weekly #644: The NodeConf EU 2026 talks are online](nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md)
 - 2026-10-15 [HTTP1 vs HTTP2 vs HTTP3 (Part 1)](backend-apis/2026-10-15-systemdesignone-http1-vs-http2-vs-http3-part-1.md)
+- 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
+- 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
+- 2023-12-19 [Node Weekly #515: The ten top Node Weekly links of 2023](nodejs/2023-12-19-node-weekly-515-top-links-2023.md)
+- 2023-10-17 [Node Weekly #506: Node.js 21 released](nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md)
 - 2023-05-23 [Node Weekly #487: Node.js 20 is fast(er)](nodejs/2023-05-23-node-weekly-487-nodejs-20-is-faster.md)
 - 2023-05-16 [Node Weekly #486: MS's new tool for digging deep into V8](nodejs/2023-05-16-node-weekly-486-ms-tool-digging-into-v8.md)
 - 2023-03-30 [Node Weekly #480: Optimizing npm script performance](nodejs/2023-03-30-node-weekly-480-optimizing-npm-script-performance.md)
@@ -4100,9 +4466,17 @@
 
 - 2021-11-18 [Node Weekly #414: A major npm registry vulnerability](nodejs/2021-11-18-node-weekly-414-major-npm-registry-vulnerability.md)
 
+## performance-hooks
+
+- 2024-06-04 [Node Weekly #534: The newest Node.js runtime features](nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md)
+
 ## performance-profiling
 
 - 2021-05-20 [Node Weekly #389: N-API becomes Node-API](nodejs/2021-05-20-node-weekly-389-n-api-becomes-node-api.md)
+
+## permission-model
+
+- 2023-06-27 [Node Weekly #492: Why Node permissions are experimental for now](nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md)
 
 ## pgvector
 
@@ -4129,8 +4503,14 @@
 
 ## playwright
 
+- 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
 - 2022-09-08 [Node Weekly #453: Using ML to rewrite a test suite to Playwright](nodejs/2022-09-08-node-weekly-453-ml-rewrite-tests-playwright.md)
 - 2021-11-18 [Node Weekly #414: A major npm registry vulnerability](nodejs/2021-11-18-node-weekly-414-major-npm-registry-vulnerability.md)
+
+## pnpm
+
+- 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
+- 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
 
 ## pods
 
@@ -4139,6 +4519,10 @@
 ## polling
 
 - 2026-11-08 [Polling vs WebSockets vs SSE](backend-apis/2026-11-08-systemdesignfromscratch-polling-websockets-sse.md)
+
+## polyfills
+
+- 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
 
 ## portfolio
 
@@ -4178,6 +4562,7 @@
 - 2026-10-14 [PostgreSQL vs MySQL in System Design Interviews: Explain Your Choice and Its Trade-offs](databases/2026-10-14-designgurus-postgresql-vs-mysql-trade-offs.md)
 - 2026-10-13 [Day 80: Predictive Analytics for Forecasting](kafka-messaging/2026-10-13-sdcourse-day-80-predictive-analytics-forecasting.md)
 - 2026-10-12 [Airbnb Tested DB Migrations With Real Production Traffic](databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md)
+- 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
 - 2023-05-30 [Node Weekly #488: All the ways to use Postgres from Node](nodejs/2023-05-30-node-weekly-488-ways-to-use-postgres-from-node.md)
 - 2023-04-25 [Node Weekly #483: Performance with Rust-y Node addons](nodejs/2023-04-25-node-weekly-483-rusty-node-addons-performance.md)
 - 2023-02-09 [Node Weekly #473: Node gets a new URL parser](nodejs/2023-02-09-node-weekly-473-node-new-url-parser.md)
@@ -4219,6 +4604,7 @@
 
 ## prisma
 
+- 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-08-11 [Node Weekly #450: Native modules become 'built-ins'](nodejs/2022-08-11-node-weekly-450-native-modules-become-built-ins.md)
 - 2021-04-22 [Node Weekly #385: Node 16 released](nodejs/2021-04-22-node-weekly-385-node-16-released.md)
@@ -4254,6 +4640,7 @@
 
 ## profiling
 
+- 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
 - 2020-07-09 [Node Weekly #346: Fastify 3.0, Puppeteer 5.0, and a new way to find user avatars](nodejs/2020-07-09-node-weekly-346-fastify-3-puppeteer-5-avatars.md)
 
 ## prometheus
@@ -4301,9 +4688,11 @@
 - 2026-12-03 [How MCP (Model Context Protocol) Actually Works](ai-engineering/2026-12-03-thecodinggopher-how-mcp-actually-works.md)
 - 2026-12-02 [AI Agent Engineering Interview #59 - The Context-Aware Decoding Trap](ai-engineering/2026-12-02-aiinterviewprep-context-aware-decoding-trap.md)
 - 2026-11-25 [Your AI Agent Works. That Doesn't Make It Safe](security/2026-11-25-aiengineeringinsider-secure-and-govern-ai-agents.md)
+- 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
 - 2026-11-23 [Build a Local Agentic RAG Support Desk: A Practical Walkthrough](ai-engineering/2026-11-23-aiengineeringinsider-local-agentic-rag-support-desk.md)
 - 2026-11-09 [Multi-Agent Systems Interview Prep: 14 Questions and How Senior Engineers Answer Them](ai-engineering/2026-11-09-aiengineeringinsider-multi-agent-interview-14-questions.md)
 - 2026-11-05 [Architecture Weekly #206: Supply Chain Policies, Turning Point for Postgres, Doing Right Things with Agents](architecture/2026-11-05-softwarearchitectureweekly-206-supply-chain-postgres-turning-point.md)
+- 2026-11-03 [DEV Community: A haunted log file, AI beyond code, defining "better" code, and more!](llm-usage/2026-11-03-devto-dev-digest-haunted-log-better-code.md)
 - 2026-11-02 [DEV Community: Ghost in the Shell: Can a Log File Hijack an AI? | DEV Digest](security/2026-11-02-devto-dev-digest-log-file-hijack-ai.md)
 - 2026-10-29 [DEV Community: I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔 | DEV Digest](nodejs/2026-10-29-devto-dev-digest-typescript-validation-libraries.md)
 - 2026-10-19 [What was your win this week?! | DEV Digest](docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md)
@@ -4468,6 +4857,7 @@
 - 2026-11-26 [RAG vs Fine-Tuning vs Long Context](ai-engineering/2026-11-26-thecodinggopher-rag-vs-fine-tuning-long-context.md)
 - 2026-11-26 [AI Agent Engineering Interview #54 - The Top-K Memory Trap](ai-engineering/2026-11-26-aiinterviewprep-top-k-memory-trap.md)
 - 2026-11-24 [How Vector Databases Actually Work: HNSW Explained](ai-engineering/2026-11-24-thecodinggopher-vector-databases-hnsw-explained.md)
+- 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
 - 2026-11-23 [Build a Local Agentic RAG Support Desk: A Practical Walkthrough](ai-engineering/2026-11-23-aiengineeringinsider-local-agentic-rag-support-desk.md)
 - 2026-11-20 [5 AI Projects That Will Get You Hired [Complete Guide With Resources]](ai-engineering/2026-11-20-abhijayvuyyuru-5-ai-portfolio-projects.md)
 - 2026-11-19 [How GraphRAG Works - A Deep Dive](ai-engineering/2026-11-19-systemdesignone-how-graphrag-works.md)
@@ -4507,6 +4897,7 @@
 - 2026-10-23 [Day 80: Push Notifications - Queuing for a Server You Don't Control](backend-apis/2026-10-23-javatsc-day-80-push-notifications-queuing.md)
 - 2026-10-16 [AI Gateway Patterns: Rate Limiting and Cost Control for LLM APIs](ai-engineering/2026-10-16-systemdr-ai-gateway-rate-limiting-cost-control.md)
 - 2026-10-12 [Redis Data Types Explained: 8 Types and When to Use Each](databases/2026-10-12-designgurus-redis-data-types-explained.md)
+- 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
 - 2021-09-30 [Node Weekly #407: What to consider when picking a Node.js framework](nodejs/2021-09-30-node-weekly-407-picking-nodejs-framework.md)
 
 ## rate-limits
@@ -4596,6 +4987,19 @@
 - 2026-10-14 [Mastering the Strategy Design Pattern](architecture/2026-10-14-thecodinggopher-strategy-design-pattern.md)
 - 2026-10-13 [Decompose Run-On Tests](architecture/2026-10-13-tidyfirst-decompose-run-on-tests.md)
 
+## reference-architecture
+
+- 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
+
+## regex
+
+- 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
+- 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
+
+## regex-security
+
+- 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
+
 ## regulated-industries
 
 - 2026-12-02 [How Hims & Hers Uses Evals to Let AI Talk to Patients](ai-engineering/2026-12-02-aakashgupta-hims-hers-evals-llm-judge.md)
@@ -4609,6 +5013,10 @@
 - 2026-11-11 [16 Policy Optimization Methods for LLM Training](ml-fundamentals/2026-11-11-avichawla-16-policy-optimization-methods-llm.md)
 - 2026-11-09 [Issue #147 - Reinforcement Learning Explained with a Practical Python Example](ml-fundamentals/2026-11-09-mlpills-147-reinforcement-learning-python.md)
 - 2026-10-16 [Advanced NLP Interview #2 - The State-of-the-Art Mandate](ml-fundamentals/2026-10-16-aiinterviewprep-state-of-the-art-mandate.md)
+
+## release-lines
+
+- 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
 
 ## relevance
 
@@ -4769,6 +5177,10 @@
 
 - 2026-10-29 [DEV Community: I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔 | DEV Digest](nodejs/2026-10-29-devto-dev-digest-typescript-validation-libraries.md)
 
+## runtimes
+
+- 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
+
 ## rust
 
 - 2026-12-06 [Why Rust Is Becoming the Systems Language of AI Engineering](ai-engineering/2026-12-06-aiengineeringinsider-why-rust-systems-language-ai.md)
@@ -4780,6 +5192,7 @@
 - 2026-11-02 [Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub](architecture/2026-11-02-ryanlpeterman-port-codebase-to-rust-stephen-toub.md)
 - 2026-10-21 [Bytes: A TypeScript Compiler Journey from Hell](nodejs/2026-10-21-bytes-typescript-compiler-journey-from-hell.md)
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
+- 2023-09-05 [Node Weekly #500: Node v20.6.0 released with .env support](nodejs/2023-09-05-node-weekly-500-node-20-6-env-support.md)
 - 2023-05-09 [Node Weekly #485: Getting recursive with Node 20.1](nodejs/2023-05-09-node-weekly-485-getting-recursive-node-20-1.md)
 - 2023-05-02 [Node Weekly #484: Running Node.js on the iPad?](nodejs/2023-05-02-node-weekly-484-running-nodejs-on-ipad.md)
 - 2023-04-25 [Node Weekly #483: Performance with Rust-y Node addons](nodejs/2023-04-25-node-weekly-483-rusty-node-addons-performance.md)
@@ -4806,6 +5219,7 @@
 
 ## sandboxing
 
+- 2026-11-17 [DEV Community: LLM game costs, a sick-day bell, Netflix's AI rollout, and more!](llm-usage/2026-11-17-devto-dev-digest-llm-game-costs-netflix-ai.md)
 - 2026-11-14 [Claude Fable 5.2: cheaper, faster, better at code](ai-engineering/2026-11-14-thenewstack-fable-52-gvisor-weekly.md)
 - 2026-11-07 [Your agent pulled the night shift. Who clocks it out?](ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md)
 - 2026-10-25 [650+ tools. 36 layers. One map. We stopped guessing which AI agent tool to use. Here's how.](ai-engineering/2026-10-25-aiengineeringinsider-650-tools-36-layers-agent-stack.md)
@@ -4885,6 +5299,10 @@
 - 2026-10-31 [Never Let the Model Choose the tenant_id](architecture/2026-10-31-systemdesignclassroom-never-let-model-choose-tenant-id.md)
 - 2026-10-30 [The Pulse: Time to rethink software security because of AI?](security/2026-10-30-pragmaticengineer-pulse-rethink-software-security-ai.md)
 - 2026-10-14 [10 Most Common Cloud Interview Questions (and How to Answer Them)](cloud-aws/2026-10-14-thecloudengineers-10-common-cloud-interview-questions.md)
+- 2023-11-07 [Node Weekly #509: Sizing up your images with Sindre](nodejs/2023-11-07-node-weekly-509-sizing-images-sindre.md)
+- 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
+- 2023-09-19 [Node Weekly #502: Does Node need a mascot of its own?](nodejs/2023-09-19-node-weekly-502-node-need-mascot.md)
+- 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
 - 2023-04-18 [Node Weekly #482: Node v20 released](nodejs/2023-04-18-node-weekly-482-node-v20-released.md)
 - 2022-11-10 [Node Weekly #462: It's all about security](nodejs/2022-11-10-node-weekly-462-its-all-about-security.md)
 - 2021-04-01 [Node Weekly #382: Catching the Express to Fastify?](nodejs/2021-04-01-node-weekly-382-express-to-fastify.md)
@@ -4916,6 +5334,15 @@
 - 2026-10-27 [Engineering vs. Vibe-Coding: Where to Spend Your Budget](llm-usage/2026-10-27-ipenewsletter-engineering-vs-vibe-coding-budget.md)
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
+- 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
+- 2024-04-09 [Node Weekly #527: zx 8.0 for better Node scripting](nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md)
+- 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
+- 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
+- 2023-10-17 [Node Weekly #506: Node.js 21 released](nodejs/2023-10-17-node-weekly-506-nodejs-21-released.md)
+- 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
+- 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
+- 2023-06-27 [Node Weekly #492: Why Node permissions are experimental for now](nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md)
+- 2023-06-20 [Node Weekly #491: Getting under Node's skin](nodejs/2023-06-20-node-weekly-491-getting-under-nodes-skin.md)
 - 2023-02-23 [Node Weekly #475: Single executable apps come to Node core](nodejs/2023-02-23-node-weekly-475-single-executable-apps-node-core.md)
 - 2022-11-10 [Node Weekly #462: It's all about security](nodejs/2022-11-10-node-weekly-462-its-all-about-security.md)
 - 2022-11-03 [Node Weekly #461: Getting Rusty with Node, but in a good way](nodejs/2022-11-03-node-weekly-461-getting-rusty-with-node.md)
@@ -4955,6 +5382,7 @@
 ## semantic-layer
 
 - 2026-12-05 [It's our most-read story of the year.](ai-engineering/2026-12-05-thenewstack-weekly-549-semantic-layer.md)
+- 2026-11-03 [CODE Magazine: CODE Connections Issue 27: New issue, new editor](llm-usage/2026-11-03-codemag-connections-27-new-editor.md)
 
 ## serialization
 
@@ -4963,6 +5391,8 @@
 
 ## server-sent-events
 
+- 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
+- 2023-06-13 [Node Weekly #490: Let's get debugging](nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md)
 - 2021-11-25 [Node Weekly #415: 7 ways to improve Node performance](nodejs/2021-11-25-node-weekly-415-ways-improve-node-performance.md)
 
 ## serverless
@@ -4972,6 +5402,7 @@
 - 2026-11-25 [I Analysed 753 AWS Job Descriptions. Here's What They Want.](cloud-aws/2026-11-25-thecloudengineers-753-aws-job-descriptions.md)
 - 2026-11-18 [The One Cloud Interview Question Every Candidate Should Know](cloud-aws/2026-11-18-thecloudengineers-3-tier-architecture-aws-interview.md)
 - 2026-10-21 [Lambda Web Functions: Is AWS Finally Making Lambda Web-Native?](cloud-aws/2026-10-21-thecloudengineers-lambda-web-functions.md)
+- 2023-11-21 [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md)
 - 2023-03-02 [Node Weekly #476: Playing in the sandbox](nodejs/2023-03-02-node-weekly-476-playing-in-the-sandbox.md)
 - 2023-02-09 [Node Weekly #473: Node gets a new URL parser](nodejs/2023-02-09-node-weekly-473-node-new-url-parser.md)
 - 2022-06-23 [Node Weekly #443: Node.js in the stream.](nodejs/2022-06-23-node-weekly-443-web-streams-in-node.md)
@@ -5004,6 +5435,10 @@
 - 2026-12-08 [Cookies, Sessions, JWT, and PASETO: How Web Authentication Actually Works](security/2026-12-08-designgurus-cookies-sessions-jwt-paseto.md)
 - 2026-10-16 [How Modern Login Systems Work: SSO vs OAuth vs OIDC vs SAML](security/2026-10-16-designgurus-sso-oauth-oidc-saml.md)
 
+## set-methods
+
+- 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
+
 ## shadow-traffic
 
 - 2026-11-30 [How Anthropic Migrated Its API to Rust Without Downtime](architecture/2026-11-30-hungrymindsdev-anthropic-api-rust-migration.md)
@@ -5026,6 +5461,8 @@
 
 ## shell-scripting
 
+- 2024-04-09 [Node Weekly #527: zx 8.0 for better Node scripting](nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md)
+- 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
 - 2022-09-22 [Node Weekly #455: The Node testing framework we were sleeping on](nodejs/2022-09-22-node-weekly-455-node-testing-framework-sleeping.md)
 - 2021-05-13 [Node Weekly #388: A ready-to-launch Node user and auth system](nodejs/2021-05-13-node-weekly-388-node-user-auth-system.md)
 
@@ -5051,6 +5488,10 @@
 - 2026-12-08 [How Can a Small LLM Outsmart a Bigger Model](ai-engineering/2026-12-08-bytebytego-small-llm-outsmart-bigger-model.md)
 - 2026-12-03 [How to Fine-Tune an LLM with Unsloth: A Simple, Practical Guide](ai-engineering/2026-12-03-aiengineeringinsider-fine-tune-llm-unsloth.md)
 
+## snapshot-testing
+
+- 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
+
 ## softmax
 
 - 2026-11-16 [AI Agent Engineering Interview #45 - The Online Softmax Trick](ml-fundamentals/2026-11-16-aiinterviewprep-online-softmax-trick.md)
@@ -5064,8 +5505,10 @@
 
 ## spec-driven-development
 
+- 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
 - 2026-11-17 [How an Experienced Architect Works and Uses AI](engineering-career/2026-11-17-gregorojstersek-experienced-architect-uses-ai.md)
 - 2026-11-05 [How to Communicate with Stakeholders](engineering-career/2026-11-05-gregorojstersek-communicate-with-stakeholders.md)
+- 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
 - 2026-10-15 [How to Build Better Software with Spec-Driven Development](llm-usage/2026-10-15-gregorojstersek-spec-driven-development.md)
 
 ## speculative-decoding
@@ -5102,16 +5545,23 @@
 - 2022-09-29 [Node Weekly #456: Keep calm and carry on (using Node)](nodejs/2022-09-29-node-weekly-456-keep-calm-carry-on-node.md)
 - 2022-09-15 [Node Weekly #454: Creating an npm package in 2022](nodejs/2022-09-15-node-weekly-454-creating-npm-package-2022.md)
 
+## sql-query-builder
+
+- 2023-06-27 [Node Weekly #492: Why Node permissions are experimental for now](nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md)
+
 ## sql-query-builders
 
 - 2021-12-02 [Node Weekly #416: One dev's journey from Node to Rust](nodejs/2021-12-02-node-weekly-416-dev-journey-node-to-rust.md)
 
 ## sqlite
 
+- 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-12-07 [Edge SQL: Querying the Planet's Growing Data Gravity](databases/2026-12-07-thebackenddevelopers-edge-sql-data-gravity.md)
 - 2026-11-26 [node:sqlite marked stable](nodejs/2026-11-26-node-weekly-649-node-sqlite-stable.md)
+- 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
 - 2026-10-26 [The Edge Database Revolution: Why the Backend Is Going Global](databases/2026-10-26-thebackenddevelopers-edge-database-revolution.md)
 - 2026-10-19 [How D1 Manages Millions Of Databases At The Edge](databases/2026-10-19-hungrymindsdev-d1-millions-of-databases-edge.md)
+- 2023-09-19 [Node Weekly #502: Does Node need a mascot of its own?](nodejs/2023-09-19-node-weekly-502-node-need-mascot.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
 - 2022-11-24 [Node Weekly #464: An npm package naming pitfall](nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md)
 - 2022-01-20 [Node Weekly #421: Eleventy 1.0](nodejs/2022-01-20-node-weekly-421-eleventy-1-0.md)
@@ -5139,6 +5589,10 @@
 ## state-management
 
 - 2026-11-12 [Infrastructure as Code - A Deep Dive](devops-observability/2026-11-12-systemdesignone-infrastructure-as-code-terraform.md)
+
+## state-of-js
+
+- 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
 
 ## state-stores
 
@@ -5184,6 +5638,7 @@
 
 ## streams
 
+- 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
 - 2022-03-10 [Node Weekly #428: What hides in your node_modules?](nodejs/2022-03-10-node-weekly-428-inside-node-modules.md)
 - 2022-02-03 [Node Weekly #423: That's so fetch](nodejs/2022-02-03-node-weekly-423-fetch-comes-to-node.md)
 
@@ -5213,6 +5668,7 @@
 - 2026-11-27 [Weekly Dose #28 - AI Agents Can Now Approve Code, but Who's Checking Their Work?](ai-engineering/2026-11-27-mlpills-weekly-dose-28-agents-approve-code.md)
 - 2026-11-27 [DWP is offline. Why does the next failure keep arriving?](security/2026-11-27-secpro-dwp-offline-next-failure-keeps-arriving.md)
 - 2026-11-25 [JavaScript Weekly #812: Bundler-free npm imports in the browser](nodejs/2026-11-25-javascript-weekly-812-bundler-free-npm-imports.md)
+- 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
 - 2026-11-12 [22 Node, Bun and Deno stacks benchmarked](nodejs/2026-11-12-node-weekly-647-green-threads-security-releases.md)
 - 2026-11-11 [The Roundup by ByteByteGo](llm-usage/2026-11-11-bytebytego-roundup-agents-open-40-percent-prs.md)
 - 2026-11-10 [Software correctness & supply chain security, with Sean Allen](architecture/2026-11-10-pragmaticengineer-software-correctness-supply-chain-sean-allen.md)
@@ -5220,14 +5676,22 @@
 - 2026-11-05 [Node Weekly #646: Node 27's first alpha brings breaking changes](nodejs/2026-11-05-node-weekly-646-node-27-first-alpha.md)
 - 2026-11-05 [Architecture Weekly #206: Supply Chain Policies, Turning Point for Postgres, Doing Right Things with Agents](architecture/2026-11-05-softwarearchitectureweekly-206-supply-chain-postgres-turning-point.md)
 - 2026-11-04 [JavaScript Weekly #809: What Claude spends building with 12 JavaScript stacks](nodejs/2026-11-04-javascript-weekly-809-ai-cost-of-js-frameworks.md)
+- 2026-10-31 [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md)
 - 2026-10-28 [Software Supply Chains: The Backend's New Attack Surface](security/2026-10-28-thebackenddevelopers-software-supply-chains-attack-surface.md)
 - 2026-10-24 [The Complete CI/CD Guide: Pipeline Stages, Deployment Strategies, and the Metrics That Matter](devops-observability/2026-10-24-designgurus-complete-ci-cd-guide.md)
 - 2026-10-23 [The PHP iceberg](security/2026-10-23-hardcoded-the-php-iceberg.md)
+- 2024-03-12 [Node Weekly #524: Node 21.7 and TypeScript 5.4](nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md)
+- 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
+- 2024-01-30 [Node Weekly #519: Adonis v6](nodejs/2024-01-30-node-weekly-519-adonis-v6.md)
+- 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
+- 2023-06-20 [Node Weekly #491: Getting under Node's skin](nodejs/2023-06-20-node-weekly-491-getting-under-nodes-skin.md)
+- 2023-06-06 [Node Weekly #489: Hands on with Node's new built-in test runner](nodejs/2023-06-06-node-weekly-489-hands-on-built-in-test-runner.md)
 - 2023-05-23 [Node Weekly #487: Node.js 20 is fast(er)](nodejs/2023-05-23-node-weekly-487-nodejs-20-is-faster.md)
 - 2023-04-25 [Node Weekly #483: Performance with Rust-y Node addons](nodejs/2023-04-25-node-weekly-483-rusty-node-addons-performance.md)
 - 2023-03-23 [Node Weekly #479: Node.js challengers gaining ground](nodejs/2023-03-23-node-weekly-479-nodejs-challengers-gaining-ground.md)
 - 2023-03-02 [Node Weekly #476: Playing in the sandbox](nodejs/2023-03-02-node-weekly-476-playing-in-the-sandbox.md)
 - 2023-01-26 [Node Weekly #471: Automating the desktop with Node](nodejs/2023-01-26-node-weekly-471-automating-desktop-with-node.md)
+- 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-10-27 [Node Weekly #460: Node 18 goes LTS](nodejs/2022-10-27-node-weekly-460-node-18-goes-lts.md)
 - 2022-10-06 [Node Weekly #457: Digging into dependencies with npm query](nodejs/2022-10-06-node-weekly-457-dependencies-with-npm-query.md)
@@ -5291,6 +5755,10 @@
 - 2026-10-15 [Inside Apache Kafka: How Partitions, Brokers, and Consumers Work Together](kafka-messaging/2026-10-15-designgurus-inside-apache-kafka-partitions-brokers-consumers.md)
 - 2026-10-14 [PostgreSQL vs MySQL in System Design Interviews: Explain Your Choice and Its Trade-offs](databases/2026-10-14-designgurus-postgresql-vs-mysql-trade-offs.md)
 
+## task-runner
+
+- 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
+
 ## task-runners
 
 - 2021-09-16 [Node Weekly #405: Boarding the Fastify train](nodejs/2021-09-16-node-weekly-405-boarding-fastify-train.md)
@@ -5349,6 +5817,13 @@
 - 2026-11-25 [I Analysed 753 AWS Job Descriptions. Here's What They Want.](cloud-aws/2026-11-25-thecloudengineers-753-aws-job-descriptions.md)
 - 2026-11-12 [Infrastructure as Code - A Deep Dive](devops-observability/2026-11-12-systemdesignone-infrastructure-as-code-terraform.md)
 
+## test-runner
+
+- 2023-11-14 [Node Weekly #510: Milo: A new HTTP parser for Node?](nodejs/2023-11-14-node-weekly-510-milo-new-http-parser.md)
+- 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
+- 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
+- 2023-06-06 [Node Weekly #489: Hands on with Node's new built-in test runner](nodejs/2023-06-06-node-weekly-489-hands-on-built-in-test-runner.md)
+
 ## test-time-compute
 
 - 2026-12-08 [How Can a Small LLM Outsmart a Bigger Model](ai-engineering/2026-12-08-bytebytego-small-llm-outsmart-bigger-model.md)
@@ -5375,6 +5850,7 @@
 - 2026-11-14 [EP233: Kubernetes Explained for Busy Engineers](kubernetes/2026-11-14-bytebytego-kubernetes-explained-busy-engineers.md)
 - 2026-11-10 [Software correctness & supply chain security, with Sean Allen](architecture/2026-11-10-pragmaticengineer-software-correctness-supply-chain-sean-allen.md)
 - 2026-11-09 [Shopify runs 1,700 mobile tests in 4 minutes](devops-observability/2026-11-09-hungrymindsdev-shopify-1700-mobile-tests.md)
+- 2026-11-03 [DEV Community: A haunted log file, AI beyond code, defining "better" code, and more!](llm-usage/2026-11-03-devto-dev-digest-haunted-log-better-code.md)
 - 2026-11-02 [Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub](architecture/2026-11-02-ryanlpeterman-port-codebase-to-rust-stephen-toub.md)
 - 2026-10-29 [Software engineering at Google & CS education with Titus Winters](engineering-career/2026-10-29-pragmaticengineer-software-engineering-at-google-titus-winters.md)
 - 2026-10-26 [Advanced NLP Interview #11 - The Causal Mask Leak](ml-fundamentals/2026-10-26-aiinterviewprep-causal-mask-leak.md)
@@ -5383,13 +5859,25 @@
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-15 [How an AI Bug Hunter Works](ai-engineering/2026-10-15-theaiengineer-how-ai-bug-hunter-works.md)
 - 2026-10-13 [Decompose Run-On Tests](architecture/2026-10-13-tidyfirst-decompose-run-on-tests.md)
+- 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 - 2026-10-12 [Airbnb Tested DB Migrations With Real Production Traffic](databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md)
 - 2026-10-12 [AI Agent Engineering Interview #23 - The Front-End Verification Trap](ai-engineering/2026-10-12-aiinterviewprep-front-end-verification-trap.md)
+- 2024-06-11 [Node Weekly #535: Leaky timeouts](nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md)
+- 2024-06-04 [Node Weekly #534: The newest Node.js runtime features](nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md)
+- 2024-04-09 [Node Weekly #527: zx 8.0 for better Node scripting](nodejs/2024-04-09-node-weekly-527-zx-8-node-scripting.md)
+- 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
+- 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
+- 2023-12-19 [Node Weekly #515: The ten top Node Weekly links of 2023](nodejs/2023-12-19-node-weekly-515-top-links-2023.md)
+- 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
+- 2023-09-19 [Node Weekly #502: Does Node need a mascot of its own?](nodejs/2023-09-19-node-weekly-502-node-need-mascot.md)
+- 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
+- 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
 - 2023-05-16 [Node Weekly #486: MS's new tool for digging deep into V8](nodejs/2023-05-16-node-weekly-486-ms-tool-digging-into-v8.md)
 - 2023-05-02 [Node Weekly #484: Running Node.js on the iPad?](nodejs/2023-05-02-node-weekly-484-running-nodejs-on-ipad.md)
 - 2023-04-11 [Node Weekly #481: The state of Node.js in 2023](nodejs/2023-04-11-node-weekly-481-state-of-nodejs-2023.md)
 - 2023-02-16 [Node Weekly #474: Automatic integration tests for Express apps](nodejs/2023-02-16-node-weekly-474-automatic-integration-tests-express.md)
 - 2023-01-26 [Node Weekly #471: Automating the desktop with Node](nodejs/2023-01-26-node-weekly-471-automating-desktop-with-node.md)
+- 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-11-24 [Node Weekly #464: An npm package naming pitfall](nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md)
 - 2022-09-22 [Node Weekly #455: The Node testing framework we were sleeping on](nodejs/2022-09-22-node-weekly-455-node-testing-framework-sleeping.md)
@@ -5610,6 +6098,11 @@
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-17 [Bytes: TanStack Strikes Back](nodejs/2026-10-17-bytes-tanstack-strikes-back.md)
 - 2026-10-14 [Bytes: A Eulogy for Deno](nodejs/2026-10-14-bytes-eulogy-for-deno.md)
+- 2024-04-30 [Node Weekly #530: Node.js 22 has entered the building](nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md)
+- 2024-03-19 [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md)
+- 2024-03-12 [Node Weekly #524: Node 21.7 and TypeScript 5.4](nodejs/2024-03-12-node-weekly-524-node-21-7-typescript-5-4.md)
+- 2024-01-30 [Node Weekly #519: Adonis v6](nodejs/2024-01-30-node-weekly-519-adonis-v6.md)
+- 2023-11-21 [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md)
 - 2023-03-09 [Node Weekly #477: Taking flight with Feathers 5](nodejs/2023-03-09-node-weekly-477-taking-flight-feathers-5.md)
 - 2023-02-23 [Node Weekly #475: Single executable apps come to Node core](nodejs/2023-02-23-node-weekly-475-single-executable-apps-node-core.md)
 - 2023-02-02 [Node Weekly #472: SQL in your JavaScript](nodejs/2023-02-02-node-weekly-472-sql-in-your-javascript.md)
@@ -5645,9 +6138,14 @@
 ## uuid
 
 - 2026-11-13 [Snowflake IDs vs UUIDv7 vs ULIDs](databases/2026-11-13-thecodinggopher-snowflake-ids-uuidv7-ulids.md)
+- 2024-06-11 [Node Weekly #535: Leaky timeouts](nodejs/2024-06-11-node-weekly-535-leaky-timeouts.md)
 
 ## v8
 
+- 2024-04-30 [Node Weekly #530: Node.js 22 has entered the building](nodejs/2024-04-30-node-weekly-530-node-22-entered-building.md)
+- 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
+- 2023-11-21 [Node Weekly #511: AWS Lambda gets a Node 20 LTS runtime](nodejs/2023-11-21-node-weekly-511-aws-lambda-node-20.md)
+- 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
 - 2023-05-16 [Node Weekly #486: MS's new tool for digging deep into V8](nodejs/2023-05-16-node-weekly-486-ms-tool-digging-into-v8.md)
 - 2022-04-28 [Node Weekly #435: Now Node 16 gets the Fetch API too](nodejs/2022-04-28-node-weekly-435-node-16-gets-fetch.md)
 - 2021-08-12 [Node Weekly #401: Security releases all round](nodejs/2021-08-12-node-weekly-401-security-releases-all-round.md)
@@ -5672,6 +6170,10 @@
 - 2026-10-22 [Day 187: Gossip Protocols — How Nodes Learn Things Without Asking Everyone](system-design/2026-10-22-sdcourse-day-187-gossip-protocols.md)
 - 2026-10-15 [Day 186: Version Vectors — Untangling Who Wrote What, When](system-design/2026-10-15-sdcourse-day-186-version-vectors.md)
 
+## vector-databases
+
+- 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
+
 ## vector-search
 
 - 2026-12-10 [How HNSW Works, Clearly Explained](ai-engineering/2026-12-10-avichawla-how-hnsw-works-clearly-explained.md)
@@ -5685,6 +6187,8 @@
 - 2026-10-20 [64 AI Engineering Concepts, Clearly Explained](ai-engineering/2026-10-20-systemdesignone-64-ai-engineering-concepts-part-2.md)
 - 2026-10-19 [How Uber Built a Genie to Answer Questions Correctly](ai-engineering/2026-10-19-bytebytego-uber-genie-rag-support-bot.md)
 - 2026-10-16 [RAG Explained Simply and Why Every Engineer Should Understand It](ai-engineering/2026-10-16-dglearning-rag-explained-simply.md)
+- 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
+- 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
 
 ## velocity
 
@@ -5701,6 +6205,7 @@
 
 ## version-managers
 
+- 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
 - 2021-12-16 [Node Weekly #418: Shell scripting in Node with zx](nodejs/2021-12-16-node-weekly-418-shell-scripting-node-zx.md)
 
 ## versioning
@@ -5742,6 +6247,10 @@
 - 2026-11-18 [The One Cloud Interview Question Every Candidate Should Know](cloud-aws/2026-11-18-thecloudengineers-3-tier-architecture-aws-interview.md)
 - 2026-10-19 [Networking - A Deep Dive](cloud-aws/2026-10-19-systemdesignone-networking-concepts-part-1.md)
 
+## vscode
+
+- 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
+
 ## vscode-extensions
 
 - 2026-11-19 [DEV Community: I Tested 6 Best Web Scraping APIs So You Don't Waste Your Time | DEV Digest](backend-apis/2026-11-19-devto-dev-digest-web-scraping-apis-tested.md)
@@ -5781,6 +6290,8 @@
 
 ## web-frameworks
 
+- 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
+- 2024-01-30 [Node Weekly #519: Adonis v6](nodejs/2024-01-30-node-weekly-519-adonis-v6.md)
 - 2022-06-09 [Node Weekly #441: A big week for Fastify](nodejs/2022-06-09-node-weekly-441-fastify-4-released.md)
 - 2022-04-14 [Node Weekly #433: Wild wild property access](nodejs/2022-04-14-node-weekly-433-wild-wild-property-paths.md)
 - 2021-09-30 [Node Weekly #407: What to consider when picking a Node.js framework](nodejs/2021-09-30-node-weekly-407-picking-nodejs-framework.md)
@@ -5794,6 +6305,7 @@
 ## web-scraping
 
 - 2026-11-19 [DEV Community: I Tested 6 Best Web Scraping APIs So You Don't Waste Your Time | DEV Digest](backend-apis/2026-11-19-devto-dev-digest-web-scraping-apis-tested.md)
+- 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 - 2022-08-25 [Node Weekly #451: Popular Node.js practices to reconsider](nodejs/2022-08-25-node-weekly-451-nodejs-practices-to-reconsider.md)
 - 2022-05-19 [Node Weekly #438: Node 16 LTS now on AWS Lambda](nodejs/2022-05-19-node-weekly-438-node-16-on-aws-lambda.md)
 - 2021-09-09 [Node Weekly #404: Node gets a built-in package manager manager (not a typo)](nodejs/2021-09-09-node-weekly-404-built-in-package-manager-manager.md)
@@ -5810,6 +6322,7 @@
 
 ## webassembly
 
+- 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
 - 2021-05-27 [Node Weekly #390: Imagine Node running in the browser..](nodejs/2021-05-27-node-weekly-390-node-running-in-browser.md)
 
@@ -5849,6 +6362,7 @@
 - 2026-10-25 [Discord System Design: Handling Millions of Concurrent Voice Users](system-design/2026-10-25-systemdesignfromscratch-discord-voice-system-design.md)
 - 2026-10-15 [Node Weekly #644: The NodeConf EU 2026 talks are online](nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
+- 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
 - 2021-07-29 [Node Weekly #399: Using Google Drive as a CMS?](nodejs/2021-07-29-node-weekly-399-google-drive-as-cms.md)
 - 2020-11-12 [Node Weekly #364: Node 15.2 and Socket.io 3.0 released](nodejs/2020-11-12-node-weekly-364-node-15-2-socket-io-3.md)
 
@@ -5859,6 +6373,10 @@
 ## worker-threads
 
 - 2026-11-12 [22 Node, Bun and Deno stacks benchmarked](nodejs/2026-11-12-node-weekly-647-green-threads-security-releases.md)
+- 2024-06-04 [Node Weekly #534: The newest Node.js runtime features](nodejs/2024-06-04-node-weekly-534-newest-node-runtime-features.md)
+- 2024-03-19 [Node Weekly #525: Ryan Dahl on Deno and the future of JavaScript](nodejs/2024-03-19-node-weekly-525-ryan-dahl-deno-future.md)
+- 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
+- 2023-06-20 [Node Weekly #491: Getting under Node's skin](nodejs/2023-06-20-node-weekly-491-getting-under-nodes-skin.md)
 - 2023-03-30 [Node Weekly #480: Optimizing npm script performance](nodejs/2023-03-30-node-weekly-480-optimizing-npm-script-performance.md)
 - 2022-08-11 [Node Weekly #450: Native modules become 'built-ins'](nodejs/2022-08-11-node-weekly-450-native-modules-become-built-ins.md)
 - 2021-12-23 [Node Weekly #419: Looking back at Node.js in 2021](nodejs/2021-12-23-node-weekly-419-looking-back-nodejs-2021.md)
@@ -5885,10 +6403,13 @@
 
 ## yarn
 
+- 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
 - 2021-04-15 [Node Weekly #384: Should Yarn get included with Node?](nodejs/2021-04-15-node-weekly-384-yarn-included-with-node.md)
 
 ## year-in-review
 
+- 2023-12-19 [Node Weekly #515: The ten top Node Weekly links of 2023](nodejs/2023-12-19-node-weekly-515-top-links-2023.md)
+- 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2021-12-23 [Node Weekly #419: Looking back at Node.js in 2021](nodejs/2021-12-23-node-weekly-419-looking-back-nodejs-2021.md)
 - 2020-12-17 [Node Weekly #369: The top Node best practices, ORMs, and tools of 2020](nodejs/2020-12-17-node-weekly-369-top-node-best-practices-2020.md)
 

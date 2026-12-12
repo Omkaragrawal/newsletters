@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-37 notes, newest first.
+38 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -9,6 +9,7 @@
 | 2026-12-10 | [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](../backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md) | The Backend Developers | `serialization` `protobuf` `avro` `json` `performance` |
 | 2026-12-09 | [Lesson 83: Handling Disconnects](../backend-apis/2026-12-09-handsonkafka-handling-websocket-disconnects.md) | Hands On Kafka | `websockets` `heartbeats` `connection-management` `idempotency` |
 | 2026-12-08 | [Day 88: Client SDKs for Java, Python and JavaScript](../backend-apis/2026-12-08-sdcourse-client-sdks-java-python-javascript.md) | System Design Course (sdcourse) | `sdk-design` `retries` `idempotency` `batching` `backpressure` |
+| 2026-12-08 | [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](../backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md) | DEV Community | `background-jobs` `idempotency` `sqlite` `modular-monolith` `opentelemetry` `digest` |
 | 2026-12-07 | [What NGINX actually Does in Production](../backend-apis/2026-12-07-betterengineers-what-nginx-does-in-production.md) | Better Engineering from Better Engineers | `nginx` `reverse-proxy` `load-balancing` `tls` `caching` |
 | 2026-12-05 | [Retry vs. Circuit Breaker vs. Bulkhead](../backend-apis/2026-12-05-thecodinggopher-retry-circuit-breaker-bulkhead.md) | The Coding Gopher | `resilience` `retries` `circuit-breaker` `bulkhead` `timeouts` |
 | 2026-12-03 | [Retries, Timeouts, and Idempotency](../backend-apis/2026-12-03-cracksystemdesign-retries-timeouts-idempotency.md) | System Design A to Z | `retries` `idempotency` `timeouts` `resilience` `payments` |

@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-152 notes, newest first.
+153 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -103,6 +103,7 @@
 | 2026-11-01 | [Why Other Requests Change Your LLM's Output](../ai-engineering/2026-11-01-avichawla-why-other-requests-change-llm-output.md) | Daily Dose of Data Science | `llm-inference` `floating-point` `batching` `rag` `agent-harness` |
 | 2026-10-31 | [RAG vs. Vectorless RAG, clearly explained!](../ai-engineering/2026-10-31-avichawla-rag-vs-vectorless-rag.md) | Daily Dose of Data Science | `rag` `vector-search` `retrieval` `speculative-decoding` `inference` |
 | 2026-10-31 | [EP231: AI Terms You Need to Know](../ai-engineering/2026-10-31-bytebytego-ep231-ai-terms-you-need-to-know.md) | ByteByteGo | `llm-fundamentals` `rag` `mcp` `gpu` `transformers` |
+| 2026-10-31 | [CODE Magazine: Your November/December issue is ready! Featuring Azure API development, LLM distillation and more!](../ai-engineering/2026-10-31-codemag-nov-dec-issue-llm-distillation.md) | CODE Magazine | `model-distillation` `fine-tuning` `ai-coding` `supply-chain-security` `edge-computing` `azure` |
 | 2026-10-30 | [Weekly Dose #24 - Claude Duet Arrives as Google Raises the Coding Bar](../ai-engineering/2026-10-30-mlpills-weekly-dose-24-claude-duet-gemini-carbon.md) | Machine Learning Pills | `agents` `evals` `model-selection` `llm-routing` `digest` |
 | 2026-10-30 | [Tool Execution: The New Backend Bottleneck for AI Agents](../ai-engineering/2026-10-30-thebackenddevelopers-tool-execution-backend-bottleneck.md) | The Backend Developers | `mcp` `tool-calling` `latency` `caching` `durable-execution` `ai-agents` |
 | 2026-10-30 | [Prefix-Aware LLM Routing, clearly explained](../ai-engineering/2026-10-30-avichawla-prefix-aware-llm-routing.md) | Daily Dose of Data Science | `llm-routing` `prefix-caching` `kv-cache` `vllm` `load-balancing` `llm-inference` |

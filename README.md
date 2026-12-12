@@ -7,7 +7,7 @@
 
 Personal knowledge base built from tech newsletters: one short note per useful issue, filed by topic. Focus: Node.js backend, Kafka, Kubernetes, Docker, cloud, system design, and using LLMs well.
 
-**726 notes** from 82 newsletters, covering 2020-07-02 to 2026-12-12, plus 2146 packages and tools.
+**787 notes** from 83 newsletters, covering 2020-07-02 to 2026-12-12, plus 2393 packages and tools.
 
 Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · [packages and tools](docs/packages/index.md)
 
@@ -19,7 +19,7 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 
 | Topic | Notes | Latest |
 |---|---|---|
-| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 165 | 2026-12-10 |
+| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 214 | 2026-12-10 |
 | [Kafka & messaging](docs/kafka-messaging/index.md) | 27 | 2026-12-08 |
 | [Kubernetes](docs/kubernetes/index.md) | 3 | 2026-12-02 |
 | [Docker & containers](docs/docker-containers/index.md) | 2 | 2026-11-21 |
@@ -28,12 +28,12 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 | [System design](docs/system-design/index.md) | 67 | 2026-12-11 |
 | [Software architecture](docs/architecture/index.md) | 33 | 2026-12-11 |
 | [Databases](docs/databases/index.md) | 28 | 2026-12-10 |
-| [Backend, APIs & networking](docs/backend-apis/index.md) | 37 | 2026-12-12 |
-| [Security](docs/security/index.md) | 30 | 2026-12-11 |
-| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 152 | 2026-12-12 |
-| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 46 | 2026-12-09 |
+| [Backend, APIs & networking](docs/backend-apis/index.md) | 38 | 2026-12-12 |
+| [Security](docs/security/index.md) | 31 | 2026-12-11 |
+| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 153 | 2026-12-12 |
+| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 54 | 2026-12-09 |
 | [ML fundamentals](docs/ml-fundamentals/index.md) | 47 | 2026-12-12 |
-| [Engineering leadership & career](docs/engineering-career/index.md) | 53 | 2026-12-12 |
+| [Engineering leadership & career](docs/engineering-career/index.md) | 54 | 2026-12-12 |
 
 ## Latest 15 notes
 
