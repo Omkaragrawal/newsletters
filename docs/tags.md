@@ -1,6 +1,6 @@
 # Tags
 
-[ab-testing](#ab-testing) (1) · [abortcontroller](#abortcontroller) (2) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (4) · [admin-panels](#admin-panels) (1) · [adonisjs](#adonisjs) (2) · [adr](#adr) (2) · [agent-design](#agent-design) (4) · [agent-evals](#agent-evals) (7) · [agent-harness](#agent-harness) (10) · [agent-memory](#agent-memory) (17) · [agent-metrics](#agent-metrics) (1) · [agent-observability](#agent-observability) (1) · [agent-payments](#agent-payments) (1) · [agent-permissions](#agent-permissions) (1) · [agent-security](#agent-security) (5) · [agent-skills](#agent-skills) (4) · [agentic-rag](#agentic-rag) (4) · [agents](#agents) (34) · [agents-md](#agents-md) (3) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (12) · [ai-agents](#ai-agents) (33) · [ai-assisted-coding](#ai-assisted-coding) (6) · [ai-assisted-development](#ai-assisted-development) (11) · [ai-code-review](#ai-code-review) (5) · [ai-coding](#ai-coding) (14) · [ai-collaboration](#ai-collaboration) (2) · [ai-cost](#ai-cost) (4) · [ai-engineering](#ai-engineering) (1) · [ai-infrastructure](#ai-infrastructure) (3) · [ai-llm](#ai-llm) (3) · [ai-news](#ai-news) (2) · [ai-policy](#ai-policy) (1) · [ai-product](#ai-product) (1) · [ai-productivity](#ai-productivity) (1) · [ai-refactoring](#ai-refactoring) (1) · [ai-research](#ai-research) (4) · [ai-security](#ai-security) (2) · [ai-spend](#ai-spend) (4) · [ai-testing](#ai-testing) (1) · [ai-training](#ai-training) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (1) · [alignment](#alignment) (2) · [amaro](#amaro) (1) · [amazon-bedrock](#amazon-bedrock) (1) · [android](#android) (1) · [ann](#ann) (1) · [anomaly-detection](#anomaly-detection) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (11) · [api-documentation](#api-documentation) (1) · [api-gateway](#api-gateway) (7) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (1) · [api-testing](#api-testing) (1) · [apis](#apis) (1) · [architecture](#architecture) (3) · [architecture-decisions](#architecture-decisions) (4) · [architecture-docs](#architecture-docs) (2) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (3) · [aspnet](#aspnet) (1) · [async](#async) (1) · [async-await](#async-await) (1) · [async-hooks](#async-hooks) (3) · [asynclocalstorage](#asynclocalstorage) (1) · [at-least-once](#at-least-once) (3) · [ats-parsing](#ats-parsing) (1) · [audio](#audio) (1) · [audit-log](#audit-log) (1) · [audit-logs](#audit-logs) (1) · [authentication](#authentication) (12) · [authorization](#authorization) (11) · [automation](#automation) (1) · [avro](#avro) (4) · [aws](#aws) (14) · [aws-lambda](#aws-lambda) (25) · [azure](#azure) (1) · [b-tree](#b-tree) (2) · [babel](#babel) (1) · [background-jobs](#background-jobs) (8) · [backlog](#backlog) (1) · [backoff](#backoff) (2) · [backpressure](#backpressure) (7) · [backups](#backups) (1) · [bare-metal](#bare-metal) (1) · [base62](#base62) (1) · [batching](#batching) (8) · [benchmarking](#benchmarking) (9) · [benchmarks](#benchmarks) (7) · [best-practices](#best-practices) (6) · [bigint](#bigint) (1) · [binary-formats](#binary-formats) (1) · [biome](#biome) (1) · [bitmasks](#bitmasks) (1) · [bittorrent](#bittorrent) (1) · [blocking-io](#blocking-io) (1) · [bloom-filters](#bloom-filters) (2) · [blue-green](#blue-green) (3) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (2) · [bpe](#bpe) (1) · [browser-ai](#browser-ai) (1) · [browser-automation](#browser-automation) (4) · [build-caching](#build-caching) (2) · [build-tooling](#build-tooling) (1) · [build-tools](#build-tools) (1) · [build-trap](#build-trap) (1) · [built-in-apis](#built-in-apis) (1) · [bulkhead](#bulkhead) (1) · [bun](#bun) (17) · [bundlers](#bundlers) (4) · [burnout](#burnout) (2) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (8) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (3) · [cache-stampede](#cache-stampede) (1) · [caching](#caching) (26) · [canary-deployment](#canary-deployment) (4) · [canvas](#canvas) (1) · [capacity-estimation](#capacity-estimation) (4) · [capacity-planning](#capacity-planning) (3) · [career](#career) (4) · [career-growth](#career-growth) (17) · [cascading-failure](#cascading-failure) (2) · [case-study](#case-study) (22) · [cassandra](#cassandra) (1) · [cdc](#cdc) (5) · [cdn](#cdn) (4) · [certificate-pinning](#certificate-pinning) (1) · [chain-of-thought](#chain-of-thought) (2) · [chaos-engineering](#chaos-engineering) (2) · [checkpointing](#checkpointing) (2) · [child-process](#child-process) (3) · [child-processes](#child-processes) (2) · [chunking](#chunking) (2) · [ci](#ci) (5) · [ci-cd](#ci-cd) (12) · [ci-security](#ci-security) (1) · [circuit-breaker](#circuit-breaker) (7) · [circuit-breakers](#circuit-breakers) (1) · [classification](#classification) (6) · [claude-api](#claude-api) (1) · [claude-code](#claude-code) (12) · [cli](#cli) (4) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (19) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [cloudflare-workers](#cloudflare-workers) (6) · [clustering](#clustering) (2) · [cms](#cms) (1) · [cockroachdb](#cockroachdb) (1) · [code-coverage](#code-coverage) (1) · [code-formatting](#code-formatting) (1) · [code-generation](#code-generation) (1) · [code-injection](#code-injection) (3) · [code-quality](#code-quality) (1) · [code-review](#code-review) (24) · [codemods](#codemods) (1) · [coding-agents](#coding-agents) (71) · [coding-challenge](#coding-challenge) (5) · [cold-start](#cold-start) (2) · [collab-summit](#collab-summit) (1) · [collaboration-summit](#collaboration-summit) (1) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (3) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [compression](#compression) (1) · [concurrency](#concurrency) (9) · [conference-talks](#conference-talks) (1) · [configuration](#configuration) (1) · [conflict-resolution](#conflict-resolution) (4) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (4) · [consensus](#consensus) (4) · [consistency](#consistency) (12) · [consistent-hashing](#consistent-hashing) (5) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [context-engineering](#context-engineering) (16) · [context-management](#context-management) (1) · [context-switching](#context-switching) (1) · [context-window](#context-window) (3) · [continuous-batching](#continuous-batching) (3) · [contract-testing](#contract-testing) (1) · [contracting](#contracting) (1) · [control-plane](#control-plane) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (1) · [corepack](#corepack) (5) · [cost-optimization](#cost-optimization) (9) · [cqrs](#cqrs) (4) · [crdt](#crdt) (3) · [crewai](#crewai) (2) · [cron](#cron) (2) · [crud](#crud) (1) · [crypto](#crypto) (1) · [cryptography](#cryptography) (5) · [csp](#csp) (1) · [csrf](#csrf) (2) · [css](#css) (1) · [cvss](#cvss) (1) · [dark-patterns](#dark-patterns) (1) · [data-engineering](#data-engineering) (2) · [data-loss](#data-loss) (1) · [data-modeling](#data-modeling) (4) · [data-pipelines](#data-pipelines) (5) · [data-privacy](#data-privacy) (3) · [data-processing](#data-processing) (1) · [data-residency](#data-residency) (2) · [data-structures](#data-structures) (3) · [data-validation](#data-validation) (5) · [database-internals](#database-internals) (1) · [databases](#databases) (8) · [dataloader](#dataloader) (1) · [ddd](#ddd) (1) · [deadlocks](#deadlocks) (1) · [debugging](#debugging) (15) · [decision-making](#decision-making) (3) · [decision-records](#decision-records) (1) · [decoding](#decoding) (2) · [deduplication](#deduplication) (1) · [deepseek](#deepseek) (2) · [definition-of-done](#definition-of-done) (1) · [deliberate-practice](#deliberate-practice) (3) · [deno](#deno) (23) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (4) · [dependency-bloat](#dependency-bloat) (1) · [dependency-graphs](#dependency-graphs) (1) · [dependency-management](#dependency-management) (2) · [deployments](#deployments) (4) · [deprecations](#deprecations) (1) · [design-patterns](#design-patterns) (4) · [design-review](#design-review) (3) · [desktop-apps](#desktop-apps) (2) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [developer-experience](#developer-experience) (5) · [developer-hardware](#developer-hardware) (1) · [developer-productivity](#developer-productivity) (13) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (1) · [digest](#digest) (38) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (5) · [distributed-locks](#distributed-locks) (2) · [distributed-systems](#distributed-systems) (25) · [distributed-transactions](#distributed-transactions) (3) · [dns](#dns) (6) · [docker](#docker) (14) · [docker-compose](#docker-compose) (1) · [docker-desktop](#docker-desktop) (1) · [document-parsing](#document-parsing) (2) · [documentation](#documentation) (6) · [domain-modelling](#domain-modelling) (3) · [dotenv](#dotenv) (2) · [dpo](#dpo) (2) · [dual-publishing](#dual-publishing) (1) · [duckdb](#duckdb) (1) · [durability](#durability) (3) · [durable-execution](#durable-execution) (8) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [ecmascript](#ecmascript) (1) · [edge-computing](#edge-computing) (5) · [electron](#electron) (17) · [embeddings](#embeddings) (11) · [end-of-life](#end-of-life) (2) · [engineering-culture](#engineering-culture) (8) · [engineering-leadership](#engineering-leadership) (10) · [engineering-management](#engineering-management) (16) · [engineering-practices](#engineering-practices) (4) · [engineering-productivity](#engineering-productivity) (1) · [environment-variables](#environment-variables) (1) · [eol](#eol) (1) · [eol-cve](#eol-cve) (1) · [error-handling](#error-handling) (9) · [es-modules](#es-modules) (13) · [esbuild](#esbuild) (1) · [eslint](#eslint) (4) · [esm](#esm) (13) · [esnext-news](#esnext-news) (19) · [etcd](#etcd) (3) · [evals](#evals) (32) · [evaluation](#evaluation) (7) · [event-driven](#event-driven) (6) · [event-loop](#event-loop) (11) · [event-sourcing](#event-sourcing) (1) · [eventual-consistency](#eventual-consistency) (8) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [explicit-resource-management](#explicit-resource-management) (2) · [express](#express) (24) · [failure-detection](#failure-detection) (1) · [falkordb](#falkordb) (1) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (1) · [fanout](#fanout) (1) · [fastify](#fastify) (14) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (5) · [feature-flags](#feature-flags) (5) · [fencing-tokens](#fencing-tokens) (1) · [fetch](#fetch) (2) · [fetch-api](#fetch-api) (4) · [ffi](#ffi) (3) · [file-io](#file-io) (2) · [file-system](#file-system) (1) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (13) · [finops](#finops) (2) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (1) · [flow-control](#flow-control) (1) · [formal-methods](#formal-methods) (1) · [formal-verification](#formal-verification) (5) · [framework](#framework) (1) · [frameworks](#frameworks) (2) · [frontend-frameworks](#frontend-frameworks) (2) · [full-stack-frameworks](#full-stack-frameworks) (1) · [fuzzing](#fuzzing) (1) · [garbage-collection](#garbage-collection) (5) · [gguf](#gguf) (1) · [git](#git) (2) · [git-hooks](#git-hooks) (1) · [github-actions](#github-actions) (5) · [google-cloud](#google-cloud) (2) · [google-sheets](#google-sheets) (1) · [gossip](#gossip) (4) · [governance](#governance) (3) · [gpu](#gpu) (21) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (1) · [graph-database](#graph-database) (1) · [graph-rag](#graph-rag) (1) · [graphql](#graphql) (6) · [graphrag](#graphrag) (4) · [grounding](#grounding) (1) · [grpc](#grpc) (7) · [grpo](#grpo) (4) · [guardrails](#guardrails) (11) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (2) · [hapi](#hapi) (2) · [hashing](#hashing) (2) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (1) · [headless-cms](#headless-cms) (1) · [heartbeats](#heartbeats) (3) · [heroku](#heroku) (1) · [hiring](#hiring) (1) · [hmac](#hmac) (1) · [hnsw](#hnsw) (2) · [hono](#hono) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (2) · [hot-module-replacement](#hot-module-replacement) (1) · [http](#http) (5) · [http-caching](#http-caching) (3) · [http-client](#http-client) (2) · [http-clients](#http-clients) (6) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (2) · [http3](#http3) (4) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (7) · [hybrid-search](#hybrid-search) (4) · [id-generation](#id-generation) (1) · [idempotency](#idempotency) (26) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [image-processing](#image-processing) (4) · [import-attributes](#import-attributes) (1) · [import-maps](#import-maps) (4) · [incident-management](#incident-management) (1) · [incident-response](#incident-response) (17) · [incidents](#incidents) (1) · [indexing](#indexing) (5) · [inference](#inference) (14) · [inference-latency](#inference-latency) (3) · [inference-serving](#inference-serving) (4) · [influence](#influence) (5) · [infrastructure](#infrastructure) (1) · [infrastructure-as-code](#infrastructure-as-code) (3) · [instruction-tuning](#instruction-tuning) (1) · [integration-testing](#integration-testing) (2) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (62) · [interviews](#interviews) (1) · [ipc](#ipc) (2) · [ipv6](#ipv6) (3) · [isolation-levels](#isolation-levels) (3) · [java-interop](#java-interop) (1) · [javascript](#javascript) (17) · [javascript-ecosystem](#javascript-ecosystem) (5) · [javascript-language](#javascript-language) (1) · [javascript-runtimes](#javascript-runtimes) (2) · [javascript-trademark](#javascript-trademark) (2) · [javascript-weekly](#javascript-weekly) (5) · [jitter](#jitter) (1) · [job-market](#job-market) (1) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (10) · [job-scheduler](#job-scheduler) (2) · [job-scheduling](#job-scheduling) (3) · [json](#json) (2) · [json-rpc](#json-rpc) (2) · [json-schema](#json-schema) (1) · [jsr](#jsr) (1) · [junior-developers](#junior-developers) (1) · [jvm](#jvm) (3) · [jwt](#jwt) (6) · [kafka](#kafka) (36) · [kafka-connect](#kafka-connect) (3) · [kafka-streams](#kafka-streams) (5) · [key-management](#key-management) (1) · [key-value-store](#key-value-store) (1) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (6) · [koa](#koa) (1) · [kubernetes](#kubernetes) (20) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (28) · [langchain](#langchain) (2) · [langgraph](#langgraph) (5) · [latency](#latency) (17) · [layered-architecture](#layered-architecture) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (4) · [leadership](#leadership) (11) · [lean](#lean) (2) · [learning](#learning) (6) · [leases](#leases) (3) · [least-privilege](#least-privilege) (2) · [legacy-code](#legacy-code) (2) · [legacy-migration](#legacy-migration) (4) · [leveling](#leveling) (1) · [linting](#linting) (6) · [linux](#linux) (7) · [linux-kernel](#linux-kernel) (1) · [llm](#llm) (14) · [llm-apis](#llm-apis) (3) · [llm-as-judge](#llm-as-judge) (9) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (12) · [llm-enrichment](#llm-enrichment) (1) · [llm-evals](#llm-evals) (2) · [llm-evaluation](#llm-evaluation) (2) · [llm-fundamentals](#llm-fundamentals) (7) · [llm-gateway](#llm-gateway) (3) · [llm-inference](#llm-inference) (32) · [llm-models](#llm-models) (1) · [llm-observability](#llm-observability) (2) · [llm-routing](#llm-routing) (9) · [llm-security](#llm-security) (1) · [llm-serving](#llm-serving) (3) · [llm-testing](#llm-testing) (1) · [llm-training](#llm-training) (11) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (7) · [load-shedding](#load-shedding) (3) · [load-testing](#load-testing) (3) · [local-ai](#local-ai) (2) · [local-llm](#local-llm) (4) · [local-llms](#local-llms) (6) · [localstorage](#localstorage) (1) · [locking](#locking) (2) · [logging](#logging) (12) · [logs](#logs) (1) · [long-context](#long-context) (2) · [looped-models](#looped-models) (3) · [lora](#lora) (5) · [lost-update](#lost-update) (1) · [low-code](#low-code) (1) · [lsm-tree](#lsm-tree) (3) · [lsm-trees](#lsm-trees) (1) · [lts](#lts) (5) · [lts-releases](#lts-releases) (2) · [machine-learning](#machine-learning) (1) · [machine-unlearning](#machine-unlearning) (1) · [malware](#malware) (1) · [management-styles](#management-styles) (1) · [mcp](#mcp) (25) · [membership](#membership) (1) · [memory](#memory) (1) · [memory-bandwidth](#memory-bandwidth) (4) · [memory-leaks](#memory-leaks) (6) · [memory-limits](#memory-limits) (1) · [mentoring](#mentoring) (5) · [message-queues](#message-queues) (5) · [messaging-queues](#messaging-queues) (1) · [metrics](#metrics) (1) · [microservices](#microservices) (13) · [migration](#migration) (7) · [migrations](#migrations) (7) · [mixture-of-experts](#mixture-of-experts) (9) · [mlops](#mlops) (3) · [mock-timers](#mock-timers) (1) · [model-architecture](#model-architecture) (4) · [model-distillation](#model-distillation) (1) · [model-evaluation](#model-evaluation) (2) · [model-parallelism](#model-parallelism) (2) · [model-routing](#model-routing) (4) · [model-selection](#model-selection) (6) · [model-serving](#model-serving) (2) · [modern-nodejs](#modern-nodejs) (1) · [modular-monolith](#modular-monolith) (6) · [module-hooks](#module-hooks) (1) · [module-resolution](#module-resolution) (1) · [mongodb](#mongodb) (6) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (3) · [monolith](#monolith) (4) · [monorepo](#monorepo) (1) · [monorepo-tooling](#monorepo-tooling) (1) · [monorepos](#monorepos) (4) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (18) · [multi-tenancy](#multi-tenancy) (6) · [multimodal](#multimodal) (3) · [multiplier](#multiplier) (3) · [mvcc](#mvcc) (4) · [mysql](#mysql) (5) · [n-plus-one](#n-plus-one) (3) · [n8n](#n8n) (1) · [nat64](#nat64) (1) · [native-addons](#native-addons) (7) · [native-modules](#native-modules) (1) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (6) · [networking](#networking) (11) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [nextjs](#nextjs) (2) · [nginx](#nginx) (3) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-24](#node-24) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (3) · [node-releases](#node-releases) (2) · [node-test-runner](#node-test-runner) (1) · [node-weekly](#node-weekly) (294) · [nodebb](#nodebb) (1) · [nodejs](#nodejs) (12) · [nodejs-core](#nodejs-core) (2) · [nodejs-docs](#nodejs-docs) (1) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-internals](#nodejs-internals) (1) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (126) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (1) · [notifications](#notifications) (2) · [npm](#npm) (66) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-packages](#npm-packages) (1) · [npm-provenance](#npm-provenance) (3) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (3) · [npm-security](#npm-security) (21) · [ntp](#ntp) (1) · [nub](#nub) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [oauth](#oauth) (6) · [object-storage](#object-storage) (1) · [observability](#observability) (21) · [oidc](#oidc) (3) · [on-call](#on-call) (2) · [oncall](#oncall) (1) · [onnx](#onnx) (1) · [open-models](#open-models) (4) · [open-source](#open-source) (3) · [open-source-contribution](#open-source-contribution) (1) · [open-source-debugging](#open-source-debugging) (1) · [openai](#openai) (3) · [openapi](#openapi) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (9) · [optimistic-concurrency](#optimistic-concurrency) (1) · [oracle-cloud](#oracle-cloud) (2) · [orm](#orm) (14) · [orms](#orms) (7) · [outages](#outages) (2) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (2) · [overengineering](#overengineering) (1) · [overfitting](#overfitting) (2) · [overthinking](#overthinking) (1) · [owasp](#owasp) (1) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (5) · [package-maps](#package-maps) (1) · [package-registries](#package-registries) (1) · [packaging](#packaging) (1) · [pagination](#pagination) (3) · [pair-programming](#pair-programming) (1) · [parallelism](#parallelism) (2) · [partitioning](#partitioning) (5) · [patching](#patching) (6) · [payments](#payments) (7) · [pdf-parsing](#pdf-parsing) (2) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (38) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (1) · [permission-model](#permission-model) (4) · [pgvector](#pgvector) (4) · [phishing](#phishing) (1) · [php](#php) (5) · [pii](#pii) (2) · [playwright](#playwright) (5) · [pnpm](#pnpm) (12) · [pods](#pods) (1) · [polling](#polling) (1) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (1) · [positional-encoding](#positional-encoding) (1) · [post-quantum](#post-quantum) (1) · [post-quantum-cryptography](#post-quantum-cryptography) (2) · [postgres](#postgres) (36) · [postgresql](#postgresql) (5) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (4) · [primary-keys](#primary-keys) (1) · [prisma](#prisma) (7) · [privacy](#privacy) (2) · [probability](#probability) (1) · [process-management](#process-management) (1) · [product-design](#product-design) (1) · [product-management](#product-management) (1) · [product-thinking](#product-thinking) (1) · [productivity](#productivity) (1) · [profiling](#profiling) (3) · [prometheus](#prometheus) (1) · [promises](#promises) (1) · [promotion](#promotion) (3) · [prompt-caching](#prompt-caching) (14) · [prompt-design](#prompt-design) (3) · [prompt-engineering](#prompt-engineering) (3) · [prompt-injection](#prompt-injection) (12) · [prompt-optimization](#prompt-optimization) (1) · [prompting](#prompting) (10) · [property-based-testing](#property-based-testing) (1) · [protestware](#protestware) (1) · [protobuf](#protobuf) (2) · [protocol-design](#protocol-design) (1) · [prototype-pollution](#prototype-pollution) (1) · [pub-sub](#pub-sub) (3) · [public-speaking](#public-speaking) (1) · [pull-requests](#pull-requests) (1) · [puppeteer](#puppeteer) (2) · [python](#python) (4) · [q-learning](#q-learning) (1) · [qlora](#qlora) (1) · [quality](#quality) (1) · [quantization](#quantization) (10) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (1) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (4) · [quic](#quic) (4) · [quorum](#quorum) (5) · [quotas](#quotas) (1) · [rabbitmq](#rabbitmq) (1) · [race-conditions](#race-conditions) (1) · [raft](#raft) (3) · [rag](#rag) (39) · [rate-limiting](#rate-limiting) (14) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (1) · [react](#react) (2) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (1) · [real-time](#real-time) (1) · [reasoning](#reasoning) (1) · [reasoning-models](#reasoning-models) (2) · [rebalancing](#rebalancing) (5) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (3) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [redis](#redis) (14) · [redis-streams](#redis-streams) (1) · [refactoring](#refactoring) (5) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (3) · [regex-security](#regex-security) (1) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (7) · [release-lines](#release-lines) (1) · [release-schedule](#release-schedule) (3) · [relevance](#relevance) (1) · [reliability](#reliability) (9) · [remix](#remix) (1) · [replication](#replication) (18) · [require-esm](#require-esm) (3) · [reranking](#reranking) (5) · [reservations](#reservations) (1) · [resilience](#resilience) (15) · [resiliency](#resiliency) (1) · [rest](#rest) (3) · [resumes](#resumes) (1) · [retries](#retries) (14) · [retrieval](#retrieval) (7) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (3) · [rfc-7807](#rfc-7807) (1) · [rlhf](#rlhf) (8) · [rocksdb](#rocksdb) (2) · [root-cause-analysis](#root-cause-analysis) (1) · [row-level-security](#row-level-security) (1) · [rss](#rss) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (2) · [rust](#rust) (23) · [rust-addons](#rust-addons) (1) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (2) · [sandboxing](#sandboxing) (7) · [scalability](#scalability) (12) · [scaling-laws](#scaling-laws) (3) · [schema-evolution](#schema-evolution) (4) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [schema-validation](#schema-validation) (1) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [secrets-management](#secrets-management) (8) · [security](#security) (24) · [security-news](#security-news) (3) · [security-operations](#security-operations) (3) · [security-releases](#security-releases) (50) · [self-healing](#self-healing) (1) · [self-improving-agents](#self-improving-agents) (1) · [self-play](#self-play) (1) · [semantic-caching](#semantic-caching) (2) · [semantic-layer](#semantic-layer) (2) · [serialization](#serialization) (4) · [server-sent-events](#server-sent-events) (3) · [serverless](#serverless) (21) · [service-discovery](#service-discovery) (4) · [service-mesh](#service-mesh) (2) · [sessions](#sessions) (2) · [set-methods](#set-methods) (1) · [shadow-traffic](#shadow-traffic) (2) · [sharding](#sharding) (8) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (4) · [sidecar](#sidecar) (1) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [single-executable](#single-executable) (2) · [single-executable-apps](#single-executable-apps) (3) · [sink-connector](#sink-connector) (1) · [small-models](#small-models) (2) · [snapshot-testing](#snapshot-testing) (1) · [softmax](#softmax) (2) · [software-factory](#software-factory) (3) · [spec-driven-development](#spec-driven-development) (5) · [speculative-decoding](#speculative-decoding) (9) · [split-brain](#split-brain) (1) · [spring-boot](#spring-boot) (1) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (6) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (18) · [sre](#sre) (3) · [sse](#sse) (1) · [staff-engineer](#staff-engineer) (3) · [staff-plus](#staff-plus) (1) · [state-management](#state-management) (1) · [state-of-js](#state-of-js) (2) · [state-stores](#state-stores) (1) · [static-analysis](#static-analysis) (1) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (3) · [stomp](#stomp) (1) · [storage-engines](#storage-engines) (2) · [strangler-fig](#strangler-fig) (2) · [stream-processing](#stream-processing) (1) · [streaming](#streaming) (3) · [streams](#streams) (9) · [structured-concurrency](#structured-concurrency) (1) · [structured-extraction](#structured-extraction) (1) · [structured-output](#structured-output) (7) · [supply-chain](#supply-chain) (4) · [supply-chain-security](#supply-chain-security) (75) · [sycophancy](#sycophancy) (2) · [system-design](#system-design) (7) · [system-design-interview](#system-design-interview) (25) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tc39](#tc39) (6) · [tdd](#tdd) (2) · [team-practices](#team-practices) (3) · [team-workflows](#team-workflows) (1) · [tech-lead](#tech-lead) (5) · [technical-debt](#technical-debt) (2) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (3) · [telegram](#telegram) (1) · [telemetry](#telemetry) (1) · [temporal-api](#temporal-api) (3) · [terminal-ui](#terminal-ui) (1) · [terraform](#terraform) (2) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (3) · [testcontainers](#testcontainers) (2) · [testing](#testing) (69) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-modeling](#threat-modeling) (1) · [three-tier-architecture](#three-tier-architecture) (1) · [throughput](#throughput) (3) · [thundering-herd](#thundering-herd) (4) · [time](#time) (1) · [timeouts](#timeouts) (7) · [tls](#tls) (9) · [tls-certificates](#tls-certificates) (1) · [token-bucket](#token-bucket) (6) · [token-cost](#token-cost) (2) · [token-costs](#token-costs) (2) · [token-optimization](#token-optimization) (1) · [tokenization](#tokenization) (5) · [tool-calling](#tool-calling) (7) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (5) · [tool-use](#tool-use) (2) · [tooling](#tooling) (7) · [top-level-await](#top-level-await) (1) · [tracing](#tracing) (1) · [trade-offs](#trade-offs) (7) · [tradeoffs](#tradeoffs) (1) · [transactional-outbox](#transactional-outbox) (2) · [transactions](#transactions) (1) · [transformers](#transformers) (12) · [trusted-publishing](#trusted-publishing) (1) · [ttl](#ttl) (2) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (1) · [type-stripping](#type-stripping) (8) · [typescript](#typescript) (60) · [typescript-esm](#typescript-esm) (2) · [typescript-go](#typescript-go) (1) · [undici](#undici) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [url-parsing](#url-parsing) (1) · [url-shortener](#url-shortener) (1) · [urlpattern](#urlpattern) (2) · [uuid](#uuid) (2) · [v8](#v8) (22) · [vacuum](#vacuum) (1) · [validation](#validation) (2) · [vector-clocks](#vector-clocks) (5) · [vector-databases](#vector-databases) (1) · [vector-search](#vector-search) (13) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (1) · [verification](#verification) (2) · [version-managers](#version-managers) (2) · [versioning](#versioning) (1) · [video-streaming](#video-streaming) (2) · [viewstamped-replication](#viewstamped-replication) (1) · [virtual-file-system](#virtual-file-system) (1) · [vision-transformer](#vision-transformer) (1) · [vite](#vite) (3) · [vllm](#vllm) (9) · [voice-ai](#voice-ai) (2) · [vpc](#vpc) (2) · [vscode](#vscode) (1) · [vscode-extensions](#vscode-extensions) (1) · [vulnerabilities](#vulnerabilities) (3) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (7) · [wal](#wal) (2) · [watch-mode](#watch-mode) (1) · [weak-references](#weak-references) (1) · [web-apis](#web-apis) (1) · [web-frameworks](#web-frameworks) (9) · [web-pki](#web-pki) (1) · [web-scraping](#web-scraping) (5) · [web-streams](#web-streams) (3) · [web-workers](#web-workers) (2) · [webassembly](#webassembly) (7) · [webcontainers](#webcontainers) (1) · [webgpu](#webgpu) (1) · [webhooks](#webhooks) (8) · [webpack](#webpack) (1) · [websockets](#websockets) (19) · [wintercg](#wintercg) (1) · [worker-threads](#worker-threads) (17) · [workflows](#workflows) (4) · [world-models](#world-models) (1) · [write-amplification](#write-amplification) (3) · [yarn](#yarn) (2) · [year-in-review](#year-in-review) (6) · [zero-downtime](#zero-downtime) (4) · [zig](#zig) (1) · [zip](#zip) (1) · [zookeeper](#zookeeper) (1) · [zx](#zx) (1)
+[ab-testing](#ab-testing) (1) · [abortcontroller](#abortcontroller) (6) · [abortsignal](#abortsignal) (1) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (4) · [admin-panels](#admin-panels) (1) · [adonisjs](#adonisjs) (2) · [adr](#adr) (2) · [agent-design](#agent-design) (4) · [agent-evals](#agent-evals) (7) · [agent-harness](#agent-harness) (10) · [agent-memory](#agent-memory) (17) · [agent-metrics](#agent-metrics) (1) · [agent-observability](#agent-observability) (1) · [agent-payments](#agent-payments) (1) · [agent-permissions](#agent-permissions) (1) · [agent-security](#agent-security) (5) · [agent-skills](#agent-skills) (4) · [agentic-rag](#agentic-rag) (4) · [agents](#agents) (34) · [agents-md](#agents-md) (3) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (12) · [ai-agents](#ai-agents) (33) · [ai-assisted-coding](#ai-assisted-coding) (6) · [ai-assisted-development](#ai-assisted-development) (11) · [ai-code-review](#ai-code-review) (5) · [ai-coding](#ai-coding) (14) · [ai-collaboration](#ai-collaboration) (2) · [ai-cost](#ai-cost) (4) · [ai-engineering](#ai-engineering) (1) · [ai-infrastructure](#ai-infrastructure) (3) · [ai-llm](#ai-llm) (3) · [ai-news](#ai-news) (2) · [ai-policy](#ai-policy) (1) · [ai-product](#ai-product) (1) · [ai-productivity](#ai-productivity) (1) · [ai-refactoring](#ai-refactoring) (1) · [ai-research](#ai-research) (4) · [ai-security](#ai-security) (2) · [ai-spend](#ai-spend) (4) · [ai-testing](#ai-testing) (1) · [ai-training](#ai-training) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (1) · [alignment](#alignment) (2) · [amaro](#amaro) (1) · [amazon-bedrock](#amazon-bedrock) (1) · [android](#android) (1) · [ann](#ann) (1) · [anomaly-detection](#anomaly-detection) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (11) · [api-documentation](#api-documentation) (1) · [api-gateway](#api-gateway) (7) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (1) · [api-testing](#api-testing) (1) · [apis](#apis) (1) · [arbitrary-precision](#arbitrary-precision) (1) · [architecture](#architecture) (3) · [architecture-decisions](#architecture-decisions) (4) · [architecture-docs](#architecture-docs) (2) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (3) · [arrays](#arrays) (1) · [aspnet](#aspnet) (1) · [ast](#ast) (2) · [async](#async) (1) · [async-await](#async-await) (2) · [async-context](#async-context) (1) · [async-hooks](#async-hooks) (3) · [async-local-storage](#async-local-storage) (1) · [asynclocalstorage](#asynclocalstorage) (1) · [at-least-once](#at-least-once) (3) · [ats-parsing](#ats-parsing) (1) · [audio](#audio) (1) · [audit-log](#audit-log) (1) · [audit-logs](#audit-logs) (1) · [authentication](#authentication) (12) · [authorization](#authorization) (11) · [automation](#automation) (1) · [avro](#avro) (4) · [aws](#aws) (14) · [aws-lambda](#aws-lambda) (25) · [azure](#azure) (1) · [b-tree](#b-tree) (2) · [babel](#babel) (16) · [background-jobs](#background-jobs) (8) · [backlog](#backlog) (1) · [backoff](#backoff) (2) · [backpressure](#backpressure) (7) · [backups](#backups) (1) · [bare-metal](#bare-metal) (1) · [base62](#base62) (1) · [batching](#batching) (8) · [benchmarking](#benchmarking) (10) · [benchmarks](#benchmarks) (8) · [best-practices](#best-practices) (6) · [bigdecimal](#bigdecimal) (1) · [bigint](#bigint) (1) · [binary-formats](#binary-formats) (1) · [biome](#biome) (1) · [bitmasks](#bitmasks) (1) · [bittorrent](#bittorrent) (1) · [blocking-io](#blocking-io) (1) · [bloom-filters](#bloom-filters) (2) · [blue-green](#blue-green) (3) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (2) · [bpe](#bpe) (1) · [browser-ai](#browser-ai) (1) · [browser-automation](#browser-automation) (4) · [browser-security](#browser-security) (1) · [build-caching](#build-caching) (2) · [build-tooling](#build-tooling) (10) · [build-tools](#build-tools) (8) · [build-trap](#build-trap) (1) · [built-in-apis](#built-in-apis) (1) · [bulkhead](#bulkhead) (1) · [bun](#bun) (17) · [bundlers](#bundlers) (11) · [burnout](#burnout) (2) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (8) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (3) · [cache-stampede](#cache-stampede) (1) · [caching](#caching) (27) · [callbacks](#callbacks) (1) · [canary-deployment](#canary-deployment) (4) · [canvas](#canvas) (1) · [capacity-estimation](#capacity-estimation) (4) · [capacity-planning](#capacity-planning) (3) · [career](#career) (4) · [career-growth](#career-growth) (17) · [cascading-failure](#cascading-failure) (2) · [case-study](#case-study) (22) · [cassandra](#cassandra) (1) · [cdc](#cdc) (5) · [cdn](#cdn) (5) · [certificate-pinning](#certificate-pinning) (1) · [chain-of-thought](#chain-of-thought) (2) · [chaos-engineering](#chaos-engineering) (2) · [checkpointing](#checkpointing) (2) · [child-process](#child-process) (3) · [child-processes](#child-processes) (2) · [chunking](#chunking) (2) · [ci](#ci) (5) · [ci-cd](#ci-cd) (12) · [ci-security](#ci-security) (1) · [circuit-breaker](#circuit-breaker) (7) · [circuit-breakers](#circuit-breakers) (1) · [classes](#classes) (3) · [classification](#classification) (6) · [claude-api](#claude-api) (1) · [claude-code](#claude-code) (12) · [cli](#cli) (6) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (19) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [cloudflare-workers](#cloudflare-workers) (6) · [clustering](#clustering) (2) · [cms](#cms) (1) · [cockroachdb](#cockroachdb) (1) · [code-coverage](#code-coverage) (1) · [code-formatting](#code-formatting) (1) · [code-generation](#code-generation) (1) · [code-injection](#code-injection) (3) · [code-quality](#code-quality) (1) · [code-review](#code-review) (24) · [codemods](#codemods) (2) · [coding-agents](#coding-agents) (71) · [coding-challenge](#coding-challenge) (5) · [coding-challenges](#coding-challenges) (1) · [cold-start](#cold-start) (2) · [collab-summit](#collab-summit) (1) · [collaboration-summit](#collaboration-summit) (1) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (7) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [compilers](#compilers) (4) · [compression](#compression) (1) · [concurrency](#concurrency) (11) · [conference-talks](#conference-talks) (2) · [configuration](#configuration) (1) · [conflict-resolution](#conflict-resolution) (4) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (4) · [consensus](#consensus) (4) · [consistency](#consistency) (12) · [consistent-hashing](#consistent-hashing) (5) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [context-engineering](#context-engineering) (16) · [context-management](#context-management) (1) · [context-switching](#context-switching) (1) · [context-window](#context-window) (3) · [continuous-batching](#continuous-batching) (3) · [contract-testing](#contract-testing) (1) · [contracting](#contracting) (1) · [control-plane](#control-plane) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (1) · [corepack](#corepack) (6) · [cost-optimization](#cost-optimization) (9) · [cqrs](#cqrs) (4) · [crdt](#crdt) (4) · [crewai](#crewai) (2) · [cron](#cron) (2) · [crud](#crud) (1) · [crypto](#crypto) (1) · [cryptography](#cryptography) (5) · [csp](#csp) (1) · [csrf](#csrf) (2) · [css](#css) (1) · [cvss](#cvss) (1) · [dark-patterns](#dark-patterns) (1) · [data-engineering](#data-engineering) (2) · [data-loss](#data-loss) (1) · [data-modeling](#data-modeling) (4) · [data-pipelines](#data-pipelines) (5) · [data-privacy](#data-privacy) (3) · [data-processing](#data-processing) (1) · [data-residency](#data-residency) (2) · [data-structures](#data-structures) (3) · [data-validation](#data-validation) (5) · [database-internals](#database-internals) (1) · [databases](#databases) (8) · [dataloader](#dataloader) (1) · [dates](#dates) (2) · [dates-and-time](#dates-and-time) (2) · [ddd](#ddd) (1) · [deadlocks](#deadlocks) (1) · [debugging](#debugging) (17) · [decision-making](#decision-making) (3) · [decision-records](#decision-records) (1) · [decoding](#decoding) (2) · [deduplication](#deduplication) (1) · [deepseek](#deepseek) (2) · [definition-of-done](#definition-of-done) (1) · [deliberate-practice](#deliberate-practice) (3) · [deno](#deno) (45) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (6) · [dependency-bloat](#dependency-bloat) (1) · [dependency-graphs](#dependency-graphs) (1) · [dependency-management](#dependency-management) (2) · [deployments](#deployments) (4) · [deprecations](#deprecations) (1) · [design-patterns](#design-patterns) (4) · [design-review](#design-review) (3) · [desktop-apps](#desktop-apps) (2) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [developer-experience](#developer-experience) (5) · [developer-hardware](#developer-hardware) (1) · [developer-productivity](#developer-productivity) (13) · [diagnostics](#diagnostics) (1) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (1) · [digest](#digest) (38) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (5) · [distributed-locks](#distributed-locks) (2) · [distributed-systems](#distributed-systems) (25) · [distributed-transactions](#distributed-transactions) (3) · [dns](#dns) (6) · [dnt](#dnt) (1) · [docker](#docker) (14) · [docker-compose](#docker-compose) (1) · [docker-desktop](#docker-desktop) (1) · [document-parsing](#document-parsing) (2) · [documentation](#documentation) (7) · [domain-modelling](#domain-modelling) (3) · [dotenv](#dotenv) (2) · [dpo](#dpo) (2) · [dual-publishing](#dual-publishing) (1) · [duckdb](#duckdb) (1) · [durability](#durability) (3) · [durable-execution](#durable-execution) (8) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [ecma](#ecma) (1) · [ecmascript](#ecmascript) (3) · [ecmascript-2021](#ecmascript-2021) (4) · [ecmascript-2022](#ecmascript-2022) (2) · [ecmascript-proposals](#ecmascript-proposals) (8) · [ecmascript-spec](#ecmascript-spec) (1) · [edge-computing](#edge-computing) (5) · [electron](#electron) (17) · [embeddings](#embeddings) (11) · [end-of-life](#end-of-life) (2) · [engine-internals](#engine-internals) (1) · [engineering-culture](#engineering-culture) (8) · [engineering-leadership](#engineering-leadership) (10) · [engineering-management](#engineering-management) (16) · [engineering-practices](#engineering-practices) (4) · [engineering-productivity](#engineering-productivity) (1) · [environment-variables](#environment-variables) (2) · [eol](#eol) (1) · [eol-cve](#eol-cve) (1) · [error-handling](#error-handling) (13) · [es-modules](#es-modules) (30) · [es2020](#es2020) (2) · [esbuild](#esbuild) (4) · [eslint](#eslint) (20) · [esm](#esm) (21) · [esnext-news](#esnext-news) (143) · [etcd](#etcd) (3) · [evals](#evals) (32) · [evaluation](#evaluation) (7) · [event-driven](#event-driven) (6) · [event-loop](#event-loop) (11) · [event-sourcing](#event-sourcing) (2) · [eventual-consistency](#eventual-consistency) (8) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [explicit-resource-management](#explicit-resource-management) (2) · [express](#express) (24) · [failure-detection](#failure-detection) (1) · [falkordb](#falkordb) (1) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (1) · [fanout](#fanout) (1) · [fastify](#fastify) (14) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (5) · [feature-flags](#feature-flags) (5) · [fencing-tokens](#fencing-tokens) (1) · [fetch](#fetch) (7) · [fetch-api](#fetch-api) (4) · [ffi](#ffi) (3) · [file-io](#file-io) (2) · [file-system](#file-system) (1) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (13) · [finops](#finops) (2) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (1) · [flow-control](#flow-control) (1) · [formal-methods](#formal-methods) (1) · [formal-verification](#formal-verification) (5) · [framework](#framework) (1) · [frameworks](#frameworks) (2) · [frontend-frameworks](#frontend-frameworks) (2) · [frontend-tooling](#frontend-tooling) (1) · [full-stack-frameworks](#full-stack-frameworks) (1) · [functional-programming](#functional-programming) (1) · [fuzzing](#fuzzing) (1) · [garbage-collection](#garbage-collection) (5) · [gguf](#gguf) (1) · [git](#git) (3) · [git-hooks](#git-hooks) (1) · [github-actions](#github-actions) (6) · [google-cloud](#google-cloud) (2) · [google-sheets](#google-sheets) (1) · [gossip](#gossip) (4) · [governance](#governance) (3) · [gpu](#gpu) (21) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (1) · [graph-database](#graph-database) (1) · [graph-rag](#graph-rag) (1) · [graphql](#graphql) (7) · [graphrag](#graphrag) (4) · [grounding](#grounding) (1) · [grpc](#grpc) (7) · [grpo](#grpo) (4) · [guardrails](#guardrails) (11) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (2) · [hapi](#hapi) (2) · [hashing](#hashing) (2) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (1) · [headless-cms](#headless-cms) (1) · [heartbeats](#heartbeats) (3) · [heroku](#heroku) (1) · [hiring](#hiring) (1) · [hmac](#hmac) (1) · [hnsw](#hnsw) (2) · [hono](#hono) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (2) · [hot-module-replacement](#hot-module-replacement) (1) · [http](#http) (5) · [http-caching](#http-caching) (3) · [http-client](#http-client) (2) · [http-clients](#http-clients) (6) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (2) · [http3](#http3) (4) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (7) · [hybrid-search](#hybrid-search) (4) · [id-generation](#id-generation) (1) · [idempotency](#idempotency) (26) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [image-processing](#image-processing) (4) · [immer](#immer) (1) · [immutability](#immutability) (1) · [import-assertions](#import-assertions) (3) · [import-attributes](#import-attributes) (1) · [import-maps](#import-maps) (11) · [incident-management](#incident-management) (1) · [incident-response](#incident-response) (17) · [incidents](#incidents) (1) · [indexeddb](#indexeddb) (1) · [indexing](#indexing) (5) · [inference](#inference) (14) · [inference-latency](#inference-latency) (3) · [inference-serving](#inference-serving) (4) · [influence](#influence) (5) · [infrastructure](#infrastructure) (1) · [infrastructure-as-code](#infrastructure-as-code) (3) · [instruction-tuning](#instruction-tuning) (1) · [integration-testing](#integration-testing) (2) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (62) · [interviews](#interviews) (1) · [intl](#intl) (4) · [ipc](#ipc) (2) · [ipv6](#ipv6) (3) · [isolation-levels](#isolation-levels) (3) · [iterator-helpers](#iterator-helpers) (1) · [java-interop](#java-interop) (1) · [javascript](#javascript) (85) · [javascript-ecosystem](#javascript-ecosystem) (5) · [javascript-engines](#javascript-engines) (3) · [javascript-history](#javascript-history) (3) · [javascript-language](#javascript-language) (1) · [javascript-runtimes](#javascript-runtimes) (2) · [javascript-trademark](#javascript-trademark) (2) · [javascript-weekly](#javascript-weekly) (5) · [jest](#jest) (2) · [jitter](#jitter) (1) · [job-market](#job-market) (1) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (10) · [job-scheduler](#job-scheduler) (2) · [job-scheduling](#job-scheduling) (3) · [jq](#jq) (1) · [json](#json) (2) · [json-modules](#json-modules) (1) · [json-rpc](#json-rpc) (2) · [json-schema](#json-schema) (2) · [jsr](#jsr) (1) · [junior-developers](#junior-developers) (1) · [jvm](#jvm) (3) · [jwt](#jwt) (6) · [kafka](#kafka) (36) · [kafka-connect](#kafka-connect) (3) · [kafka-streams](#kafka-streams) (5) · [key-management](#key-management) (1) · [key-value-store](#key-value-store) (1) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (6) · [koa](#koa) (1) · [kubernetes](#kubernetes) (20) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (28) · [langchain](#langchain) (2) · [langgraph](#langgraph) (5) · [language-fundamentals](#language-fundamentals) (1) · [latency](#latency) (17) · [layered-architecture](#layered-architecture) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (4) · [leadership](#leadership) (11) · [lean](#lean) (2) · [learning](#learning) (6) · [leases](#leases) (3) · [least-privilege](#least-privilege) (2) · [legacy-code](#legacy-code) (2) · [legacy-migration](#legacy-migration) (4) · [lerna](#lerna) (2) · [leveling](#leveling) (1) · [linting](#linting) (7) · [linux](#linux) (7) · [linux-kernel](#linux-kernel) (1) · [llm](#llm) (14) · [llm-apis](#llm-apis) (3) · [llm-as-judge](#llm-as-judge) (9) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (12) · [llm-enrichment](#llm-enrichment) (1) · [llm-evals](#llm-evals) (2) · [llm-evaluation](#llm-evaluation) (2) · [llm-fundamentals](#llm-fundamentals) (7) · [llm-gateway](#llm-gateway) (3) · [llm-inference](#llm-inference) (32) · [llm-models](#llm-models) (1) · [llm-observability](#llm-observability) (2) · [llm-routing](#llm-routing) (9) · [llm-security](#llm-security) (1) · [llm-serving](#llm-serving) (3) · [llm-testing](#llm-testing) (1) · [llm-training](#llm-training) (11) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (7) · [load-shedding](#load-shedding) (3) · [load-testing](#load-testing) (3) · [local-ai](#local-ai) (2) · [local-dependencies](#local-dependencies) (1) · [local-llm](#local-llm) (4) · [local-llms](#local-llms) (6) · [localstorage](#localstorage) (1) · [locking](#locking) (2) · [logging](#logging) (13) · [logs](#logs) (1) · [long-context](#long-context) (2) · [looped-models](#looped-models) (3) · [lora](#lora) (5) · [lost-update](#lost-update) (1) · [low-code](#low-code) (1) · [lsm-tree](#lsm-tree) (3) · [lsm-trees](#lsm-trees) (1) · [lts](#lts) (5) · [lts-releases](#lts-releases) (2) · [machine-learning](#machine-learning) (1) · [machine-unlearning](#machine-unlearning) (1) · [maintainability](#maintainability) (1) · [malware](#malware) (1) · [management-styles](#management-styles) (1) · [mcp](#mcp) (25) · [mdn](#mdn) (4) · [membership](#membership) (1) · [memory](#memory) (2) · [memory-bandwidth](#memory-bandwidth) (4) · [memory-leaks](#memory-leaks) (7) · [memory-limits](#memory-limits) (1) · [mentoring](#mentoring) (5) · [message-queues](#message-queues) (5) · [messaging-queues](#messaging-queues) (1) · [metrics](#metrics) (1) · [micro-frontends](#micro-frontends) (1) · [microservices](#microservices) (13) · [migration](#migration) (7) · [migrations](#migrations) (7) · [minification](#minification) (1) · [mixture-of-experts](#mixture-of-experts) (9) · [mlops](#mlops) (3) · [mock-timers](#mock-timers) (1) · [model-architecture](#model-architecture) (4) · [model-distillation](#model-distillation) (1) · [model-evaluation](#model-evaluation) (2) · [model-parallelism](#model-parallelism) (2) · [model-routing](#model-routing) (4) · [model-selection](#model-selection) (6) · [model-serving](#model-serving) (2) · [modern-nodejs](#modern-nodejs) (1) · [modular-monolith](#modular-monolith) (6) · [module-hooks](#module-hooks) (1) · [module-resolution](#module-resolution) (1) · [mongodb](#mongodb) (6) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (3) · [monolith](#monolith) (4) · [monorepo](#monorepo) (5) · [monorepo-tooling](#monorepo-tooling) (1) · [monorepos](#monorepos) (6) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (18) · [multi-tenancy](#multi-tenancy) (6) · [multimodal](#multimodal) (3) · [multiplier](#multiplier) (3) · [mvcc](#mvcc) (4) · [mysql](#mysql) (5) · [n-plus-one](#n-plus-one) (3) · [n8n](#n8n) (1) · [nat64](#nat64) (1) · [native-addons](#native-addons) (7) · [native-modules](#native-modules) (1) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (6) · [networking](#networking) (11) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [nextjs](#nextjs) (2) · [nginx](#nginx) (3) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-24](#node-24) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (3) · [node-releases](#node-releases) (2) · [node-test](#node-test) (1) · [node-test-runner](#node-test-runner) (3) · [node-weekly](#node-weekly) (294) · [nodebb](#nodebb) (1) · [nodeconf](#nodeconf) (1) · [nodejs](#nodejs) (18) · [nodejs-architecture](#nodejs-architecture) (1) · [nodejs-core](#nodejs-core) (2) · [nodejs-docs](#nodejs-docs) (1) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-internals](#nodejs-internals) (1) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-performance](#nodejs-performance) (1) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (147) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (1) · [notifications](#notifications) (2) · [npm](#npm) (86) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-packages](#npm-packages) (1) · [npm-provenance](#npm-provenance) (3) · [npm-query](#npm-query) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (4) · [npm-security](#npm-security) (21) · [ntp](#ntp) (1) · [nub](#nub) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [nvm](#nvm) (1) · [oauth](#oauth) (6) · [object-storage](#object-storage) (1) · [observability](#observability) (21) · [oidc](#oidc) (3) · [on-call](#on-call) (2) · [oncall](#oncall) (1) · [onnx](#onnx) (1) · [open-models](#open-models) (4) · [open-source](#open-source) (5) · [open-source-contribution](#open-source-contribution) (1) · [open-source-debugging](#open-source-debugging) (1) · [open-source-funding](#open-source-funding) (1) · [openai](#openai) (3) · [openapi](#openapi) (1) · [openjs](#openjs) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (9) · [optimistic-concurrency](#optimistic-concurrency) (1) · [oracle-cloud](#oracle-cloud) (2) · [orm](#orm) (14) · [orms](#orms) (7) · [outages](#outages) (2) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (2) · [overengineering](#overengineering) (1) · [overfitting](#overfitting) (2) · [overthinking](#overthinking) (1) · [owasp](#owasp) (1) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (10) · [package-maps](#package-maps) (1) · [package-registries](#package-registries) (1) · [package-scripts](#package-scripts) (1) · [packaging](#packaging) (1) · [pagination](#pagination) (3) · [pair-programming](#pair-programming) (1) · [parallelism](#parallelism) (2) · [parcel](#parcel) (4) · [parsers](#parsers) (2) · [partitioning](#partitioning) (5) · [patching](#patching) (6) · [payments](#payments) (7) · [pdf-parsing](#pdf-parsing) (2) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (41) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (2) · [permission-model](#permission-model) (4) · [pgvector](#pgvector) (4) · [phishing](#phishing) (1) · [php](#php) (5) · [pii](#pii) (2) · [playwright](#playwright) (5) · [pnpm](#pnpm) (15) · [pods](#pods) (1) · [polling](#polling) (1) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (1) · [positional-encoding](#positional-encoding) (1) · [post-quantum](#post-quantum) (1) · [post-quantum-cryptography](#post-quantum-cryptography) (2) · [postgres](#postgres) (36) · [postgresql](#postgresql) (5) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (4) · [prettier](#prettier) (6) · [primary-keys](#primary-keys) (1) · [prisma](#prisma) (7) · [privacy](#privacy) (2) · [private-fields](#private-fields) (1) · [probability](#probability) (1) · [process-management](#process-management) (1) · [product-design](#product-design) (1) · [product-management](#product-management) (1) · [product-thinking](#product-thinking) (1) · [productivity](#productivity) (1) · [profiling](#profiling) (3) · [prometheus](#prometheus) (1) · [promises](#promises) (9) · [promotion](#promotion) (3) · [prompt-caching](#prompt-caching) (14) · [prompt-design](#prompt-design) (3) · [prompt-engineering](#prompt-engineering) (3) · [prompt-injection](#prompt-injection) (12) · [prompt-optimization](#prompt-optimization) (1) · [prompting](#prompting) (10) · [property-based-testing](#property-based-testing) (1) · [protestware](#protestware) (1) · [protobuf](#protobuf) (2) · [protocol-design](#protocol-design) (1) · [prototype-pollution](#prototype-pollution) (1) · [proxy](#proxy) (1) · [pub-sub](#pub-sub) (3) · [public-speaking](#public-speaking) (1) · [publishing](#publishing) (1) · [pull-requests](#pull-requests) (1) · [puppeteer](#puppeteer) (2) · [python](#python) (4) · [q-learning](#q-learning) (1) · [qlora](#qlora) (1) · [quality](#quality) (1) · [quantization](#quantization) (10) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (1) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (4) · [quic](#quic) (4) · [quorum](#quorum) (5) · [quotas](#quotas) (1) · [rabbitmq](#rabbitmq) (1) · [race-conditions](#race-conditions) (1) · [raft](#raft) (3) · [rag](#rag) (39) · [rate-limiting](#rate-limiting) (14) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (1) · [react](#react) (2) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (1) · [readability](#readability) (1) · [real-time](#real-time) (1) · [realms](#realms) (1) · [reasoning](#reasoning) (1) · [reasoning-models](#reasoning-models) (2) · [rebalancing](#rebalancing) (5) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (3) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [redis](#redis) (14) · [redis-streams](#redis-streams) (1) · [refactoring](#refactoring) (5) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (7) · [regex-security](#regex-security) (1) · [regexp](#regexp) (1) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (7) · [release-lines](#release-lines) (1) · [release-schedule](#release-schedule) (3) · [relevance](#relevance) (1) · [reliability](#reliability) (9) · [remix](#remix) (1) · [replication](#replication) (18) · [require-esm](#require-esm) (3) · [reranking](#reranking) (5) · [reservations](#reservations) (1) · [resilience](#resilience) (15) · [resiliency](#resiliency) (1) · [rest](#rest) (3) · [resumes](#resumes) (1) · [retries](#retries) (14) · [retrieval](#retrieval) (7) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (3) · [rfc-7807](#rfc-7807) (1) · [rlhf](#rlhf) (8) · [rocksdb](#rocksdb) (2) · [rollup](#rollup) (2) · [rome](#rome) (4) · [root-cause-analysis](#root-cause-analysis) (1) · [row-level-security](#row-level-security) (1) · [rss](#rss) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (2) · [rust](#rust) (24) · [rust-addons](#rust-addons) (1) · [rust-tooling](#rust-tooling) (1) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (2) · [sandboxing](#sandboxing) (7) · [scalability](#scalability) (12) · [scaling-laws](#scaling-laws) (3) · [schema-evolution](#schema-evolution) (4) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [schema-validation](#schema-validation) (1) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [secrets-management](#secrets-management) (8) · [security](#security) (24) · [security-news](#security-news) (3) · [security-operations](#security-operations) (3) · [security-releases](#security-releases) (50) · [self-healing](#self-healing) (1) · [self-improving-agents](#self-improving-agents) (1) · [self-play](#self-play) (1) · [semantic-caching](#semantic-caching) (2) · [semantic-layer](#semantic-layer) (2) · [serialization](#serialization) (4) · [server-sent-events](#server-sent-events) (3) · [serverless](#serverless) (21) · [service-discovery](#service-discovery) (4) · [service-mesh](#service-mesh) (2) · [ses](#ses) (1) · [sessions](#sessions) (2) · [set-methods](#set-methods) (1) · [shadow-traffic](#shadow-traffic) (2) · [shadowrealm](#shadowrealm) (2) · [sharding](#sharding) (8) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (6) · [sidecar](#sidecar) (1) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [single-executable](#single-executable) (2) · [single-executable-apps](#single-executable-apps) (3) · [sink-connector](#sink-connector) (1) · [small-models](#small-models) (2) · [snapshot-testing](#snapshot-testing) (1) · [softmax](#softmax) (2) · [software-factory](#software-factory) (3) · [source-maps](#source-maps) (1) · [spec-driven-development](#spec-driven-development) (5) · [speculative-decoding](#speculative-decoding) (9) · [spidermonkey](#spidermonkey) (2) · [split-brain](#split-brain) (1) · [spring-boot](#spring-boot) (1) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (6) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (18) · [sre](#sre) (3) · [sse](#sse) (1) · [staff-engineer](#staff-engineer) (3) · [staff-plus](#staff-plus) (1) · [state-management](#state-management) (1) · [state-of-js](#state-of-js) (4) · [state-stores](#state-stores) (1) · [static-analysis](#static-analysis) (1) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (3) · [stomp](#stomp) (1) · [storage-engines](#storage-engines) (2) · [strangler-fig](#strangler-fig) (2) · [stream-processing](#stream-processing) (1) · [streaming](#streaming) (3) · [streams](#streams) (10) · [structured-concurrency](#structured-concurrency) (1) · [structured-extraction](#structured-extraction) (1) · [structured-output](#structured-output) (7) · [structuredclone](#structuredclone) (1) · [supply-chain](#supply-chain) (4) · [supply-chain-security](#supply-chain-security) (80) · [sycophancy](#sycophancy) (2) · [system-design](#system-design) (7) · [system-design-interview](#system-design-interview) (25) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tc39](#tc39) (30) · [tc39-proposals](#tc39-proposals) (4) · [tdd](#tdd) (2) · [team-practices](#team-practices) (3) · [team-workflows](#team-workflows) (1) · [tech-lead](#tech-lead) (5) · [technical-debt](#technical-debt) (2) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (3) · [telegram](#telegram) (1) · [telemetry](#telemetry) (1) · [temporal](#temporal) (5) · [temporal-api](#temporal-api) (3) · [terminal-ui](#terminal-ui) (1) · [terraform](#terraform) (2) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (3) · [testcontainers](#testcontainers) (2) · [testing](#testing) (76) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-modeling](#threat-modeling) (1) · [three-tier-architecture](#three-tier-architecture) (1) · [throughput](#throughput) (3) · [thundering-herd](#thundering-herd) (4) · [time](#time) (1) · [timeouts](#timeouts) (7) · [tls](#tls) (9) · [tls-certificates](#tls-certificates) (1) · [token-bucket](#token-bucket) (6) · [token-cost](#token-cost) (2) · [token-costs](#token-costs) (2) · [token-optimization](#token-optimization) (1) · [tokenization](#tokenization) (5) · [tool-calling](#tool-calling) (7) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (5) · [tool-use](#tool-use) (2) · [tooling](#tooling) (10) · [tooling-releases](#tooling-releases) (1) · [top-level-await](#top-level-await) (2) · [tracing](#tracing) (1) · [trade-offs](#trade-offs) (7) · [tradeoffs](#tradeoffs) (1) · [transactional-outbox](#transactional-outbox) (2) · [transactions](#transactions) (1) · [transformers](#transformers) (12) · [trusted-publishing](#trusted-publishing) (1) · [ttl](#ttl) (2) · [turbopack](#turbopack) (2) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (1) · [type-annotations](#type-annotations) (1) · [type-checking](#type-checking) (1) · [type-stripping](#type-stripping) (8) · [typescript](#typescript) (67) · [typescript-esm](#typescript-esm) (2) · [typescript-go](#typescript-go) (1) · [undici](#undici) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [unicode](#unicode) (1) · [url-parsing](#url-parsing) (1) · [url-shortener](#url-shortener) (1) · [urlpattern](#urlpattern) (2) · [uuid](#uuid) (2) · [v8](#v8) (42) · [vacuum](#vacuum) (1) · [validation](#validation) (2) · [vector-clocks](#vector-clocks) (5) · [vector-databases](#vector-databases) (1) · [vector-search](#vector-search) (13) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (1) · [verification](#verification) (2) · [version-managers](#version-managers) (3) · [versioning](#versioning) (1) · [video-streaming](#video-streaming) (2) · [viewstamped-replication](#viewstamped-replication) (1) · [virtual-file-system](#virtual-file-system) (1) · [vision-transformer](#vision-transformer) (1) · [vite](#vite) (6) · [vllm](#vllm) (9) · [voice-ai](#voice-ai) (2) · [vpc](#vpc) (2) · [vscode](#vscode) (1) · [vscode-extensions](#vscode-extensions) (1) · [vulnerabilities](#vulnerabilities) (3) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (7) · [wal](#wal) (2) · [watch-mode](#watch-mode) (2) · [weak-references](#weak-references) (1) · [web-apis](#web-apis) (1) · [web-frameworks](#web-frameworks) (9) · [web-performance](#web-performance) (1) · [web-pki](#web-pki) (1) · [web-scraping](#web-scraping) (5) · [web-standards](#web-standards) (1) · [web-streams](#web-streams) (6) · [web-workers](#web-workers) (4) · [webassembly](#webassembly) (24) · [webcontainers](#webcontainers) (1) · [webgpu](#webgpu) (3) · [webhooks](#webhooks) (8) · [webpack](#webpack) (5) · [websockets](#websockets) (19) · [wintercg](#wintercg) (2) · [worker-threads](#worker-threads) (18) · [workflows](#workflows) (4) · [workspaces](#workspaces) (1) · [world-models](#world-models) (1) · [write-amplification](#write-amplification) (3) · [yarn](#yarn) (5) · [year-in-review](#year-in-review) (6) · [zero-downtime](#zero-downtime) (4) · [zig](#zig) (1) · [zip](#zip) (1) · [zookeeper](#zookeeper) (1) · [zx](#zx) (1)
 
 ## ab-testing
 
@@ -9,7 +9,15 @@
 ## abortcontroller
 
 - 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
+- 2022-06-14 [ES.next News: TC39 meeting in June; Rome Tools 0.6.0; aborting asynchronous tasks; querying node_modules](nodejs/2022-06-14-esnext-news-tc39-june-rome-abortcontroller.md)
 - 2021-10-21 [Node Weekly #410: Node v17 released](nodejs/2021-10-21-node-weekly-410-node-v17-released.md)
+- 2021-07-27 [ES.next News: Yarn 3.0; AbortController and AbortSignal; then(f,f) vs then(f).catch(f); Spring Cleaning MDN](nodejs/2021-07-27-esnext-news-yarn-3-abortcontroller-promises.md)
+- 2021-02-23 [ES.next News: Open Web Docs; environment variables; AbortController; memory leaks; super property access in V8](nodejs/2021-02-23-esnext-news-open-web-docs-env-abortcontroller.md)
+- 2020-03-17 [ES.next News: GitHub acquires npm; history of JS; canceling async tasks; sizes – module code vs. nomodule…](nodejs/2020-03-17-esnext-news-github-acquires-npm-history.md)
+
+## abortsignal
+
+- 2022-03-29 [ES.next News: Searching Arrays backwards; importing JSON; AbortSignal.timeout(); parceljs; MDN Plus](nodejs/2022-03-29-esnext-news-find-last-json-import-abortsignal.md)
 
 ## abstraction
 
@@ -440,6 +448,10 @@
 
 - 2026-11-29 [From APIs to AI Tools: A Practical Guide to MCP](ai-engineering/2026-11-29-designgurus-practical-guide-to-mcp.md)
 
+## arbitrary-precision
+
+- 2020-11-30 [ES.next News: Npm workspaces; arbitrary-precision math](nodejs/2020-11-30-esnext-news-npm-workspaces-arbitrary-precision.md)
+
 ## architecture
 
 - 2026-11-17 [How an Experienced Architect Works and Uses AI](engineering-career/2026-11-17-gregorojstersek-experienced-architect-uses-ai.md)
@@ -472,9 +484,18 @@
 - 2026-10-26 [The 10 Architecture Patterns Behind Every System Design Interview Answer](architecture/2026-10-26-designgurus-10-architecture-patterns-system-design-interview.md)
 - 2026-10-13 [10 Software Architecture Patterns and When to Use Each](architecture/2026-10-13-designgurus-10-software-architecture-patterns.md)
 
+## arrays
+
+- 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+
 ## aspnet
 
 - 2026-12-11 [On NemesIIS](security/2026-12-11-secpro-nemesiis-aspnet-code-injection.md)
+
+## ast
+
+- 2020-03-31 [ES.next News: Grunt 1.1.0; pointer compression in V8; AST, uses, tooling](nodejs/2020-03-31-esnext-news-grunt-1-1-v8-pointer-compression.md)
+- 2020-02-18 [ES.next News: ES2020 parser; maintaining large open source projects](nodejs/2020-02-18-esnext-news-es2020-parser-open-source.md)
 
 ## async
 
@@ -483,12 +504,21 @@
 ## async-await
 
 - 2022-09-22 [Node Weekly #455: The Node testing framework we were sleeping on](nodejs/2022-09-22-node-weekly-455-node-testing-framework-sleeping.md)
+- 2021-03-09 [ES.next News: Import maps; shorter V8 release cycle; Kataw tool chain for JS and TS; loops and async/await; front-end bundlers; Test262](nodejs/2021-03-09-esnext-news-import-maps-v8-release-kataw.md)
+
+## async-context
+
+- 2021-06-29 [ES.next News: ES2021 officially standardized; Temporal date time API; asynchronous context tracking; using webpack with esbuild; canceling…](nodejs/2021-06-29-esnext-news-es2021-standard-temporal-async-context.md)
 
 ## async-hooks
 
 - 2021-07-22 [Node Weekly #398: A super easy way to get local TLS certs automatically](nodejs/2021-07-22-node-weekly-398-local-tls-certs-automatically.md)
 - 2021-05-20 [Node Weekly #389: N-API becomes Node-API](nodejs/2021-05-20-node-weekly-389-n-api-becomes-node-api.md)
 - 2020-10-01 [Node Weekly #358: Named exports from CommonJS modules](nodejs/2020-10-01-node-weekly-358-named-exports-commonjs-modules.md)
+
+## async-local-storage
+
+- 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
 
 ## asynclocalstorage
 
@@ -613,6 +643,21 @@
 ## babel
 
 - 2026-06-18 [Node Weekly #629: Extending Node instead of replacing it](nodejs/2026-06-18-node-weekly-629-extending-node-not-replacing.md)
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
+- 2022-09-13 [ES.next News: JavaScript trademark; Babel 7.19.0; Rome Tools 0.9.0; npm supply chain security; package scripts](nodejs/2022-09-13-esnext-news-javascript-trademark-babel-rome.md)
+- 2022-05-24 [ES.next News: Babel 7.18.0; ESLint v8.16.0; Deno 1.22; JavaScript MIME type; property paths](nodejs/2022-05-24-esnext-news-babel-eslint-deno-mime-type.md)
+- 2022-02-08 [ES.next News: Babel 7.17.0; JSON Schema joins OpenJS Foundation; cost of immutability; retrying via fetch() and AbortSignal;…](nodejs/2022-02-08-esnext-news-babel-json-schema-immutability.md)
+- 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
+- 2021-05-25 [ES.next News: Parcel 2 beta 3; Babel moves to ESM; private field checks; code consistency in Node.js; interview TC39er Mike Samuel](nodejs/2021-05-25-esnext-news-parcel-2-beta-3-babel-esm.md)
+- 2021-05-04 [ES.next News: Babel 7.14.0; Temporal API; future of Node.js; optimizing JS via compilation; cloning objects; parseInt() puzzle](nodejs/2021-05-04-esnext-news-babel-7-14-temporal-node-future.md)
+- 2021-04-13 [ES.next News: New generation of build tools; makefile vs. package.json; JS Proxies; Babel intro](nodejs/2021-04-13-esnext-news-build-tools-makefiles-proxies.md)
+- 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
+- 2020-10-20 [ES.next News: Npm v7.0.0; Babel 7.12.0; dead code elimination; JS library via Rust/Wasm; distributed data](nodejs/2020-10-20-esnext-news-npm-7-babel-7-12.md)
+- 2020-06-02 [ES.next News: Package manager pnpm; Babel 7.10.0; import maps; Promise combinators; date strings](nodejs/2020-06-02-esnext-news-pnpm-babel-7-10-import-maps.md)
+- 2020-03-24 [ES.next News: Prettier 2.0; Babel 7.9.0; run module in worker; JS regular expression implementation; JS parser; ESNEXT online conference](nodejs/2020-03-24-esnext-news-prettier-2-babel-7-9.md)
+- 2020-01-21 [ES.next News: Mocha with ESM support; Babel 7.8.0; generators and iterators visualized; ECMAScript archives; pipeline operator; TC39 explained](nodejs/2020-01-21-esnext-news-mocha-esm-babel-7-8.md)
+- 2019-11-19 [ES.next News: Prettier 1.19; new Babel preset; Bytecode Alliance (WebAssembly); 2 new npm features; network information API; modern WebAssembly](nodejs/2019-11-19-esnext-news-prettier-babel-preset-bytecode-alliance.md)
+- 2019-11-12 [ES.next News: Babel 7.7.0; TypeScript 3.7; String.prototype.replaceAll(); ES2020 parser; licenses of npm sub-dependencies](nodejs/2019-11-12-esnext-news-babel-typescript-replaceall.md)
 
 ## background-jobs
 
@@ -678,6 +723,7 @@
 - 2024-01-09 [Node Weekly #516: The latest npm registry shenanigans](nodejs/2024-01-09-node-weekly-516-latest-npm-registry-shenanigans.md)
 - 2022-09-01 [Node Weekly #452: The ins and outs of 'bin' scripts](nodejs/2022-09-01-node-weekly-452-ins-outs-bin-scripts.md)
 - 2020-07-30 [Node Weekly #349: Building command line apps with React, Node and Ink](nodejs/2020-07-30-node-weekly-349-cli-apps-react-ink.md)
+- 2020-05-19 [ES.next News: TypeScript 3.9; JS benchmarking; ESM wrappers for CommonJS; verbose regular expressions; decompiling WASM; interview with Myles Borins](nodejs/2020-05-19-esnext-news-typescript-3-9-esm-wrappers.md)
 
 ## benchmarks
 
@@ -688,6 +734,7 @@
 - 2024-08-06 [Node Weekly #543: Looking through the Node toolbox](nodejs/2024-08-06-node-weekly-543-looking-through-node-toolbox.md)
 - 2023-10-10 [Node Weekly #505: Testing perfection for Node?](nodejs/2023-10-10-node-weekly-505-testing-perfection-node.md)
 - 2023-05-23 [Node Weekly #487: Node.js 20 is fast(er)](nodejs/2023-05-23-node-weekly-487-nodejs-20-is-faster.md)
+- 2022-11-08 [ES.next News: Turbopack vs. Vite; ESLint v8.27.0](nodejs/2022-11-08-esnext-news-turbopack-vs-vite-eslint.md)
 
 ## best-practices
 
@@ -697,6 +744,10 @@
 - 2023-07-25 [Node Weekly #496: The Node.js best practices list gets a 2023 update](nodejs/2023-07-25-node-weekly-496-nodejs-best-practices-2023.md)
 - 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2020-12-17 [Node Weekly #369: The top Node best practices, ORMs, and tools of 2020](nodejs/2020-12-17-node-weekly-369-top-node-best-practices-2020.md)
+
+## bigdecimal
+
+- 2020-11-03 [ES.next News: MDN platform; limit Promise concurrency; Moment.js alternative; BigDecimal](nodejs/2020-11-03-esnext-news-mdn-promise-pool-dayjs.md)
 
 ## bigint
 
@@ -757,6 +808,10 @@
 - 2020-09-17 [Node Weekly #356: Important Node security releases for 10.x, 12.x, and 14.x](nodejs/2020-09-17-node-weekly-356-security-releases-10-12-14.md)
 - 2020-08-27 [Node Weekly #353: Guides to learning Puppeteer and Playwright for Web automation](nodejs/2020-08-27-node-weekly-353-puppeteer-playwright-guides.md)
 
+## browser-security
+
+- 2021-03-16 [ES.next News: ECMAScript 2021; esbuild 0.9.0; TC39 meeting; this; side-channel attacks; data programming](nodejs/2021-03-16-esnext-news-es2021-esbuild-0-9-tc39.md)
+
 ## build-caching
 
 - 2026-12-09 [How AI is changing CI/CD](devops-observability/2026-12-09-refactoring-how-ai-is-changing-ci-cd.md)
@@ -765,10 +820,26 @@
 ## build-tooling
 
 - 2026-09-10 [Node Weekly #640: Node is getting a built-in benchmark runner](nodejs/2026-09-10-node-weekly-640-built-in-benchmark-runner.md)
+- 2020-10-13 [ES.next News: Webpack v5; status of Immutable.js; JS tools in Rust etc.; full-screen npm CLI; faster ESM-based building; documentation](nodejs/2020-10-13-esnext-news-webpack-5-immutable-js-tools.md)
+- 2020-06-16 [ES.next News: Modular JS toolchain; new in Node.js 12–14; TC39 terminology; interview with TC93er Chip Morningstar; Philipp Dunkel on the Temporal API](nodejs/2020-06-16-esnext-news-alfred-toolchain-node-12-14.md)
+- 2020-05-22 [ES.next News: ESLint v7.0.0; npm v7; mocking ES modules; zero-configuration bundler; Snowpack](nodejs/2020-05-22-esnext-news-eslint-7-npm-7-mocking-esm.md)
+- 2020-04-21 [ES.next News: Learn ES modules in Node.js; inline caching and delete operator; Snowpack v1.7.0](nodejs/2020-04-21-esnext-news-es-modules-node-inline-caching.md)
+- 2020-03-31 [ES.next News: Grunt 1.1.0; pointer compression in V8; AST, uses, tooling](nodejs/2020-03-31-esnext-news-grunt-1-1-v8-pointer-compression.md)
+- 2020-03-10 [ES.next News: Webpack 5 module federation; linter for package.json; Node.js 13.10.1; Rollup 2.0.0; Immer 6.0](nodejs/2020-03-10-esnext-news-webpack-5-module-federation.md)
+- 2020-03-03 [ES.next News: JS toolchain Rome; AVA 3.4.0; JS Engine based on ES standard; Source maps in Node.js; interview with TC39 delegate J. Harband](nodejs/2020-03-03-esnext-news-rome-toolchain-ava-3-4.md)
+- 2020-02-11 [ES.next News: Using npm securely; JS bundler/minifier](nodejs/2020-02-11-esnext-news-npm-securely-esbuild.md)
+- 2020-01-14 [ES.next News: Developing without bundling; Immer 5.2.1; sizes of npm dependencies; overview of JS build tools; WebAssembly…](nodejs/2020-01-14-esnext-news-developing-without-bundling-immer.md)
 
 ## build-tools
 
 - 2023-02-21 [ES.next News: JS without build tools; single-executable applications via Node.js; RegExps and streamed text; Well-known symbols](nodejs/2023-02-21-esnext-news-js-without-build-tools.md)
+- 2021-10-05 [ES.next News: Vite 2.6.0; web streams; Retool](nodejs/2021-10-05-esnext-news-vite-2-6-web-streams.md)
+- 2021-07-13 [ES.next News: Vite v2.4.0; pnpm vs. Yarn 2; Global Scope](nodejs/2021-07-13-esnext-news-vite-2-4-pnpm-yarn.md)
+- 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
+- 2021-04-27 [ES.next News: Node.js 16; alternative to Babel; non-JS-based JS tooling; TC39 meeting; Guy Bedford interview](nodejs/2021-04-27-esnext-news-node-16-sucrase-tooling.md)
+- 2021-04-13 [ES.next News: New generation of build tools; makefile vs. package.json; JS Proxies; Babel intro](nodejs/2021-04-13-esnext-news-build-tools-makefiles-proxies.md)
+- 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
+- 2021-01-19 [ES.next News: Build tool WMR; Snowpack v3.0; ESM for package maintainers; TC39 delegate Ujjwal Sharma](nodejs/2021-01-19-esnext-news-wmr-snowpack-3-esm.md)
 
 ## build-trap
 
@@ -808,6 +879,13 @@
 - 2023-05-30 [ES.next News: Parcel v2.9.0; npm provenance; try esbuild online](nodejs/2023-05-30-esnext-news-parcel-npm-provenance-esbuild.md)
 - 2023-03-14 [ES.next News: All ES2020+ features; new Rust-based JS bundler; making let/const faster](nodejs/2023-03-14-esnext-news-es2020-features-rspack-let-const.md)
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
+- 2022-05-03 [ES.next News: EOL of Node.js 12; npm 8.8.0; building bundler; ShadowRealm](nodejs/2022-05-03-esnext-news-node-12-eol-npm-wireit.md)
+- 2021-10-19 [ES.next News: Parcel 2 (bundler); benchmark runner; Deno 1.15; Retool; Pino 7 (Node.js logger); import assertions](nodejs/2021-10-19-esnext-news-parcel-2-deno-pino-7.md)
+- 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
+- 2021-03-09 [ES.next News: Import maps; shorter V8 release cycle; Kataw tool chain for JS and TS; loops and async/await; front-end bundlers; Test262](nodejs/2021-03-09-esnext-news-import-maps-v8-release-kataw.md)
+- 2020-07-07 [ES.next News: Bundler comparison; RxJS; JS parser; V8 release v8.4; open-source projects](nodejs/2020-07-07-esnext-news-bundler-comparison-rxjs-v8-8-4.md)
+- 2019-11-05 [ES.next News: Node.js 13; Immer 5.0.0; type coercion; JS bundlers; creating specifications](nodejs/2019-11-05-esnext-news-node-13-immer-type-coercion.md)
 
 ## burnout
 
@@ -871,6 +949,11 @@
 - 2026-10-15 [10 Scaling Bottlenecks Every Backend Engineer Should Know](system-design/2026-10-15-designgurus-10-scaling-bottlenecks-backend.md)
 - 2026-10-12 [Redis Data Types Explained: 8 Types and When to Use Each](databases/2026-10-12-designgurus-redis-data-types-explained.md)
 - 2024-10-01 [Node Weekly #550: All aboard the (high speed) Express train](nodejs/2024-10-01-node-weekly-550-high-speed-express-train.md)
+- 2022-01-25 [ES.next News: Deno 1.18; grouping arrays; caching and promises](nodejs/2022-01-25-esnext-news-deno-grouping-arrays-caching.md)
+
+## callbacks
+
+- 2021-02-02 [ES.next News: TC39 meeting; a callback pitfall; undefined vs. null](nodejs/2021-02-02-esnext-news-tc39-callback-pitfall-undefined-null.md)
 
 ## canary-deployment
 
@@ -971,6 +1054,7 @@
 - 2026-11-19 [CDNs: What the Edge Keeps, What It Throws Away, and How the Origin Stays Quiet](system-design/2026-11-19-systemdr-cdns-edge-caching.md)
 - 2026-11-17 [What Happens When You Type a URL (2026 Edition)](backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md)
 - 2026-11-06 [System Design Interview: Design Live Streaming System](system-design/2026-11-06-systemdesignone-design-live-streaming-system.md)
+- 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
 
 ## certificate-pinning
 
@@ -1048,6 +1132,12 @@
 
 - 2021-07-08 [Node Weekly #396: The npm audit that cried wolf?](nodejs/2021-07-08-node-weekly-396-npm-audit-cried-wolf.md)
 
+## classes
+
+- 2022-06-28 [ES.next News: ECMAScript 2022; block statements; void 0](nodejs/2022-06-28-esnext-news-ecmascript-2022-block-statements.md)
+- 2021-04-20 [ES.next News: WebAssembly vs. JS; private brand checks; classes are more than syntactic sugar](nodejs/2021-04-20-esnext-news-webassembly-private-brand-checks.md)
+- 2021-04-06 [ES.next News: Class static initializer blocks; arrays in V8; Math.random() in V8](nodejs/2021-04-06-esnext-news-static-blocks-v8-arrays.md)
+
 ## classification
 
 - 2026-11-13 [Weekly Dose #26 - Cheaper Agents, Faster Gemini, and AI That Verifies Real Code](ai-engineering/2026-11-13-mlpills-weekly-dose-26-cheaper-agents.md)
@@ -1082,6 +1172,8 @@
 - 2024-10-15 [Node Weekly #551: Jod only knows what Node v22 LTS will be called](nodejs/2024-10-15-node-weekly-551-jod-node-22-lts-name.md)
 - 2023-03-16 [Node Weekly #478: Shell-free scripting from Node](nodejs/2023-03-16-node-weekly-478-shell-free-scripting-node.md)
 - 2023-03-09 [Node Weekly #477: Taking flight with Feathers 5](nodejs/2023-03-09-node-weekly-477-taking-flight-feathers-5.md)
+- 2022-06-14 [ES.next News: TC39 meeting in June; Rome Tools 0.6.0; aborting asynchronous tasks; querying node_modules](nodejs/2022-06-14-esnext-news-tc39-june-rome-abortcontroller.md)
+- 2022-06-07 [ES.next News: Node v18.3.0; logging and error handling; monorepos; Node.js testing; Wasm in JS ecosystem](nodejs/2022-06-07-esnext-news-node-18-3-parseargs-japa.md)
 
 ## cli-apps
 
@@ -1195,6 +1287,7 @@
 ## codemods
 
 - 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
+- 2019-12-03 [ES.next News: Manipulation abstract syntax; made with WebAssembly; flow2typescript](nodejs/2019-12-03-esnext-news-ast-webassembly-flow2typescript.md)
 
 ## coding-agents
 
@@ -1278,6 +1371,10 @@
 - 2026-10-24 [Coding Challenge #142 - Software KVM](backend-apis/2026-10-24-codingchallenges-142-software-kvm.md)
 - 2026-10-17 [Coding Challenge #141 - Tail](devops-observability/2026-10-17-codingchallenges-141-build-your-own-tail.md)
 
+## coding-challenges
+
+- 2021-11-30 [ES.next News: Advent of JavaScript; Prettier 2.5; Retool; IndexedDB is slow](nodejs/2021-11-30-esnext-news-advent-javascript-prettier-indexeddb.md)
+
 ## cold-start
 
 - 2026-12-11 [Cold Start Problems in ML Inference: Serverless GPU Challenges](ai-engineering/2026-12-11-systemdr-cold-start-serverless-gpu-inference.md)
@@ -1299,7 +1396,11 @@
 
 - 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
 - 2023-05-23 [ES.next News: Private fields vs. proxies; Node v20.2.0; Bun v0.6.0; TC39 meeting May; ESM-CJS interop; Node.js performance; Javy: JS on Wasm](nodejs/2023-05-23-esnext-news-private-fields-node-20-2-bun.md)
+- 2022-10-04 [ES.next News: Deno 1.26; JS → C++ → WebAssembly; name-importing from CommonJS](nodejs/2022-10-04-esnext-news-deno-1-26-commonjs-imports.md)
+- 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
 - 2020-08-06 [Node Weekly #350: The difference between CommonJS and ES modules with Node](nodejs/2020-08-06-node-weekly-350-commonjs-es-modules-difference.md)
+- 2020-07-14 [ES.next News: Yarn 2.1; from CJS to UMD + ESM](nodejs/2020-07-14-esnext-news-yarn-2-1-cjs-umd-esm.md)
+- 2020-05-19 [ES.next News: TypeScript 3.9; JS benchmarking; ESM wrappers for CommonJS; verbose regular expressions; decompiling WASM; interview with Myles Borins](nodejs/2020-05-19-esnext-news-typescript-3-9-esm-wrappers.md)
 
 ## compaction
 
@@ -1309,6 +1410,13 @@
 
 - 2026-11-23 [GitHub Rebuilt Git Storage Around One Idea: Only the Pointer Needs Consensus](system-design/2026-11-23-bytesizeddesign-github-git-storage-pointer-consensus.md)
 - 2026-10-27 [Wait-Free Algorithms: High-Concurrency Design Without Traditional Locking](system-design/2026-10-27-systemdesignprimer-wait-free-algorithms.md)
+
+## compilers
+
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
+- 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
+- 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+- 2021-05-04 [ES.next News: Babel 7.14.0; Temporal API; future of Node.js; optimizing JS via compilation; cloning objects; parseInt() puzzle](nodejs/2021-05-04-esnext-news-babel-7-14-temporal-node-future.md)
 
 ## compression
 
@@ -1325,9 +1433,12 @@
 - 2026-11-04 [Day 83: Image Processing - Building an Image Proxy to Resize Uploads on the Fly](backend-apis/2026-11-04-javatsc-day-83-image-proxy-resize.md)
 - 2026-10-27 [Wait-Free Algorithms: High-Concurrency Design Without Traditional Locking](system-design/2026-10-27-systemdesignprimer-wait-free-algorithms.md)
 - 2026-10-18 [MUST-KNOW Concurrency Concepts for System Design Interviews](backend-apis/2026-10-18-systemdesignfromscratch-must-know-concurrency-concepts.md)
+- 2020-10-06 [ES.next News: Node v14.13.0; JS parser/compiler in Rust; limiting Promise parallelism; managing Node.js; JS linter in Rust; JS/TS runtime in Go](nodejs/2020-10-06-esnext-news-node-14-13-rust-tools.md)
+- 2020-09-22 [ES.next News: Promise pools; reading the ES spec](nodejs/2020-09-22-esnext-news-promise-pools-es-spec.md)
 
 ## conference-talks
 
+- 2022-10-25 [ES.next News: ES proposal “Type Annotations”; ESLint v8.26.0; ESLint in practice; ViteConf 2022 videos; Nordic.js 2022 videos](nodejs/2022-10-25-esnext-news-type-annotations-eslint-viteconf.md)
 - 2022-06-30 [Node Weekly #444: Should Node.js support Web Workers?](nodejs/2022-06-30-node-weekly-444-node-support-web-workers.md)
 
 ## configuration
@@ -1462,6 +1573,7 @@
 - 2024-12-10 [Node Weekly #559: require(esm) makes it to LTS](nodejs/2024-12-10-node-weekly-559-require-esm-lts.md)
 - 2024-03-26 [Node Weekly #526: Node gets a redesign (and a documentary)](nodejs/2024-03-26-node-weekly-526-node-redesign-documentary.md)
 - 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
+- 2021-09-28 [ES.next News: Node.js 16.9.0; ES Module Shims 1.0.0; Rome written in Rust; run third-party scripts in web workers; TC39 meeting](nodejs/2021-09-28-esnext-news-node-16-9-rome-rust.md)
 - 2021-09-09 [Node Weekly #404: Node gets a built-in package manager manager (not a typo)](nodejs/2021-09-09-node-weekly-404-built-in-package-manager-manager.md)
 
 ## cost-optimization
@@ -1488,6 +1600,7 @@
 - 2026-11-19 [Day 191: CRDTs — Data Types That Resolve Their Own Conflicts](system-design/2026-11-19-sdcourse-crdts-conflict-free-replicated-data-types.md)
 - 2026-10-30 [System Design: Google Docs](system-design/2026-10-30-betterengineers-system-design-google-docs.md)
 - 2026-10-26 [The Edge Database Revolution: Why the Backend Is Going Global](databases/2026-10-26-thebackenddevelopers-edge-database-revolution.md)
+- 2020-10-20 [ES.next News: Npm v7.0.0; Babel 7.12.0; dead code elimination; JS library via Rust/Wasm; distributed data](nodejs/2020-10-20-esnext-news-npm-7-babel-7-12.md)
 
 ## crewai
 
@@ -1608,6 +1721,16 @@
 
 - 2026-11-24 [Day 86: Add GraphQL Support for Flexible Queries](backend-apis/2026-11-24-sdcourse-graphql-support-flexible-queries.md)
 
+## dates
+
+- 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
+- 2020-11-03 [ES.next News: MDN platform; limit Promise concurrency; Moment.js alternative; BigDecimal](nodejs/2020-11-03-esnext-news-mdn-promise-pool-dayjs.md)
+
+## dates-and-time
+
+- 2020-06-02 [ES.next News: Package manager pnpm; Babel 7.10.0; import maps; Promise combinators; date strings](nodejs/2020-06-02-esnext-news-pnpm-babel-7-10-import-maps.md)
+- 2020-02-04 [ES.next News: JS in 2020; npm unpublish policy; guide to ES spec; WebAssembly SIMD; JS dates](nodejs/2020-02-04-esnext-news-js-2020-npm-unpublish-policy.md)
+
 ## ddd
 
 - 2026-12-11 [Domain-Driven Design (DDD) Demystified](architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md)
@@ -1632,6 +1755,8 @@
 - 2023-03-16 [Node Weekly #478: Shell-free scripting from Node](nodejs/2023-03-16-node-weekly-478-shell-free-scripting-node.md)
 - 2023-01-19 [Node Weekly #470: We're going on a memory leak hunt](nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md)
 - 2022-04-21 [Node Weekly #434: Node.js 18 released](nodejs/2022-04-21-node-weekly-434-node-18-released.md)
+- 2022-03-15 [ES.next News: Type annotations; WebGPU; npm package `-`; console-based debugging; name clashes with proposed features](nodejs/2022-03-15-esnext-news-type-annotations-webgpu-npm.md)
+- 2021-03-30 [ES.next News: Deno Company; debugging Node.js; human-readable JS](nodejs/2021-03-30-esnext-news-deno-company-debugging-node.md)
 - 2020-08-06 [Node Weekly #350: The difference between CommonJS and ES modules with Node](nodejs/2020-08-06-node-weekly-350-commonjs-es-modules-difference.md)
 
 ## decision-making
@@ -1686,13 +1811,35 @@
 - 2023-03-28 [ES.next News: TC39 meeting March; esbuild v0.17.14; why package.json in Deno; `eslint-community` GitHub organization](nodejs/2023-03-28-esnext-news-tc39-march-deno-package-json.md)
 - 2023-03-23 [Node Weekly #479: Node.js challengers gaining ground](nodejs/2023-03-23-node-weekly-479-nodejs-challengers-gaining-ground.md)
 - 2023-02-28 [ES.next News: Babel 7.21.0; ESLint 8.35.0; esbuild 0.17.10; Lerna 6.5; Turborepo 1.8; Node.js 19.7.0; Deno 1.31; beyond JSON.stringify/parse; import maps](nodejs/2023-02-28-esnext-news-babel-eslint-deno-node-19-7.md)
+- 2022-11-22 [ES.next News: Deno 1.28; Node v19.1.0; ESLint v8.28.0; Jest; Lerna](nodejs/2022-11-22-esnext-news-deno-1-28-node-19-1-jest.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
+- 2022-10-04 [ES.next News: Deno 1.26; JS → C++ → WebAssembly; name-importing from CommonJS](nodejs/2022-10-04-esnext-news-deno-1-26-commonjs-imports.md)
 - 2022-08-25 [Node Weekly #451: Popular Node.js practices to reconsider](nodejs/2022-08-25-node-weekly-451-nodejs-practices-to-reconsider.md)
+- 2022-06-21 [ES.next News: Prettier 2.7; Deno 1.23; web streams; block statements; statically transform module specifiers](nodejs/2022-06-21-esnext-news-prettier-deno-web-streams.md)
+- 2022-05-31 [ES.next News: Parcel v2.6.0; Lerna 5; processing Arrays non-destructively; managing local dependencies; converting libraries from Node.js to Deno](nodejs/2022-05-31-esnext-news-parcel-lerna-5-node-to-deno.md)
+- 2022-05-24 [ES.next News: Babel 7.18.0; ESLint v8.16.0; Deno 1.22; JavaScript MIME type; property paths](nodejs/2022-05-24-esnext-news-babel-eslint-deno-mime-type.md)
+- 2022-04-26 [ES.next News: Deno 1.21; Node.js 18; interview about Node.js 18; Parcel v2.5.0; faster class instantiation in V8; Test Anything Protocol (TAP) v14](nodejs/2022-04-26-esnext-news-deno-1-21-node-18-tap-14.md)
+- 2022-03-22 [ES.next News: StructuredClone(); fetch() in Node.js core; Safari 15.4; Deno 1.20](nodejs/2022-03-22-esnext-news-structuredclone-fetch-safari-deno.md)
 - 2022-03-03 [Node Weekly #427: Using 'execa' to run other processes](nodejs/2022-03-03-node-weekly-427-running-commands-with-execa.md)
+- 2022-03-01 [ES.next News: Publishing Deno modules to npm](nodejs/2022-03-01-esnext-news-publishing-deno-modules-npm.md)
+- 2022-02-22 [ES.next News: “State of JS 2021” survey; Yarn 3.2; Deno 1.19; wrapper objects; JS—Node.js vs. browsers](nodejs/2022-02-22-esnext-news-state-of-js-yarn-deno.md)
+- 2022-02-15 [ES.next News: Node.js 17.5.0; Vite 2.8.0; web APIs in Deno](nodejs/2022-02-15-esnext-news-node-17-5-vite-deno-web-apis.md)
 - 2022-02-10 [Node Weekly #424: Writing an SD card driver in TypeScript](nodejs/2022-02-10-node-weekly-424-sd-card-driver-typescript.md)
+- 2022-02-01 [ES.next News: Deno in 2021; TC39 meeting in January; pipe operator; finding Node.js bottlenecks; npm package dependency trees](nodejs/2022-02-01-esnext-news-deno-2021-tc39-pipe-operator.md)
+- 2022-01-25 [ES.next News: Deno 1.18; grouping arrays; caching and promises](nodejs/2022-01-25-esnext-news-deno-grouping-arrays-caching.md)
+- 2021-11-16 [ES.next News: SpiderMonkey news; ESLint’s inception; Rust for JS infrastructure; Node v17.1.0; Deno 1.16](nodejs/2021-11-16-esnext-news-spidermonkey-eslint-rust-node-17-1.md)
+- 2021-10-19 [ES.next News: Parcel 2 (bundler); benchmark runner; Deno 1.15; Retool; Pino 7 (Node.js logger); import assertions](nodejs/2021-10-19-esnext-news-parcel-2-deno-pino-7.md)
 - 2021-08-12 [Node Weekly #401: Security releases all round](nodejs/2021-08-12-node-weekly-401-security-releases-all-round.md)
+- 2021-06-22 [ES.next News: Bundler for Deno; import assertions; chaining errors; JSON modules; podcast with Yulia Startsev; interview TC39er Tab Atkins-Bittner](nodejs/2021-06-22-esnext-news-packup-import-assertions-json-modules.md)
+- 2021-06-15 [ES.next News: ES2021; Deno 1.11; Ryan Dahl on Deno; interview TC39er Tierney Cyren](nodejs/2021-06-15-esnext-news-es2021-deno-1-11-ryan-dahl.md)
+- 2021-05-18 [ES.next News: TC39 meeting; V8 v9.1; Prettier 2.3; Deno 1.10; dependency managers; funding Babel](nodejs/2021-05-18-esnext-news-v8-9-1-prettier-2-3-deno-1-10.md)
 - 2021-04-15 [Node Weekly #384: Should Yarn get included with Node?](nodejs/2021-04-15-node-weekly-384-yarn-included-with-node.md)
+- 2021-03-30 [ES.next News: Deno Company; debugging Node.js; human-readable JS](nodejs/2021-03-30-esnext-news-deno-company-debugging-node.md)
+- 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
 - 2020-11-05 [Node Weekly #363: ❇️ Node 15.1 with the new features](nodejs/2020-11-05-node-weekly-363-node-15-1-new-features.md)
+- 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
+- 2020-01-14 [ES.next News: Developing without bundling; Immer 5.2.1; sizes of npm dependencies; overview of JS build tools; WebAssembly…](nodejs/2020-01-14-esnext-news-developing-without-bundling-immer.md)
 
 ## dependabot
 
@@ -1702,8 +1849,10 @@
 
 - 2025-03-11 [Node Weekly #569: Another way to look inside your npm packages](nodejs/2025-03-11-node-weekly-569-look-inside-npm-packages.md)
 - 2023-09-26 [Node Weekly #503: Polyfills gone rogue](nodejs/2023-09-26-node-weekly-503-polyfills-gone-rogue.md)
+- 2022-10-11 [ES.next News: Querying package dependencies](nodejs/2022-10-11-esnext-news-querying-package-dependencies.md)
 - 2022-09-01 [Node Weekly #452: The ins and outs of 'bin' scripts](nodejs/2022-09-01-node-weekly-452-ins-outs-bin-scripts.md)
 - 2021-07-01 [Node Weekly #395: A little look back..](nodejs/2021-07-01-node-weekly-395-little-look-back.md)
+- 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
 
 ## dependency-bloat
 
@@ -1782,6 +1931,10 @@
 - 2026-10-20 [Take My Toil, Leave Me My Struggle](engineering-career/2026-10-20-tidyfirst-take-my-toil-leave-me-my-struggle.md)
 - 2026-10-15 [The Pulse: new trend of building "internal vibe-coding apps" at tech companies](llm-usage/2026-10-15-pragmaticengineer-internal-vibe-coding-apps.md)
 - 2026-10-14 [Uber’s AI infra, from the inside](ai-engineering/2026-10-14-pragmaticengineer-uber-ai-infra-from-inside.md)
+
+## diagnostics
+
+- 2020-11-10 [ES.next News: Node.js 15.1.0; V8 performance; GraphQL Federation; JS operator reference; Worker Thread pooling](nodejs/2020-11-10-esnext-news-node-15-1-v8-graphql.md)
 
 ## diffusion-llm
 
@@ -1893,6 +2046,10 @@
 - 2026-10-22 [Lesson 70: Service Discovery](kafka-messaging/2026-10-22-handsonkafka-lesson-70-service-discovery.md)
 - 2026-10-19 [The Story Behind Creating DNS | Paul Mockapetris](backend-apis/2026-10-19-ryanlpeterman-story-behind-creating-dns.md)
 
+## dnt
+
+- 2022-03-01 [ES.next News: Publishing Deno modules to npm](nodejs/2022-03-01-esnext-news-publishing-deno-modules-npm.md)
+
 ## docker
 
 - 2026-11-21 [EP234: Docker vs Kubernetes](docker-containers/2026-11-21-bytebytego-ep234-docker-vs-kubernetes.md)
@@ -1931,6 +2088,7 @@
 - 2026-07-30 [Node Weekly #635: npm to scan packages for malware at publish time](nodejs/2026-07-30-node-weekly-635-npm-publish-malware-scanning.md)
 - 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 - 2023-04-18 [ES.next News: MDN page titles; SpiderMonkey; Socket `npm` wrapper; Deno third party module registry](nodejs/2023-04-18-esnext-news-mdn-spidermonkey-socket-deno.md)
+- 2021-01-26 [ES.next News: Open Web Docs; Life with ESM; Maintaining the long term; Pipeline operator and partial application](nodejs/2021-01-26-esnext-news-open-web-docs-esm.md)
 
 ## domain-modelling
 
@@ -1990,9 +2148,42 @@
 
 - 2023-06-27 [Node Weekly #492: Why Node permissions are experimental for now](nodejs/2023-06-27-node-weekly-492-node-permissions-experimental-for-now.md)
 
+## ecma
+
+- 2022-12-13 [ES.next News: Npm code explorer; Vite 4.0; Rome v11; ES proposal “iterator helpers”; new Ecma members](nodejs/2022-12-13-esnext-news-npm-code-explorer-vite-4.md)
+
 ## ecmascript
 
 - 2025-07-01 [Node Weekly #584: Running Gemma 3n from Node](nodejs/2025-07-01-node-weekly-584-running-gemma-3n-node.md)
+- 2020-02-04 [ES.next News: JS in 2020; npm unpublish policy; guide to ES spec; WebAssembly SIMD; JS dates](nodejs/2020-02-04-esnext-news-js-2020-npm-unpublish-policy.md)
+- 2019-12-17 [ES.next News: Programming text book in JS; optionally chained function calls; ES2020 features; V8 visualized; TC39: Danel Ehrenberg](nodejs/2019-12-17-esnext-news-sicp-js-optional-chaining-v8.md)
+
+## ecmascript-2021
+
+- 2021-06-29 [ES.next News: ES2021 officially standardized; Temporal date time API; asynchronous context tracking; using webpack with esbuild; canceling…](nodejs/2021-06-29-esnext-news-es2021-standard-temporal-async-context.md)
+- 2021-06-15 [ES.next News: ES2021; Deno 1.11; Ryan Dahl on Deno; interview TC39er Tierney Cyren](nodejs/2021-06-15-esnext-news-es2021-deno-1-11-ryan-dahl.md)
+- 2021-03-16 [ES.next News: ECMAScript 2021; esbuild 0.9.0; TC39 meeting; this; side-channel attacks; data programming](nodejs/2021-03-16-esnext-news-es2021-esbuild-0-9-tc39.md)
+- 2020-09-29 [ES.next News: ES2021; JS objects in V8; Atomics.waitAsync(); TC39 meeting](nodejs/2020-09-29-esnext-news-es2021-v8-atomics-tc39.md)
+
+## ecmascript-2022
+
+- 2022-06-28 [ES.next News: ECMAScript 2022; block statements; void 0](nodejs/2022-06-28-esnext-news-ecmascript-2022-block-statements.md)
+- 2022-01-18 [ES.next News: Book “Impatient JS ES2022”; book “Understanding JS Promises”; ES modules via packages; sorting arrays](nodejs/2022-01-18-esnext-news-impatient-js-es-modules-sorting.md)
+
+## ecmascript-proposals
+
+- 2022-09-20 [ES.next News: TC39 meeting](nodejs/2022-09-20-esnext-news-tc39-meeting.md)
+- 2022-04-19 [ES.next News: Prefix-only Node.js core modules; new Array methods; JS runtime for WebAssembly; Types as comments](nodejs/2022-04-19-esnext-news-node-prefix-only-modules-javy.md)
+- 2022-03-29 [ES.next News: Searching Arrays backwards; importing JSON; AbortSignal.timeout(); parceljs; MDN Plus](nodejs/2022-03-29-esnext-news-find-last-json-import-abortsignal.md)
+- 2022-03-15 [ES.next News: Type annotations; WebGPU; npm package `-`; console-based debugging; name clashes with proposed features](nodejs/2022-03-15-esnext-news-type-annotations-webgpu-npm.md)
+- 2022-01-25 [ES.next News: Deno 1.18; grouping arrays; caching and promises](nodejs/2022-01-25-esnext-news-deno-grouping-arrays-caching.md)
+- 2021-11-23 [ES.next News: Browser for ES proposals; ESLint 8.3.0; interview TC39er Jack Works](nodejs/2021-11-23-esnext-news-proposals-browser-eslint-8-3.md)
+- 2021-11-09 [ES.next News: V8 release v9.7; TC39 meeting in October; interview TC39er Nicolò Ribaudo](nodejs/2021-11-09-esnext-news-v8-9-7-tc39-october.md)
+- 2021-07-06 [ES.next News: ESLint v7.30.0; ESM preloading & integrity; Web Workers in 2021; Object.hasOwn(); checking for private fields;…](nodejs/2021-07-06-esnext-news-eslint-esm-preloading-web-workers.md)
+
+## ecmascript-spec
+
+- 2020-09-22 [ES.next News: Promise pools; reading the ES spec](nodejs/2020-09-22-esnext-news-promise-pools-es-spec.md)
 
 ## edge-computing
 
@@ -2040,6 +2231,10 @@
 
 - 2021-06-03 [Node Weekly #391: RIP Node 15, we hardly knew ye..](nodejs/2021-06-03-node-weekly-391-rip-node-15.md)
 - 2021-05-06 [Node Weekly #387: RIP Node.js 10](nodejs/2021-05-06-node-weekly-387-rip-node-10.md)
+
+## engine-internals
+
+- 2021-04-06 [ES.next News: Class static initializer blocks; arrays in V8; Math.random() in V8](nodejs/2021-04-06-esnext-news-static-blocks-v8-arrays.md)
 
 ## engineering-culture
 
@@ -2098,6 +2293,7 @@
 ## environment-variables
 
 - 2024-01-23 [Node Weekly #518: Neural network chess](nodejs/2024-01-23-node-weekly-518-neural-network-chess.md)
+- 2021-02-23 [ES.next News: Open Web Docs; environment variables; AbortController; memory leaks; super property access in V8](nodejs/2021-02-23-esnext-news-open-web-docs-env-abortcontroller.md)
 
 ## eol
 
@@ -2116,8 +2312,12 @@
 - 2026-10-15 [How to Design a Good MCP Server](ai-engineering/2026-10-15-refactoring-how-to-design-good-mcp-server.md)
 - 2026-10-15 [Build Your First LLM-Powered Tool in an Afternoon](ai-engineering/2026-10-15-dglearning-build-first-llm-powered-tool.md)
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
+- 2022-12-06 [ES.next News: TC39 meeting November; ESLint v8.29.0; typing import statements; error handling; making libraries faster](nodejs/2022-12-06-esnext-news-tc39-november-eslint-modern-errors.md)
 - 2021-12-23 [Node Weekly #419: Looking back at Node.js in 2021](nodejs/2021-12-23-node-weekly-419-looking-back-nodejs-2021.md)
 - 2021-11-04 [Node Weekly #412: TypeScript delays ES module support for Node](nodejs/2021-11-04-node-weekly-412-typescript-delays-esm-support.md)
+- 2021-06-22 [ES.next News: Bundler for Deno; import assertions; chaining errors; JSON modules; podcast with Yulia Startsev; interview TC39er Tab Atkins-Bittner](nodejs/2021-06-22-esnext-news-packup-import-assertions-json-modules.md)
+- 2021-03-23 [ES.next News: V8 v9.0; error cause; immaturity of JS tools](nodejs/2021-03-23-esnext-news-v8-9-error-cause.md)
+- 2021-01-12 [ES.next News: Import assertions; error handling in JS; V8 RegExp engine](nodejs/2021-01-12-esnext-news-import-assertions-error-handling.md)
 
 ## es-modules
 
@@ -2131,13 +2331,38 @@
 - 2022-05-26 [Node Weekly #439: TypeScript 4.7 supports ES modules in Node.js](nodejs/2022-05-26-node-weekly-439-typescript-4-7-esm.md)
 - 2022-05-05 [Node Weekly #436: Node's new CLI test runner](nodejs/2022-05-05-node-weekly-436-node-cli-test-runner.md)
 - 2022-02-24 [Node Weekly #426: Node gains HTTPS module import support](nodejs/2022-02-24-node-weekly-426-https-module-imports.md)
+- 2021-07-06 [ES.next News: ESLint v7.30.0; ESM preloading & integrity; Web Workers in 2021; Object.hasOwn(); checking for private fields;…](nodejs/2021-07-06-esnext-news-eslint-esm-preloading-web-workers.md)
+- 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
 - 2020-11-19 [Node Weekly #365: Using Vue.js as a Node.js static site generator](nodejs/2020-11-19-node-weekly-365-vue-node-static-site-generator.md)
+- 2020-10-13 [ES.next News: Webpack v5; status of Immutable.js; JS tools in Rust etc.; full-screen npm CLI; faster ESM-based building; documentation](nodejs/2020-10-13-esnext-news-webpack-5-immutable-js-tools.md)
+- 2020-10-06 [ES.next News: Node v14.13.0; JS parser/compiler in Rust; limiting Promise parallelism; managing Node.js; JS linter in Rust; JS/TS runtime in Go](nodejs/2020-10-06-esnext-news-node-14-13-rust-tools.md)
 - 2020-10-01 [Node Weekly #358: Named exports from CommonJS modules](nodejs/2020-10-01-node-weekly-358-named-exports-commonjs-modules.md)
+- 2020-09-15 [ES.next News: JS for data science; collaborative apps; migrating to ES modules; micro frontends; extended regular expressions](nodejs/2020-09-15-esnext-news-js-data-science-esm.md)
+- 2020-09-08 [ES.next News: Underscore.js 1.11.0; decorators; shell via JS](nodejs/2020-09-08-esnext-news-underscore-decorators-shell-js.md)
 - 2020-08-06 [Node Weekly #350: The difference between CommonJS and ES modules with Node](nodejs/2020-08-06-node-weekly-350-commonjs-es-modules-difference.md)
+- 2020-07-14 [ES.next News: Yarn 2.1; from CJS to UMD + ESM](nodejs/2020-07-14-esnext-news-yarn-2-1-cjs-umd-esm.md)
+- 2020-06-30 [ES.next News: GitHub Super Linter; OpenJS World videos; ESM in Node.js; date time API “Temporal”; JS evolution](nodejs/2020-06-30-esnext-news-github-super-linter-temporal.md)
+- 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
+- 2020-05-22 [ES.next News: ESLint v7.0.0; npm v7; mocking ES modules; zero-configuration bundler; Snowpack](nodejs/2020-05-22-esnext-news-eslint-7-npm-7-mocking-esm.md)
+- 2020-05-19 [ES.next News: TypeScript 3.9; JS benchmarking; ESM wrappers for CommonJS; verbose regular expressions; decompiling WASM; interview with Myles Borins](nodejs/2020-05-19-esnext-news-typescript-3-9-esm-wrappers.md)
+- 2020-04-21 [ES.next News: Learn ES modules in Node.js; inline caching and delete operator; Snowpack v1.7.0](nodejs/2020-04-21-esnext-news-es-modules-node-inline-caching.md)
+- 2020-03-10 [ES.next News: Webpack 5 module federation; linter for package.json; Node.js 13.10.1; Rollup 2.0.0; Immer 6.0](nodejs/2020-03-10-esnext-news-webpack-5-module-federation.md)
+- 2020-01-28 [ES.next News: Yarn 2; Node.js 13.7.0; AVA 3; class-based enum pattern; future of Babel’s preset-env](nodejs/2020-01-28-esnext-news-yarn-2-node-13-7-ava.md)
+- 2020-01-21 [ES.next News: Mocha with ESM support; Babel 7.8.0; generators and iterators visualized; ECMAScript archives; pipeline operator; TC39 explained](nodejs/2020-01-21-esnext-news-mocha-esm-babel-7-8.md)
+- 2020-01-14 [ES.next News: Developing without bundling; Immer 5.2.1; sizes of npm dependencies; overview of JS build tools; WebAssembly…](nodejs/2020-01-14-esnext-news-developing-without-bundling-immer.md)
+- 2019-11-26 [ES.next News: Node.js 13.2.0; ESLint v6.7.0; Pika package registry; fixing module specifiers; standalone WebAssembly binaries](nodejs/2019-11-26-esnext-news-node-13-2-esm-eslint-pika.md)
+
+## es2020
+
+- 2020-04-06 [ES.next News: ES2020; Babel – records and tuples; understanding ES spec; WebAssembly without Emscripten; event sourcing](nodejs/2020-04-06-esnext-news-es2020-records-tuples.md)
+- 2020-03-17 [ES.next News: GitHub acquires npm; history of JS; canceling async tasks; sizes – module code vs. nomodule…](nodejs/2020-03-17-esnext-news-github-acquires-npm-history.md)
 
 ## esbuild
 
 - 2023-03-28 [ES.next News: TC39 meeting March; esbuild v0.17.14; why package.json in Deno; `eslint-community` GitHub organization](nodejs/2023-03-28-esnext-news-tc39-march-deno-package-json.md)
+- 2022-05-17 [ES.next News: Community Group for non-browser JS platforms; universal JavaScript; JavaScript containers; Jest joins OpenJS Foundation; esbuild](nodejs/2022-05-17-esnext-news-wintercg-universal-js-jest.md)
+- 2021-06-29 [ES.next News: ES2021 officially standardized; Temporal date time API; asynchronous context tracking; using webpack with esbuild; canceling…](nodejs/2021-06-29-esnext-news-es2021-standard-temporal-async-context.md)
+- 2021-03-16 [ES.next News: ECMAScript 2021; esbuild 0.9.0; TC39 meeting; this; side-channel attacks; data programming](nodejs/2021-03-16-esnext-news-es2021-esbuild-0-9-tc39.md)
 
 ## eslint
 
@@ -2145,6 +2370,22 @@
 - 2026-02-12 [Node Weekly #611: An experimental Node environment in the browser](nodejs/2026-02-12-node-weekly-611-experimental-node-in-browser.md)
 - 2023-03-28 [ES.next News: TC39 meeting March; esbuild v0.17.14; why package.json in Deno; `eslint-community` GitHub organization](nodejs/2023-03-28-esnext-news-tc39-march-deno-package-json.md)
 - 2023-02-07 [ES.next News: TC39 meeting January; Node v19.6.0; Vite 4.1.0; Go-like channels in JS; performance-optimizing ESLint](nodejs/2023-02-07-esnext-news-tc39-january-node-19-6.md)
+- 2022-12-06 [ES.next News: TC39 meeting November; ESLint v8.29.0; typing import statements; error handling; making libraries faster](nodejs/2022-12-06-esnext-news-tc39-november-eslint-modern-errors.md)
+- 2022-11-29 [ES.next News: Prettier 2.8; RegExp flag /v; internationalizing numbers; rewrite of ESLint; realms](nodejs/2022-11-29-esnext-news-prettier-2-8-regexp-v-flag.md)
+- 2022-11-08 [ES.next News: Turbopack vs. Vite; ESLint v8.27.0](nodejs/2022-11-08-esnext-news-turbopack-vs-vite-eslint.md)
+- 2022-10-25 [ES.next News: ES proposal “Type Annotations”; ESLint v8.26.0; ESLint in practice; ViteConf 2022 videos; Nordic.js 2022 videos](nodejs/2022-10-25-esnext-news-type-annotations-eslint-viteconf.md)
+- 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
+- 2022-05-24 [ES.next News: Babel 7.18.0; ESLint v8.16.0; Deno 1.22; JavaScript MIME type; property paths](nodejs/2022-05-24-esnext-news-babel-eslint-deno-mime-type.md)
+- 2022-05-10 [ES.next News: Nrwl will maintain Lerna; Node.js monorepo tools; 4 tools for monorepos; Node.js 18.1.0; ESLint 8.15.0; triple dot syntax](nodejs/2022-05-10-esnext-news-lerna-nrwl-monorepo-tools.md)
+- 2022-04-12 [ES.next News: Formatter for JS & TS; `ShadowRealm` – a better `eval()`; shim for Import Maps; ESLint rules for async code](nodejs/2022-04-12-esnext-news-rome-formatter-shadowrealm-eslint.md)
+- 2021-11-23 [ES.next News: Browser for ES proposals; ESLint 8.3.0; interview TC39er Jack Works](nodejs/2021-11-23-esnext-news-proposals-browser-eslint-8-3.md)
+- 2021-10-26 [ES.next News: Node.js 17; ESLint 8.10.0; fetch(); interview TC39er J. S. Choi; NodeConf Remote videos](nodejs/2021-10-26-esnext-news-node-17-eslint-fetch.md)
+- 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
+- 2021-07-06 [ES.next News: ESLint v7.30.0; ESM preloading & integrity; Web Workers in 2021; Object.hasOwn(); checking for private fields;…](nodejs/2021-07-06-esnext-news-eslint-esm-preloading-web-workers.md)
+- 2020-09-01 [ES.next News: Logical assignment operators; Yarn 2.2; ESLint roadmap; Temporal API](nodejs/2020-09-01-esnext-news-logical-assignment-yarn-temporal.md)
+- 2020-05-22 [ES.next News: ESLint v7.0.0; npm v7; mocking ES modules; zero-configuration bundler; Snowpack](nodejs/2020-05-22-esnext-news-eslint-7-npm-7-mocking-esm.md)
+- 2020-02-25 [ES.next News: TypeScript 3.8; plans for ESLint 7.0.0; JavaScript Internationalization API; immutability; videos of Wasm Summit](nodejs/2020-02-25-esnext-news-typescript-3-8-eslint-7.md)
+- 2019-11-26 [ES.next News: Node.js 13.2.0; ESLint v6.7.0; Pika package registry; fixing module specifiers; standalone WebAssembly binaries](nodejs/2019-11-26-esnext-news-node-13-2-esm-eslint-pika.md)
 
 ## esm
 
@@ -2157,9 +2398,17 @@
 - 2024-12-17 [Node Weekly #560: A look back at Node's 2024](nodejs/2024-12-17-node-weekly-560-look-back-node-2024.md)
 - 2024-12-10 [Node Weekly #559: require(esm) makes it to LTS](nodejs/2024-12-10-node-weekly-559-require-esm-lts.md)
 - 2022-10-13 [Node Weekly #458: ✂️ Cutting away the unused parts of your project](nodejs/2022-10-13-node-weekly-458-cutting-unused-parts-project.md)
+- 2022-10-04 [ES.next News: Deno 1.26; JS → C++ → WebAssembly; name-importing from CommonJS](nodejs/2022-10-04-esnext-news-deno-1-26-commonjs-imports.md)
 - 2022-07-14 [Node Weekly #446: Node 18.6 and custom ESM loaders](nodejs/2022-07-14-node-weekly-446-node-18-6-esm-loaders.md)
+- 2022-06-21 [ES.next News: Prettier 2.7; Deno 1.23; web streams; block statements; statically transform module specifiers](nodejs/2022-06-21-esnext-news-prettier-deno-web-streams.md)
+- 2022-03-29 [ES.next News: Searching Arrays backwards; importing JSON; AbortSignal.timeout(); parceljs; MDN Plus](nodejs/2022-03-29-esnext-news-find-last-json-import-abortsignal.md)
+- 2022-01-18 [ES.next News: Book “Impatient JS ES2022”; book “Understanding JS Promises”; ES modules via packages; sorting arrays](nodejs/2022-01-18-esnext-news-impatient-js-es-modules-sorting.md)
+- 2021-05-25 [ES.next News: Parcel 2 beta 3; Babel moves to ESM; private field checks; code consistency in Node.js; interview TC39er Mike Samuel](nodejs/2021-05-25-esnext-news-parcel-2-beta-3-babel-esm.md)
 - 2021-05-06 [Node Weekly #387: RIP Node.js 10](nodejs/2021-05-06-node-weekly-387-rip-node-10.md)
 - 2021-04-15 [Node Weekly #384: Should Yarn get included with Node?](nodejs/2021-04-15-node-weekly-384-yarn-included-with-node.md)
+- 2021-02-09 [ES.next News: JS minification benchmarks; multi-processing library Parallel.js; ES2021 edition of “Impatient JS”; ESM in Node.js; npm 7; V8 v8.9](nodejs/2021-02-09-esnext-news-minification-benchmarks-npm-7.md)
+- 2021-01-26 [ES.next News: Open Web Docs; Life with ESM; Maintaining the long term; Pipeline operator and partial application](nodejs/2021-01-26-esnext-news-open-web-docs-esm.md)
+- 2021-01-19 [ES.next News: Build tool WMR; Snowpack v3.0; ESM for package maintainers; TC39 delegate Ujjwal Sharma](nodejs/2021-01-19-esnext-news-wmr-snowpack-3-esm.md)
 - 2021-01-14 [Node Weekly #371: Best practices for using Node with Docker](nodejs/2021-01-14-node-weekly-371-node-docker-best-practices.md)
 
 ## esnext-news
@@ -2183,6 +2432,130 @@
 - 2023-01-24 [ES.next News: Bun v0.5; manipulating URLs; speeding up JavaScript](nodejs/2023-01-24-esnext-news-bun-manipulating-urls-speed.md)
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
 - 2023-01-10 [ES.next News: Linting npm packages; Node.js 18.13.0; ESLint 8.31.0; 2022 for pnpm](nodejs/2023-01-10-esnext-news-linting-npm-packages-node-18.md)
+- 2022-12-13 [ES.next News: Npm code explorer; Vite 4.0; Rome v11; ES proposal “iterator helpers”; new Ecma members](nodejs/2022-12-13-esnext-news-npm-code-explorer-vite-4.md)
+- 2022-12-06 [ES.next News: TC39 meeting November; ESLint v8.29.0; typing import statements; error handling; making libraries faster](nodejs/2022-12-06-esnext-news-tc39-november-eslint-modern-errors.md)
+- 2022-11-29 [ES.next News: Prettier 2.8; RegExp flag /v; internationalizing numbers; rewrite of ESLint; realms](nodejs/2022-11-29-esnext-news-prettier-2-8-regexp-v-flag.md)
+- 2022-11-22 [ES.next News: Deno 1.28; Node v19.1.0; ESLint v8.28.0; Jest; Lerna](nodejs/2022-11-22-esnext-news-deno-1-28-node-19-1-jest.md)
+- 2022-11-15 [ES.next News: Rome v10; Parcel v2.8.0; TAP formatter for node:test; pnpm v7.15.0; npm v9.0.0; Safari Technology Preview 157](nodejs/2022-11-15-esnext-news-rome-10-parcel-node-test.md)
+- 2022-11-08 [ES.next News: Turbopack vs. Vite; ESLint v8.27.0](nodejs/2022-11-08-esnext-news-turbopack-vs-vite-eslint.md)
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
+- 2022-10-25 [ES.next News: ES proposal “Type Annotations”; ESLint v8.26.0; ESLint in practice; ViteConf 2022 videos; Nordic.js 2022 videos](nodejs/2022-10-25-esnext-news-type-annotations-eslint-viteconf.md)
+- 2022-10-18 [ES.next News: Node v18.11.0; Rollup 3; Lerna v6; nvm v0.39.2; pnpm](nodejs/2022-10-18-esnext-news-node-18-11-rollup-3-lerna.md)
+- 2022-10-11 [ES.next News: Querying package dependencies](nodejs/2022-10-11-esnext-news-querying-package-dependencies.md)
+- 2022-10-04 [ES.next News: Deno 1.26; JS → C++ → WebAssembly; name-importing from CommonJS](nodejs/2022-10-04-esnext-news-deno-1-26-commonjs-imports.md)
+- 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
+- 2022-09-20 [ES.next News: TC39 meeting](nodejs/2022-09-20-esnext-news-tc39-meeting.md)
+- 2022-09-13 [ES.next News: JavaScript trademark; Babel 7.19.0; Rome Tools 0.9.0; npm supply chain security; package scripts](nodejs/2022-09-13-esnext-news-javascript-trademark-babel-rome.md)
+- 2022-06-28 [ES.next News: ECMAScript 2022; block statements; void 0](nodejs/2022-06-28-esnext-news-ecmascript-2022-block-statements.md)
+- 2022-06-21 [ES.next News: Prettier 2.7; Deno 1.23; web streams; block statements; statically transform module specifiers](nodejs/2022-06-21-esnext-news-prettier-deno-web-streams.md)
+- 2022-06-14 [ES.next News: TC39 meeting in June; Rome Tools 0.6.0; aborting asynchronous tasks; querying node_modules](nodejs/2022-06-14-esnext-news-tc39-june-rome-abortcontroller.md)
+- 2022-06-07 [ES.next News: Node v18.3.0; logging and error handling; monorepos; Node.js testing; Wasm in JS ecosystem](nodejs/2022-06-07-esnext-news-node-18-3-parseargs-japa.md)
+- 2022-05-31 [ES.next News: Parcel v2.6.0; Lerna 5; processing Arrays non-destructively; managing local dependencies; converting libraries from Node.js to Deno](nodejs/2022-05-31-esnext-news-parcel-lerna-5-node-to-deno.md)
+- 2022-05-24 [ES.next News: Babel 7.18.0; ESLint v8.16.0; Deno 1.22; JavaScript MIME type; property paths](nodejs/2022-05-24-esnext-news-babel-eslint-deno-mime-type.md)
+- 2022-05-17 [ES.next News: Community Group for non-browser JS platforms; universal JavaScript; JavaScript containers; Jest joins OpenJS Foundation; esbuild](nodejs/2022-05-17-esnext-news-wintercg-universal-js-jest.md)
+- 2022-05-10 [ES.next News: Nrwl will maintain Lerna; Node.js monorepo tools; 4 tools for monorepos; Node.js 18.1.0; ESLint 8.15.0; triple dot syntax](nodejs/2022-05-10-esnext-news-lerna-nrwl-monorepo-tools.md)
+- 2022-05-03 [ES.next News: EOL of Node.js 12; npm 8.8.0; building bundler; ShadowRealm](nodejs/2022-05-03-esnext-news-node-12-eol-npm-wireit.md)
+- 2022-04-26 [ES.next News: Deno 1.21; Node.js 18; interview about Node.js 18; Parcel v2.5.0; faster class instantiation in V8; Test Anything Protocol (TAP) v14](nodejs/2022-04-26-esnext-news-deno-1-21-node-18-tap-14.md)
+- 2022-04-19 [ES.next News: Prefix-only Node.js core modules; new Array methods; JS runtime for WebAssembly; Types as comments](nodejs/2022-04-19-esnext-news-node-prefix-only-modules-javy.md)
+- 2022-04-12 [ES.next News: Formatter for JS & TS; `ShadowRealm` – a better `eval()`; shim for Import Maps; ESLint rules for async code](nodejs/2022-04-12-esnext-news-rome-formatter-shadowrealm-eslint.md)
+- 2022-04-05 [ES.next News: TC39 meeting in March; new Node.js features; Locale-aware sorting; built-in test runner for Node.js; supply chain security](nodejs/2022-04-05-esnext-news-tc39-march-node-test-runner.md)
+- 2022-03-29 [ES.next News: Searching Arrays backwards; importing JSON; AbortSignal.timeout(); parceljs; MDN Plus](nodejs/2022-03-29-esnext-news-find-last-json-import-abortsignal.md)
+- 2022-03-22 [ES.next News: StructuredClone(); fetch() in Node.js core; Safari 15.4; Deno 1.20](nodejs/2022-03-22-esnext-news-structuredclone-fetch-safari-deno.md)
+- 2022-03-15 [ES.next News: Type annotations; WebGPU; npm package `-`; console-based debugging; name clashes with proposed features](nodejs/2022-03-15-esnext-news-type-annotations-webgpu-npm.md)
+- 2022-03-08 [ES.next News: MDN redesign; ShadowRealms; properties of primitives; controling Promise concurrency; detecting malicious npm packages](nodejs/2022-03-08-esnext-news-mdn-shadowrealms-promise-concurrency.md)
+- 2022-03-01 [ES.next News: Publishing Deno modules to npm](nodejs/2022-03-01-esnext-news-publishing-deno-modules-npm.md)
+- 2022-02-22 [ES.next News: “State of JS 2021” survey; Yarn 3.2; Deno 1.19; wrapper objects; JS—Node.js vs. browsers](nodejs/2022-02-22-esnext-news-state-of-js-yarn-deno.md)
+- 2022-02-15 [ES.next News: Node.js 17.5.0; Vite 2.8.0; web APIs in Deno](nodejs/2022-02-15-esnext-news-node-17-5-vite-deno-web-apis.md)
+- 2022-02-08 [ES.next News: Babel 7.17.0; JSON Schema joins OpenJS Foundation; cost of immutability; retrying via fetch() and AbortSignal;…](nodejs/2022-02-08-esnext-news-babel-json-schema-immutability.md)
+- 2022-02-01 [ES.next News: Deno in 2021; TC39 meeting in January; pipe operator; finding Node.js bottlenecks; npm package dependency trees](nodejs/2022-02-01-esnext-news-deno-2021-tc39-pipe-operator.md)
+- 2022-01-25 [ES.next News: Deno 1.18; grouping arrays; caching and promises](nodejs/2022-01-25-esnext-news-deno-grouping-arrays-caching.md)
+- 2022-01-18 [ES.next News: Book “Impatient JS ES2022”; book “Understanding JS Promises”; ES modules via packages; sorting arrays](nodejs/2022-01-18-esnext-news-impatient-js-es-modules-sorting.md)
+- 2021-11-30 [ES.next News: Advent of JavaScript; Prettier 2.5; Retool; IndexedDB is slow](nodejs/2021-11-30-esnext-news-advent-javascript-prettier-indexeddb.md)
+- 2021-11-23 [ES.next News: Browser for ES proposals; ESLint 8.3.0; interview TC39er Jack Works](nodejs/2021-11-23-esnext-news-proposals-browser-eslint-8-3.md)
+- 2021-11-16 [ES.next News: SpiderMonkey news; ESLint’s inception; Rust for JS infrastructure; Node v17.1.0; Deno 1.16](nodejs/2021-11-16-esnext-news-spidermonkey-eslint-rust-node-17-1.md)
+- 2021-11-09 [ES.next News: V8 release v9.7; TC39 meeting in October; interview TC39er Nicolò Ribaudo](nodejs/2021-11-09-esnext-news-v8-9-7-tc39-october.md)
+- 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
+- 2021-10-26 [ES.next News: Node.js 17; ESLint 8.10.0; fetch(); interview TC39er J. S. Choi; NodeConf Remote videos](nodejs/2021-10-26-esnext-news-node-17-eslint-fetch.md)
+- 2021-10-19 [ES.next News: Parcel 2 (bundler); benchmark runner; Deno 1.15; Retool; Pino 7 (Node.js logger); import assertions](nodejs/2021-10-19-esnext-news-parcel-2-deno-pino-7.md)
+- 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
+- 2021-10-05 [ES.next News: Vite 2.6.0; web streams; Retool](nodejs/2021-10-05-esnext-news-vite-2-6-web-streams.md)
+- 2021-09-28 [ES.next News: Node.js 16.9.0; ES Module Shims 1.0.0; Rome written in Rust; run third-party scripts in web workers; TC39 meeting](nodejs/2021-09-28-esnext-news-node-16-9-rome-rust.md)
+- 2021-07-27 [ES.next News: Yarn 3.0; AbortController and AbortSignal; then(f,f) vs then(f).catch(f); Spring Cleaning MDN](nodejs/2021-07-27-esnext-news-yarn-3-abortcontroller-promises.md)
+- 2021-07-20 [ES.next News: JavaScript on WebAssembly; Node.js v16.5.0 with Web Streams; array method .at(); Vite frontend tooling; TC39…](nodejs/2021-07-20-esnext-news-javascript-webassembly-node-16-5.md)
+- 2021-07-13 [ES.next News: Vite v2.4.0; pnpm vs. Yarn 2; Global Scope](nodejs/2021-07-13-esnext-news-vite-2-4-pnpm-yarn.md)
+- 2021-07-06 [ES.next News: ESLint v7.30.0; ESM preloading & integrity; Web Workers in 2021; Object.hasOwn(); checking for private fields;…](nodejs/2021-07-06-esnext-news-eslint-esm-preloading-web-workers.md)
+- 2021-06-29 [ES.next News: ES2021 officially standardized; Temporal date time API; asynchronous context tracking; using webpack with esbuild; canceling…](nodejs/2021-06-29-esnext-news-es2021-standard-temporal-async-context.md)
+- 2021-06-22 [ES.next News: Bundler for Deno; import assertions; chaining errors; JSON modules; podcast with Yulia Startsev; interview TC39er Tab Atkins-Bittner](nodejs/2021-06-22-esnext-news-packup-import-assertions-json-modules.md)
+- 2021-06-15 [ES.next News: ES2021; Deno 1.11; Ryan Dahl on Deno; interview TC39er Tierney Cyren](nodejs/2021-06-15-esnext-news-es2021-deno-1-11-ryan-dahl.md)
+- 2021-06-08 [ES.next News: OpenJS World talks; running JS on WebAssembly; promises & Node.js performance; implementing private fields; webpack…](nodejs/2021-06-08-esnext-news-openjs-world-js-on-wasm.md)
+- 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+- 2021-05-25 [ES.next News: Parcel 2 beta 3; Babel moves to ESM; private field checks; code consistency in Node.js; interview TC39er Mike Samuel](nodejs/2021-05-25-esnext-news-parcel-2-beta-3-babel-esm.md)
+- 2021-05-18 [ES.next News: TC39 meeting; V8 v9.1; Prettier 2.3; Deno 1.10; dependency managers; funding Babel](nodejs/2021-05-18-esnext-news-v8-9-1-prettier-2-3-deno-1-10.md)
+- 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
+- 2021-05-04 [ES.next News: Babel 7.14.0; Temporal API; future of Node.js; optimizing JS via compilation; cloning objects; parseInt() puzzle](nodejs/2021-05-04-esnext-news-babel-7-14-temporal-node-future.md)
+- 2021-04-27 [ES.next News: Node.js 16; alternative to Babel; non-JS-based JS tooling; TC39 meeting; Guy Bedford interview](nodejs/2021-04-27-esnext-news-node-16-sucrase-tooling.md)
+- 2021-04-20 [ES.next News: WebAssembly vs. JS; private brand checks; classes are more than syntactic sugar](nodejs/2021-04-20-esnext-news-webassembly-private-brand-checks.md)
+- 2021-04-13 [ES.next News: New generation of build tools; makefile vs. package.json; JS Proxies; Babel intro](nodejs/2021-04-13-esnext-news-build-tools-makefiles-proxies.md)
+- 2021-04-06 [ES.next News: Class static initializer blocks; arrays in V8; Math.random() in V8](nodejs/2021-04-06-esnext-news-static-blocks-v8-arrays.md)
+- 2021-03-30 [ES.next News: Deno Company; debugging Node.js; human-readable JS](nodejs/2021-03-30-esnext-news-deno-company-debugging-node.md)
+- 2021-03-23 [ES.next News: V8 v9.0; error cause; immaturity of JS tools](nodejs/2021-03-23-esnext-news-v8-9-error-cause.md)
+- 2021-03-16 [ES.next News: ECMAScript 2021; esbuild 0.9.0; TC39 meeting; this; side-channel attacks; data programming](nodejs/2021-03-16-esnext-news-es2021-esbuild-0-9-tc39.md)
+- 2021-03-09 [ES.next News: Import maps; shorter V8 release cycle; Kataw tool chain for JS and TS; loops and async/await; front-end bundlers; Test262](nodejs/2021-03-09-esnext-news-import-maps-v8-release-kataw.md)
+- 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
+- 2021-02-23 [ES.next News: Open Web Docs; environment variables; AbortController; memory leaks; super property access in V8](nodejs/2021-02-23-esnext-news-open-web-docs-env-abortcontroller.md)
+- 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
+- 2021-02-09 [ES.next News: JS minification benchmarks; multi-processing library Parallel.js; ES2021 edition of “Impatient JS”; ESM in Node.js; npm 7; V8 v8.9](nodejs/2021-02-09-esnext-news-minification-benchmarks-npm-7.md)
+- 2021-02-02 [ES.next News: TC39 meeting; a callback pitfall; undefined vs. null](nodejs/2021-02-02-esnext-news-tc39-callback-pitfall-undefined-null.md)
+- 2021-01-26 [ES.next News: Open Web Docs; Life with ESM; Maintaining the long term; Pipeline operator and partial application](nodejs/2021-01-26-esnext-news-open-web-docs-esm.md)
+- 2021-01-19 [ES.next News: Build tool WMR; Snowpack v3.0; ESM for package maintainers; TC39 delegate Ujjwal Sharma](nodejs/2021-01-19-esnext-news-wmr-snowpack-3-esm.md)
+- 2021-01-12 [ES.next News: Import assertions; error handling in JS; V8 RegExp engine](nodejs/2021-01-12-esnext-news-import-assertions-error-handling.md)
+- 2020-11-30 [ES.next News: Npm workspaces; arbitrary-precision math](nodejs/2020-11-30-esnext-news-npm-workspaces-arbitrary-precision.md)
+- 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
+- 2020-11-17 [ES.next News: DivOps; faster SpiderMonkey engine; Resource Timing API](nodejs/2020-11-17-esnext-news-divops-spidermonkey-resource-timing.md)
+- 2020-11-10 [ES.next News: Node.js 15.1.0; V8 performance; GraphQL Federation; JS operator reference; Worker Thread pooling](nodejs/2020-11-10-esnext-news-node-15-1-v8-graphql.md)
+- 2020-11-03 [ES.next News: MDN platform; limit Promise concurrency; Moment.js alternative; BigDecimal](nodejs/2020-11-03-esnext-news-mdn-promise-pool-dayjs.md)
+- 2020-10-27 [ES.next News: Node.js 15.0.0; MDN Web Docs; JS-based Lisp](nodejs/2020-10-27-esnext-news-node-15-mdn-lisp.md)
+- 2020-10-20 [ES.next News: Npm v7.0.0; Babel 7.12.0; dead code elimination; JS library via Rust/Wasm; distributed data](nodejs/2020-10-20-esnext-news-npm-7-babel-7-12.md)
+- 2020-10-13 [ES.next News: Webpack v5; status of Immutable.js; JS tools in Rust etc.; full-screen npm CLI; faster ESM-based building; documentation](nodejs/2020-10-13-esnext-news-webpack-5-immutable-js-tools.md)
+- 2020-10-06 [ES.next News: Node v14.13.0; JS parser/compiler in Rust; limiting Promise parallelism; managing Node.js; JS linter in Rust; JS/TS runtime in Go](nodejs/2020-10-06-esnext-news-node-14-13-rust-tools.md)
+- 2020-09-29 [ES.next News: ES2021; JS objects in V8; Atomics.waitAsync(); TC39 meeting](nodejs/2020-09-29-esnext-news-es2021-v8-atomics-tc39.md)
+- 2020-09-22 [ES.next News: Promise pools; reading the ES spec](nodejs/2020-09-22-esnext-news-promise-pools-es-spec.md)
+- 2020-09-15 [ES.next News: JS for data science; collaborative apps; migrating to ES modules; micro frontends; extended regular expressions](nodejs/2020-09-15-esnext-news-js-data-science-esm.md)
+- 2020-09-08 [ES.next News: Underscore.js 1.11.0; decorators; shell via JS](nodejs/2020-09-08-esnext-news-underscore-decorators-shell-js.md)
+- 2020-09-01 [ES.next News: Logical assignment operators; Yarn 2.2; ESLint roadmap; Temporal API](nodejs/2020-09-01-esnext-news-logical-assignment-yarn-temporal.md)
+- 2020-07-14 [ES.next News: Yarn 2.1; from CJS to UMD + ESM](nodejs/2020-07-14-esnext-news-yarn-2-1-cjs-umd-esm.md)
+- 2020-07-07 [ES.next News: Bundler comparison; RxJS; JS parser; V8 release v8.4; open-source projects](nodejs/2020-07-07-esnext-news-bundler-comparison-rxjs-v8-8-4.md)
+- 2020-06-30 [ES.next News: GitHub Super Linter; OpenJS World videos; ESM in Node.js; date time API “Temporal”; JS evolution](nodejs/2020-06-30-esnext-news-github-super-linter-temporal.md)
+- 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
+- 2020-06-16 [ES.next News: Modular JS toolchain; new in Node.js 12–14; TC39 terminology; interview with TC93er Chip Morningstar; Philipp Dunkel on the Temporal API](nodejs/2020-06-16-esnext-news-alfred-toolchain-node-12-14.md)
+- 2020-06-09 [ES.next News: ECMAScript 4; securely executing ES modules; SpiderMonkey uses V8’s regex engine; listing months; interview with Shu-yu](nodejs/2020-06-09-esnext-news-ecmascript-4-ses-regex-engine.md)
+- 2020-06-02 [ES.next News: Package manager pnpm; Babel 7.10.0; import maps; Promise combinators; date strings](nodejs/2020-06-02-esnext-news-pnpm-babel-7-10-import-maps.md)
+- 2020-05-22 [ES.next News: ESLint v7.0.0; npm v7; mocking ES modules; zero-configuration bundler; Snowpack](nodejs/2020-05-22-esnext-news-eslint-7-npm-7-mocking-esm.md)
+- 2020-05-19 [ES.next News: TypeScript 3.9; JS benchmarking; ESM wrappers for CommonJS; verbose regular expressions; decompiling WASM; interview with Myles Borins](nodejs/2020-05-19-esnext-news-typescript-3-9-esm-wrappers.md)
+- 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
+- 2020-04-21 [ES.next News: Learn ES modules in Node.js; inline caching and delete operator; Snowpack v1.7.0](nodejs/2020-04-21-esnext-news-es-modules-node-inline-caching.md)
+- 2020-04-14 [ES.next News: Static type checker Hegel; SystemJS 6.3.0; webpack and monorepos; book “Crafting Interpreters”; TC39 Panel](nodejs/2020-04-14-esnext-news-hegel-systemjs-webpack-monorepos.md)
+- 2020-04-06 [ES.next News: ES2020; Babel – records and tuples; understanding ES spec; WebAssembly without Emscripten; event sourcing](nodejs/2020-04-06-esnext-news-es2020-records-tuples.md)
+- 2020-03-31 [ES.next News: Grunt 1.1.0; pointer compression in V8; AST, uses, tooling](nodejs/2020-03-31-esnext-news-grunt-1-1-v8-pointer-compression.md)
+- 2020-03-24 [ES.next News: Prettier 2.0; Babel 7.9.0; run module in worker; JS regular expression implementation; JS parser; ESNEXT online conference](nodejs/2020-03-24-esnext-news-prettier-2-babel-7-9.md)
+- 2020-03-17 [ES.next News: GitHub acquires npm; history of JS; canceling async tasks; sizes – module code vs. nomodule…](nodejs/2020-03-17-esnext-news-github-acquires-npm-history.md)
+- 2020-03-10 [ES.next News: Webpack 5 module federation; linter for package.json; Node.js 13.10.1; Rollup 2.0.0; Immer 6.0](nodejs/2020-03-10-esnext-news-webpack-5-module-federation.md)
+- 2020-03-03 [ES.next News: JS toolchain Rome; AVA 3.4.0; JS Engine based on ES standard; Source maps in Node.js; interview with TC39 delegate J. Harband](nodejs/2020-03-03-esnext-news-rome-toolchain-ava-3-4.md)
+- 2020-02-25 [ES.next News: TypeScript 3.8; plans for ESLint 7.0.0; JavaScript Internationalization API; immutability; videos of Wasm Summit](nodejs/2020-02-25-esnext-news-typescript-3-8-eslint-7.md)
+- 2020-02-18 [ES.next News: ES2020 parser; maintaining large open source projects](nodejs/2020-02-18-esnext-news-es2020-parser-open-source.md)
+- 2020-02-11 [ES.next News: Using npm securely; JS bundler/minifier](nodejs/2020-02-11-esnext-news-npm-securely-esbuild.md)
+- 2020-02-04 [ES.next News: JS in 2020; npm unpublish policy; guide to ES spec; WebAssembly SIMD; JS dates](nodejs/2020-02-04-esnext-news-js-2020-npm-unpublish-policy.md)
+- 2020-01-28 [ES.next News: Yarn 2; Node.js 13.7.0; AVA 3; class-based enum pattern; future of Babel’s preset-env](nodejs/2020-01-28-esnext-news-yarn-2-node-13-7-ava.md)
+- 2020-01-21 [ES.next News: Mocha with ESM support; Babel 7.8.0; generators and iterators visualized; ECMAScript archives; pipeline operator; TC39 explained](nodejs/2020-01-21-esnext-news-mocha-esm-babel-7-8.md)
+- 2020-01-14 [ES.next News: Developing without bundling; Immer 5.2.1; sizes of npm dependencies; overview of JS build tools; WebAssembly…](nodejs/2020-01-14-esnext-news-developing-without-bundling-immer.md)
+- 2019-12-24 [ES.next News: State of JS survey; ES2020; V8 v8.0; RegExp match indices; file systems via JS; TC39: Yulia Startsev](nodejs/2019-12-24-esnext-news-state-of-js-es2020-v8-8.md)
+- 2019-12-17 [ES.next News: Programming text book in JS; optionally chained function calls; ES2020 features; V8 visualized; TC39: Danel Ehrenberg](nodejs/2019-12-17-esnext-news-sicp-js-optional-chaining-v8.md)
+- 2019-12-10 [ES.next News: Wasm becomes W3C Recommendation; new ES2020 features; Node.js 13.3.0; Node.js in 2020; off the main…](nodejs/2019-12-10-esnext-news-wasm-w3c-es2020-node-13-3.md)
+- 2019-12-03 [ES.next News: Manipulation abstract syntax; made with WebAssembly; flow2typescript](nodejs/2019-12-03-esnext-news-ast-webassembly-flow2typescript.md)
+- 2019-11-26 [ES.next News: Node.js 13.2.0; ESLint v6.7.0; Pika package registry; fixing module specifiers; standalone WebAssembly binaries](nodejs/2019-11-26-esnext-news-node-13-2-esm-eslint-pika.md)
+- 2019-11-19 [ES.next News: Prettier 1.19; new Babel preset; Bytecode Alliance (WebAssembly); 2 new npm features; network information API; modern WebAssembly](nodejs/2019-11-19-esnext-news-prettier-babel-preset-bytecode-alliance.md)
+- 2019-11-12 [ES.next News: Babel 7.7.0; TypeScript 3.7; String.prototype.replaceAll(); ES2020 parser; licenses of npm sub-dependencies](nodejs/2019-11-12-esnext-news-babel-typescript-replaceall.md)
+- 2019-11-05 [ES.next News: Node.js 13; Immer 5.0.0; type coercion; JS bundlers; creating specifications](nodejs/2019-11-05-esnext-news-node-13-immer-type-coercion.md)
 
 ## etcd
 
@@ -2261,6 +2634,7 @@
 ## event-sourcing
 
 - 2026-12-09 [When CRUD Isn't Enough: Moving to Event Sourcing](architecture/2026-12-09-thecodinggopher-event-sourcing-vs-crud.md)
+- 2020-04-06 [ES.next News: ES2020; Babel – records and tuples; understanding ES spec; WebAssembly without Emscripten; event sourcing](nodejs/2020-04-06-esnext-news-es2020-records-tuples.md)
 
 ## eventual-consistency
 
@@ -2391,6 +2765,11 @@
 
 - 2026-12-10 [Node Weekly #651: A proposal that could double Node HTTP server throughput](nodejs/2026-12-10-node-weekly-651-batched-http-server-mode.md)
 - 2026-07-16 [Node Weekly #633: The life of a ~200ms HTTP request to a Node app](nodejs/2026-07-16-node-weekly-633-life-of-http-request.md)
+- 2022-03-22 [ES.next News: StructuredClone(); fetch() in Node.js core; Safari 15.4; Deno 1.20](nodejs/2022-03-22-esnext-news-structuredclone-fetch-safari-deno.md)
+- 2022-02-15 [ES.next News: Node.js 17.5.0; Vite 2.8.0; web APIs in Deno](nodejs/2022-02-15-esnext-news-node-17-5-vite-deno-web-apis.md)
+- 2022-02-08 [ES.next News: Babel 7.17.0; JSON Schema joins OpenJS Foundation; cost of immutability; retrying via fetch() and AbortSignal;…](nodejs/2022-02-08-esnext-news-babel-json-schema-immutability.md)
+- 2021-10-26 [ES.next News: Node.js 17; ESLint 8.10.0; fetch(); interview TC39er J. S. Choi; NodeConf Remote videos](nodejs/2021-10-26-esnext-news-node-17-eslint-fetch.md)
+- 2021-10-05 [ES.next News: Vite 2.6.0; web streams; Retool](nodejs/2021-10-05-esnext-news-vite-2-6-web-streams.md)
 
 ## fetch-api
 
@@ -2486,9 +2865,17 @@
 - 2026-11-21 [Bytes: Solid 2.0 is thriving](nodejs/2026-11-21-bytes-540-solid-2-thriving.md)
 - 2026-10-17 [Bytes: TanStack Strikes Back](nodejs/2026-10-17-bytes-tanstack-strikes-back.md)
 
+## frontend-tooling
+
+- 2020-11-17 [ES.next News: DivOps; faster SpiderMonkey engine; Resource Timing API](nodejs/2020-11-17-esnext-news-divops-spidermonkey-resource-timing.md)
+
 ## full-stack-frameworks
 
 - 2023-08-01 [Node Weekly #497: Opening up the Node.js toolbox](nodejs/2023-08-01-node-weekly-497-opening-nodejs-toolbox.md)
+
+## functional-programming
+
+- 2021-01-26 [ES.next News: Open Web Docs; Life with ESM; Maintaining the long term; Pipeline operator and partial application](nodejs/2021-01-26-esnext-news-open-web-docs-esm.md)
 
 ## fuzzing
 
@@ -2510,6 +2897,7 @@
 
 - 2026-11-03 [CODE Magazine: CODE Connections Issue 27: New issue, new editor](llm-usage/2026-11-03-codemag-connections-27-new-editor.md)
 - 2026-10-23 [30 Git Commands Every Engineer Should Know (And the Mental Model Behind Them)](devops-observability/2026-10-23-designgurus-30-git-commands-mental-model.md)
+- 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
 
 ## git-hooks
 
@@ -2522,6 +2910,7 @@
 - 2023-06-13 [Node Weekly #490: Let's get debugging](nodejs/2023-06-13-node-weekly-490-lets-get-debugging.md)
 - 2022-05-26 [Node Weekly #439: TypeScript 4.7 supports ES modules in Node.js](nodejs/2022-05-26-node-weekly-439-typescript-4-7-esm.md)
 - 2021-12-02 [Node Weekly #416: One dev's journey from Node to Rust](nodejs/2021-12-02-node-weekly-416-dev-journey-node-to-rust.md)
+- 2020-06-30 [ES.next News: GitHub Super Linter; OpenJS World videos; ESM in Node.js; date time API “Temporal”; JS evolution](nodejs/2020-06-30-esnext-news-github-super-linter-temporal.md)
 
 ## google-cloud
 
@@ -2595,6 +2984,7 @@
 - 2022-06-09 [Node Weekly #441: A big week for Fastify](nodejs/2022-06-09-node-weekly-441-fastify-4-released.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
 - 2021-02-11 [Node Weekly #375: S3 + Lambda + Node = Easy video thumbnailing](nodejs/2021-02-11-node-weekly-375-s3-lambda-video-thumbnails.md)
+- 2020-11-10 [ES.next News: Node.js 15.1.0; V8 performance; GraphQL Federation; JS operator reference; Worker Thread pooling](nodejs/2020-11-10-esnext-news-node-15-1-v8-graphql.md)
 
 ## graphrag
 
@@ -2837,6 +3227,20 @@
 - 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
 - 2023-08-08 [Node Weekly #498: Let's create some dependency graphs](nodejs/2023-08-08-node-weekly-498-create-dependency-graphs.md)
 
+## immer
+
+- 2019-11-05 [ES.next News: Node.js 13; Immer 5.0.0; type coercion; JS bundlers; creating specifications](nodejs/2019-11-05-esnext-news-node-13-immer-type-coercion.md)
+
+## immutability
+
+- 2020-02-25 [ES.next News: TypeScript 3.8; plans for ESLint 7.0.0; JavaScript Internationalization API; immutability; videos of Wasm Summit](nodejs/2020-02-25-esnext-news-typescript-3-8-eslint-7.md)
+
+## import-assertions
+
+- 2021-11-16 [ES.next News: SpiderMonkey news; ESLint’s inception; Rust for JS infrastructure; Node v17.1.0; Deno 1.16](nodejs/2021-11-16-esnext-news-spidermonkey-eslint-rust-node-17-1.md)
+- 2021-10-19 [ES.next News: Parcel 2 (bundler); benchmark runner; Deno 1.15; Retool; Pino 7 (Node.js logger); import assertions](nodejs/2021-10-19-esnext-news-parcel-2-deno-pino-7.md)
+- 2021-06-22 [ES.next News: Bundler for Deno; import assertions; chaining errors; JSON modules; podcast with Yulia Startsev; interview TC39er Tab Atkins-Bittner](nodejs/2021-06-22-esnext-news-packup-import-assertions-json-modules.md)
+
 ## import-attributes
 
 - 2024-11-12 [Node Weekly #555: Node v23.2 released](nodejs/2024-11-12-node-weekly-555-node-v23-2-released.md)
@@ -2847,6 +3251,13 @@
 - 2023-04-11 [ES.next News: Import map management tool; Vite 4.3 performance; set operations via bigints](nodejs/2023-04-11-esnext-news-import-map-tool-vite-bigints.md)
 - 2023-04-04 [ES.next News: Safari 16.4; pnpm v8.1.0; Rome v12; import maps in all major browsers; es-module-shims](nodejs/2023-04-04-esnext-news-safari-pnpm-rome-import-maps.md)
 - 2023-03-07 [ES.next News: Lodash replacements; loading modules into web workers; types for JSON; import maps](nodejs/2023-03-07-esnext-news-lodash-replacements-import-maps.md)
+- 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
+- 2022-04-12 [ES.next News: Formatter for JS & TS; `ShadowRealm` – a better `eval()`; shim for Import Maps; ESLint rules for async code](nodejs/2022-04-12-esnext-news-rome-formatter-shadowrealm-eslint.md)
+- 2021-09-28 [ES.next News: Node.js 16.9.0; ES Module Shims 1.0.0; Rome written in Rust; run third-party scripts in web workers; TC39 meeting](nodejs/2021-09-28-esnext-news-node-16-9-rome-rust.md)
+- 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
+- 2021-03-09 [ES.next News: Import maps; shorter V8 release cycle; Kataw tool chain for JS and TS; loops and async/await; front-end bundlers; Test262](nodejs/2021-03-09-esnext-news-import-maps-v8-release-kataw.md)
+- 2020-06-02 [ES.next News: Package manager pnpm; Babel 7.10.0; import maps; Promise combinators; date strings](nodejs/2020-06-02-esnext-news-pnpm-babel-7-10-import-maps.md)
+- 2020-04-14 [ES.next News: Static type checker Hegel; SystemJS 6.3.0; webpack and monorepos; book “Crafting Interpreters”; TC39 Panel](nodejs/2020-04-14-esnext-news-hegel-systemjs-webpack-monorepos.md)
 
 ## incident-management
 
@@ -2875,6 +3286,10 @@
 ## incidents
 
 - 2026-11-13 [The Pulse: Details of incident.io's AI spend](llm-usage/2026-11-13-pragmaticengineer-incident-io-ai-spend.md)
+
+## indexeddb
+
+- 2021-11-30 [ES.next News: Advent of JavaScript; Prettier 2.5; Retool; IndexedDB is slow](nodejs/2021-11-30-esnext-news-advent-javascript-prettier-indexeddb.md)
 
 ## indexing
 
@@ -3015,6 +3430,13 @@
 
 - 2026-12-11 [How to Become the Developer Companies Still Want to Hire in 2027](engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md)
 
+## intl
+
+- 2022-11-29 [ES.next News: Prettier 2.8; RegExp flag /v; internationalizing numbers; rewrite of ESLint; realms](nodejs/2022-11-29-esnext-news-prettier-2-8-regexp-v-flag.md)
+- 2020-06-09 [ES.next News: ECMAScript 4; securely executing ES modules; SpiderMonkey uses V8’s regex engine; listing months; interview with Shu-yu](nodejs/2020-06-09-esnext-news-ecmascript-4-ses-regex-engine.md)
+- 2020-03-17 [ES.next News: GitHub acquires npm; history of JS; canceling async tasks; sizes – module code vs. nomodule…](nodejs/2020-03-17-esnext-news-github-acquires-npm-history.md)
+- 2020-02-25 [ES.next News: TypeScript 3.8; plans for ESLint 7.0.0; JavaScript Internationalization API; immutability; videos of Wasm Summit](nodejs/2020-02-25-esnext-news-typescript-3-8-eslint-7.md)
+
 ## ipc
 
 - 2025-07-29 [Node Weekly #588: An epic rundown of JavaScript engines and runtimes](nodejs/2025-07-29-node-weekly-588-javascript-engines-runtimes-rundown.md)
@@ -3031,6 +3453,10 @@
 - 2026-11-23 [Isolation Levels Explained: The 5 Anomalies Every Engineer Should Know](databases/2026-11-23-thecodinggopher-isolation-levels-five-anomalies.md)
 - 2026-11-12 [How Postgres MVCC Actually Works](databases/2026-11-12-thecodinggopher-how-postgres-mvcc-works.md)
 - 2026-11-10 [Software correctness & supply chain security, with Sean Allen](architecture/2026-11-10-pragmaticengineer-software-correctness-supply-chain-sean-allen.md)
+
+## iterator-helpers
+
+- 2022-12-13 [ES.next News: Npm code explorer; Vite 4.0; Rome v11; ES proposal “iterator helpers”; new Ecma members](nodejs/2022-12-13-esnext-news-npm-code-explorer-vite-4.md)
 
 ## java-interop
 
@@ -3055,6 +3481,74 @@
 - 2023-01-24 [ES.next News: Bun v0.5; manipulating URLs; speeding up JavaScript](nodejs/2023-01-24-esnext-news-bun-manipulating-urls-speed.md)
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
 - 2023-01-10 [ES.next News: Linting npm packages; Node.js 18.13.0; ESLint 8.31.0; 2022 for pnpm](nodejs/2023-01-10-esnext-news-linting-npm-packages-node-18.md)
+- 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
+- 2022-09-20 [ES.next News: TC39 meeting](nodejs/2022-09-20-esnext-news-tc39-meeting.md)
+- 2022-09-13 [ES.next News: JavaScript trademark; Babel 7.19.0; Rome Tools 0.9.0; npm supply chain security; package scripts](nodejs/2022-09-13-esnext-news-javascript-trademark-babel-rome.md)
+- 2022-06-28 [ES.next News: ECMAScript 2022; block statements; void 0](nodejs/2022-06-28-esnext-news-ecmascript-2022-block-statements.md)
+- 2022-02-22 [ES.next News: “State of JS 2021” survey; Yarn 3.2; Deno 1.19; wrapper objects; JS—Node.js vs. browsers](nodejs/2022-02-22-esnext-news-state-of-js-yarn-deno.md)
+- 2022-01-18 [ES.next News: Book “Impatient JS ES2022”; book “Understanding JS Promises”; ES modules via packages; sorting arrays](nodejs/2022-01-18-esnext-news-impatient-js-es-modules-sorting.md)
+- 2021-11-30 [ES.next News: Advent of JavaScript; Prettier 2.5; Retool; IndexedDB is slow](nodejs/2021-11-30-esnext-news-advent-javascript-prettier-indexeddb.md)
+- 2021-11-23 [ES.next News: Browser for ES proposals; ESLint 8.3.0; interview TC39er Jack Works](nodejs/2021-11-23-esnext-news-proposals-browser-eslint-8-3.md)
+- 2021-11-16 [ES.next News: SpiderMonkey news; ESLint’s inception; Rust for JS infrastructure; Node v17.1.0; Deno 1.16](nodejs/2021-11-16-esnext-news-spidermonkey-eslint-rust-node-17-1.md)
+- 2021-11-09 [ES.next News: V8 release v9.7; TC39 meeting in October; interview TC39er Nicolò Ribaudo](nodejs/2021-11-09-esnext-news-v8-9-7-tc39-october.md)
+- 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
+- 2021-10-26 [ES.next News: Node.js 17; ESLint 8.10.0; fetch(); interview TC39er J. S. Choi; NodeConf Remote videos](nodejs/2021-10-26-esnext-news-node-17-eslint-fetch.md)
+- 2021-10-19 [ES.next News: Parcel 2 (bundler); benchmark runner; Deno 1.15; Retool; Pino 7 (Node.js logger); import assertions](nodejs/2021-10-19-esnext-news-parcel-2-deno-pino-7.md)
+- 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
+- 2021-10-05 [ES.next News: Vite 2.6.0; web streams; Retool](nodejs/2021-10-05-esnext-news-vite-2-6-web-streams.md)
+- 2021-09-28 [ES.next News: Node.js 16.9.0; ES Module Shims 1.0.0; Rome written in Rust; run third-party scripts in web workers; TC39 meeting](nodejs/2021-09-28-esnext-news-node-16-9-rome-rust.md)
+- 2021-07-27 [ES.next News: Yarn 3.0; AbortController and AbortSignal; then(f,f) vs then(f).catch(f); Spring Cleaning MDN](nodejs/2021-07-27-esnext-news-yarn-3-abortcontroller-promises.md)
+- 2021-07-20 [ES.next News: JavaScript on WebAssembly; Node.js v16.5.0 with Web Streams; array method .at(); Vite frontend tooling; TC39…](nodejs/2021-07-20-esnext-news-javascript-webassembly-node-16-5.md)
+- 2021-07-13 [ES.next News: Vite v2.4.0; pnpm vs. Yarn 2; Global Scope](nodejs/2021-07-13-esnext-news-vite-2-4-pnpm-yarn.md)
+- 2021-07-06 [ES.next News: ESLint v7.30.0; ESM preloading & integrity; Web Workers in 2021; Object.hasOwn(); checking for private fields;…](nodejs/2021-07-06-esnext-news-eslint-esm-preloading-web-workers.md)
+- 2021-06-29 [ES.next News: ES2021 officially standardized; Temporal date time API; asynchronous context tracking; using webpack with esbuild; canceling…](nodejs/2021-06-29-esnext-news-es2021-standard-temporal-async-context.md)
+- 2021-06-22 [ES.next News: Bundler for Deno; import assertions; chaining errors; JSON modules; podcast with Yulia Startsev; interview TC39er Tab Atkins-Bittner](nodejs/2021-06-22-esnext-news-packup-import-assertions-json-modules.md)
+- 2021-06-15 [ES.next News: ES2021; Deno 1.11; Ryan Dahl on Deno; interview TC39er Tierney Cyren](nodejs/2021-06-15-esnext-news-es2021-deno-1-11-ryan-dahl.md)
+- 2021-06-08 [ES.next News: OpenJS World talks; running JS on WebAssembly; promises & Node.js performance; implementing private fields; webpack…](nodejs/2021-06-08-esnext-news-openjs-world-js-on-wasm.md)
+- 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+- 2021-05-25 [ES.next News: Parcel 2 beta 3; Babel moves to ESM; private field checks; code consistency in Node.js; interview TC39er Mike Samuel](nodejs/2021-05-25-esnext-news-parcel-2-beta-3-babel-esm.md)
+- 2021-05-18 [ES.next News: TC39 meeting; V8 v9.1; Prettier 2.3; Deno 1.10; dependency managers; funding Babel](nodejs/2021-05-18-esnext-news-v8-9-1-prettier-2-3-deno-1-10.md)
+- 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
+- 2021-05-04 [ES.next News: Babel 7.14.0; Temporal API; future of Node.js; optimizing JS via compilation; cloning objects; parseInt() puzzle](nodejs/2021-05-04-esnext-news-babel-7-14-temporal-node-future.md)
+- 2021-04-20 [ES.next News: WebAssembly vs. JS; private brand checks; classes are more than syntactic sugar](nodejs/2021-04-20-esnext-news-webassembly-private-brand-checks.md)
+- 2021-04-13 [ES.next News: New generation of build tools; makefile vs. package.json; JS Proxies; Babel intro](nodejs/2021-04-13-esnext-news-build-tools-makefiles-proxies.md)
+- 2021-04-06 [ES.next News: Class static initializer blocks; arrays in V8; Math.random() in V8](nodejs/2021-04-06-esnext-news-static-blocks-v8-arrays.md)
+- 2021-03-30 [ES.next News: Deno Company; debugging Node.js; human-readable JS](nodejs/2021-03-30-esnext-news-deno-company-debugging-node.md)
+- 2021-03-23 [ES.next News: V8 v9.0; error cause; immaturity of JS tools](nodejs/2021-03-23-esnext-news-v8-9-error-cause.md)
+- 2021-03-16 [ES.next News: ECMAScript 2021; esbuild 0.9.0; TC39 meeting; this; side-channel attacks; data programming](nodejs/2021-03-16-esnext-news-es2021-esbuild-0-9-tc39.md)
+- 2021-03-09 [ES.next News: Import maps; shorter V8 release cycle; Kataw tool chain for JS and TS; loops and async/await; front-end bundlers; Test262](nodejs/2021-03-09-esnext-news-import-maps-v8-release-kataw.md)
+- 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
+- 2021-02-23 [ES.next News: Open Web Docs; environment variables; AbortController; memory leaks; super property access in V8](nodejs/2021-02-23-esnext-news-open-web-docs-env-abortcontroller.md)
+- 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
+- 2021-02-09 [ES.next News: JS minification benchmarks; multi-processing library Parallel.js; ES2021 edition of “Impatient JS”; ESM in Node.js; npm 7; V8 v8.9](nodejs/2021-02-09-esnext-news-minification-benchmarks-npm-7.md)
+- 2021-02-02 [ES.next News: TC39 meeting; a callback pitfall; undefined vs. null](nodejs/2021-02-02-esnext-news-tc39-callback-pitfall-undefined-null.md)
+- 2021-01-26 [ES.next News: Open Web Docs; Life with ESM; Maintaining the long term; Pipeline operator and partial application](nodejs/2021-01-26-esnext-news-open-web-docs-esm.md)
+- 2021-01-19 [ES.next News: Build tool WMR; Snowpack v3.0; ESM for package maintainers; TC39 delegate Ujjwal Sharma](nodejs/2021-01-19-esnext-news-wmr-snowpack-3-esm.md)
+- 2021-01-12 [ES.next News: Import assertions; error handling in JS; V8 RegExp engine](nodejs/2021-01-12-esnext-news-import-assertions-error-handling.md)
+- 2020-11-17 [ES.next News: DivOps; faster SpiderMonkey engine; Resource Timing API](nodejs/2020-11-17-esnext-news-divops-spidermonkey-resource-timing.md)
+- 2020-11-03 [ES.next News: MDN platform; limit Promise concurrency; Moment.js alternative; BigDecimal](nodejs/2020-11-03-esnext-news-mdn-promise-pool-dayjs.md)
+- 2020-10-13 [ES.next News: Webpack v5; status of Immutable.js; JS tools in Rust etc.; full-screen npm CLI; faster ESM-based building; documentation](nodejs/2020-10-13-esnext-news-webpack-5-immutable-js-tools.md)
+- 2020-09-29 [ES.next News: ES2021; JS objects in V8; Atomics.waitAsync(); TC39 meeting](nodejs/2020-09-29-esnext-news-es2021-v8-atomics-tc39.md)
+- 2020-09-22 [ES.next News: Promise pools; reading the ES spec](nodejs/2020-09-22-esnext-news-promise-pools-es-spec.md)
+- 2020-09-15 [ES.next News: JS for data science; collaborative apps; migrating to ES modules; micro frontends; extended regular expressions](nodejs/2020-09-15-esnext-news-js-data-science-esm.md)
+- 2020-09-08 [ES.next News: Underscore.js 1.11.0; decorators; shell via JS](nodejs/2020-09-08-esnext-news-underscore-decorators-shell-js.md)
+- 2020-09-01 [ES.next News: Logical assignment operators; Yarn 2.2; ESLint roadmap; Temporal API](nodejs/2020-09-01-esnext-news-logical-assignment-yarn-temporal.md)
+- 2020-07-14 [ES.next News: Yarn 2.1; from CJS to UMD + ESM](nodejs/2020-07-14-esnext-news-yarn-2-1-cjs-umd-esm.md)
+- 2020-07-07 [ES.next News: Bundler comparison; RxJS; JS parser; V8 release v8.4; open-source projects](nodejs/2020-07-07-esnext-news-bundler-comparison-rxjs-v8-8-4.md)
+- 2020-03-03 [ES.next News: JS toolchain Rome; AVA 3.4.0; JS Engine based on ES standard; Source maps in Node.js; interview with TC39 delegate J. Harband](nodejs/2020-03-03-esnext-news-rome-toolchain-ava-3-4.md)
+- 2020-02-18 [ES.next News: ES2020 parser; maintaining large open source projects](nodejs/2020-02-18-esnext-news-es2020-parser-open-source.md)
+- 2020-02-11 [ES.next News: Using npm securely; JS bundler/minifier](nodejs/2020-02-11-esnext-news-npm-securely-esbuild.md)
+- 2020-02-04 [ES.next News: JS in 2020; npm unpublish policy; guide to ES spec; WebAssembly SIMD; JS dates](nodejs/2020-02-04-esnext-news-js-2020-npm-unpublish-policy.md)
+- 2020-01-28 [ES.next News: Yarn 2; Node.js 13.7.0; AVA 3; class-based enum pattern; future of Babel’s preset-env](nodejs/2020-01-28-esnext-news-yarn-2-node-13-7-ava.md)
+- 2020-01-21 [ES.next News: Mocha with ESM support; Babel 7.8.0; generators and iterators visualized; ECMAScript archives; pipeline operator; TC39 explained](nodejs/2020-01-21-esnext-news-mocha-esm-babel-7-8.md)
+- 2020-01-14 [ES.next News: Developing without bundling; Immer 5.2.1; sizes of npm dependencies; overview of JS build tools; WebAssembly…](nodejs/2020-01-14-esnext-news-developing-without-bundling-immer.md)
+- 2019-12-24 [ES.next News: State of JS survey; ES2020; V8 v8.0; RegExp match indices; file systems via JS; TC39: Yulia Startsev](nodejs/2019-12-24-esnext-news-state-of-js-es2020-v8-8.md)
+- 2019-12-17 [ES.next News: Programming text book in JS; optionally chained function calls; ES2020 features; V8 visualized; TC39: Danel Ehrenberg](nodejs/2019-12-17-esnext-news-sicp-js-optional-chaining-v8.md)
+- 2019-12-10 [ES.next News: Wasm becomes W3C Recommendation; new ES2020 features; Node.js 13.3.0; Node.js in 2020; off the main…](nodejs/2019-12-10-esnext-news-wasm-w3c-es2020-node-13-3.md)
+- 2019-12-03 [ES.next News: Manipulation abstract syntax; made with WebAssembly; flow2typescript](nodejs/2019-12-03-esnext-news-ast-webassembly-flow2typescript.md)
+- 2019-11-19 [ES.next News: Prettier 1.19; new Babel preset; Bytecode Alliance (WebAssembly); 2 new npm features; network information API; modern WebAssembly](nodejs/2019-11-19-esnext-news-prettier-babel-preset-bytecode-alliance.md)
+- 2019-11-12 [ES.next News: Babel 7.7.0; TypeScript 3.7; String.prototype.replaceAll(); ES2020 parser; licenses of npm sub-dependencies](nodejs/2019-11-12-esnext-news-babel-typescript-replaceall.md)
+- 2019-11-05 [ES.next News: Node.js 13; Immer 5.0.0; type coercion; JS bundlers; creating specifications](nodejs/2019-11-05-esnext-news-node-13-immer-type-coercion.md)
 
 ## javascript-ecosystem
 
@@ -3063,6 +3557,18 @@
 - 2026-11-03 [Bytes #535: The CSS ballot for Interop 2027](nodejs/2026-11-03-bytes-535-css-ballot-interop-2027.md)
 - 2026-10-21 [Bytes: A TypeScript Compiler Journey from Hell](nodejs/2026-10-21-bytes-typescript-compiler-journey-from-hell.md)
 - 2026-10-14 [Bytes: A Eulogy for Deno](nodejs/2026-10-14-bytes-eulogy-for-deno.md)
+
+## javascript-engines
+
+- 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
+- 2020-06-09 [ES.next News: ECMAScript 4; securely executing ES modules; SpiderMonkey uses V8’s regex engine; listing months; interview with Shu-yu](nodejs/2020-06-09-esnext-news-ecmascript-4-ses-regex-engine.md)
+- 2020-04-21 [ES.next News: Learn ES modules in Node.js; inline caching and delete operator; Snowpack v1.7.0](nodejs/2020-04-21-esnext-news-es-modules-node-inline-caching.md)
+
+## javascript-history
+
+- 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
+- 2020-06-09 [ES.next News: ECMAScript 4; securely executing ES modules; SpiderMonkey uses V8’s regex engine; listing months; interview with Shu-yu](nodejs/2020-06-09-esnext-news-ecmascript-4-ses-regex-engine.md)
+- 2020-03-17 [ES.next News: GitHub acquires npm; history of JS; canceling async tasks; sizes – module code vs. nomodule…](nodejs/2020-03-17-esnext-news-github-acquires-npm-history.md)
 
 ## javascript-language
 
@@ -3085,6 +3591,11 @@
 - 2026-10-27 [Rebuilding the original GTA engine in JavaScript](nodejs/2026-10-27-javascript-weekly-808-gta-engine-typescript-7-1.md)
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
+
+## jest
+
+- 2022-11-22 [ES.next News: Deno 1.28; Node v19.1.0; ESLint v8.28.0; Jest; Lerna](nodejs/2022-11-22-esnext-news-deno-1-28-node-19-1-jest.md)
+- 2022-05-17 [ES.next News: Community Group for non-browser JS platforms; universal JavaScript; JavaScript containers; Jest joins OpenJS Foundation; esbuild](nodejs/2022-05-17-esnext-news-wintercg-universal-js-jest.md)
 
 ## jitter
 
@@ -3122,10 +3633,18 @@
 - 2021-03-04 [Node Weekly #378: Faster deployment of Node.js serverless functions](nodejs/2021-03-04-node-weekly-378-faster-serverless-deployment.md)
 - 2020-07-16 [Node Weekly #347: Hapi days are here again..](nodejs/2020-07-16-node-weekly-347-hapi-days-are-here-again.md)
 
+## jq
+
+- 2022-10-11 [ES.next News: Querying package dependencies](nodejs/2022-10-11-esnext-news-querying-package-dependencies.md)
+
 ## json
 
 - 2026-12-10 [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md)
 - 2025-07-08 [Node Weekly #585: A way to get your JSON under control](nodejs/2025-07-08-node-weekly-585-json-under-control.md)
+
+## json-modules
+
+- 2021-06-22 [ES.next News: Bundler for Deno; import assertions; chaining errors; JSON modules; podcast with Yulia Startsev; interview TC39er Tab Atkins-Bittner](nodejs/2021-06-22-esnext-news-packup-import-assertions-json-modules.md)
 
 ## json-rpc
 
@@ -3135,6 +3654,7 @@
 ## json-schema
 
 - 2026-12-03 [Training an LLM to Generate Reliable Structured Output](ai-engineering/2026-12-03-avichawla-llm-reliable-structured-output-grpo.md)
+- 2022-02-08 [ES.next News: Babel 7.17.0; JSON Schema joins OpenJS Foundation; cost of immutability; retrying via fetch() and AbortSignal;…](nodejs/2022-02-08-esnext-news-babel-json-schema-immutability.md)
 
 ## jsr
 
@@ -3313,6 +3833,10 @@
 - 2026-11-04 [Agent Framework vs. Agent Harness, clearly explained!](ai-engineering/2026-11-04-avichawla-agent-framework-vs-agent-harness.md)
 - 2026-10-15 [Building a Durable Multi-Agent System with LangGraph and LangSmith](ai-engineering/2026-10-15-avichawla-durable-multi-agent-langgraph.md)
 
+## language-fundamentals
+
+- 2021-02-02 [ES.next News: TC39 meeting; a callback pitfall; undefined vs. null](nodejs/2021-02-02-esnext-news-tc39-callback-pitfall-undefined-null.md)
+
 ## latency
 
 - 2026-12-06 [Why Your API Is Slow Even When Your Servers Look Healthy](system-design/2026-12-06-designgurus-api-slow-servers-look-healthy.md)
@@ -3400,6 +3924,11 @@
 - 2026-11-02 [Microsoft Distinguished Eng: Why And How To Port Your Entire Codebase to Rust | Stephen Toub](architecture/2026-11-02-ryanlpeterman-port-codebase-to-rust-stephen-toub.md)
 - 2026-10-21 [The Adapter Design Pattern](architecture/2026-10-21-thecodinggopher-adapter-design-pattern.md)
 
+## lerna
+
+- 2022-05-31 [ES.next News: Parcel v2.6.0; Lerna 5; processing Arrays non-destructively; managing local dependencies; converting libraries from Node.js to Deno](nodejs/2022-05-31-esnext-news-parcel-lerna-5-node-to-deno.md)
+- 2022-05-10 [ES.next News: Nrwl will maintain Lerna; Node.js monorepo tools; 4 tools for monorepos; Node.js 18.1.0; ESLint 8.15.0; triple dot syntax](nodejs/2022-05-10-esnext-news-lerna-nrwl-monorepo-tools.md)
+
 ## leveling
 
 - 2026-11-11 [When to Take the L5 Offer vs Wait for L6](engineering-career/2026-11-11-systemdr-take-l5-offer-vs-wait-l6.md)
@@ -3412,6 +3941,7 @@
 - 2023-05-16 [ES.next News: ECMAScript 2023; analyze V8 performance; Rome v12.1.0](nodejs/2023-05-16-esnext-news-ecmascript-2023-v8-deopt.md)
 - 2023-04-04 [ES.next News: Safari 16.4; pnpm v8.1.0; Rome v12; import maps in all major browsers; es-module-shims](nodejs/2023-04-04-esnext-news-safari-pnpm-rome-import-maps.md)
 - 2023-01-10 [ES.next News: Linting npm packages; Node.js 18.13.0; ESLint 8.31.0; 2022 for pnpm](nodejs/2023-01-10-esnext-news-linting-npm-packages-node-18.md)
+- 2020-06-30 [ES.next News: GitHub Super Linter; OpenJS World videos; ESM in Node.js; date time API “Temporal”; JS evolution](nodejs/2020-06-30-esnext-news-github-super-linter-temporal.md)
 
 ## linux
 
@@ -3626,6 +4156,10 @@
 - 2026-10-27 [DEV Community: Don't Be a Proxy Between Me and Your AI | DEV Digest](engineering-career/2026-10-27-devto-dev-digest-dont-be-proxy-ai.md)
 - 2026-10-22 [DEV Community: How to Become a Tech Conference Speaker (And Why You Might Regret It) | DEV Digest](engineering-career/2026-10-22-devto-dev-digest-tech-conference-speaker.md)
 
+## local-dependencies
+
+- 2022-05-31 [ES.next News: Parcel v2.6.0; Lerna 5; processing Arrays non-destructively; managing local dependencies; converting libraries from Node.js to Deno](nodejs/2022-05-31-esnext-news-parcel-lerna-5-node-to-deno.md)
+
 ## local-llm
 
 - 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
@@ -3662,6 +4196,7 @@
 - 2022-10-27 [Node Weekly #460: Node 18 goes LTS](nodejs/2022-10-27-node-weekly-460-node-18-goes-lts.md)
 - 2022-03-17 [Node Weekly #429: Damage caused by package-based protest](nodejs/2022-03-17-node-weekly-429-peacenotwar-package-protest.md)
 - 2021-11-04 [Node Weekly #412: TypeScript delays ES module support for Node](nodejs/2021-11-04-node-weekly-412-typescript-delays-esm-support.md)
+- 2021-10-19 [ES.next News: Parcel 2 (bundler); benchmark runner; Deno 1.15; Retool; Pino 7 (Node.js logger); import assertions](nodejs/2021-10-19-esnext-news-parcel-2-deno-pino-7.md)
 - 2021-09-23 [Node Weekly #406: Electron 15.0 and Node v16.10.0](nodejs/2021-09-23-node-weekly-406-electron-15-node-16-10.md)
 - 2021-09-02 [Node Weekly #403: Running a Node app with Google Cloud Spanner](nodejs/2021-09-02-node-weekly-403-node-app-cloud-spanner.md)
 - 2020-07-02 [Node Weekly #345: Node 14.5, how to use all the new Node 14 features, and bye bye Hapi?](nodejs/2020-07-02-node-weekly-345-node-14-5-hapi.md)
@@ -3728,6 +4263,10 @@
 
 - 2026-12-07 [What Is Machine Unlearning And How It Works](ml-fundamentals/2026-12-07-bytebytego-what-is-machine-unlearning.md)
 
+## maintainability
+
+- 2021-01-26 [ES.next News: Open Web Docs; Life with ESM; Maintaining the long term; Pipeline operator and partial application](nodejs/2021-01-26-esnext-news-open-web-docs-esm.md)
+
 ## malware
 
 - 2025-04-22 [Node Weekly #575: Handling V8's memory usage and GC](nodejs/2025-04-22-node-weekly-575-v8-memory-usage-gc.md)
@@ -3764,6 +4303,13 @@
 - 2025-07-29 [Node Weekly #588: An epic rundown of JavaScript engines and runtimes](nodejs/2025-07-29-node-weekly-588-javascript-engines-runtimes-rundown.md)
 - 2025-04-01 [Node Weekly #572: Express 5.x enters the limelight](nodejs/2025-04-01-node-weekly-572-express-5-enters-limelight.md)
 
+## mdn
+
+- 2022-03-08 [ES.next News: MDN redesign; ShadowRealms; properties of primitives; controling Promise concurrency; detecting malicious npm packages](nodejs/2022-03-08-esnext-news-mdn-shadowrealms-promise-concurrency.md)
+- 2021-07-27 [ES.next News: Yarn 3.0; AbortController and AbortSignal; then(f,f) vs then(f).catch(f); Spring Cleaning MDN](nodejs/2021-07-27-esnext-news-yarn-3-abortcontroller-promises.md)
+- 2020-11-03 [ES.next News: MDN platform; limit Promise concurrency; Moment.js alternative; BigDecimal](nodejs/2020-11-03-esnext-news-mdn-promise-pool-dayjs.md)
+- 2020-10-27 [ES.next News: Node.js 15.0.0; MDN Web Docs; JS-based Lisp](nodejs/2020-10-27-esnext-news-node-15-mdn-lisp.md)
+
 ## membership
 
 - 2026-11-12 [SWIM Protocol and Variants](system-design/2026-11-12-systemdesignprimer-swim-protocol-variants.md)
@@ -3771,6 +4317,7 @@
 ## memory
 
 - 2026-02-19 [Node Weekly #612: Halving Node.js memory usage with pointer compression](nodejs/2026-02-19-node-weekly-612-halving-memory-pointer-compression.md)
+- 2020-03-31 [ES.next News: Grunt 1.1.0; pointer compression in V8; AST, uses, tooling](nodejs/2020-03-31-esnext-news-grunt-1-1-v8-pointer-compression.md)
 
 ## memory-bandwidth
 
@@ -3787,6 +4334,7 @@
 - 2024-01-16 [Node Weekly #517: npm by the numbers](nodejs/2024-01-16-node-weekly-517-npm-by-the-numbers.md)
 - 2023-01-19 [Node Weekly #470: We're going on a memory leak hunt](nodejs/2023-01-19-node-weekly-470-memory-leak-hunt.md)
 - 2022-07-07 [Node Weekly #445: All's shell that ends shell.](nodejs/2022-07-07-node-weekly-445-alls-shell-that-ends-shell.md)
+- 2021-02-23 [ES.next News: Open Web Docs; environment variables; AbortController; memory leaks; super property access in V8](nodejs/2021-02-23-esnext-news-open-web-docs-env-abortcontroller.md)
 
 ## memory-limits
 
@@ -3815,6 +4363,10 @@
 ## metrics
 
 - 2026-10-28 [Advanced NLP Interview #13 - The Step-Function Accuracy Trap](ml-fundamentals/2026-10-28-aiinterviewprep-step-function-accuracy-trap.md)
+
+## micro-frontends
+
+- 2020-09-15 [ES.next News: JS for data science; collaborative apps; migrating to ES modules; micro frontends; extended regular expressions](nodejs/2020-09-15-esnext-news-js-data-science-esm.md)
 
 ## microservices
 
@@ -3851,6 +4403,10 @@
 - 2026-10-30 [Kafka 4.4 Is Out: The 6 Changes Worth Your Time](kafka-messaging/2026-10-30-handsonkafka-kafka-4-4-six-changes.md)
 - 2026-10-12 [Airbnb Tested DB Migrations With Real Production Traffic](databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md)
 - 2025-11-04 [Node Weekly #599: Importing Node modules from BitTorrent?](nodejs/2025-11-04-node-weekly-599-node-modules-bittorrent.md)
+
+## minification
+
+- 2021-02-09 [ES.next News: JS minification benchmarks; multi-processing library Parallel.js; ES2021 edition of “Impatient JS”; ESM in Node.js; npm 7; V8 v8.9](nodejs/2021-02-09-esnext-news-minification-benchmarks-npm-7.md)
 
 ## mixture-of-experts
 
@@ -3967,6 +4523,10 @@
 ## monorepo
 
 - 2025-08-26 [Node Weekly #591: The productivity benefits from type stripping](nodejs/2025-08-26-node-weekly-591-type-stripping-productivity.md)
+- 2022-05-10 [ES.next News: Nrwl will maintain Lerna; Node.js monorepo tools; 4 tools for monorepos; Node.js 18.1.0; ESLint 8.15.0; triple dot syntax](nodejs/2022-05-10-esnext-news-lerna-nrwl-monorepo-tools.md)
+- 2022-05-03 [ES.next News: EOL of Node.js 12; npm 8.8.0; building bundler; ShadowRealm](nodejs/2022-05-03-esnext-news-node-12-eol-npm-wireit.md)
+- 2020-11-30 [ES.next News: Npm workspaces; arbitrary-precision math](nodejs/2020-11-30-esnext-news-npm-workspaces-arbitrary-precision.md)
+- 2020-04-14 [ES.next News: Static type checker Hegel; SystemJS 6.3.0; webpack and monorepos; book “Crafting Interpreters”; TC39 Panel](nodejs/2020-04-14-esnext-news-hegel-systemjs-webpack-monorepos.md)
 
 ## monorepo-tooling
 
@@ -3976,6 +4536,8 @@
 
 - 2023-05-09 [ES.next News: WebGPU in Chrome 113; ESLint v8.40.0; Node v20.1.0; npm package signatures; Nx 16](nodejs/2023-05-09-esnext-news-webgpu-node-20-1-npm-signatures.md)
 - 2023-02-28 [ES.next News: Babel 7.21.0; ESLint 8.35.0; esbuild 0.17.10; Lerna 6.5; Turborepo 1.8; Node.js 19.7.0; Deno 1.31; beyond JSON.stringify/parse; import maps](nodejs/2023-02-28-esnext-news-babel-eslint-deno-node-19-7.md)
+- 2022-11-22 [ES.next News: Deno 1.28; Node v19.1.0; ESLint v8.28.0; Jest; Lerna](nodejs/2022-11-22-esnext-news-deno-1-28-node-19-1-jest.md)
+- 2022-10-18 [ES.next News: Node v18.11.0; Rollup 3; Lerna v6; nvm v0.39.2; pnpm](nodejs/2022-10-18-esnext-news-node-18-11-rollup-3-lerna.md)
 - 2022-05-05 [Node Weekly #436: Node's new CLI test runner](nodejs/2022-05-05-node-weekly-436-node-cli-test-runner.md)
 - 2021-07-29 [Node Weekly #399: Using Google Drive as a CMS?](nodejs/2021-07-29-node-weekly-399-google-drive-as-cms.md)
 
@@ -4158,9 +4720,15 @@
 - 2026-12-02 [A month with JavaScript off by default (JavaScript Weekly #813)](nodejs/2026-12-02-javascript-weekly-813-table-libraries-vite-8-4.md)
 - 2026-11-04 [JavaScript Weekly #809: What Claude spends building with 12 JavaScript stacks](nodejs/2026-11-04-javascript-weekly-809-ai-cost-of-js-frameworks.md)
 
+## node-test
+
+- 2022-11-15 [ES.next News: Rome v10; Parcel v2.8.0; TAP formatter for node:test; pnpm v7.15.0; npm v9.0.0; Safari Technology Preview 157](nodejs/2022-11-15-esnext-news-rome-10-parcel-node-test.md)
+
 ## node-test-runner
 
 - 2023-05-02 [ES.next News: JS on Wasm; Deno 1.33; custom Node.js test reporter](nodejs/2023-05-02-esnext-news-js-wasm-deno-test-reporter.md)
+- 2022-05-10 [ES.next News: Nrwl will maintain Lerna; Node.js monorepo tools; 4 tools for monorepos; Node.js 18.1.0; ESLint 8.15.0; triple dot syntax](nodejs/2022-05-10-esnext-news-lerna-nrwl-monorepo-tools.md)
+- 2022-04-05 [ES.next News: TC39 meeting in March; new Node.js features; Locale-aware sorting; built-in test runner for Node.js; supply chain security](nodejs/2022-04-05-esnext-news-tc39-march-node-test-runner.md)
 
 ## node-weekly
 
@@ -4463,6 +5031,10 @@
 
 - 2025-01-21 [Node Weekly #563: NodeBB, the Node.js powered forum system](nodejs/2025-01-21-node-weekly-563-nodebb-forum-system.md)
 
+## nodeconf
+
+- 2021-10-26 [ES.next News: Node.js 17; ESLint 8.10.0; fetch(); interview TC39er J. S. Choi; NodeConf Remote videos](nodejs/2021-10-26-esnext-news-node-17-eslint-fetch.md)
+
 ## nodejs
 
 - 2026-12-03 [Why Node's event loop monitor can miss a 3-second stall](nodejs/2026-12-03-node-weekly-event-loop-monitor-misses-stall.md)
@@ -4477,6 +5049,16 @@
 - 2026-10-13 [Ryan Dahl: 'Why reimplement Node? It works.'](nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md)
 - 2026-10-13 [DEV Community: Hacktoberfest Week 2 is live! Plus: reporting from AI Engineer NY, llama villages, and more!](llm-usage/2026-10-13-devto-dev-digest-hacktoberfest-week-2-llama-village.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
+- 2022-04-19 [ES.next News: Prefix-only Node.js core modules; new Array methods; JS runtime for WebAssembly; Types as comments](nodejs/2022-04-19-esnext-news-node-prefix-only-modules-javy.md)
+- 2022-04-05 [ES.next News: TC39 meeting in March; new Node.js features; Locale-aware sorting; built-in test runner for Node.js; supply chain security](nodejs/2022-04-05-esnext-news-tc39-march-node-test-runner.md)
+- 2022-03-22 [ES.next News: StructuredClone(); fetch() in Node.js core; Safari 15.4; Deno 1.20](nodejs/2022-03-22-esnext-news-structuredclone-fetch-safari-deno.md)
+- 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
+- 2021-05-04 [ES.next News: Babel 7.14.0; Temporal API; future of Node.js; optimizing JS via compilation; cloning objects; parseInt() puzzle](nodejs/2021-05-04-esnext-news-babel-7-14-temporal-node-future.md)
+- 2020-04-21 [ES.next News: Learn ES modules in Node.js; inline caching and delete operator; Snowpack v1.7.0](nodejs/2020-04-21-esnext-news-es-modules-node-inline-caching.md)
+
+## nodejs-architecture
+
+- 2021-05-25 [ES.next News: Parcel 2 beta 3; Babel moves to ESM; private field checks; code consistency in Node.js; interview TC39er Mike Samuel](nodejs/2021-05-25-esnext-news-parcel-2-beta-3-babel-esm.md)
 
 ## nodejs-core
 
@@ -4502,6 +5084,10 @@
 ## nodejs-lts
 
 - 2022-06-16 [Node Weekly #442: Node 16 to duck out early in September 2023](nodejs/2022-06-16-node-weekly-442-node-16-early-eol.md)
+
+## nodejs-performance
+
+- 2021-06-08 [ES.next News: OpenJS World talks; running JS on WebAssembly; promises & Node.js performance; implementing private fields; webpack…](nodejs/2021-06-08-esnext-news-openjs-world-js-on-wasm.md)
 
 ## nodejs-project
 
@@ -4599,25 +5185,36 @@
 - 2023-01-12 [Node Weekly #469: Comparing Node.js job schedulers](nodejs/2023-01-12-node-weekly-469-comparing-nodejs-job-schedulers.md)
 - 2023-01-10 [ES.next News: Linting npm packages; Node.js 18.13.0; ESLint 8.31.0; 2022 for pnpm](nodejs/2023-01-10-esnext-news-linting-npm-packages-node-18.md)
 - 2022-12-01 [Node Weekly #465: Lots of Electron news](nodejs/2022-12-01-node-weekly-465-lots-of-electron-news.md)
+- 2022-11-22 [ES.next News: Deno 1.28; Node v19.1.0; ESLint v8.28.0; Jest; Lerna](nodejs/2022-11-22-esnext-news-deno-1-28-node-19-1-jest.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
 - 2022-10-27 [Node Weekly #460: Node 18 goes LTS](nodejs/2022-10-27-node-weekly-460-node-18-goes-lts.md)
 - 2022-10-20 [Node Weekly #459: Node 19 released](nodejs/2022-10-20-node-weekly-459-node-19-released.md)
+- 2022-10-18 [ES.next News: Node v18.11.0; Rollup 3; Lerna v6; nvm v0.39.2; pnpm](nodejs/2022-10-18-esnext-news-node-18-11-rollup-3-lerna.md)
 - 2022-09-29 [Node Weekly #456: Keep calm and carry on (using Node)](nodejs/2022-09-29-node-weekly-456-keep-calm-carry-on-node.md)
 - 2022-08-25 [Node Weekly #451: Popular Node.js practices to reconsider](nodejs/2022-08-25-node-weekly-451-nodejs-practices-to-reconsider.md)
 - 2022-07-14 [Node Weekly #446: Node 18.6 and custom ESM loaders](nodejs/2022-07-14-node-weekly-446-node-18-6-esm-loaders.md)
+- 2022-06-07 [ES.next News: Node v18.3.0; logging and error handling; monorepos; Node.js testing; Wasm in JS ecosystem](nodejs/2022-06-07-esnext-news-node-18-3-parseargs-japa.md)
 - 2022-06-02 [Node Weekly #440: util.parseArgs arrives in Node 18.3](nodejs/2022-06-02-node-weekly-440-util-parseargs-node-18-3.md)
 - 2022-05-19 [Node Weekly #438: Node 16 LTS now on AWS Lambda](nodejs/2022-05-19-node-weekly-438-node-16-on-aws-lambda.md)
 - 2022-05-05 [Node Weekly #436: Node's new CLI test runner](nodejs/2022-05-05-node-weekly-436-node-cli-test-runner.md)
+- 2022-05-03 [ES.next News: EOL of Node.js 12; npm 8.8.0; building bundler; ShadowRealm](nodejs/2022-05-03-esnext-news-node-12-eol-npm-wireit.md)
+- 2022-04-26 [ES.next News: Deno 1.21; Node.js 18; interview about Node.js 18; Parcel v2.5.0; faster class instantiation in V8; Test Anything Protocol (TAP) v14](nodejs/2022-04-26-esnext-news-deno-1-21-node-18-tap-14.md)
 - 2022-04-21 [Node Weekly #434: Node.js 18 released](nodejs/2022-04-21-node-weekly-434-node-18-released.md)
 - 2022-04-07 [Node Weekly #432: The one with the epic code and tools section](nodejs/2022-04-07-node-weekly-432-epic-code-and-tools.md)
 - 2022-03-10 [Node Weekly #428: What hides in your node_modules?](nodejs/2022-03-10-node-weekly-428-inside-node-modules.md)
 - 2022-02-24 [Node Weekly #426: Node gains HTTPS module import support](nodejs/2022-02-24-node-weekly-426-https-module-imports.md)
+- 2022-02-15 [ES.next News: Node.js 17.5.0; Vite 2.8.0; web APIs in Deno](nodejs/2022-02-15-esnext-news-node-17-5-vite-deno-web-apis.md)
 - 2022-02-10 [Node Weekly #424: Writing an SD card driver in TypeScript](nodejs/2022-02-10-node-weekly-424-sd-card-driver-typescript.md)
 - 2022-01-20 [Node Weekly #421: Eleventy 1.0](nodejs/2022-01-20-node-weekly-421-eleventy-1-0.md)
+- 2021-11-16 [ES.next News: SpiderMonkey news; ESLint’s inception; Rust for JS infrastructure; Node v17.1.0; Deno 1.16](nodejs/2021-11-16-esnext-news-spidermonkey-eslint-rust-node-17-1.md)
+- 2021-10-26 [ES.next News: Node.js 17; ESLint 8.10.0; fetch(); interview TC39er J. S. Choi; NodeConf Remote videos](nodejs/2021-10-26-esnext-news-node-17-eslint-fetch.md)
 - 2021-10-21 [Node Weekly #410: Node v17 released](nodejs/2021-10-21-node-weekly-410-node-v17-released.md)
+- 2021-09-28 [ES.next News: Node.js 16.9.0; ES Module Shims 1.0.0; Rome written in Rust; run third-party scripts in web workers; TC39 meeting](nodejs/2021-09-28-esnext-news-node-16-9-rome-rust.md)
+- 2021-07-20 [ES.next News: JavaScript on WebAssembly; Node.js v16.5.0 with Web Streams; array method .at(); Vite frontend tooling; TC39…](nodejs/2021-07-20-esnext-news-javascript-webassembly-node-16-5.md)
 - 2021-05-20 [Node Weekly #389: N-API becomes Node-API](nodejs/2021-05-20-node-weekly-389-n-api-becomes-node-api.md)
 - 2021-05-13 [Node Weekly #388: A ready-to-launch Node user and auth system](nodejs/2021-05-13-node-weekly-388-node-user-auth-system.md)
 - 2021-05-06 [Node Weekly #387: RIP Node.js 10](nodejs/2021-05-06-node-weekly-387-rip-node-10.md)
+- 2021-04-27 [ES.next News: Node.js 16; alternative to Babel; non-JS-based JS tooling; TC39 meeting; Guy Bedford interview](nodejs/2021-04-27-esnext-news-node-16-sucrase-tooling.md)
 - 2021-04-22 [Node Weekly #385: Node 16 released](nodejs/2021-04-22-node-weekly-385-node-16-released.md)
 - 2021-04-01 [Node Weekly #382: Catching the Express to Fastify?](nodejs/2021-04-01-node-weekly-382-express-to-fastify.md)
 - 2021-03-25 [Node Weekly #381: A Node ORM roundup](nodejs/2021-03-25-node-weekly-381-node-orm-roundup.md)
@@ -4628,13 +5225,23 @@
 - 2020-12-10 [Node Weekly #368: Spelunking Node's event loop](nodejs/2020-12-10-node-weekly-368-spelunking-node-event-loop.md)
 - 2020-11-26 [Node Weekly #366: Automating things with Node](nodejs/2020-11-26-node-weekly-366-automating-things-with-node.md)
 - 2020-11-12 [Node Weekly #364: Node 15.2 and Socket.io 3.0 released](nodejs/2020-11-12-node-weekly-364-node-15-2-socket-io-3.md)
+- 2020-11-10 [ES.next News: Node.js 15.1.0; V8 performance; GraphQL Federation; JS operator reference; Worker Thread pooling](nodejs/2020-11-10-esnext-news-node-15-1-v8-graphql.md)
 - 2020-11-05 [Node Weekly #363: ❇️ Node 15.1 with the new features](nodejs/2020-11-05-node-weekly-363-node-15-1-new-features.md)
+- 2020-10-27 [ES.next News: Node.js 15.0.0; MDN Web Docs; JS-based Lisp](nodejs/2020-10-27-esnext-news-node-15-mdn-lisp.md)
 - 2020-10-22 [Node Weekly #361: Node 15 released - what you need to know](nodejs/2020-10-22-node-weekly-361-node-15-released.md)
 - 2020-10-08 [Node Weekly #359: Node 14.13.1 and 12.9.0 released](nodejs/2020-10-08-node-weekly-359-node-14-13-1-12-9-released.md)
+- 2020-10-06 [ES.next News: Node v14.13.0; JS parser/compiler in Rust; limiting Promise parallelism; managing Node.js; JS linter in Rust; JS/TS runtime in Go](nodejs/2020-10-06-esnext-news-node-14-13-rust-tools.md)
 - 2020-09-10 [Node Weekly #355: Node resiliency concepts, Node 14.10, and surviving a heatwave](nodejs/2020-09-10-node-weekly-355-resiliency-node-14-10-heatwave.md)
 - 2020-08-13 [Node Weekly #351: EventTarget in Node, Node 14.8, and node-cron](nodejs/2020-08-13-node-weekly-351-eventtarget-node-14-8-cron.md)
 - 2020-07-23 [Node Weekly #348: Node 14.6.0, V8 8.5, and Microsoft's new Node course](nodejs/2020-07-23-node-weekly-348-node-14-6-v8-8-5.md)
 - 2020-07-02 [Node Weekly #345: Node 14.5, how to use all the new Node 14 features, and bye bye Hapi?](nodejs/2020-07-02-node-weekly-345-node-14-5-hapi.md)
+- 2020-06-16 [ES.next News: Modular JS toolchain; new in Node.js 12–14; TC39 terminology; interview with TC93er Chip Morningstar; Philipp Dunkel on the Temporal API](nodejs/2020-06-16-esnext-news-alfred-toolchain-node-12-14.md)
+- 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
+- 2020-03-10 [ES.next News: Webpack 5 module federation; linter for package.json; Node.js 13.10.1; Rollup 2.0.0; Immer 6.0](nodejs/2020-03-10-esnext-news-webpack-5-module-federation.md)
+- 2020-01-28 [ES.next News: Yarn 2; Node.js 13.7.0; AVA 3; class-based enum pattern; future of Babel’s preset-env](nodejs/2020-01-28-esnext-news-yarn-2-node-13-7-ava.md)
+- 2019-12-10 [ES.next News: Wasm becomes W3C Recommendation; new ES2020 features; Node.js 13.3.0; Node.js in 2020; off the main…](nodejs/2019-12-10-esnext-news-wasm-w3c-es2020-node-13-3.md)
+- 2019-11-26 [ES.next News: Node.js 13.2.0; ESLint v6.7.0; Pika package registry; fixing module specifiers; standalone WebAssembly binaries](nodejs/2019-11-26-esnext-news-node-13-2-esm-eslint-pika.md)
+- 2019-11-05 [ES.next News: Node.js 13; Immer 5.0.0; type coercion; JS bundlers; creating specifications](nodejs/2019-11-05-esnext-news-node-13-immer-type-coercion.md)
 
 ## nodejs-website
 
@@ -4691,32 +5298,52 @@
 - 2023-01-12 [Node Weekly #469: Comparing Node.js job schedulers](nodejs/2023-01-12-node-weekly-469-comparing-nodejs-job-schedulers.md)
 - 2023-01-10 [ES.next News: Linting npm packages; Node.js 18.13.0; ESLint 8.31.0; 2022 for pnpm](nodejs/2023-01-10-esnext-news-linting-npm-packages-node-18.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
+- 2022-12-13 [ES.next News: Npm code explorer; Vite 4.0; Rome v11; ES proposal “iterator helpers”; new Ecma members](nodejs/2022-12-13-esnext-news-npm-code-explorer-vite-4.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-11-24 [Node Weekly #464: An npm package naming pitfall](nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md)
+- 2022-11-15 [ES.next News: Rome v10; Parcel v2.8.0; TAP formatter for node:test; pnpm v7.15.0; npm v9.0.0; Safari Technology Preview 157](nodejs/2022-11-15-esnext-news-rome-10-parcel-node-test.md)
 - 2022-11-03 [Node Weekly #461: Getting Rusty with Node, but in a good way](nodejs/2022-11-03-node-weekly-461-getting-rusty-with-node.md)
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
 - 2022-10-27 [Node Weekly #460: Node 18 goes LTS](nodejs/2022-10-27-node-weekly-460-node-18-goes-lts.md)
+- 2022-10-11 [ES.next News: Querying package dependencies](nodejs/2022-10-11-esnext-news-querying-package-dependencies.md)
 - 2022-10-06 [Node Weekly #457: Digging into dependencies with npm query](nodejs/2022-10-06-node-weekly-457-dependencies-with-npm-query.md)
 - 2022-09-15 [Node Weekly #454: Creating an npm package in 2022](nodejs/2022-09-15-node-weekly-454-creating-npm-package-2022.md)
+- 2022-09-13 [ES.next News: JavaScript trademark; Babel 7.19.0; Rome Tools 0.9.0; npm supply chain security; package scripts](nodejs/2022-09-13-esnext-news-javascript-trademark-babel-rome.md)
 - 2022-08-04 [Node Weekly #449: A new way to query your dependencies.](nodejs/2022-08-04-node-weekly-449-new-way-query-dependencies.md)
 - 2022-07-28 [Node Weekly #448: Using Rust to build Node modules](nodejs/2022-07-28-node-weekly-448-rust-to-build-node-modules.md)
 - 2022-06-23 [Node Weekly #443: Node.js in the stream.](nodejs/2022-06-23-node-weekly-443-web-streams-in-node.md)
 - 2022-06-02 [Node Weekly #440: util.parseArgs arrives in Node 18.3](nodejs/2022-06-02-node-weekly-440-util-parseargs-node-18-3.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
+- 2022-05-03 [ES.next News: EOL of Node.js 12; npm 8.8.0; building bundler; ShadowRealm](nodejs/2022-05-03-esnext-news-node-12-eol-npm-wireit.md)
 - 2022-04-21 [Node Weekly #434: Node.js 18 released](nodejs/2022-04-21-node-weekly-434-node-18-released.md)
 - 2022-04-14 [Node Weekly #433: Wild wild property access](nodejs/2022-04-14-node-weekly-433-wild-wild-property-paths.md)
+- 2022-03-01 [ES.next News: Publishing Deno modules to npm](nodejs/2022-03-01-esnext-news-publishing-deno-modules-npm.md)
+- 2022-02-08 [ES.next News: Babel 7.17.0; JSON Schema joins OpenJS Foundation; cost of immutability; retrying via fetch() and AbortSignal;…](nodejs/2022-02-08-esnext-news-babel-json-schema-immutability.md)
 - 2022-02-03 [Node Weekly #423: That's so fetch](nodejs/2022-02-03-node-weekly-423-fetch-comes-to-node.md)
 - 2022-01-27 [Node Weekly #422: Doing the opposite of Jim Cramer with Node](nodejs/2022-01-27-node-weekly-422-opposite-of-jim-cramer.md)
 - 2022-01-13 [Node Weekly #420: 📦 Broken packages](nodejs/2022-01-13-node-weekly-420-broken-npm-packages.md)
 - 2021-10-14 [Node Weekly #409: Three new security related Node releases](nodejs/2021-10-14-node-weekly-409-three-security-node-releases.md)
+- 2021-02-09 [ES.next News: JS minification benchmarks; multi-processing library Parallel.js; ES2021 edition of “Impatient JS”; ESM in Node.js; npm 7; V8 v8.9](nodejs/2021-02-09-esnext-news-minification-benchmarks-npm-7.md)
 - 2021-02-04 [Node Weekly #374: npm 7 is ready for the big time](nodejs/2021-02-04-node-weekly-374-npm-7-ready.md)
+- 2021-01-19 [ES.next News: Build tool WMR; Snowpack v3.0; ESM for package maintainers; TC39 delegate Ujjwal Sharma](nodejs/2021-01-19-esnext-news-wmr-snowpack-3-esm.md)
 - 2021-01-07 [Node Weekly #370: Security releases all round](nodejs/2021-01-07-node-weekly-370-security-releases-all-round.md)
 - 2020-12-03 [Node Weekly #367: Modern alternatives to Express.js](nodejs/2020-12-03-node-weekly-367-modern-alternatives-express.md)
+- 2020-11-30 [ES.next News: Npm workspaces; arbitrary-precision math](nodejs/2020-11-30-esnext-news-npm-workspaces-arbitrary-precision.md)
 - 2020-11-12 [Node Weekly #364: Node 15.2 and Socket.io 3.0 released](nodejs/2020-11-12-node-weekly-364-node-15-2-socket-io-3.md)
 - 2020-10-29 [Node Weekly #362: 'Node.js 15 makes 7 of my packages obsolete. This is a good thing.'](nodejs/2020-10-29-node-weekly-362-node-15-packages-obsolete.md)
+- 2020-10-27 [ES.next News: Node.js 15.0.0; MDN Web Docs; JS-based Lisp](nodejs/2020-10-27-esnext-news-node-15-mdn-lisp.md)
 - 2020-10-22 [Node Weekly #361: Node 15 released - what you need to know](nodejs/2020-10-22-node-weekly-361-node-15-released.md)
+- 2020-10-20 [ES.next News: Npm v7.0.0; Babel 7.12.0; dead code elimination; JS library via Rust/Wasm; distributed data](nodejs/2020-10-20-esnext-news-npm-7-babel-7-12.md)
 - 2020-10-15 [Node Weekly #360: npm 7.0 released (and a webpack 5 headache)](nodejs/2020-10-15-node-weekly-360-npm-7-webpack-5-headache.md)
+- 2020-10-13 [ES.next News: Webpack v5; status of Immutable.js; JS tools in Rust etc.; full-screen npm CLI; faster ESM-based building; documentation](nodejs/2020-10-13-esnext-news-webpack-5-immutable-js-tools.md)
 - 2020-08-20 [Node Weekly #352: npm v7 Series now in beta](nodejs/2020-08-20-node-weekly-352-npm-v7-series-beta.md)
 - 2020-07-09 [Node Weekly #346: Fastify 3.0, Puppeteer 5.0, and a new way to find user avatars](nodejs/2020-07-09-node-weekly-346-fastify-3-puppeteer-5-avatars.md)
+- 2020-05-22 [ES.next News: ESLint v7.0.0; npm v7; mocking ES modules; zero-configuration bundler; Snowpack](nodejs/2020-05-22-esnext-news-eslint-7-npm-7-mocking-esm.md)
+- 2020-03-17 [ES.next News: GitHub acquires npm; history of JS; canceling async tasks; sizes – module code vs. nomodule…](nodejs/2020-03-17-esnext-news-github-acquires-npm-history.md)
+- 2020-02-11 [ES.next News: Using npm securely; JS bundler/minifier](nodejs/2020-02-11-esnext-news-npm-securely-esbuild.md)
+- 2020-02-04 [ES.next News: JS in 2020; npm unpublish policy; guide to ES spec; WebAssembly SIMD; JS dates](nodejs/2020-02-04-esnext-news-js-2020-npm-unpublish-policy.md)
+- 2019-11-19 [ES.next News: Prettier 1.19; new Babel preset; Bytecode Alliance (WebAssembly); 2 new npm features; network information API; modern WebAssembly](nodejs/2019-11-19-esnext-news-prettier-babel-preset-bytecode-alliance.md)
+- 2019-11-12 [ES.next News: Babel 7.7.0; TypeScript 3.7; String.prototype.replaceAll(); ES2020 parser; licenses of npm sub-dependencies](nodejs/2019-11-12-esnext-news-babel-typescript-replaceall.md)
 
 ## npm-audit
 
@@ -4745,6 +5372,10 @@
 - 2023-05-30 [ES.next News: Parcel v2.9.0; npm provenance; try esbuild online](nodejs/2023-05-30-esnext-news-parcel-npm-provenance-esbuild.md)
 - 2023-04-25 [ES.next News: Node.js 20; npm package provenance; Vite 4.3; ESLint v8.39.0; event loop](nodejs/2023-04-25-esnext-news-node-20-npm-provenance.md)
 
+## npm-query
+
+- 2022-10-11 [ES.next News: Querying package dependencies](nodejs/2022-10-11-esnext-news-querying-package-dependencies.md)
+
 ## npm-registries
 
 - 2022-02-17 [Node Weekly #425: Express 5 now in beta](nodejs/2022-02-17-node-weekly-425-express-5-beta.md)
@@ -4758,6 +5389,7 @@
 - 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
 - 2023-03-21 [ES.next News: Safe npm install; Vite 4.2.0; Turbowatch (Nodemon alternative); Node.js permission model; optimizing npm scripts](nodejs/2023-03-21-esnext-news-safe-npm-permission-model.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
+- 2021-04-13 [ES.next News: New generation of build tools; makefile vs. package.json; JS Proxies; Babel intro](nodejs/2021-04-13-esnext-news-build-tools-makefiles-proxies.md)
 
 ## npm-security
 
@@ -4804,6 +5436,10 @@
 ## numerical-testing
 
 - 2026-11-17 [AI Agent Engineering Interview #46 - The Bit-Identical Trap](ml-fundamentals/2026-11-17-aiinterviewprep-flash-attention-bit-identical-trap.md)
+
+## nvm
+
+- 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
 
 ## oauth
 
@@ -4873,6 +5509,8 @@
 - 2026-11-16 [DEV Community: Stratagem #34: Derek Gave Up Acceptance Sign-Off. The AI Still Can't Tell Who Won. | DEV Digest](llm-usage/2026-11-16-devto-dev-digest-stratagem-acceptance-sign-off.md)
 - 2026-11-10 [DEV Community: Parenting with AI, AI collusion, a Fibonacci fold, and more!](llm-usage/2026-11-10-devto-dev-digest-parenting-ai-collusion-fibonacci.md)
 - 2026-11-09 [Small Contributions Matter Too | DEV Digest](llm-usage/2026-11-09-devto-dev-digest-small-contributions.md)
+- 2020-07-07 [ES.next News: Bundler comparison; RxJS; JS parser; V8 release v8.4; open-source projects](nodejs/2020-07-07-esnext-news-bundler-comparison-rxjs-v8-8-4.md)
+- 2020-02-18 [ES.next News: ES2020 parser; maintaining large open source projects](nodejs/2020-02-18-esnext-news-es2020-parser-open-source.md)
 
 ## open-source-contribution
 
@@ -4881,6 +5519,10 @@
 ## open-source-debugging
 
 - 2026-10-27 [DEV Community: Don't Be a Proxy Between Me and Your AI | DEV Digest](engineering-career/2026-10-27-devto-dev-digest-dont-be-proxy-ai.md)
+
+## open-source-funding
+
+- 2021-05-18 [ES.next News: TC39 meeting; V8 v9.1; Prettier 2.3; Deno 1.10; dependency managers; funding Babel](nodejs/2021-05-18-esnext-news-v8-9-1-prettier-2-3-deno-1-10.md)
 
 ## openai
 
@@ -4891,6 +5533,10 @@
 ## openapi
 
 - 2026-11-17 [Why AI-Written Code Still Fails at Specs, Hooks, and UX.](llm-usage/2026-11-17-ipenewsletter-ai-code-fails-specs-hooks-ux.md)
+
+## openjs
+
+- 2020-06-30 [ES.next News: GitHub Super Linter; OpenJS World videos; ESM in Node.js; date time API “Temporal”; JS evolution](nodejs/2020-06-30-esnext-news-github-super-linter-temporal.md)
 
 ## openssl
 
@@ -4987,7 +5633,12 @@
 - 2026-04-23 [Node Weekly #621: Playwright's exciting new page.screencast API](nodejs/2026-04-23-node-weekly-621-playwright-page-screencast-api.md)
 - 2024-11-12 [Node Weekly #555: Node v23.2 released](nodejs/2024-11-12-node-weekly-555-node-v23-2-released.md)
 - 2023-07-18 [Node Weekly #495: Automating code updates with codemods](nodejs/2023-07-18-node-weekly-495-automating-code-updates-codemods.md)
+- 2022-10-18 [ES.next News: Node v18.11.0; Rollup 3; Lerna v6; nvm v0.39.2; pnpm](nodejs/2022-10-18-esnext-news-node-18-11-rollup-3-lerna.md)
+- 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
+- 2021-07-27 [ES.next News: Yarn 3.0; AbortController and AbortSignal; then(f,f) vs then(f).catch(f); Spring Cleaning MDN](nodejs/2021-07-27-esnext-news-yarn-3-abortcontroller-promises.md)
+- 2021-07-13 [ES.next News: Vite v2.4.0; pnpm vs. Yarn 2; Global Scope](nodejs/2021-07-13-esnext-news-vite-2-4-pnpm-yarn.md)
 - 2020-09-03 [Node Weekly #354: The art of working with low level formats in Node](nodejs/2020-09-03-node-weekly-354-low-level-formats-node.md)
+- 2020-01-28 [ES.next News: Yarn 2; Node.js 13.7.0; AVA 3; class-based enum pattern; future of Babel’s preset-env](nodejs/2020-01-28-esnext-news-yarn-2-node-13-7-ava.md)
 
 ## package-maps
 
@@ -4996,6 +5647,10 @@
 ## package-registries
 
 - 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
+
+## package-scripts
+
+- 2022-09-13 [ES.next News: JavaScript trademark; Babel 7.19.0; Rome Tools 0.9.0; npm supply chain security; package scripts](nodejs/2022-09-13-esnext-news-javascript-trademark-babel-rome.md)
 
 ## packaging
 
@@ -5015,6 +5670,18 @@
 
 - 2026-11-18 [Concurrency vs Parallelism Explained: The Difference Every Backend Engineer Should Know](backend-apis/2026-11-18-designgurus-concurrency-vs-parallelism.md)
 - 2026-10-22 [Advanced NLP Interview #8 - The Sequential Recurrence Trap](ml-fundamentals/2026-10-22-aiinterviewprep-sequential-recurrence-trap.md)
+
+## parcel
+
+- 2022-11-15 [ES.next News: Rome v10; Parcel v2.8.0; TAP formatter for node:test; pnpm v7.15.0; npm v9.0.0; Safari Technology Preview 157](nodejs/2022-11-15-esnext-news-rome-10-parcel-node-test.md)
+- 2022-05-31 [ES.next News: Parcel v2.6.0; Lerna 5; processing Arrays non-destructively; managing local dependencies; converting libraries from Node.js to Deno](nodejs/2022-05-31-esnext-news-parcel-lerna-5-node-to-deno.md)
+- 2022-03-29 [ES.next News: Searching Arrays backwards; importing JSON; AbortSignal.timeout(); parceljs; MDN Plus](nodejs/2022-03-29-esnext-news-find-last-json-import-abortsignal.md)
+- 2021-05-25 [ES.next News: Parcel 2 beta 3; Babel moves to ESM; private field checks; code consistency in Node.js; interview TC39er Mike Samuel](nodejs/2021-05-25-esnext-news-parcel-2-beta-3-babel-esm.md)
+
+## parsers
+
+- 2020-03-24 [ES.next News: Prettier 2.0; Babel 7.9.0; run module in worker; JS regular expression implementation; JS parser; ESNEXT online conference](nodejs/2020-03-24-esnext-news-prettier-2-babel-7-9.md)
+- 2020-02-18 [ES.next News: ES2020 parser; maintaining large open source projects](nodejs/2020-02-18-esnext-news-es2020-parser-open-source.md)
 
 ## partitioning
 
@@ -5091,7 +5758,10 @@
 - 2023-04-11 [ES.next News: Import map management tool; Vite 4.3 performance; set operations via bigints](nodejs/2023-04-11-esnext-news-import-map-tool-vite-bigints.md)
 - 2023-03-30 [Node Weekly #480: Optimizing npm script performance](nodejs/2023-03-30-node-weekly-480-optimizing-npm-script-performance.md)
 - 2023-01-24 [ES.next News: Bun v0.5; manipulating URLs; speeding up JavaScript](nodejs/2023-01-24-esnext-news-bun-manipulating-urls-speed.md)
+- 2022-12-06 [ES.next News: TC39 meeting November; ESLint v8.29.0; typing import statements; error handling; making libraries faster](nodejs/2022-12-06-esnext-news-tc39-november-eslint-modern-errors.md)
 - 2021-11-25 [Node Weekly #415: 7 ways to improve Node performance](nodejs/2021-11-25-node-weekly-415-ways-improve-node-performance.md)
+- 2021-04-20 [ES.next News: WebAssembly vs. JS; private brand checks; classes are more than syntactic sugar](nodejs/2021-04-20-esnext-news-webassembly-private-brand-checks.md)
+- 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
 
 ## performance-diagnostics
 
@@ -5103,6 +5773,7 @@
 
 ## performance-profiling
 
+- 2022-02-01 [ES.next News: Deno in 2021; TC39 meeting in January; pipe operator; finding Node.js bottlenecks; npm package dependency trees](nodejs/2022-02-01-esnext-news-deno-2021-tc39-pipe-operator.md)
 - 2021-05-20 [Node Weekly #389: N-API becomes Node-API](nodejs/2021-05-20-node-weekly-389-n-api-becomes-node-api.md)
 
 ## permission-model
@@ -5158,6 +5829,9 @@
 - 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
 - 2023-12-05 [Node Weekly #513: 100,000 stars within reach for Node](nodejs/2023-12-05-node-weekly-513-100000-stars-within-reach.md)
 - 2023-04-04 [ES.next News: Safari 16.4; pnpm v8.1.0; Rome v12; import maps in all major browsers; es-module-shims](nodejs/2023-04-04-esnext-news-safari-pnpm-rome-import-maps.md)
+- 2022-11-15 [ES.next News: Rome v10; Parcel v2.8.0; TAP formatter for node:test; pnpm v7.15.0; npm v9.0.0; Safari Technology Preview 157](nodejs/2022-11-15-esnext-news-rome-10-parcel-node-test.md)
+- 2021-07-13 [ES.next News: Vite v2.4.0; pnpm vs. Yarn 2; Global Scope](nodejs/2021-07-13-esnext-news-vite-2-4-pnpm-yarn.md)
+- 2020-06-02 [ES.next News: Package manager pnpm; Babel 7.10.0; import maps; Promise combinators; date strings](nodejs/2020-06-02-esnext-news-pnpm-babel-7-10-import-maps.md)
 
 ## pods
 
@@ -5250,6 +5924,15 @@
 - 2026-10-30 [Prefix-Aware LLM Routing, clearly explained](ai-engineering/2026-10-30-avichawla-prefix-aware-llm-routing.md)
 - 2026-10-29 [Why DeepSeek stores its KV cache on disk](ai-engineering/2026-10-29-avichawla-why-deepseek-stores-kv-cache-on-disk.md)
 
+## prettier
+
+- 2022-11-29 [ES.next News: Prettier 2.8; RegExp flag /v; internationalizing numbers; rewrite of ESLint; realms](nodejs/2022-11-29-esnext-news-prettier-2-8-regexp-v-flag.md)
+- 2022-06-21 [ES.next News: Prettier 2.7; Deno 1.23; web streams; block statements; statically transform module specifiers](nodejs/2022-06-21-esnext-news-prettier-deno-web-streams.md)
+- 2021-11-30 [ES.next News: Advent of JavaScript; Prettier 2.5; Retool; IndexedDB is slow](nodejs/2021-11-30-esnext-news-advent-javascript-prettier-indexeddb.md)
+- 2021-05-18 [ES.next News: TC39 meeting; V8 v9.1; Prettier 2.3; Deno 1.10; dependency managers; funding Babel](nodejs/2021-05-18-esnext-news-v8-9-1-prettier-2-3-deno-1-10.md)
+- 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
+- 2020-03-24 [ES.next News: Prettier 2.0; Babel 7.9.0; run module in worker; JS regular expression implementation; JS parser; ESNEXT online conference](nodejs/2020-03-24-esnext-news-prettier-2-babel-7-9.md)
+
 ## primary-keys
 
 - 2026-11-13 [Snowflake IDs vs UUIDv7 vs ULIDs](databases/2026-11-13-thecodinggopher-snowflake-ids-uuidv7-ulids.md)
@@ -5268,6 +5951,10 @@
 
 - 2026-12-07 [What Is Machine Unlearning And How It Works](ml-fundamentals/2026-12-07-bytebytego-what-is-machine-unlearning.md)
 - 2026-10-15 [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md)
+
+## private-fields
+
+- 2021-04-20 [ES.next News: WebAssembly vs. JS; private brand checks; classes are more than syntactic sugar](nodejs/2021-04-20-esnext-news-webassembly-private-brand-checks.md)
 
 ## probability
 
@@ -5306,6 +5993,14 @@
 ## promises
 
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
+- 2022-03-08 [ES.next News: MDN redesign; ShadowRealms; properties of primitives; controling Promise concurrency; detecting malicious npm packages](nodejs/2022-03-08-esnext-news-mdn-shadowrealms-promise-concurrency.md)
+- 2022-01-25 [ES.next News: Deno 1.18; grouping arrays; caching and promises](nodejs/2022-01-25-esnext-news-deno-grouping-arrays-caching.md)
+- 2022-01-18 [ES.next News: Book “Impatient JS ES2022”; book “Understanding JS Promises”; ES modules via packages; sorting arrays](nodejs/2022-01-18-esnext-news-impatient-js-es-modules-sorting.md)
+- 2021-07-27 [ES.next News: Yarn 3.0; AbortController and AbortSignal; then(f,f) vs then(f).catch(f); Spring Cleaning MDN](nodejs/2021-07-27-esnext-news-yarn-3-abortcontroller-promises.md)
+- 2021-06-08 [ES.next News: OpenJS World talks; running JS on WebAssembly; promises & Node.js performance; implementing private fields; webpack…](nodejs/2021-06-08-esnext-news-openjs-world-js-on-wasm.md)
+- 2020-11-03 [ES.next News: MDN platform; limit Promise concurrency; Moment.js alternative; BigDecimal](nodejs/2020-11-03-esnext-news-mdn-promise-pool-dayjs.md)
+- 2020-09-22 [ES.next News: Promise pools; reading the ES spec](nodejs/2020-09-22-esnext-news-promise-pools-es-spec.md)
+- 2020-06-02 [ES.next News: Package manager pnpm; Babel 7.10.0; import maps; Promise combinators; date strings](nodejs/2020-06-02-esnext-news-pnpm-babel-7-10-import-maps.md)
 
 ## promotion
 
@@ -5395,6 +6090,10 @@
 
 - 2026-07-23 [Node Weekly #634: Domenic Denicola's modern dev setup](nodejs/2026-07-23-node-weekly-634-domenic-denicola-dev-setup.md)
 
+## proxy
+
+- 2021-04-13 [ES.next News: New generation of build tools; makefile vs. package.json; JS Proxies; Babel intro](nodejs/2021-04-13-esnext-news-build-tools-makefiles-proxies.md)
+
 ## pub-sub
 
 - 2026-11-11 [Lesson 75: Topic Subscriptions](kafka-messaging/2026-11-11-handsonkafka-lesson-75-topic-subscriptions.md)
@@ -5404,6 +6103,10 @@
 ## public-speaking
 
 - 2026-10-22 [DEV Community: How to Become a Tech Conference Speaker (And Why You Might Regret It) | DEV Digest](engineering-career/2026-10-22-devto-dev-digest-tech-conference-speaker.md)
+
+## publishing
+
+- 2022-03-01 [ES.next News: Publishing Deno modules to npm](nodejs/2022-03-01-esnext-news-publishing-deno-modules-npm.md)
 
 ## pull-requests
 
@@ -5588,9 +6291,17 @@
 
 - 2026-12-02 [Replication Lag: Why Users Can't See What They Just Saved](databases/2026-12-02-systemdr-replication-lag-read-your-writes.md)
 
+## readability
+
+- 2021-03-30 [ES.next News: Deno Company; debugging Node.js; human-readable JS](nodejs/2021-03-30-esnext-news-deno-company-debugging-node.md)
+
 ## real-time
 
 - 2026-11-08 [Polling vs WebSockets vs SSE](backend-apis/2026-11-08-systemdesignfromscratch-polling-websockets-sse.md)
+
+## realms
+
+- 2022-11-29 [ES.next News: Prettier 2.8; RegExp flag /v; internationalizing numbers; rewrite of ESLint; realms](nodejs/2022-11-29-esnext-news-prettier-2-8-regexp-v-flag.md)
 
 ## reasoning
 
@@ -5666,10 +6377,18 @@
 - 2023-12-12 [Node Weekly #514: V8's garbage collection and three JIT compilers](nodejs/2023-12-12-node-weekly-514-v8-gc-three-jit.md)
 - 2023-07-04 [Node Weekly #493: Deno wants us to ditch CommonJS](nodejs/2023-07-04-node-weekly-493-deno-ditch-commonjs.md)
 - 2023-02-21 [ES.next News: JS without build tools; single-executable applications via Node.js; RegExps and streamed text; Well-known symbols](nodejs/2023-02-21-esnext-news-js-without-build-tools.md)
+- 2021-01-12 [ES.next News: Import assertions; error handling in JS; V8 RegExp engine](nodejs/2021-01-12-esnext-news-import-assertions-error-handling.md)
+- 2020-09-15 [ES.next News: JS for data science; collaborative apps; migrating to ES modules; micro frontends; extended regular expressions](nodejs/2020-09-15-esnext-news-js-data-science-esm.md)
+- 2020-06-09 [ES.next News: ECMAScript 4; securely executing ES modules; SpiderMonkey uses V8’s regex engine; listing months; interview with Shu-yu](nodejs/2020-06-09-esnext-news-ecmascript-4-ses-regex-engine.md)
+- 2020-03-24 [ES.next News: Prettier 2.0; Babel 7.9.0; run module in worker; JS regular expression implementation; JS parser; ESNEXT online conference](nodejs/2020-03-24-esnext-news-prettier-2-babel-7-9.md)
 
 ## regex-security
 
 - 2024-06-18 [Node Weekly #536: A snapshot of what's new in Node](nodejs/2024-06-18-node-weekly-536-snapshot-whats-new-node.md)
+
+## regexp
+
+- 2022-11-29 [ES.next News: Prettier 2.8; RegExp flag /v; internationalizing numbers; rewrite of ESLint; realms](nodejs/2022-11-29-esnext-news-prettier-2-8-regexp-v-flag.md)
 
 ## regulated-industries
 
@@ -5848,6 +6567,18 @@
 - 2026-11-14 [B-Trees vs LSM Trees](databases/2026-11-14-thecodinggopher-b-trees-vs-lsm-trees.md)
 - 2026-11-10 [Day 84: NLP for Log Understanding](devops-observability/2026-11-10-sdcourse-day-84-nlp-log-understanding.md)
 
+## rollup
+
+- 2022-10-18 [ES.next News: Node v18.11.0; Rollup 3; Lerna v6; nvm v0.39.2; pnpm](nodejs/2022-10-18-esnext-news-node-18-11-rollup-3-lerna.md)
+- 2020-03-10 [ES.next News: Webpack 5 module federation; linter for package.json; Node.js 13.10.1; Rollup 2.0.0; Immer 6.0](nodejs/2020-03-10-esnext-news-webpack-5-module-federation.md)
+
+## rome
+
+- 2022-12-13 [ES.next News: Npm code explorer; Vite 4.0; Rome v11; ES proposal “iterator helpers”; new Ecma members](nodejs/2022-12-13-esnext-news-npm-code-explorer-vite-4.md)
+- 2022-11-15 [ES.next News: Rome v10; Parcel v2.8.0; TAP formatter for node:test; pnpm v7.15.0; npm v9.0.0; Safari Technology Preview 157](nodejs/2022-11-15-esnext-news-rome-10-parcel-node-test.md)
+- 2022-06-14 [ES.next News: TC39 meeting in June; Rome Tools 0.6.0; aborting asynchronous tasks; querying node_modules](nodejs/2022-06-14-esnext-news-tc39-june-rome-abortcontroller.md)
+- 2022-04-12 [ES.next News: Formatter for JS & TS; `ShadowRealm` – a better `eval()`; shim for Import Maps; ESLint rules for async code](nodejs/2022-04-12-esnext-news-rome-formatter-shadowrealm-eslint.md)
+
 ## root-cause-analysis
 
 - 2026-11-14 [Week 12: Advanced Analytics](devops-observability/2026-11-14-sdcourse-advanced-log-analytics.md)
@@ -5894,10 +6625,15 @@
 - 2021-10-28 [Node Weekly #411: Node v16 goes LTS](nodejs/2021-10-28-node-weekly-411-node-v16-goes-lts.md)
 - 2021-01-07 [Node Weekly #370: Security releases all round](nodejs/2021-01-07-node-weekly-370-security-releases-all-round.md)
 - 2020-10-22 [Node Weekly #361: Node 15 released - what you need to know](nodejs/2020-10-22-node-weekly-361-node-15-released.md)
+- 2020-10-06 [ES.next News: Node v14.13.0; JS parser/compiler in Rust; limiting Promise parallelism; managing Node.js; JS linter in Rust; JS/TS runtime in Go](nodejs/2020-10-06-esnext-news-node-14-13-rust-tools.md)
 
 ## rust-addons
 
 - 2022-01-13 [Node Weekly #420: 📦 Broken packages](nodejs/2022-01-13-node-weekly-420-broken-npm-packages.md)
+
+## rust-tooling
+
+- 2021-11-16 [ES.next News: SpiderMonkey news; ESLint’s inception; Rust for JS infrastructure; Node v17.1.0; Deno 1.16](nodejs/2021-11-16-esnext-news-spidermonkey-eslint-rust-node-17-1.md)
 
 ## saas-dependency
 
@@ -6146,6 +6882,10 @@
 - 2026-12-02 [Sidecar vs. Ambassador vs. Adapter](kubernetes/2026-12-02-thecodinggopher-sidecar-ambassador-adapter.md)
 - 2026-11-06 [Service Discovery: Client-Side vs. Server-Side](architecture/2026-11-06-thecodinggopher-service-discovery-client-vs-server.md)
 
+## ses
+
+- 2020-06-09 [ES.next News: ECMAScript 4; securely executing ES modules; SpiderMonkey uses V8’s regex engine; listing months; interview with Shu-yu](nodejs/2020-06-09-esnext-news-ecmascript-4-ses-regex-engine.md)
+
 ## sessions
 
 - 2026-12-08 [Cookies, Sessions, JWT, and PASETO: How Web Authentication Actually Works](security/2026-12-08-designgurus-cookies-sessions-jwt-paseto.md)
@@ -6159,6 +6899,11 @@
 
 - 2026-11-30 [How Anthropic Migrated Its API to Rust Without Downtime](architecture/2026-11-30-hungrymindsdev-anthropic-api-rust-migration.md)
 - 2026-10-26 [LinkedIn's 9× Infrastructure Rewrite](kafka-messaging/2026-10-26-hungrymindsdev-linkedin-tracking-infrastructure-rewrite.md)
+
+## shadowrealm
+
+- 2022-04-12 [ES.next News: Formatter for JS & TS; `ShadowRealm` – a better `eval()`; shim for Import Maps; ESLint rules for async code](nodejs/2022-04-12-esnext-news-rome-formatter-shadowrealm-eslint.md)
+- 2022-03-08 [ES.next News: MDN redesign; ShadowRealms; properties of primitives; controling Promise concurrency; detecting malicious npm packages](nodejs/2022-03-08-esnext-news-mdn-shadowrealms-promise-concurrency.md)
 
 ## sharding
 
@@ -6181,6 +6926,8 @@
 - 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
 - 2022-09-22 [Node Weekly #455: The Node testing framework we were sleeping on](nodejs/2022-09-22-node-weekly-455-node-testing-framework-sleeping.md)
 - 2021-05-13 [Node Weekly #388: A ready-to-launch Node user and auth system](nodejs/2021-05-13-node-weekly-388-node-user-auth-system.md)
+- 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
+- 2020-09-08 [ES.next News: Underscore.js 1.11.0; decorators; shell via JS](nodejs/2020-09-08-esnext-news-underscore-decorators-shell-js.md)
 
 ## sidecar
 
@@ -6230,6 +6977,10 @@
 - 2026-12-03 [How Ramp and Uber Build Software Factories](llm-usage/2026-12-03-gregorojstersek-ramp-uber-software-factories.md)
 - 2026-11-16 [Software engineering after code becomes cheap with Satya Nadella](engineering-career/2026-11-16-pragmaticengineer-software-engineering-code-becomes-cheap.md)
 
+## source-maps
+
+- 2020-03-03 [ES.next News: JS toolchain Rome; AVA 3.4.0; JS Engine based on ES standard; Source maps in Node.js; interview with TC39 delegate J. Harband](nodejs/2020-03-03-esnext-news-rome-toolchain-ava-3-4.md)
+
 ## spec-driven-development
 
 - 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
@@ -6249,6 +7000,11 @@
 - 2026-10-20 [Agents 2.0 is here!](ai-engineering/2026-10-20-avichawla-agents-2-uzu-continuous-batching.md)
 - 2026-10-17 [Continuous Batching vs Speculative Decoding](ai-engineering/2026-10-17-theaiengineer-continuous-batching-vs-speculative-decoding.md)
 - 2026-10-14 [A Model Decision Is Only as Safe as the System That Executes It](ai-engineering/2026-10-14-avichawla-model-decision-safe-as-system.md)
+
+## spidermonkey
+
+- 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
+- 2020-11-17 [ES.next News: DivOps; faster SpiderMonkey engine; Resource Timing API](nodejs/2020-11-17-esnext-news-divops-spidermonkey-resource-timing.md)
 
 ## split-brain
 
@@ -6329,6 +7085,8 @@
 
 - 2026-02-05 [Node Weekly #610: Hono tops developer satisfaction, but Express still leads](nodejs/2026-02-05-node-weekly-610-hono-satisfaction-express-leads.md)
 - 2024-06-25 [Node Weekly #537: Should Node make ES modules easier to use?](nodejs/2024-06-25-node-weekly-537-node-es-modules-easier.md)
+- 2022-02-22 [ES.next News: “State of JS 2021” survey; Yarn 3.2; Deno 1.19; wrapper objects; JS—Node.js vs. browsers](nodejs/2022-02-22-esnext-news-state-of-js-yarn-deno.md)
+- 2019-12-24 [ES.next News: State of JS survey; ES2020; V8 v8.0; RegExp match indices; file systems via JS; TC39: Yulia Startsev](nodejs/2019-12-24-esnext-news-state-of-js-es2020-v8-8.md)
 
 ## state-stores
 
@@ -6383,6 +7141,7 @@
 - 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
 - 2022-03-10 [Node Weekly #428: What hides in your node_modules?](nodejs/2022-03-10-node-weekly-428-inside-node-modules.md)
 - 2022-02-03 [Node Weekly #423: That's so fetch](nodejs/2022-02-03-node-weekly-423-fetch-comes-to-node.md)
+- 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
 
 ## structured-concurrency
 
@@ -6401,6 +7160,10 @@
 - 2026-10-20 [Advanced NLP Interview #6 - The 99% Accuracy Trap](ai-engineering/2026-10-20-aiinterviewprep-99-percent-accuracy-trap.md)
 - 2026-10-20 [64 AI Engineering Concepts, Clearly Explained](ai-engineering/2026-10-20-systemdesignone-64-ai-engineering-concepts-part-2.md)
 - 2026-10-14 [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](llm-usage/2026-10-14-dglearning-prompting-for-engineers.md)
+
+## structuredclone
+
+- 2022-03-22 [ES.next News: StructuredClone(); fetch() in Node.js core; Safari 15.4; Deno 1.20](nodejs/2022-03-22-esnext-news-structuredclone-fetch-safari-deno.md)
 
 ## supply-chain
 
@@ -6470,15 +7233,19 @@
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-10-27 [Node Weekly #460: Node 18 goes LTS](nodejs/2022-10-27-node-weekly-460-node-18-goes-lts.md)
 - 2022-10-06 [Node Weekly #457: Digging into dependencies with npm query](nodejs/2022-10-06-node-weekly-457-dependencies-with-npm-query.md)
+- 2022-09-13 [ES.next News: JavaScript trademark; Babel 7.19.0; Rome Tools 0.9.0; npm supply chain security; package scripts](nodejs/2022-09-13-esnext-news-javascript-trademark-babel-rome.md)
 - 2022-08-11 [Node Weekly #450: Native modules become 'built-ins'](nodejs/2022-08-11-node-weekly-450-native-modules-become-built-ins.md)
 - 2022-07-28 [Node Weekly #448: Using Rust to build Node modules](nodejs/2022-07-28-node-weekly-448-rust-to-build-node-modules.md)
 - 2022-06-02 [Node Weekly #440: util.parseArgs arrives in Node 18.3](nodejs/2022-06-02-node-weekly-440-util-parseargs-node-18-3.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
+- 2022-04-05 [ES.next News: TC39 meeting in March; new Node.js features; Locale-aware sorting; built-in test runner for Node.js; supply chain security](nodejs/2022-04-05-esnext-news-tc39-march-node-test-runner.md)
 - 2022-03-24 [Node Weekly #430: A collection of proficient Node.js dev practices](nodejs/2022-03-24-node-weekly-430-tao-of-node-practices.md)
 - 2022-03-17 [Node Weekly #429: Damage caused by package-based protest](nodejs/2022-03-17-node-weekly-429-peacenotwar-package-protest.md)
 - 2022-03-10 [Node Weekly #428: What hides in your node_modules?](nodejs/2022-03-10-node-weekly-428-inside-node-modules.md)
+- 2022-03-08 [ES.next News: MDN redesign; ShadowRealms; properties of primitives; controling Promise concurrency; detecting malicious npm packages](nodejs/2022-03-08-esnext-news-mdn-shadowrealms-promise-concurrency.md)
 - 2022-02-17 [Node Weekly #425: Express 5 now in beta](nodejs/2022-02-17-node-weekly-425-express-5-beta.md)
 - 2022-02-03 [Node Weekly #423: That's so fetch](nodejs/2022-02-03-node-weekly-423-fetch-comes-to-node.md)
+- 2022-02-01 [ES.next News: Deno in 2021; TC39 meeting in January; pipe operator; finding Node.js bottlenecks; npm package dependency trees](nodejs/2022-02-01-esnext-news-deno-2021-tc39-pipe-operator.md)
 - 2022-01-13 [Node Weekly #420: 📦 Broken packages](nodejs/2022-01-13-node-weekly-420-broken-npm-packages.md)
 - 2021-10-28 [Node Weekly #411: Node v16 goes LTS](nodejs/2021-10-28-node-weekly-411-node-v16-goes-lts.md)
 - 2021-05-27 [Node Weekly #390: Imagine Node running in the browser..](nodejs/2021-05-27-node-weekly-390-node-running-in-browser.md)
@@ -6486,6 +7253,7 @@
 - 2021-02-11 [Node Weekly #375: S3 + Lambda + Node = Easy video thumbnailing](nodejs/2021-02-11-node-weekly-375-s3-lambda-video-thumbnails.md)
 - 2020-12-03 [Node Weekly #367: Modern alternatives to Express.js](nodejs/2020-12-03-node-weekly-367-modern-alternatives-express.md)
 - 2020-10-08 [Node Weekly #359: Node 14.13.1 and 12.9.0 released](nodejs/2020-10-08-node-weekly-359-node-14-13-1-12-9-released.md)
+- 2020-02-11 [ES.next News: Using npm securely; JS bundler/minifier](nodejs/2020-02-11-esnext-news-npm-securely-esbuild.md)
 
 ## sycophancy
 
@@ -6546,6 +7314,37 @@
 - 2023-05-16 [ES.next News: ECMAScript 2023; analyze V8 performance; Rome v12.1.0](nodejs/2023-05-16-esnext-news-ecmascript-2023-v8-deopt.md)
 - 2023-03-28 [ES.next News: TC39 meeting March; esbuild v0.17.14; why package.json in Deno; `eslint-community` GitHub organization](nodejs/2023-03-28-esnext-news-tc39-march-deno-package-json.md)
 - 2023-02-07 [ES.next News: TC39 meeting January; Node v19.6.0; Vite 4.1.0; Go-like channels in JS; performance-optimizing ESLint](nodejs/2023-02-07-esnext-news-tc39-january-node-19-6.md)
+- 2022-12-06 [ES.next News: TC39 meeting November; ESLint v8.29.0; typing import statements; error handling; making libraries faster](nodejs/2022-12-06-esnext-news-tc39-november-eslint-modern-errors.md)
+- 2022-10-25 [ES.next News: ES proposal “Type Annotations”; ESLint v8.26.0; ESLint in practice; ViteConf 2022 videos; Nordic.js 2022 videos](nodejs/2022-10-25-esnext-news-type-annotations-eslint-viteconf.md)
+- 2022-09-20 [ES.next News: TC39 meeting](nodejs/2022-09-20-esnext-news-tc39-meeting.md)
+- 2022-06-14 [ES.next News: TC39 meeting in June; Rome Tools 0.6.0; aborting asynchronous tasks; querying node_modules](nodejs/2022-06-14-esnext-news-tc39-june-rome-abortcontroller.md)
+- 2022-04-05 [ES.next News: TC39 meeting in March; new Node.js features; Locale-aware sorting; built-in test runner for Node.js; supply chain security](nodejs/2022-04-05-esnext-news-tc39-march-node-test-runner.md)
+- 2022-02-01 [ES.next News: Deno in 2021; TC39 meeting in January; pipe operator; finding Node.js bottlenecks; npm package dependency trees](nodejs/2022-02-01-esnext-news-deno-2021-tc39-pipe-operator.md)
+- 2021-11-23 [ES.next News: Browser for ES proposals; ESLint 8.3.0; interview TC39er Jack Works](nodejs/2021-11-23-esnext-news-proposals-browser-eslint-8-3.md)
+- 2021-11-09 [ES.next News: V8 release v9.7; TC39 meeting in October; interview TC39er Nicolò Ribaudo](nodejs/2021-11-09-esnext-news-v8-9-7-tc39-october.md)
+- 2021-09-28 [ES.next News: Node.js 16.9.0; ES Module Shims 1.0.0; Rome written in Rust; run third-party scripts in web workers; TC39 meeting](nodejs/2021-09-28-esnext-news-node-16-9-rome-rust.md)
+- 2021-07-20 [ES.next News: JavaScript on WebAssembly; Node.js v16.5.0 with Web Streams; array method .at(); Vite frontend tooling; TC39…](nodejs/2021-07-20-esnext-news-javascript-webassembly-node-16-5.md)
+- 2021-06-15 [ES.next News: ES2021; Deno 1.11; Ryan Dahl on Deno; interview TC39er Tierney Cyren](nodejs/2021-06-15-esnext-news-es2021-deno-1-11-ryan-dahl.md)
+- 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+- 2021-04-27 [ES.next News: Node.js 16; alternative to Babel; non-JS-based JS tooling; TC39 meeting; Guy Bedford interview](nodejs/2021-04-27-esnext-news-node-16-sucrase-tooling.md)
+- 2021-03-16 [ES.next News: ECMAScript 2021; esbuild 0.9.0; TC39 meeting; this; side-channel attacks; data programming](nodejs/2021-03-16-esnext-news-es2021-esbuild-0-9-tc39.md)
+- 2021-02-02 [ES.next News: TC39 meeting; a callback pitfall; undefined vs. null](nodejs/2021-02-02-esnext-news-tc39-callback-pitfall-undefined-null.md)
+- 2021-01-19 [ES.next News: Build tool WMR; Snowpack v3.0; ESM for package maintainers; TC39 delegate Ujjwal Sharma](nodejs/2021-01-19-esnext-news-wmr-snowpack-3-esm.md)
+- 2020-09-29 [ES.next News: ES2021; JS objects in V8; Atomics.waitAsync(); TC39 meeting](nodejs/2020-09-29-esnext-news-es2021-v8-atomics-tc39.md)
+- 2020-06-16 [ES.next News: Modular JS toolchain; new in Node.js 12–14; TC39 terminology; interview with TC93er Chip Morningstar; Philipp Dunkel on the Temporal API](nodejs/2020-06-16-esnext-news-alfred-toolchain-node-12-14.md)
+- 2020-04-14 [ES.next News: Static type checker Hegel; SystemJS 6.3.0; webpack and monorepos; book “Crafting Interpreters”; TC39 Panel](nodejs/2020-04-14-esnext-news-hegel-systemjs-webpack-monorepos.md)
+- 2020-03-03 [ES.next News: JS toolchain Rome; AVA 3.4.0; JS Engine based on ES standard; Source maps in Node.js; interview with TC39 delegate J. Harband](nodejs/2020-03-03-esnext-news-rome-toolchain-ava-3-4.md)
+- 2020-01-21 [ES.next News: Mocha with ESM support; Babel 7.8.0; generators and iterators visualized; ECMAScript archives; pipeline operator; TC39 explained](nodejs/2020-01-21-esnext-news-mocha-esm-babel-7-8.md)
+- 2019-12-24 [ES.next News: State of JS survey; ES2020; V8 v8.0; RegExp match indices; file systems via JS; TC39: Yulia Startsev](nodejs/2019-12-24-esnext-news-state-of-js-es2020-v8-8.md)
+- 2019-12-17 [ES.next News: Programming text book in JS; optionally chained function calls; ES2020 features; V8 visualized; TC39: Danel Ehrenberg](nodejs/2019-12-17-esnext-news-sicp-js-optional-chaining-v8.md)
+- 2019-12-10 [ES.next News: Wasm becomes W3C Recommendation; new ES2020 features; Node.js 13.3.0; Node.js in 2020; off the main…](nodejs/2019-12-10-esnext-news-wasm-w3c-es2020-node-13-3.md)
+
+## tc39-proposals
+
+- 2021-01-12 [ES.next News: Import assertions; error handling in JS; V8 RegExp engine](nodejs/2021-01-12-esnext-news-import-assertions-error-handling.md)
+- 2020-09-08 [ES.next News: Underscore.js 1.11.0; decorators; shell via JS](nodejs/2020-09-08-esnext-news-underscore-decorators-shell-js.md)
+- 2020-09-01 [ES.next News: Logical assignment operators; Yarn 2.2; ESLint roadmap; Temporal API](nodejs/2020-09-01-esnext-news-logical-assignment-yarn-temporal.md)
+- 2020-04-06 [ES.next News: ES2020; Babel – records and tuples; understanding ES spec; WebAssembly without Emscripten; event sourcing](nodejs/2020-04-06-esnext-news-es2020-records-tuples.md)
 
 ## tdd
 
@@ -6595,6 +7394,14 @@
 ## telemetry
 
 - 2026-12-01 [How Your "Built for AI" Label Is Actually Screwing You Over.](backend-apis/2026-12-01-ipenewsletter-built-for-ai-label-agent-ready-apis.md)
+
+## temporal
+
+- 2021-06-29 [ES.next News: ES2021 officially standardized; Temporal date time API; asynchronous context tracking; using webpack with esbuild; canceling…](nodejs/2021-06-29-esnext-news-es2021-standard-temporal-async-context.md)
+- 2021-05-04 [ES.next News: Babel 7.14.0; Temporal API; future of Node.js; optimizing JS via compilation; cloning objects; parseInt() puzzle](nodejs/2021-05-04-esnext-news-babel-7-14-temporal-node-future.md)
+- 2020-09-01 [ES.next News: Logical assignment operators; Yarn 2.2; ESLint roadmap; Temporal API](nodejs/2020-09-01-esnext-news-logical-assignment-yarn-temporal.md)
+- 2020-06-30 [ES.next News: GitHub Super Linter; OpenJS World videos; ESM in Node.js; date time API “Temporal”; JS evolution](nodejs/2020-06-30-esnext-news-github-super-linter-temporal.md)
+- 2020-06-16 [ES.next News: Modular JS toolchain; new in Node.js 12–14; TC39 terminology; interview with TC93er Chip Morningstar; Philipp Dunkel on the Temporal API](nodejs/2020-06-16-esnext-news-alfred-toolchain-node-12-14.md)
 
 ## temporal-api
 
@@ -6688,8 +7495,11 @@
 - 2022-12-15 [Node Weekly #467: The best of Node Weekly in 2022](nodejs/2022-12-15-node-weekly-467-best-of-node-weekly-2022.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
 - 2022-11-24 [Node Weekly #464: An npm package naming pitfall](nodejs/2022-11-24-node-weekly-464-npm-package-naming-pitfall.md)
+- 2022-11-22 [ES.next News: Deno 1.28; Node v19.1.0; ESLint v8.28.0; Jest; Lerna](nodejs/2022-11-22-esnext-news-deno-1-28-node-19-1-jest.md)
 - 2022-09-22 [Node Weekly #455: The Node testing framework we were sleeping on](nodejs/2022-09-22-node-weekly-455-node-testing-framework-sleeping.md)
+- 2022-06-07 [ES.next News: Node v18.3.0; logging and error handling; monorepos; Node.js testing; Wasm in JS ecosystem](nodejs/2022-06-07-esnext-news-node-18-3-parseargs-japa.md)
 - 2022-05-05 [Node Weekly #436: Node's new CLI test runner](nodejs/2022-05-05-node-weekly-436-node-cli-test-runner.md)
+- 2022-04-26 [ES.next News: Deno 1.21; Node.js 18; interview about Node.js 18; Parcel v2.5.0; faster class instantiation in V8; Test Anything Protocol (TAP) v14](nodejs/2022-04-26-esnext-news-deno-1-21-node-18-tap-14.md)
 - 2022-04-07 [Node Weekly #432: The one with the epic code and tools section](nodejs/2022-04-07-node-weekly-432-epic-code-and-tools.md)
 - 2021-12-23 [Node Weekly #419: Looking back at Node.js in 2021](nodejs/2021-12-23-node-weekly-419-looking-back-nodejs-2021.md)
 - 2021-10-07 [Node Weekly #408: Is Node really 'hated'?](nodejs/2021-10-07-node-weekly-408-is-node-really-hated.md)
@@ -6700,6 +7510,10 @@
 - 2020-10-29 [Node Weekly #362: 'Node.js 15 makes 7 of my packages obsolete. This is a good thing.'](nodejs/2020-10-29-node-weekly-362-node-15-packages-obsolete.md)
 - 2020-10-08 [Node Weekly #359: Node 14.13.1 and 12.9.0 released](nodejs/2020-10-08-node-weekly-359-node-14-13-1-12-9-released.md)
 - 2020-10-01 [Node Weekly #358: Named exports from CommonJS modules](nodejs/2020-10-01-node-weekly-358-named-exports-commonjs-modules.md)
+- 2020-05-22 [ES.next News: ESLint v7.0.0; npm v7; mocking ES modules; zero-configuration bundler; Snowpack](nodejs/2020-05-22-esnext-news-eslint-7-npm-7-mocking-esm.md)
+- 2020-03-03 [ES.next News: JS toolchain Rome; AVA 3.4.0; JS Engine based on ES standard; Source maps in Node.js; interview with TC39 delegate J. Harband](nodejs/2020-03-03-esnext-news-rome-toolchain-ava-3-4.md)
+- 2020-01-28 [ES.next News: Yarn 2; Node.js 13.7.0; AVA 3; class-based enum pattern; future of Babel’s preset-env](nodejs/2020-01-28-esnext-news-yarn-2-node-13-7-ava.md)
+- 2020-01-21 [ES.next News: Mocha with ESM support; Babel 7.8.0; generators and iterators visualized; ECMAScript archives; pipeline operator; TC39 explained](nodejs/2020-01-21-esnext-news-mocha-esm-babel-7-8.md)
 
 ## thread-pools
 
@@ -6832,9 +7646,17 @@
 - 2026-10-28 [Bytes: TypeScript Can Read Your Weird Files](nodejs/2026-10-28-bytes-533-typescript-content-mappers.md)
 - 2026-10-27 [Engineering vs. Vibe-Coding: Where to Spend Your Budget](llm-usage/2026-10-27-ipenewsletter-engineering-vs-vibe-coding-budget.md)
 - 2026-10-23 [30 Git Commands Every Engineer Should Know (And the Mental Model Behind Them)](devops-observability/2026-10-23-designgurus-30-git-commands-mental-model.md)
+- 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
+- 2021-03-23 [ES.next News: V8 v9.0; error cause; immaturity of JS tools](nodejs/2021-03-23-esnext-news-v8-9-error-cause.md)
+- 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
+
+## tooling-releases
+
+- 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
 
 ## top-level-await
 
+- 2022-06-28 [ES.next News: ECMAScript 2022; block statements; void 0](nodejs/2022-06-28-esnext-news-ecmascript-2022-block-statements.md)
 - 2020-08-13 [Node Weekly #351: EventTarget in Node, Node 14.8, and node-cron](nodejs/2020-08-13-node-weekly-351-eventtarget-node-14-8-cron.md)
 
 ## tracing
@@ -6888,6 +7710,11 @@
 - 2026-11-16 [How DNS Actually Resolves a Name](backend-apis/2026-11-16-thecodinggopher-how-dns-resolves-a-name.md)
 - 2026-10-19 [The Story Behind Creating DNS | Paul Mockapetris](backend-apis/2026-10-19-ryanlpeterman-story-behind-creating-dns.md)
 
+## turbopack
+
+- 2022-11-08 [ES.next News: Turbopack vs. Vite; ESLint v8.27.0](nodejs/2022-11-08-esnext-news-turbopack-vs-vite-eslint.md)
+- 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
+
 ## two-factor-auth
 
 - 2021-12-09 [Node Weekly #417: Security](nodejs/2021-12-09-node-weekly-417-security.md)
@@ -6895,6 +7722,14 @@
 ## two-phase-commit
 
 - 2026-12-03 [Day 193: Cross-Partition Transactions](system-design/2026-12-03-sdcourse-cross-partition-transactions.md)
+
+## type-annotations
+
+- 2022-10-25 [ES.next News: ES proposal “Type Annotations”; ESLint v8.26.0; ESLint in practice; ViteConf 2022 videos; Nordic.js 2022 videos](nodejs/2022-10-25-esnext-news-type-annotations-eslint-viteconf.md)
+
+## type-checking
+
+- 2020-04-14 [ES.next News: Static type checker Hegel; SystemJS 6.3.0; webpack and monorepos; book “Crafting Interpreters”; TC39 Panel](nodejs/2020-04-14-esnext-news-hegel-systemjs-webpack-monorepos.md)
 
 ## type-stripping
 
@@ -6963,12 +7798,19 @@
 - 2022-10-13 [Node Weekly #458: ✂️ Cutting away the unused parts of your project](nodejs/2022-10-13-node-weekly-458-cutting-unused-parts-project.md)
 - 2022-09-29 [Node Weekly #456: Keep calm and carry on (using Node)](nodejs/2022-09-29-node-weekly-456-keep-calm-carry-on-node.md)
 - 2022-05-26 [Node Weekly #439: TypeScript 4.7 supports ES modules in Node.js](nodejs/2022-05-26-node-weekly-439-typescript-4-7-esm.md)
+- 2022-05-24 [ES.next News: Babel 7.18.0; ESLint v8.16.0; Deno 1.22; JavaScript MIME type; property paths](nodejs/2022-05-24-esnext-news-babel-eslint-deno-mime-type.md)
+- 2022-04-19 [ES.next News: Prefix-only Node.js core modules; new Array methods; JS runtime for WebAssembly; Types as comments](nodejs/2022-04-19-esnext-news-node-prefix-only-modules-javy.md)
+- 2022-03-15 [ES.next News: Type annotations; WebGPU; npm package `-`; console-based debugging; name clashes with proposed features](nodejs/2022-03-15-esnext-news-type-annotations-webgpu-npm.md)
 - 2021-11-18 [Node Weekly #414: A major npm registry vulnerability](nodejs/2021-11-18-node-weekly-414-major-npm-registry-vulnerability.md)
 - 2021-10-07 [Node Weekly #408: Is Node really 'hated'?](nodejs/2021-10-07-node-weekly-408-is-node-really-hated.md)
 - 2021-05-27 [Node Weekly #390: Imagine Node running in the browser..](nodejs/2021-05-27-node-weekly-390-node-running-in-browser.md)
 - 2021-01-14 [Node Weekly #371: Best practices for using Node with Docker](nodejs/2021-01-14-node-weekly-371-node-docker-best-practices.md)
 - 2020-10-08 [Node Weekly #359: Node 14.13.1 and 12.9.0 released](nodejs/2020-10-08-node-weekly-359-node-14-13-1-12-9-released.md)
 - 2020-08-20 [Node Weekly #352: npm v7 Series now in beta](nodejs/2020-08-20-node-weekly-352-npm-v7-series-beta.md)
+- 2020-05-19 [ES.next News: TypeScript 3.9; JS benchmarking; ESM wrappers for CommonJS; verbose regular expressions; decompiling WASM; interview with Myles Borins](nodejs/2020-05-19-esnext-news-typescript-3-9-esm-wrappers.md)
+- 2020-02-25 [ES.next News: TypeScript 3.8; plans for ESLint 7.0.0; JavaScript Internationalization API; immutability; videos of Wasm Summit](nodejs/2020-02-25-esnext-news-typescript-3-8-eslint-7.md)
+- 2019-12-03 [ES.next News: Manipulation abstract syntax; made with WebAssembly; flow2typescript](nodejs/2019-12-03-esnext-news-ast-webassembly-flow2typescript.md)
+- 2019-11-12 [ES.next News: Babel 7.7.0; TypeScript 3.7; String.prototype.replaceAll(); ES2020 parser; licenses of npm sub-dependencies](nodejs/2019-11-12-esnext-news-babel-typescript-replaceall.md)
 
 ## typescript-esm
 
@@ -6988,6 +7830,10 @@
 
 - 2020-10-22 [Node Weekly #361: Node 15 released - what you need to know](nodejs/2020-10-22-node-weekly-361-node-15-released.md)
 - 2020-09-24 [Node Weekly #357: A round up of Node ORM and query builder options](nodejs/2020-09-24-node-weekly-357-node-orm-query-builders.md)
+
+## unicode
+
+- 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
 
 ## url-parsing
 
@@ -7026,11 +7872,31 @@
 - 2023-05-16 [ES.next News: ECMAScript 2023; analyze V8 performance; Rome v12.1.0](nodejs/2023-05-16-esnext-news-ecmascript-2023-v8-deopt.md)
 - 2023-03-14 [ES.next News: All ES2020+ features; new Rust-based JS bundler; making let/const faster](nodejs/2023-03-14-esnext-news-es2020-features-rspack-let-const.md)
 - 2022-04-28 [Node Weekly #435: Now Node 16 gets the Fetch API too](nodejs/2022-04-28-node-weekly-435-node-16-gets-fetch.md)
+- 2022-04-26 [ES.next News: Deno 1.21; Node.js 18; interview about Node.js 18; Parcel v2.5.0; faster class instantiation in V8; Test Anything Protocol (TAP) v14](nodejs/2022-04-26-esnext-news-deno-1-21-node-18-tap-14.md)
+- 2021-11-09 [ES.next News: V8 release v9.7; TC39 meeting in October; interview TC39er Nicolò Ribaudo](nodejs/2021-11-09-esnext-news-v8-9-7-tc39-october.md)
 - 2021-08-12 [Node Weekly #401: Security releases all round](nodejs/2021-08-12-node-weekly-401-security-releases-all-round.md)
 - 2021-06-03 [Node Weekly #391: RIP Node 15, we hardly knew ye..](nodejs/2021-06-03-node-weekly-391-rip-node-15.md)
+- 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+- 2021-05-18 [ES.next News: TC39 meeting; V8 v9.1; Prettier 2.3; Deno 1.10; dependency managers; funding Babel](nodejs/2021-05-18-esnext-news-v8-9-1-prettier-2-3-deno-1-10.md)
+- 2021-04-27 [ES.next News: Node.js 16; alternative to Babel; non-JS-based JS tooling; TC39 meeting; Guy Bedford interview](nodejs/2021-04-27-esnext-news-node-16-sucrase-tooling.md)
 - 2021-04-22 [Node Weekly #385: Node 16 released](nodejs/2021-04-22-node-weekly-385-node-16-released.md)
+- 2021-04-06 [ES.next News: Class static initializer blocks; arrays in V8; Math.random() in V8](nodejs/2021-04-06-esnext-news-static-blocks-v8-arrays.md)
+- 2021-03-23 [ES.next News: V8 v9.0; error cause; immaturity of JS tools](nodejs/2021-03-23-esnext-news-v8-9-error-cause.md)
+- 2021-03-09 [ES.next News: Import maps; shorter V8 release cycle; Kataw tool chain for JS and TS; loops and async/await; front-end bundlers; Test262](nodejs/2021-03-09-esnext-news-import-maps-v8-release-kataw.md)
+- 2021-02-23 [ES.next News: Open Web Docs; environment variables; AbortController; memory leaks; super property access in V8](nodejs/2021-02-23-esnext-news-open-web-docs-env-abortcontroller.md)
 - 2021-02-18 [Node Weekly #376: An interview with Ryan Dahl](nodejs/2021-02-18-node-weekly-376-interview-with-ryan-dahl.md)
+- 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
+- 2021-02-09 [ES.next News: JS minification benchmarks; multi-processing library Parallel.js; ES2021 edition of “Impatient JS”; ESM in Node.js; npm 7; V8 v8.9](nodejs/2021-02-09-esnext-news-minification-benchmarks-npm-7.md)
+- 2021-01-12 [ES.next News: Import assertions; error handling in JS; V8 RegExp engine](nodejs/2021-01-12-esnext-news-import-assertions-error-handling.md)
+- 2020-11-10 [ES.next News: Node.js 15.1.0; V8 performance; GraphQL Federation; JS operator reference; Worker Thread pooling](nodejs/2020-11-10-esnext-news-node-15-1-v8-graphql.md)
+- 2020-10-27 [ES.next News: Node.js 15.0.0; MDN Web Docs; JS-based Lisp](nodejs/2020-10-27-esnext-news-node-15-mdn-lisp.md)
+- 2020-09-29 [ES.next News: ES2021; JS objects in V8; Atomics.waitAsync(); TC39 meeting](nodejs/2020-09-29-esnext-news-es2021-v8-atomics-tc39.md)
 - 2020-07-23 [Node Weekly #348: Node 14.6.0, V8 8.5, and Microsoft's new Node course](nodejs/2020-07-23-node-weekly-348-node-14-6-v8-8-5.md)
+- 2020-07-07 [ES.next News: Bundler comparison; RxJS; JS parser; V8 release v8.4; open-source projects](nodejs/2020-07-07-esnext-news-bundler-comparison-rxjs-v8-8-4.md)
+- 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
+- 2020-03-31 [ES.next News: Grunt 1.1.0; pointer compression in V8; AST, uses, tooling](nodejs/2020-03-31-esnext-news-grunt-1-1-v8-pointer-compression.md)
+- 2019-12-24 [ES.next News: State of JS survey; ES2020; V8 v8.0; RegExp match indices; file systems via JS; TC39: Yulia Startsev](nodejs/2019-12-24-esnext-news-state-of-js-es2020-v8-8.md)
+- 2019-12-17 [ES.next News: Programming text book in JS; optionally chained function calls; ES2020 features; V8 visualized; TC39: Danel Ehrenberg](nodejs/2019-12-17-esnext-news-sicp-js-optional-chaining-v8.md)
 
 ## vacuum
 
@@ -7086,6 +7952,7 @@
 
 - 2024-05-07 [Node Weekly #531: Node 22.1, now with even more performance](nodejs/2024-05-07-node-weekly-531-node-22-1-more-performance.md)
 - 2021-12-16 [Node Weekly #418: Shell scripting in Node with zx](nodejs/2021-12-16-node-weekly-418-shell-scripting-node-zx.md)
+- 2020-10-06 [ES.next News: Node v14.13.0; JS parser/compiler in Rust; limiting Promise parallelism; managing Node.js; JS linter in Rust; JS/TS runtime in Go](nodejs/2020-10-06-esnext-news-node-14-13-rust-tools.md)
 
 ## versioning
 
@@ -7113,6 +7980,9 @@
 - 2023-04-11 [ES.next News: Import map management tool; Vite 4.3 performance; set operations via bigints](nodejs/2023-04-11-esnext-news-import-map-tool-vite-bigints.md)
 - 2023-03-21 [ES.next News: Safe npm install; Vite 4.2.0; Turbowatch (Nodemon alternative); Node.js permission model; optimizing npm scripts](nodejs/2023-03-21-esnext-news-safe-npm-permission-model.md)
 - 2023-02-07 [ES.next News: TC39 meeting January; Node v19.6.0; Vite 4.1.0; Go-like channels in JS; performance-optimizing ESLint](nodejs/2023-02-07-esnext-news-tc39-january-node-19-6.md)
+- 2022-12-13 [ES.next News: Npm code explorer; Vite 4.0; Rome v11; ES proposal “iterator helpers”; new Ecma members](nodejs/2022-12-13-esnext-news-npm-code-explorer-vite-4.md)
+- 2022-11-08 [ES.next News: Turbopack vs. Vite; ESLint v8.27.0](nodejs/2022-11-08-esnext-news-turbopack-vs-vite-eslint.md)
+- 2022-02-15 [ES.next News: Node.js 17.5.0; Vite 2.8.0; web APIs in Deno](nodejs/2022-02-15-esnext-news-node-17-5-vite-deno-web-apis.md)
 
 ## vllm
 
@@ -7172,6 +8042,7 @@
 ## watch-mode
 
 - 2022-10-20 [Node Weekly #459: Node 19 released](nodejs/2022-10-20-node-weekly-459-node-19-released.md)
+- 2022-10-18 [ES.next News: Node v18.11.0; Rollup 3; Lerna v6; nvm v0.39.2; pnpm](nodejs/2022-10-18-esnext-news-node-18-11-rollup-3-lerna.md)
 
 ## weak-references
 
@@ -7193,6 +8064,10 @@
 - 2020-12-03 [Node Weekly #367: Modern alternatives to Express.js](nodejs/2020-12-03-node-weekly-367-modern-alternatives-express.md)
 - 2020-09-24 [Node Weekly #357: A round up of Node ORM and query builder options](nodejs/2020-09-24-node-weekly-357-node-orm-query-builders.md)
 
+## web-performance
+
+- 2020-11-17 [ES.next News: DivOps; faster SpiderMonkey engine; Resource Timing API](nodejs/2020-11-17-esnext-news-divops-spidermonkey-resource-timing.md)
+
 ## web-pki
 
 - 2026-10-29 [DEV Community: I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔 | DEV Digest](nodejs/2026-10-29-devto-dev-digest-typescript-validation-libraries.md)
@@ -7205,16 +8080,25 @@
 - 2022-05-19 [Node Weekly #438: Node 16 LTS now on AWS Lambda](nodejs/2022-05-19-node-weekly-438-node-16-on-aws-lambda.md)
 - 2021-09-09 [Node Weekly #404: Node gets a built-in package manager manager (not a typo)](nodejs/2021-09-09-node-weekly-404-built-in-package-manager-manager.md)
 
+## web-standards
+
+- 2022-05-17 [ES.next News: Community Group for non-browser JS platforms; universal JavaScript; JavaScript containers; Jest joins OpenJS Foundation; esbuild](nodejs/2022-05-17-esnext-news-wintercg-universal-js-jest.md)
+
 ## web-streams
 
 - 2022-06-23 [Node Weekly #443: Node.js in the stream.](nodejs/2022-06-23-node-weekly-443-web-streams-in-node.md)
+- 2022-06-21 [ES.next News: Prettier 2.7; Deno 1.23; web streams; block statements; statically transform module specifiers](nodejs/2022-06-21-esnext-news-prettier-deno-web-streams.md)
 - 2021-10-07 [Node Weekly #408: Is Node really 'hated'?](nodejs/2021-10-07-node-weekly-408-is-node-really-hated.md)
+- 2021-10-05 [ES.next News: Vite 2.6.0; web streams; Retool](nodejs/2021-10-05-esnext-news-vite-2-6-web-streams.md)
+- 2021-07-20 [ES.next News: JavaScript on WebAssembly; Node.js v16.5.0 with Web Streams; array method .at(); Vite frontend tooling; TC39…](nodejs/2021-07-20-esnext-news-javascript-webassembly-node-16-5.md)
 - 2021-07-15 [Node Weekly #397: The Web Streams API comes to Node](nodejs/2021-07-15-node-weekly-397-web-streams-api-node.md)
 
 ## web-workers
 
 - 2023-03-07 [ES.next News: Lodash replacements; loading modules into web workers; types for JSON; import maps](nodejs/2023-03-07-esnext-news-lodash-replacements-import-maps.md)
 - 2022-06-30 [Node Weekly #444: Should Node.js support Web Workers?](nodejs/2022-06-30-node-weekly-444-node-support-web-workers.md)
+- 2021-07-06 [ES.next News: ESLint v7.30.0; ESM preloading & integrity; Web Workers in 2021; Object.hasOwn(); checking for private fields;…](nodejs/2021-07-06-esnext-news-eslint-esm-preloading-web-workers.md)
+- 2020-03-24 [ES.next News: Prettier 2.0; Babel 7.9.0; run module in worker; JS regular expression implementation; JS parser; ESNEXT online conference](nodejs/2020-03-24-esnext-news-prettier-2-babel-7-9.md)
 
 ## webassembly
 
@@ -7224,7 +8108,24 @@
 - 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
 - 2023-05-02 [ES.next News: JS on Wasm; Deno 1.33; custom Node.js test reporter](nodejs/2023-05-02-esnext-news-js-wasm-deno-test-reporter.md)
 - 2022-11-17 [Node Weekly #463: Now npm fans can walk the Deno-saur](nodejs/2022-11-17-node-weekly-463-npm-fans-walk-deno-saur.md)
+- 2022-10-04 [ES.next News: Deno 1.26; JS → C++ → WebAssembly; name-importing from CommonJS](nodejs/2022-10-04-esnext-news-deno-1-26-commonjs-imports.md)
+- 2022-06-07 [ES.next News: Node v18.3.0; logging and error handling; monorepos; Node.js testing; Wasm in JS ecosystem](nodejs/2022-06-07-esnext-news-node-18-3-parseargs-japa.md)
+- 2022-04-19 [ES.next News: Prefix-only Node.js core modules; new Array methods; JS runtime for WebAssembly; Types as comments](nodejs/2022-04-19-esnext-news-node-prefix-only-modules-javy.md)
+- 2021-07-20 [ES.next News: JavaScript on WebAssembly; Node.js v16.5.0 with Web Streams; array method .at(); Vite frontend tooling; TC39…](nodejs/2021-07-20-esnext-news-javascript-webassembly-node-16-5.md)
+- 2021-06-08 [ES.next News: OpenJS World talks; running JS on WebAssembly; promises & Node.js performance; implementing private fields; webpack…](nodejs/2021-06-08-esnext-news-openjs-world-js-on-wasm.md)
 - 2021-05-27 [Node Weekly #390: Imagine Node running in the browser..](nodejs/2021-05-27-node-weekly-390-node-running-in-browser.md)
+- 2021-04-20 [ES.next News: WebAssembly vs. JS; private brand checks; classes are more than syntactic sugar](nodejs/2021-04-20-esnext-news-webassembly-private-brand-checks.md)
+- 2020-10-20 [ES.next News: Npm v7.0.0; Babel 7.12.0; dead code elimination; JS library via Rust/Wasm; distributed data](nodejs/2020-10-20-esnext-news-npm-7-babel-7-12.md)
+- 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
+- 2020-05-19 [ES.next News: TypeScript 3.9; JS benchmarking; ESM wrappers for CommonJS; verbose regular expressions; decompiling WASM; interview with Myles Borins](nodejs/2020-05-19-esnext-news-typescript-3-9-esm-wrappers.md)
+- 2020-04-06 [ES.next News: ES2020; Babel – records and tuples; understanding ES spec; WebAssembly without Emscripten; event sourcing](nodejs/2020-04-06-esnext-news-es2020-records-tuples.md)
+- 2020-02-25 [ES.next News: TypeScript 3.8; plans for ESLint 7.0.0; JavaScript Internationalization API; immutability; videos of Wasm Summit](nodejs/2020-02-25-esnext-news-typescript-3-8-eslint-7.md)
+- 2020-02-04 [ES.next News: JS in 2020; npm unpublish policy; guide to ES spec; WebAssembly SIMD; JS dates](nodejs/2020-02-04-esnext-news-js-2020-npm-unpublish-policy.md)
+- 2020-01-14 [ES.next News: Developing without bundling; Immer 5.2.1; sizes of npm dependencies; overview of JS build tools; WebAssembly…](nodejs/2020-01-14-esnext-news-developing-without-bundling-immer.md)
+- 2019-12-10 [ES.next News: Wasm becomes W3C Recommendation; new ES2020 features; Node.js 13.3.0; Node.js in 2020; off the main…](nodejs/2019-12-10-esnext-news-wasm-w3c-es2020-node-13-3.md)
+- 2019-12-03 [ES.next News: Manipulation abstract syntax; made with WebAssembly; flow2typescript](nodejs/2019-12-03-esnext-news-ast-webassembly-flow2typescript.md)
+- 2019-11-26 [ES.next News: Node.js 13.2.0; ESLint v6.7.0; Pika package registry; fixing module specifiers; standalone WebAssembly binaries](nodejs/2019-11-26-esnext-news-node-13-2-esm-eslint-pika.md)
+- 2019-11-19 [ES.next News: Prettier 1.19; new Babel preset; Bytecode Alliance (WebAssembly); 2 new npm features; network information API; modern WebAssembly](nodejs/2019-11-19-esnext-news-prettier-babel-preset-bytecode-alliance.md)
 
 ## webcontainers
 
@@ -7233,6 +8134,8 @@
 ## webgpu
 
 - 2023-05-09 [ES.next News: WebGPU in Chrome 113; ESLint v8.40.0; Node v20.1.0; npm package signatures; Nx 16](nodejs/2023-05-09-esnext-news-webgpu-node-20-1-npm-signatures.md)
+- 2022-03-15 [ES.next News: Type annotations; WebGPU; npm package `-`; console-based debugging; name clashes with proposed features](nodejs/2022-03-15-esnext-news-type-annotations-webgpu-npm.md)
+- 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
 
 ## webhooks
 
@@ -7247,7 +8150,11 @@
 
 ## webpack
 
+- 2021-06-08 [ES.next News: OpenJS World talks; running JS on WebAssembly; promises & Node.js performance; implementing private fields; webpack…](nodejs/2021-06-08-esnext-news-openjs-world-js-on-wasm.md)
 - 2020-10-15 [Node Weekly #360: npm 7.0 released (and a webpack 5 headache)](nodejs/2020-10-15-node-weekly-360-npm-7-webpack-5-headache.md)
+- 2020-10-13 [ES.next News: Webpack v5; status of Immutable.js; JS tools in Rust etc.; full-screen npm CLI; faster ESM-based building; documentation](nodejs/2020-10-13-esnext-news-webpack-5-immutable-js-tools.md)
+- 2020-04-14 [ES.next News: Static type checker Hegel; SystemJS 6.3.0; webpack and monorepos; book “Crafting Interpreters”; TC39 Panel](nodejs/2020-04-14-esnext-news-hegel-systemjs-webpack-monorepos.md)
+- 2020-03-10 [ES.next News: Webpack 5 module federation; linter for package.json; Node.js 13.10.1; Rollup 2.0.0; Immer 6.0](nodejs/2020-03-10-esnext-news-webpack-5-module-federation.md)
 
 ## websockets
 
@@ -7273,6 +8180,7 @@
 
 ## wintercg
 
+- 2022-05-17 [ES.next News: Community Group for non-browser JS platforms; universal JavaScript; JavaScript containers; Jest joins OpenJS Foundation; esbuild](nodejs/2022-05-17-esnext-news-wintercg-universal-js-jest.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
 
 ## worker-threads
@@ -7294,6 +8202,7 @@
 - 2021-07-29 [Node Weekly #399: Using Google Drive as a CMS?](nodejs/2021-07-29-node-weekly-399-google-drive-as-cms.md)
 - 2021-07-01 [Node Weekly #395: A little look back..](nodejs/2021-07-01-node-weekly-395-little-look-back.md)
 - 2021-03-25 [Node Weekly #381: A Node ORM roundup](nodejs/2021-03-25-node-weekly-381-node-orm-roundup.md)
+- 2020-11-10 [ES.next News: Node.js 15.1.0; V8 performance; GraphQL Federation; JS operator reference; Worker Thread pooling](nodejs/2020-11-10-esnext-news-node-15-1-v8-graphql.md)
 
 ## workflows
 
@@ -7301,6 +8210,10 @@
 - 2026-12-03 [My Playbook to Turn One Repetitive Task Into Your First AI Agent (Steal These 4 Prompts)](llm-usage/2026-12-03-abhijayvuyyuru-repetitive-task-into-ai-agent.md)
 - 2026-11-25 [Durable execution for AI agents](ai-engineering/2026-11-25-refactoring-durable-execution-for-ai-agents.md)
 - 2026-10-27 [Issue #146 - Build Your First AI Workflow with Claude Code](llm-usage/2026-10-27-mlpills-first-ai-workflow-claude-code.md)
+
+## workspaces
+
+- 2020-11-30 [ES.next News: Npm workspaces; arbitrary-precision math](nodejs/2020-11-30-esnext-news-npm-workspaces-arbitrary-precision.md)
 
 ## world-models
 
@@ -7315,7 +8228,10 @@
 ## yarn
 
 - 2023-10-24 [Node Weekly #507: Taking Node to the JVM](nodejs/2023-10-24-node-weekly-507-taking-node-to-jvm.md)
+- 2022-02-22 [ES.next News: “State of JS 2021” survey; Yarn 3.2; Deno 1.19; wrapper objects; JS—Node.js vs. browsers](nodejs/2022-02-22-esnext-news-state-of-js-yarn-deno.md)
 - 2021-04-15 [Node Weekly #384: Should Yarn get included with Node?](nodejs/2021-04-15-node-weekly-384-yarn-included-with-node.md)
+- 2020-09-01 [ES.next News: Logical assignment operators; Yarn 2.2; ESLint roadmap; Temporal API](nodejs/2020-09-01-esnext-news-logical-assignment-yarn-temporal.md)
+- 2020-07-14 [ES.next News: Yarn 2.1; from CJS to UMD + ESM](nodejs/2020-07-14-esnext-news-yarn-2-1-cjs-umd-esm.md)
 
 ## year-in-review
 
