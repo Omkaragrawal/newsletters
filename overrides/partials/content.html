@@ -1,0 +1,46 @@
+{#-
+  Copy of Material's partials/content.html with a header card for notes.
+  A note is any page whose frontmatter has source, date and topic.
+-#}
+{% include "partials/tags.html" %}
+{% include "partials/actions.html" %}
+{% set meta = page.meta or {} %}
+{% set is_note = meta.source and meta.date and meta.topic %}
+{% if "<h1" not in page.content %}
+  <h1>{{ page.title | d(config.site_name, true)}}</h1>
+{% endif %}
+{% if is_note %}
+  {% set topics = config.extra.topics or {} %}
+  <div class="nb-note-meta">
+    <div class="nb-note-meta__line">
+      <span class="nb-note-meta__source">{{ meta.source }}</span>
+      <span class="nb-note-meta__dot" aria-hidden="true">·</span>
+      <time datetime="{{ meta.date }}">{{ meta.date }}</time>
+      <span class="nb-note-meta__dot" aria-hidden="true">·</span>
+      <a class="nb-chip nb-chip--topic" href="{{ (meta.topic ~ '/') | url }}">{{ topics[meta.topic] | d(meta.topic) }}</a>
+    </div>
+    {% if meta.tags %}
+      <div class="nb-note-meta__tags">
+        {% for tag in meta.tags %}
+          <a class="nb-chip" href="{{ 'tags/' | url }}#{{ tag }}">#{{ tag }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+    <div class="nb-note-meta__actions">
+      {% if meta.link %}
+        <a class="md-button md-button--primary nb-btn" href="{{ meta.link }}" target="_blank" rel="noopener">Read the original issue</a>
+      {% endif %}
+      {% if meta.gmail_thread %}
+        <a class="md-button nb-btn" href="https://mail.google.com/mail/u/0/#all/{{ meta.gmail_thread }}" target="_blank" rel="noopener">Open the email</a>
+      {% endif %}
+    </div>
+  </div>
+  <div class="nb-note">
+    {{ page.content }}
+  </div>
+{% else %}
+  {{ page.content }}
+{% endif %}
+{% include "partials/source-file.html" %}
+{% include "partials/feedback.html" %}
+{% include "partials/comments.html" %}

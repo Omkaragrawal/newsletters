@@ -1,23 +1,127 @@
 site_name: Newsletter knowledge base
+site_description: Notes from tech newsletters on Node.js, backend, Kafka, Kubernetes, cloud, system design and LLMs, filed by topic and searchable.
 site_url: https://learn.omkaragrawal.dev/
+repo_url: https://github.com/Omkaragrawal/newsletters
+repo_name: Omkaragrawal/newsletters
+edit_uri: edit/main/docs/
 docs_dir: docs
+copyright: Notes written from newsletters for personal learning. Links go to the original issues.
+
 theme:
   name: material
+  custom_dir: overrides
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+  icon:
+    repo: fontawesome/brands/github
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to system preference
   features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
     - navigation.sections
     - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
     - search.suggest
     - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tooltips
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+  # Short names for the topic folders, used by the note header (overrides/partials/content.html).
+  topics:
+    nodejs: Node.js
+    kafka-messaging: Kafka & messaging
+    kubernetes: Kubernetes
+    docker-containers: Docker & containers
+    cloud-aws: Cloud & AWS
+    devops-observability: DevOps & observability
+    system-design: System design
+    architecture: Architecture
+    databases: Databases
+    backend-apis: Backend & APIs
+    security: Security
+    ai-engineering: AI engineering
+    llm-usage: Using LLMs better
+    ml-fundamentals: ML fundamentals
+    engineering-career: Career & leadership
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Omkaragrawal/newsletters
+
 plugins:
   - search
+
 markdown_extensions:
+  - abbr
+  - admonition
   - attr_list
+  - def_list
+  - md_in_html
   - tables
   - toc:
       permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
 nav:
   - Home: index.md
   - Reading queue: reading.md
+  - Topics:
+      - Node.js: nodejs/index.md
+      - Backend & APIs: backend-apis/index.md
+      - Kafka & messaging: kafka-messaging/index.md
+      - Databases: databases/index.md
+      - System design: system-design/index.md
+      - Architecture: architecture/index.md
+      - Kubernetes: kubernetes/index.md
+      - Docker & containers: docker-containers/index.md
+      - Cloud & AWS: cloud-aws/index.md
+      - DevOps & observability: devops-observability/index.md
+      - Security: security/index.md
+      - Using LLMs better: llm-usage/index.md
+      - AI engineering: ai-engineering/index.md
+      - ML fundamentals: ml-fundamentals/index.md
+      - Career & leadership: engineering-career/index.md
   - Concepts:
       - concepts/index.md
       - Node.js: concepts/nodejs.md
@@ -34,24 +138,10 @@ nav:
       - Using LLMs better: concepts/llm-usage.md
       - AI engineering: concepts/ai-engineering.md
       - ML fundamentals: concepts/ml-fundamentals.md
-      - Engineering career: concepts/engineering-career.md
+      - Career & leadership: concepts/engineering-career.md
   - Packages & tools: packages/index.md
-  - By date: by-date.md
-  - Tags: tags.md
-  - Node.js: nodejs/index.md
-  - Kafka & messaging: kafka-messaging/index.md
-  - Kubernetes: kubernetes/index.md
-  - Docker & containers: docker-containers/index.md
-  - Cloud & AWS: cloud-aws/index.md
-  - DevOps & observability: devops-observability/index.md
-  - System design: system-design/index.md
-  - Architecture: architecture/index.md
-  - Databases: databases/index.md
-  - Backend & APIs: backend-apis/index.md
-  - Security: security/index.md
-  - AI engineering: ai-engineering/index.md
-  - Using LLMs better: llm-usage/index.md
-  - ML fundamentals: ml-fundamentals/index.md
-  - Engineering career: engineering-career/index.md
+  - Browse:
+      - By date: by-date.md
+      - Tags: tags.md
 not_in_nav: |
   /*/2*.md

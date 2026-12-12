@@ -244,6 +244,9 @@ def main():
     for n in picks:
         print(f"{positions[n['path']]}\t{n['title']}\t{n['path']}\t{first_takeaway(n['body'])}")
     print(f"READING.md: {len(notes)} entries", file=sys.stderr)
+    # Today's picks show on the site home, so rebuild it too.
+    import build_home
+    build_home.main()
 
 
 if __name__ == "__main__":
