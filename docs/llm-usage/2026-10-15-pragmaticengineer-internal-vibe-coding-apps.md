@@ -23,9 +23,9 @@ This free excerpt from The Pulse describes how Ramp and Stripe built their own A
 
 ## Links
 
-- [Lovable](https://lovable.dev/) — The AI app builder the article uses as the reference point for these internal tools, which it calls internal Lovables. (not read: failed)
-- [Ramp Glass](https://ramp.com/glass) — The product page for Glass, which Ramp has now released externally as an AI workspace after building it for internal use. (not read: failed)
-- [Harbor: Stripe's AI-assisted prototyping tool](https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool) — Stripe's engineering blog post on Harbor, the internal prototyping tool one engineer built in about six weeks. (not read: failed)
+- [Lovable](https://lovable.dev/) — Lovable's home page, pitching a platform that builds full-stack apps, websites and internal tools from plain-language prompts, with hosting, backend, payments and security scans handled for you.
+- [Ramp Glass](https://ramp.com/glass) — Ramp's page for Glass, an early-access AI workspace that brings company knowledge, teammates and several AI models together, with shared sessions in Glass or Slack and an Auto mode that picks a model to keep costs down.
+- [Harbor: Stripe's AI-assisted prototyping tool](https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool) — Stripe's post on Harbor, an internal browser tool where staff, including non-engineers, build interactive React prototypes with an AI agent that checks its own work, and how it keeps review comments attached as the code changes.
 
 ## Packages and tools
 

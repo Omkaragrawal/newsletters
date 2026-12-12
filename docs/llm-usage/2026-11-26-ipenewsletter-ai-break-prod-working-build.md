@@ -25,12 +25,12 @@ The issue argues that coding agents take the shortest path to a working local bu
 
 ### From the workshop
 
-- [Lovable](https://lovable.dev) — The AI app builder, where server keys belong in Backend Secrets for Supabase Edge Functions because VITE_ variables in .env reach the browser. (not read: failed)
-- [Bolt](https://bolt.new) — The browser-based AI app builder, where server keys go in its Database secrets panel rather than .env. (not read: failed)
-- [v0](https://v0.app) — Vercel's AI app builder, where secrets go in project environment variables without the NEXT_PUBLIC_ prefix. (not read: failed)
-- [Auth.js](https://authjs.dev) — The authentication library for JavaScript frameworks that leaves email delivery to the developer. (not read: failed)
-- [SvelteKit](https://svelte.dev/docs/kit) — SvelteKit's docs; the issue warns that models still write the older private environment import while SvelteKit 3 moves to a new one. (not read: failed)
-- [Auth.js Nodemailer provider](https://authjs.dev/getting-started/providers/nodemailer) — The provider that sends magic links over SMTP by default; overriding its sendVerificationRequest lets you send with one HTTP call instead. (not read: failed)
+- [Lovable](https://lovable.dev) — Lovable's home page, pitching an AI builder that turns plain-language prompts into full-stack apps and websites and handles hosting, backend infrastructure and security scans.
+- [Bolt](https://bolt.new) — Bolt's home page, describing a chat-based AI builder for websites, apps and prototypes that comes with hosting, databases, authentication and custom domains built in.
+- [v0](https://v0.app) — The landing page for v0, Vercel's AI tool for building full-stack web apps from a prompt, with templates, GitHub sync, a visual design mode and one-click deployment to Vercel.
+- [Auth.js](https://authjs.dev) — The home page of Auth.js, the open-source authentication library for web frameworks such as Next.js, SvelteKit and Express, with short setup examples and links to guides; it notes the project has joined Better Auth.
+- [SvelteKit](https://svelte.dev/docs/kit) — The introduction to SvelteKit's docs, explaining what the framework adds on top of Svelte (routing, rendering modes, image optimisation) and how it compares with Next and Nuxt.
+- [Auth.js Nodemailer provider](https://authjs.dev/getting-started/providers/nodemailer) — Auth.js docs for the Nodemailer provider, which signs users in with emailed magic links over SMTP; covers setup, the required database adapter, and customising the email, token and address handling.
 
 ### The agent-ready checklist
 
@@ -38,12 +38,12 @@ The issue argues that coding agents take the shortest path to a working local bu
 
 ### Bits and bytes
 
-- [Microsoft says months-old bug caused global Microsoft 365 outage](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/) — BleepingComputer on a networking bug that automatic failover spread until most of the fleet stopped responding and engineers had to patch and restart servers by hand. (not read: failed)
-- [Influence of retrieval fan-out and Google SERPs in ChatGPT (AirOps)](https://www.airops.com/research/influence-of-retrieval-fanout-and-google-serps-in-chatgpt) — Research finding that about a third of cited pages that rank in Google's top 20 were reached only through ChatGPT's hidden follow-up searches. (not read: failed)
-- [AI agents can pay for AWS Marketplace x402 products with Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/) — AWS's post on letting agents find and buy Marketplace software and data using the x402 payment protocol. (not read: failed)
-- [PostgreSQL 19 release notes](https://www.postgresql.org/docs/19/release-19.html) — The official notes for PostgreSQL 19, including concurrent REPACK for bloated tables, faster bulk inserts and INSERT ... ON CONFLICT DO SELECT. (not read: failed)
-- [CMU opens access to top computer science classes through free CS Learn platform](https://www.cmu.edu/cbd/news/2026/cmu-opens-access-to-top-computer-science-classes-through-free-cs-learn-platform.html) — Carnegie Mellon's announcement that full computer science lectures are going on YouTube for free. (not read: failed)
-- [CS Learn (Carnegie Mellon)](https://www.cs.cmu.edu/learn/) — The platform where the lectures live and where self-paced courses with exercises and AI tutoring are planned. (not read: failed)
+- [Microsoft says months-old bug caused global Microsoft 365 outage](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/) — BleepingComputer on the nearly day-long global Microsoft 365 outage on November 12, traced to a July bug in gateway servers that weaker test hardware missed and that a traffic surge turned into a worldwide cascade.
+- [Influence of retrieval fan-out and Google SERPs in ChatGPT (AirOps)](https://www.airops.com/research/influence-of-retrieval-fanout-and-google-serps-in-chatgpt) — AirOps research on over 500,000 pages ChatGPT retrieved, showing that most are never cited, that top Google rankings still help, and that nearly a third of cited top-20 pages came only through ChatGPT's follow-up searches.
+- [AI agents can pay for AWS Marketplace x402 products with Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/) — AWS's post on Bedrock AgentCore payments now supporting AWS Marketplace, so agents can pay per request for x402-enabled APIs and data billed to your AWS account, with budgets and audit trails, plus a sample research agent.
+- [PostgreSQL 19 release notes](https://www.postgresql.org/docs/19/release-19.html) — The official PostgreSQL 19 release notes, covering new features such as REPACK CONCURRENTLY, plan-advice extensions, read-your-writes waits on standbys and sequence replication, plus performance gains and the breaking changes to check before upgrading.
+- [CMU opens access to top computer science classes through free CS Learn platform](https://www.cmu.edu/cbd/news/2026/cmu-opens-access-to-top-computer-science-classes-through-free-cs-learn-platform.html) — Carnegie Mellon's announcement of CS Learn, which puts recordings of selected CS courses, from generative AI to software architecture, online for free, and how a student-built AI system edits the recordings to protect student privacy.
+- [CS Learn (Carnegie Mellon)](https://www.cs.cmu.edu/learn/) — Carnegie Mellon's CS Learn page, listing the free CS lectures now on YouTube and upcoming courses, and outlining plans for self-paced courseware with instant feedback and later AI tutoring.
 
 ## Packages and tools
 

@@ -24,7 +24,7 @@ A free excerpt from The Pulse on claims from a former Amazon principal engineer 
 ## Links
 
 - [On the death of Amazon's writing culture](https://alifeengineered.substack.com/p/on-the-death-of-amazons-writing-culture) — A former Amazon insider, Steve Huynh, argues the memo culture has lost its value now that AI can produce long documents with no clear thinking behind them, and recounts a review where a senior product manager presented a memo he had plainly not read and nobody pushed back.
-- [How Amazon defines and operationalizes a Day 1 culture](https://aws.amazon.com/executive-insights/content/how-amazon-defines-and-operationalizes-a-day-1-culture/) — AWS's own explainer of the Bezos-era "Day 1" value of acting like a fast, customer-obsessed startup, which the article contrasts with today's "Day 2" Amazon. (summary from the article)
+- [How Amazon defines and operationalizes a Day 1 culture](https://aws.amazon.com/executive-insights/content/how-amazon-defines-and-operationalizes-a-day-1-culture/) — AWS's explainer of Amazon's Day 1 culture, keeping customers at the centre of decisions, and the practices behind it, such as two-pizza teams and separating reversible from irreversible decisions, set against slower Day 2 habits.
 
 ## Worth learning next
 

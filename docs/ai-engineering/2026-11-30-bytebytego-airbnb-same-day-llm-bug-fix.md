@@ -23,7 +23,7 @@ How Airbnb cut the time to fix a production LLM problem from weeks to about a da
 
 ## Links
 
-- [From weeks to a day: how we made LLM evaluation fast enough to iterate on](https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4) — Airbnb Engineering's original post and the article's only reference; per the article it explains how reproducible, cached evaluation and small LoRA patches cut the time to fix a production LLM issue from weeks to about a day. (not read: failed)
+- [From weeks to a day: how we made LLM evaluation fast enough to iterate on](https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4) — Airbnb's post on making LLM evaluation fast enough to iterate on: it shows how to tell which kind of run-to-run noise you face, how a per-sample cache makes evaluation repeatable, and how small, scoped LoRA patches let the team ship same-day fixes, plus why to run a few representative inputs through the full production path.
 
 ## Packages and tools
 

@@ -23,12 +23,12 @@ Gergely Orosz gathered AI-tool spending and pull-request data from 27 companies 
 
 ## Links
 
-- [Lendscape](https://lendscape.com/) — UK fintech that the article lists among the low spenders, under $300 per developer per month. (not read: failed)
-- [Lonestone](https://lonestone.io/) — French startup also listed among the low-spending companies. (not read: failed)
-- [Paulina24](https://paulina24.de/) — German startup also listed among the low-spending companies. (not read: failed)
-- [CodeRabbit](https://www.coderabbit.ai/) — AI code review platform whose anonymised data shows weekly PRs per developer up by roughly 113 percent. (not read: failed)
-- [Gitar](https://www.sonarsource.com/products/gitar/) — Sonar's AI code verification agent, whose data the article uses to sort teams into PR-output tiers. (not read: failed)
-- [Ix Technologies](https://www.ix-tech.dev/) — Two-person European .NET agency spending about $3,000 per developer per month and reporting 5 to 10 times more PRs. (not read: failed)
+- [Lendscape](https://lendscape.com/) — Homepage of Lendscape, a UK maker of commercial lending software for receivables finance, factoring, asset finance and supply chain finance, used by more than 130 banks and lenders.
+- [Lonestone](https://lonestone.io/) — Homepage of Lonestone, a Nantes web and AI agency founded in 2014 that builds business tools, SaaS products, mobile apps and enterprise AI agents for clients.
+- [Paulina24](https://paulina24.de/) — Homepage of Paulina24, a German platform that matches self-employed carers, mostly from Eastern Europe, with 24-hour home care jobs for older people and handles their registration, tax, invoicing and insurance.
+- [CodeRabbit](https://www.coderabbit.ai/) — CodeRabbit's homepage, pitching AI code review for teams flooded with agent-written pull requests: automated reviews, PR triage, plain-language explanations of large diffs, security scanning and agent-driven QA.
+- [Gitar](https://www.sonarsource.com/products/gitar/) — Sonar's product page for Gitar, an AI agent that reviews pull requests, tells real CI failures from flaky tests, rates risk and can commit fixes under team rules, sold in Core, Pro and Enterprise tiers alongside SonarQube.
+- [Ix Technologies](https://www.ix-tech.dev/) — Homepage of Ix Technologies, a Delft software company that builds and hosts custom cloud platforms and serious games for training and assessment, working in C#, Blazor and Azure for clients such as Eurocontrol.
 
 ## Packages and tools
 
