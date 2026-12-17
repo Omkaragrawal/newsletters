@@ -1,10 +1,14 @@
 # Kafka & messaging
 
-27 notes, newest first.
+31 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [Lesson 85: End-to-End Latency](../kafka-messaging/2026-12-16-handsonkafka-lesson-85-end-to-end-latency.md) | Hands On Kafka | `latency` `clock-skew` `websockets` `observability` `kafka` |
+| 2026-12-15 | [Day 37: Custom Connector Development](../kafka-messaging/2026-12-15-handsonkafka-custom-connector-config-validation.md) | Hands On Kafka | `kafka` `kafka-connect` `webhooks` `java` |
+| 2026-12-11 | [Day 36: Connect Monitoring & Observability](../kafka-messaging/2026-12-11-handsonkafka-day-36-connect-monitoring-observability.md) | Hands On Kafka | `kafka-connect` `observability` `prometheus` `jmx` |
 | 2026-12-08 | [Day 35: Distributed Connect Deployment](../kafka-messaging/2026-12-08-handsonkafka-distributed-connect-deployment.md) | Hands On Kafka | `kafka-connect` `fault-tolerance` `at-least-once` `rebalancing` |
+| 2026-12-05 | [Lesson 82: Rate Limiting](../kafka-messaging/2026-12-05-handsonkafka-lesson-82-rate-limiting.md) | Hands On Kafka | `rate-limiting` `token-bucket` `websockets` `backpressure` `real-time` |
 | 2026-12-02 | [Lesson 81: Implementing the "Smart Consumer"](../kafka-messaging/2026-12-02-handsonkafka-smart-consumer-flow-control.md) | Hands On Kafka | `kafka` `backpressure` `consumer` `rebalancing` `websockets` |
 | 2026-12-01 | [Day 33: Sink Connector Development](../kafka-messaging/2026-12-01-handsonkafka-sink-connector-development.md) | Hands On Kafka | `kafka-connect` `sink-connector` `idempotency` `postgres` `testcontainers` |
 | 2026-12-01 | [Apache Kafka for AI Engineer: Event-Driven Architecture for Multi-Agent Systems](../kafka-messaging/2026-12-01-aiengineeringinsider-kafka-event-driven-multi-agent.md) | AI Engineering Insider | `kafka` `event-driven` `agents` `interview-prep` `idempotency` `outbox` |

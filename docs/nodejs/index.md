@@ -1,13 +1,16 @@
 # Node.js & JavaScript runtime
 
-459 notes, newest first.
+462 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [JavaScript Weekly #815: Vite finally beats webpack in the State of JS](../nodejs/2026-12-16-javascript-weekly-815-vite-beats-webpack-state-of-js.md) | JavaScript Weekly | `javascript` `build-tools` `bun` `npm` `typescript` `supply-chain` |
 | 2026-12-10 | [Node Weekly #651: A proposal that could double Node HTTP server throughput](../nodejs/2026-12-10-node-weekly-651-batched-http-server-mode.md) | Node Weekly | `node-weekly` `http` `performance` `security-releases` `fetch` |
 | 2026-12-10 | [Bytes #544: Leanning In](../nodejs/2026-12-10-bytes-544-leanning-in-formal-verification.md) | Bytes | `bytes` `formal-verification` `lean` `ci` `javascript-ecosystem` |
 | 2026-12-09 | [JavaScript Weekly #814: Why ESLint isn't being rewritten in Rust](../nodejs/2026-12-09-javascript-weekly-814-eslint-not-rust.md) | JavaScript Weekly | `javascript-weekly` `tooling` `eslint` `typescript` `testing` |
+| 2026-12-05 | [Bytes: Laravel's Big Bet](../nodejs/2026-12-05-bytes-543-laravels-big-bet.md) | Bytes | `frameworks` `rust` `structuredclone` `coding-agents` `digest` |
 | 2026-12-03 | [Why Node's event loop monitor can miss a 3-second stall](../nodejs/2026-12-03-node-weekly-event-loop-monitor-misses-stall.md) | Node Weekly | `nodejs` `event-loop` `observability` `npm` `security` |
+| 2026-12-02 | [Bytes: Elm architecture makes a comeback](../nodejs/2026-12-02-bytes-542-elm-architecture-comeback.md) | Bytes | `typescript` `functional-programming` `rust` `mcp` `property-based-testing` `digest` |
 | 2026-12-02 | [A month with JavaScript off by default (JavaScript Weekly #813)](../nodejs/2026-12-02-javascript-weekly-813-table-libraries-vite-8-4.md) | JavaScript Weekly | `javascript` `node-releases` `npm` `supply-chain` `aws-lambda` `tooling` |
 | 2026-11-28 | [Coding Challenge #148 - Developer Signal](../nodejs/2026-11-28-codingchallenges-148-developer-signal.md) | Coding Challenges | `typescript` `background-jobs` `idempotency` `rate-limiting` `llm-enrichment` |
 | 2026-11-26 | [node:sqlite marked stable](../nodejs/2026-11-26-node-weekly-649-node-sqlite-stable.md) | Node Weekly | `nodejs` `sqlite` `npm-security` `fastify` `aws-lambda` `coding-agents` |

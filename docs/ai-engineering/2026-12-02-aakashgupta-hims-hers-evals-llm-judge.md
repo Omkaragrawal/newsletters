@@ -23,7 +23,7 @@ Podcast notes with the Hims & Hers CPO on putting an AI agent in front of patien
 
 ## Links
 
-- [Full podcast episode on YouTube](https://youtu.be/OSnO198v4HA) — The interview with the Hims & Hers chief product officer about running evals on an AI agent that talks to patients. (not read: failed)
+- [Full podcast episode on YouTube](https://youtu.be/OSnO198v4HA) — Aakash Gupta's hour-long interview with the Hims & Hers CPO on an app where an AI agent and doctors share one chat, clinical protocols kept in Git as code, and a live LLM judge that scores each reply before a patient sees it; it also covers how she hires AI PMs.
 - [Hims & Hers](https://www.himsandhershealth.com/) — The company's home page: a NYSE-listed consumer health business offering telehealth care across the US to more than 2.9 million subscribers.
 - [The new Hers app](https://news.hims.com/newsroom/hims-hers-doctor-led-ai-native-care-experience) — Press release on the rebuilt Hers app that puts members, their providers, care teams and AI in one ongoing conversation, starting with weight-loss care and a free smart scale that syncs progress data.
 

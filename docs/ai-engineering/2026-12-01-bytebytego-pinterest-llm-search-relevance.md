@@ -23,7 +23,7 @@ Pinterest wanted an explicit search relevance signal alongside engagement predic
 
 ## Links
 
-- [Improving Pinterest Search Relevance Using Large Language Models](https://medium.com/pinterest-engineering/improving-pinterest-search-relevance-using-large-language-models-4cd938d4e892) — Pinterest Engineering's own write-up, cited in the body and in the references; per the article it describes the fine-tuned LLM cross-encoder teacher, the distilled real-time student and the online A/B results. (not read: failed)
+- [Improving Pinterest Search Relevance Using Large Language Models](https://medium.com/pinterest-engineering/improving-pinterest-search-relevance-using-large-language-models-4cd938d4e892) — Pinterest Engineering's write-up of a fine-tuned LLM cross-encoder (Llama-3-8B did best offline) that scores Pin relevance on a five-level scale from enriched text features, then distills it into a lightweight student model for real-time serving; online tests showed about a 2.18% relevance gain and better search fulfilment.
 - [Improving Pinterest Search Relevance Using Large Language Models (arXiv)](https://arxiv.org/abs/2410.17152) — The Pinterest research paper behind the post: it feeds the relevance model text such as generated image captions, link text, engaged queries, board titles and Pin descriptions, uses semi-supervised labelling and multilingual LLMs to widen coverage, and serves distilled models in real time.
 
 ## Packages and tools

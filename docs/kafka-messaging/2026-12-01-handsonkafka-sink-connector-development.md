@@ -23,7 +23,7 @@ Builds a Kafka Connect sink connector that writes trending-hashtag counts into P
 ## Links
 
 - [StreamSocial Day 33 source code](https://github.com/sysdr/streamsocial-java-p/tree/main/day33-v2-streamsocial-source/streamsocial) — The course repository folder with the sink connector, the Postgres upsert logic and the integration tests for this lesson. (not read: failed)
-- [Day 33 demo video](https://www.youtube.com/watch?v=DW44uJGYsu8) — A video walkthrough that builds and runs the sink connector and checks the rows in Postgres. (not read: failed)
+- [Day 33 demo video](https://www.youtube.com/watch?v=DW44uJGYsu8) — A short video that builds a Kafka Connect sink connector writing to PostgreSQL with idempotent UPSERTs, covering at-least-once redelivery, batch transactions, scaling out and integration tests with Docker and Testcontainers.
 
 ## Packages and tools
 

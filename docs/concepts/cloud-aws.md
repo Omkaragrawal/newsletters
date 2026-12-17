@@ -1,7 +1,7 @@
 ---
 title: "Cloud & AWS: concepts"
 topic: cloud-aws
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Cloud & AWS
@@ -60,8 +60,10 @@ This page covers the cloud essentials the archive keeps returning to: the AWS se
 - Check data-residency rules before replication so PII never leaves its region; edge and multi-region databases need geo-fenced replication for restricted tables. Sources: [Storage and retention management](../devops-observability/2026-10-24-sdcourse-week-17-storage-retention-management.md), [Edge SQL and data gravity](../databases/2026-12-07-thebackenddevelopers-edge-sql-data-gravity.md)
 
 ### Cloud platforms for AI agents
-- Cloud providers now ship agent observability (reasoning traces, tokens and cost per run) and host agent tools as small isolated services (e.g. ~50 domain agents on Cloud Run). Pick model tiers by latency and reasoning budget rather than defaulting to the biggest. Sources: [Google Cloud developers newsletter December 2026](../cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md)
+- Cloud providers now ship agent observability (reasoning traces, tokens and cost per run) and host agent tools as small isolated services (e.g. ~50 domain agents on Cloud Run). Pick model tiers by latency and reasoning budget rather than defaulting to the biggest. Where to host an agent on AWS: Lambda has a 15-minute limit and no per-session isolation, AgentCore Runtime gives microVM sessions of up to 8 hours billed on active CPU, and Step Functions is enough when the workflow is fixed. Sources: [Google Cloud developers newsletter December 2026](../cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md), [AWS solutions architect AI skills](../cloud-aws/2026-12-16-thecloudengineers-ai-skills-aws-solutions-architect-2027.md)
+- Treat hosted models like any deployed dependency: reference a deployment name rather than a model name, so an upgrade becomes a side-by-side deployment with an eval gate, canary and rollback, and autoscale LLM APIs on concurrency or queue length, not CPU. Sources: [Azure AI Foundry roadmap](../cloud-aws/2026-12-08-aiengineeringinsider-azure-ai-foundry-engineer-roadmap.md)
 - AWS built an offline emulator of 200+ services by having agents write fidelity tests from real customer scenarios, validate them against real AWS, then build the emulator to pass them; useful for fast local integration tests, but the model must still be checked against the real service. Sources: [AWS built a fake cloud](../devops-observability/2026-11-16-hungrymindsdev-aws-emulator-fake-cloud.md)
+- Architecture diagrams are better generated as editable draw.io files from a structured design, followed by a Well-Architected review step, than requested from an LLM as a picture. Sources: [AWS diagrams Claude Code skill](../cloud-aws/2026-12-02-thecloudengineers-aws-diagrams-claude-code-skill.md)
 
 ## Common pitfalls
 - **Scaling the app tier and melting the database.** More instances mean more connections and queries; add pooling (RDS Proxy or PgBouncer), read replicas, caching and queues alongside autoscaling. Sources: [10 common cloud interview questions](../cloud-aws/2026-10-14-thecloudengineers-10-common-cloud-interview-questions.md), [Backend on-call guide](../devops-observability/2026-11-26-designgurus-backend-on-call-guide-12-incidents.md)
@@ -71,6 +73,8 @@ This page covers the cloud essentials the archive keeps returning to: the AWS se
 - **Assuming Lambda's one-request-per-environment model still holds.** With Web Functions serving up to 128 concurrent requests per environment, module-level state and connection handling now behave like a normal long-running server (this is an inference from the concurrency change, not stated in the note). Sources: [Lambda Web Functions](../cloud-aws/2026-10-21-thecloudengineers-lambda-web-functions.md)
 - **DynamoDB key-design mistakes.** Keys designed before access patterns are known, or time-only keys on write-heavy tables, create hot partitions and expensive migrations. Sources: [MongoDB or DynamoDB](../databases/2026-12-04-designgurus-mongodb-vs-dynamodb-scenarios.md), [Prevent hot keys and hot partitions](../system-design/2026-11-24-designgurus-prevent-hot-keys-hot-partitions.md)
 - **Big-bang platform migrations.** Coexisting architectures with per-team opt-in beat a single cutover. Sources: [How BMW migrated 24.5M cars](../cloud-aws/2026-11-02-hungrymindsdev-how-bmw-migrated-24m-cars.md)
+- **Port mismatches on a first Fargate deploy.** The app, container and target-group ports must all match or health checks fail, and the ALB keeps billing with zero tasks running. Sources: [from local Docker to a live app](../cloud-aws/2026-12-10-tds-from-local-docker-to-live-app.md)
+- **Counting RDS Blue/Green as a rollback plan.** The switchover takes about 5 seconds and reverts on timeout, but replication stops once it completes, so the way back after new writes is still yours to build (for example reverse logical replication). Sources: [upgrade a database without downtime](../databases/2026-12-15-designgurus-upgrade-database-without-downtime.md)
 - **Switching traffic with DNS during a failover or blue-green cut.** DNS answers are cached; switch at the load balancer or mesh. Sources: [Deployment patterns](../devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md)
 - **Long-lived credentials in CI and build hosts.** Shared build machines concentrate valuable keys. Use short-lived OIDC credentials with narrow trust and per-build VMs. Sources: [Railway hack lessons](../security/2026-11-20-pragmaticengineer-railway-hack-lessons.md), [GitOps: how ArgoCD works](../kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md)
 

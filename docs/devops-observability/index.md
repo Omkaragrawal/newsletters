@@ -1,9 +1,11 @@
 # DevOps, CI/CD & observability
 
-25 notes, newest first.
+27 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [Feature management in the age of AI](../devops-observability/2026-12-16-refactoring-feature-management-age-of-ai.md) | Refactoring | `feature-flags` `progressive-delivery` `ci-cd` `ai-coding` `release-engineering` |
+| 2026-12-12 | [Week 21: Advanced Processing Integrations](../devops-observability/2026-12-12-sdcourse-week-21-advanced-processing-integrations.md) | System Design Course from Systemdr | `logging` `log-analytics` `stream-processing` `full-text-search` `time-series` |
 | 2026-12-10 | [Blue-Green Deployment: How to Ship With Zero Downtime](../devops-observability/2026-12-10-betterengineers-blue-green-deployment-zero-downtime.md) | Better Engineering from Better Engineers | `deployments` `blue-green` `zero-downtime` `schema-migrations` |
 | 2026-12-10 | [12 Silent Failure Modes in Backend Systems](../devops-observability/2026-12-10-designgurus-12-silent-failure-modes-backend.md) | System Design Nuggets | `monitoring` `reliability` `error-handling` `reconciliation` `alerting` |
 | 2026-12-09 | [How AI is changing CI/CD](../devops-observability/2026-12-09-refactoring-how-ai-is-changing-ci-cd.md) | Refactoring | `ci-cd` `coding-agents` `build-caching` `developer-productivity` |

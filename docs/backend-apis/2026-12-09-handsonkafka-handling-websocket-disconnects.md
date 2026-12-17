@@ -24,7 +24,7 @@ A lesson from a ride-hailing ("Uber-Lite") course on detecting WebSocket clients
 ## Links
 
 - [Lesson 83 source code](https://github.com/sysdr/uber-lite-p/tree/main/lesson83/lesson-83-handling-disconnects) — The course repository folder with the heartbeat, read-timeout and shared cleanup code for this lesson. (not read: failed)
-- [Lesson 83 demo video](https://www.youtube.com/watch?v=GHQMF5vkU8U) — A video walkthrough that drops clients silently and shows the server detecting and cleaning them up. (not read: failed)
+- [Lesson 83 demo video](https://www.youtube.com/watch?v=GHQMF5vkU8U) — A short video for Lesson 83 on catching silent WebSocket clients with bounded socket reads (setSoTimeout) and PING/PONG heartbeats, with cleanup guarded by an AtomicBoolean so each session is removed exactly once.
 
 ## Packages and tools
 

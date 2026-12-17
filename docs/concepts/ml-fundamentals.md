@@ -1,7 +1,7 @@
 ---
 title: "ML fundamentals: concepts"
 topic: ml-fundamentals
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # ML fundamentals
@@ -19,14 +19,18 @@ This page draws on all 46 notes in `ml-fundamentals/` (Oct to Dec 2026) and a fe
   Sources: [Regression vs classification](../ml-fundamentals/2026-10-22-mlpills-regression-vs-classification.md), [Probability distributions](../ml-fundamentals/2026-11-25-mlpills-probability-distributions-data-science.md)
 - Pick the simplest tool that works. On small tabular data, gradient boosting often beats deep learning, and a few lines of logic can beat an LLM on cost, latency and explainability. The nesting is AI ⊃ ML ⊃ deep learning ⊃ LLMs, never the reverse.
   Sources: [AI vs ML vs DL vs LLMs](../ml-fundamentals/2026-10-26-pragmaticengineers-ai-vs-ml-vs-deep-learning-vs-llms.md)
+- Summary statistics can hide the problem: identical correlation matrices produced learning problems where the same MLP scored 66% and 99%. Plot the data and check tails and nonlinear dependence before choosing a model.
+  Sources: [same correlations, 32 points apart](../ml-fundamentals/2026-12-15-tds-same-correlations-32-points-apart.md)
 - K-means hides inside bigger systems, such as building IVF indexes for vector search and embedding quantisation. Meta's e-means moves centroids after every mini-batch and matches Lloyd's k-means quality up to 45x faster on GPUs. It ships in Faiss.
   Sources: [K-means vs e-means](../ml-fundamentals/2026-11-21-avichawla-k-means-vs-e-means.md)
 
 ### Scores are not probabilities, and benchmarks are noisy
 - A softmax output is a vote share among the labels on offer, not a measured probability of being right. Adding a fourth label moved the denominator, and a 0.9 auto-approve gate filled with junk while accuracy, which only reads the argmax, stayed flat. Set gates from measured precision on held-out data, re-measure whenever the label set changes, and give the model an explicit abstain path.
   Sources: [Softmax confidence trick](../ml-fundamentals/2026-10-17-aiinterviewprep-softmax-confidence-trick.md)
-- Accuracy is a step function: the right answer's probability can rise from 20% to 35% with no change while a wrong option sits at 40%. On 500 questions at about 60% accuracy, the standard error is about 2.2 points, so a 1-2 point "regression" can be noise. Report confidence intervals across prompts and seeds, track the log-probability of the correct answer, and break validation loss down per domain.
-  Sources: [Step-function accuracy trap](../ml-fundamentals/2026-10-28-aiinterviewprep-step-function-accuracy-trap.md)
+- Accuracy is a step function: the right answer's probability can rise from 20% to 35% with no change while a wrong option sits at 40%. On 500 questions at about 60% accuracy, the standard error is about 2.2 points, so a 1-2 point "regression" can be noise. Report confidence intervals across prompts and seeds, track the log-probability of the correct answer, and break validation loss down per domain. Before believing a benchmark win, check attempts, harness and model version: about 6.5% of MMLU labels are flawed, and on 30-question AIME one question is 3.3 points, so gaps under 10 points are noise.
+  Sources: [Step-function accuracy trap](../ml-fundamentals/2026-10-28-aiinterviewprep-step-function-accuracy-trap.md), [model beats a benchmark](../ml-fundamentals/2026-12-01-llmsresearch-model-beats-a-benchmark.md)
+- Basic statistics catch common reporting errors. p99s cannot be averaged across servers (merge the histograms, then bootstrap a confidence interval); an 8-step agent at 97% per step succeeds only about 78% of the time end to end; and zero failures on 40 eval items does not mean a 0% failure rate.
+  Sources: [statistics roadmap for AI engineers](../ml-fundamentals/2026-12-09-aiengineeringinsider-statistics-roadmap-ai-engineers.md)
 - Any loop that keeps the best of N runs on one validation set overfits to it (adaptive overfitting) and picks the luckiest seed (winner's curse). Score the winner once on an untouched test set, re-run the top candidates on 3-5 seeds, and keep the eval harness read-only and out of the agent's reach.
   Sources: [Goodhart machine trap](../ml-fundamentals/2026-11-09-aiinterviewprep-goodhart-machine-trap.md), [Reinforcement learning in Python](../ml-fundamentals/2026-11-09-mlpills-147-reinforcement-learning-python.md)
 - Track the slice that matters as its own metric (for example, negation in a sentiment filter). Aggregate accuracy can move for unrelated reasons and hide the bug that support finds first.
@@ -57,8 +61,8 @@ This page draws on all 46 notes in `ml-fundamentals/` (Oct to Dec 2026) and a fe
 ### KV cache, memory and efficient architectures
 - KV bytes per token = layers × KV heads × head_dim × 2 × bytes per value. Llama 3 70B needs about 320 KB per token (an 8K conversation is about 2.7 GB on top of about 141 GB of weights). DeepSeek V4.1-Flash gets down to about 890 bytes through cross-layer sharing and FP4. This number decides how many long-context users a GPU can serve.
   Sources: [What is a transformer](../ml-fundamentals/2026-10-22-theaiengineer-what-is-a-transformer.md), [KV cache at 890 bytes per token](../ml-fundamentals/2026-11-21-llmsresearch-kv-cache-890-bytes-per-token.md), [LLM server runs out of KV cache](../ai-engineering/2026-12-05-avichawla-llm-server-runs-out-of-kv-cache.md)
-- Ways to shrink the cache: grouped-query attention (shared KV heads, about 8x smaller in Llama 3), multi-head latent attention (DeepSeek), sliding-window layers, and hybrids that keep attention in only about 1 of every 3-9 layers and use Mamba or linear layers elsewhere. Pure linear stacks lose exact recall of distant content.
-  Sources: [Nvidia Nemotron](../ml-fundamentals/2026-11-02-bytebytego-how-nvidia-nemotron-model-works.md), [16 policy optimization methods](../ml-fundamentals/2026-11-11-avichawla-16-policy-optimization-methods-llm.md), [What is a transformer](../ml-fundamentals/2026-10-22-theaiengineer-what-is-a-transformer.md)
+- Ways to shrink the cache: grouped-query attention (shared KV heads, about 8x smaller in Llama 3), multi-head latent attention (DeepSeek), sliding-window layers, and hybrids that keep attention in only about 1 of every 3-9 layers and use Mamba or linear layers elsewhere. Pure linear stacks lose exact recall of distant content. DeepSeek V4.1 Flash stacks several tricks (caching in few layers, sharing entries across tokens, smaller entries, 4-bit values) to reach about 890 bytes per token, at least 4x smaller, while its MoE activates about 1.8% of weights per token.
+  Sources: [Nvidia Nemotron](../ml-fundamentals/2026-11-02-bytebytego-how-nvidia-nemotron-model-works.md), [16 policy optimization methods](../ml-fundamentals/2026-11-11-avichawla-16-policy-optimization-methods-llm.md), [What is a transformer](../ml-fundamentals/2026-10-22-theaiengineer-what-is-a-transformer.md), [DeepSeek V4.1 Flash architecture](../ml-fundamentals/2026-12-16-thecodinggopher-deepseek-v4-1-flash-architecture.md)
 - Mixture-of-experts separates capacity (total parameters, which set memory) from per-token compute (active parameters, which set speed). Kimi K2 has about 1T total and 32B active, and Qwen3-235B-A22B is read as 235B total and 22B active. Every expert must stay in GPU memory. Experts specialise by syntax, not topic. Routers collapse onto favourite experts unless balanced, and even token distribution still doesn't guarantee low latency.
   Sources: [What is mixture of experts](../ml-fundamentals/2026-12-02-llmsresearch-what-is-mixture-of-experts.md), [7 MoE routing strategies](../ml-fundamentals/2026-11-07-avichawla-7-moe-routing-strategies.md), [80/20 of AI concepts](../ml-fundamentals/2026-10-22-systemdesignone-80-20-of-ai-concepts.md)
 - Quantisation shrinks both weights and cache. A Q4_K_M GGUF of a 27B model is about 16.6 GB, not 13.5 GB, because block scales add overhead, and NVFP4 took Nemotron from about 66 GB to 22 GB. The memory budget is weights, plus a KV cache that grows with context, plus runtime working memory.

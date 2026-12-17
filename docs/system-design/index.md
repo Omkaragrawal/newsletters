@@ -1,9 +1,20 @@
 # System design
 
-67 notes, newest first.
+83 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-17 | [Load Balancing: Round Robin, Least Connections, and the Power of Two Choices](../system-design/2026-12-17-systemdr-load-balancing-power-of-two-choices.md) | systemdr | `load-balancing` `envoy` `interview-prep` `scalability` `health-checks` |
+| 2026-12-16 | [Cache-Aside vs. Write-Through vs. Write-Behind](../system-design/2026-12-16-thecodinggopher-cache-aside-write-through-write-behind.md) | The Coding Gopher | `caching` `cache-invalidation` `cache-stampede` `redis` `consistency` |
+| 2026-12-15 | [System Design Interview: Design a Chat App](../system-design/2026-12-15-thecodinggopher-design-a-chat-app.md) | The Coding Gopher | `websockets` `real-time` `cassandra` `fan-out` `interview-prep` `idempotency` |
+| 2026-12-15 | [Design iCloud Photos / Photo Storage Service - Walkthrough](../system-design/2026-12-15-systemdr-design-icloud-photos-storage.md) | systemdr | `object-storage` `image-processing` `cdn` `kafka` `interview-prep` |
+| 2026-12-14 | [Why Sharded Systems Still Hit Bottlenecks: A Guide to Hot Keys and Partitions](../system-design/2026-12-14-designgurus-hot-keys-hot-partitions.md) | System Design Nuggets | `hot-keys` `sharding` `partitioning` `cascading-failure` `scalability` |
+| 2026-12-14 | [System Design: The Parking Lot](../system-design/2026-12-14-cracksystemdesign-parking-lot.md) | System Design A to Z | `system-design-interview` `low-level-design` `concurrency` `object-oriented-design` |
+| 2026-12-14 | [Real-time Updates in System Design: Polling, SSE, WebSockets and Pub/Sub](../system-design/2026-12-14-cracksystemdesign-real-time-updates-polling-sse-websockets-pubsub.md) | System Design A to Z | `system-design-interview` `real-time` `websockets` `server-sent-events` `pub-sub` |
+| 2026-12-13 | [System is unHealthy: Timeouts, Retries, Circuit Breaker, Backoff and Jitter](../system-design/2026-12-13-systemdesignfromscratch-timeouts-retries-backoff-jitter.md) | System Design From Scratch | `retries` `timeouts` `circuit-breaker` `backoff` `jitter` `resilience` |
+| 2026-12-13 | [Distributed Transactions: 2PC, Sagas, and the Outbox Pattern](../system-design/2026-12-13-systemdr-distributed-transactions-2pc-sagas-outbox.md) | System Design Interview Roadmap (systemdr) | `distributed-transactions` `saga-pattern` `outbox-pattern` `two-phase-commit` `system-design-interview` |
+| 2026-12-12 | [EP236: 9 Popular MCP Servers Every Engineer Should Know](../system-design/2026-12-12-bytebytego-ep236-mcp-servers-deployments-patterns.md) | ByteByteGo | `mcp` `deployments` `distributed-systems` `design-patterns` `git` |
+| 2026-12-12 | [Backpressure Is More Than Waiting](../system-design/2026-12-12-systemdesignclassroom-backpressure-more-than-waiting.md) | System Design Classroom | `backpressure` `load-shedding` `bounded-queues` `retries` `cascading-failure` |
 | 2026-12-11 | [Lesson 3: The Network Is Not Your Friend](../system-design/2026-12-11-javatsc-network-is-not-your-friend.md) | Hands-on System Design with Java Spring Boot | `distributed-systems` `fallacies` `timeouts` `fault-injection` `retries` |
 | 2026-12-11 | [Job Scheduler — System Design](../system-design/2026-12-11-betterengineers-job-scheduler-system-design.md) | Better Engineering from Better Engineers | `job-scheduler` `cron` `exactly-once` `distributed-locks` `retries` |
 | 2026-12-11 | [How to Design a URL Shortener](../system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md) | System Design A to Z | `system-design-interview` `url-shortener` `capacity-estimation` `read-heavy` `base62` |
@@ -11,15 +22,20 @@
 | 2026-12-10 | [The 8 Most Important Caching Concepts](../system-design/2026-12-10-thecodinggopher-8-most-important-caching-concepts.md) | The Coding Gopher | `caching` `redis` `cache-invalidation` `thundering-herd` |
 | 2026-12-09 | [One Backend, 10 Architectures: From 100 Users to Global Scale](../system-design/2026-12-09-designgurus-one-backend-10-architectures.md) | System Design Nuggets | `scalability` `monolith` `architecture-evolution` `interview-prep` |
 | 2026-12-08 | [Lesson 2: A Seat, a Hold, and a Deadline](../system-design/2026-12-08-javatsc-seat-hold-and-deadline.md) | Hands-on System Design with Java Spring Boot | `reservations` `leases` `lazy-expiry` `domain-modelling` `testing` |
+| 2026-12-08 | [Design Spotify Audio Streaming — Walkthrough](../system-design/2026-12-08-systemdr-design-spotify-audio-streaming.md) | System Design Roadmap | `system-design-interview` `streaming` `cdn` `audio` `case-study` |
 | 2026-12-07 | [Chandy-Lamport Snapshot Algorithm](../system-design/2026-12-07-systemdesignprimer-chandy-lamport-snapshot-algorithm.md) | System Design Primer | `distributed-systems` `stream-processing` `checkpointing` `consistency` |
+| 2026-12-07 | [A Practical Way to Approach Any System Design Problem](../system-design/2026-12-07-cracksystemdesign-practical-approach-any-system-design.md) | System Design A to Z | `system-design-interview` `capacity-estimation` `trade-offs` `availability` `consistency` |
+| 2026-12-06 | [Why Your Deep Dives Aren't Landing](../system-design/2026-12-06-systemdr-why-deep-dives-arent-landing.md) | System Design Roadmap | `system-design-interview` `trade-offs` `retries` `monitoring` |
 | 2026-12-06 | [Why Your API Is Slow Even When Your Servers Look Healthy](../system-design/2026-12-06-designgurus-api-slow-servers-look-healthy.md) | System Design Nuggets | `latency` `queueing-theory` `performance` `observability` |
 | 2026-12-04 | [Lesson 1: Why One Server Isn't Enough](../system-design/2026-12-04-javatsc-why-one-server-isnt-enough.md) | Hands-on System Design with Java Spring Boot | `capacity-planning` `queueing` `thread-pools` `load-shedding` |
 | 2026-12-04 | [How CDNs Actually Work](../system-design/2026-12-04-thecodinggopher-how-cdns-actually-work.md) | The Coding Gopher | `cdn` `caching` `http` `latency` `anycast` |
 | 2026-12-03 | [System Design Interview Question: Design a Distributed Key-Value Store](../system-design/2026-12-03-systemdesignone-design-distributed-key-value-store.md) | System Design One (Neo Kim) | `key-value-store` `dynamo` `quorum` `consistent-hashing` `lsm-tree` `system-design-interview` |
 | 2026-12-03 | [Day 193: Cross-Partition Transactions](../system-design/2026-12-03-sdcourse-cross-partition-transactions.md) | System Design Course (systemdr) | `two-phase-commit` `distributed-transactions` `consistency` `partitioning` |
 | 2026-12-03 | [12 System Design Problems with Three Possible Solutions Each](../system-design/2026-12-03-designgurus-12-problems-three-solutions.md) | System Design Nuggets (Design Gurus) | `trade-offs` `rate-limiting` `id-generation` `news-feed` `system-design-interview` |
+| 2026-12-02 | [Hands-On Distributed Systems: Building TicketFlow](../system-design/2026-12-02-javatsc-building-ticketflow-course-plan.md) | Hands-on System Design with Java Spring Boot | `distributed-systems` `spring-boot` `reservations` `idempotency` `saga` `learning` |
 | 2026-12-02 | [Caching Layers: Cache-Aside, Read-Through, Write-Through, and Write-Back](../system-design/2026-12-02-cracksystemdesign-caching-layers-strategies.md) | System Design A to Z | `caching` `cache-invalidation` `consistency` `system-design-interview` |
 | 2026-12-02 | [15 System Design Patterns That Solve Multiple Problems at Once](../system-design/2026-12-02-designgurus-15-patterns-solve-multiple-problems.md) | System Design Nuggets (Design Gurus) | `caching` `message-queues` `trade-offs` `scalability` `system-design-interview` |
+| 2026-12-01 | [Design a Presence Service - Walkthrough](../system-design/2026-12-01-systemdr-design-presence-service.md) | System Design Interview Roadmap (systemdr) | `system-design-interview` `redis` `heartbeats` `ttl` `fan-out` `real-time` |
 | 2026-12-01 | [Day 87: Rate Limiting and Quota Management](../system-design/2026-12-01-sdcourse-rate-limiting-and-quota-management.md) | sdcourse | `rate-limiting` `redis` `token-bucket` `quotas` `multi-tenancy` |
 | 2026-11-29 | [Graceful Service Degradation Patterns](../system-design/2026-11-29-thecodinggopher-graceful-service-degradation-patterns.md) | The Coding Gopher | `resilience` `graceful-degradation` `fallbacks` `load-shedding` `feature-flags` |
 | 2026-11-29 | [Fan-Out: The Pattern Behind 12 Questions](../system-design/2026-11-29-systemdr-fan-out-pattern.md) | System Design Interview Roadmap | `fan-out` `news-feed` `write-amplification` `interview-prep` |

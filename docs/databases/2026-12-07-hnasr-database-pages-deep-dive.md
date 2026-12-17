@@ -30,7 +30,7 @@ Explains why almost every database stores tables, indexes and other objects as f
 - [InnoDB file space management (MySQL 5.6 manual)](https://dev.mysql.com/doc/refman/5.6/en/innodb-file-space.html) — The MySQL manual's explanation of how InnoDB allocates disk space: tablespaces made of 16KB pages, grouped into 1MB extents and per-index segments, and how freed space is reclaimed.
 - [Tuning page sizes (WiredTiger docs)](https://source.wiredtiger.com/2.5.2/tune_page_sizes.html) — WiredTiger's reference on the per-file settings that control storage layout, including allocation size, maximum internal and leaf page sizes and overflow limits, and how page size trades I/O efficiency against cache use.
 - [nsslapd-db-page-size (Oracle docs)](https://docs.oracle.com/cd/E29127_01/doc.111170/e28967/nsslapd-db-page-size-5dsconf.htm) — Oracle Directory Server's man page for the nsslapd-db-page-size setting, which sets database page size between 512 bytes and 64KB with an 8KB default, and explains the cost of pages that are too small or too large.
-- [Row vs column databases (video)](https://youtu.be/Vw1fCeD06YI) — The author's own video comparing row-oriented and column-oriented storage, which the article points to for more on how each layout packs data into pages. (not read: failed)
+- [Row vs column databases (video)](https://youtu.be/Vw1fCeD06YI) — Hussein Nasser's video comparing row- and column-oriented storage: rows suit transactional reads and writes, while columns read only the needed columns for analytics but make writes and multi-column fetches costlier.
 
 ## Packages and tools
 

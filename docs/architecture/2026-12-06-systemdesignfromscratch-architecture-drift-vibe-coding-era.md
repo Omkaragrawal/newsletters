@@ -24,7 +24,7 @@ A write-up of a conference talk on why implemented systems drift from their desi
 
 ## Links
 
-- [A Tale of Two Systems: Design and Reality (talk video)](https://www.youtube.com/watch?v=Q4kr9Im4-sg) — Recording of the WeAreDevelopers Bengaluru 2026 session this post is written up from. (not read: failed)
+- [A Tale of Two Systems: Design and Reality (talk video)](https://www.youtube.com/watch?v=Q4kr9Im4-sg) — The WeAreDevelopers talk on how clean designs drift into messy implementations under deadline pressure and AI-assisted coding, arguing for early proofs of concept to test assumptions and for building to today's scale without over-engineering.
 - [Talk slides: design vs reality](https://drive.google.com/file/d/1gxXP_mQ4KjxoLz4KaxYF9oWY8JhxHou0/view) — The Keynote deck for the 30-minute talk, shared on Google Drive; only the file name and a sign-in prompt were visible, not the slides. (not read: failed)
 - [FINOS Architecture as Code (CALM)](https://github.com/finos/architecture-as-code) — Monorepo for the Common Architecture Language Model, a way to describe architecture as machine-readable models, with a CLI, CALM Hub, a VS Code extension and docs; the schema itself now lives in a separate repository.
 - [How Levels.fyi scaled to millions of users with Google Sheets as a backend](https://www.levels.fyi/blog/scaling-to-millions-with-google-sheets.html) — Levels.fyi describes starting with Google Forms, Google Sheets and AWS Lambda behind API Gateway that generated JSON files, then moving to a real database and API servers once file sizes, Lambda timeouts and Sheets write limits started to bite.

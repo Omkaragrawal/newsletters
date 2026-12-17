@@ -25,7 +25,7 @@ Shows why supervised fine-tuning plateaus on structured output (it learns to loo
 ## Links
 
 - [fw-ai/cookbook](https://github.com/fw-ai/cookbook) — Fireworks AI's collection of ready-to-run recipes for training models on its platform (reinforcement learning, preference optimisation and supervised fine-tuning), with Training API recipes, evaluation packages and agent skills for coding assistants; the issue points to it as the Training API docs.
-- [grpo-finetuning-qwen3 (ai-engineering-hub)](https://github.com/patchy631/ai-engineering-hub/tree/main/grpo-finetuning-qwen3) — The issue's companion code for the Qwen3-8B structured-output run: reward function, training config, dataset builder and evaluation script. (not read: failed)
+- [grpo-finetuning-qwen3 (ai-engineering-hub)](https://github.com/patchy631/ai-engineering-hub/tree/main/grpo-finetuning-qwen3) — A notebook and agent-skill script that fine-tune Qwen3-8B with GRPO on the Fireworks Training API for structured JSON invoice extraction, reaching 82% schema-valid outputs, ahead of the base model and GPT-4.1.
 
 ## Packages and tools
 

@@ -7,7 +7,7 @@
 
 Personal knowledge base built from tech newsletters: one short note per useful issue, filed by topic. Focus: Node.js backend, Kafka, Kubernetes, Docker, cloud, system design, and using LLMs well.
 
-**1032 notes** from 84 newsletters, covering 2019-11-05 to 2026-12-12, plus 2921 packages and tools.
+**1151 notes** from 86 newsletters, covering 2019-11-05 to 2026-12-17, plus 2996 packages and tools.
 
 Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · [packages and tools](docs/packages/index.md)
 
@@ -19,40 +19,40 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 
 | Topic | Notes | Latest |
 |---|---|---|
-| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 459 | 2026-12-10 |
-| [Kafka & messaging](docs/kafka-messaging/index.md) | 27 | 2026-12-08 |
-| [Kubernetes](docs/kubernetes/index.md) | 3 | 2026-12-02 |
+| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 462 | 2026-12-16 |
+| [Kafka & messaging](docs/kafka-messaging/index.md) | 31 | 2026-12-16 |
+| [Kubernetes](docs/kubernetes/index.md) | 4 | 2026-12-13 |
 | [Docker & containers](docs/docker-containers/index.md) | 2 | 2026-11-21 |
-| [Cloud & AWS](docs/cloud-aws/index.md) | 11 | 2026-12-11 |
-| [DevOps, CI/CD & observability](docs/devops-observability/index.md) | 25 | 2026-12-10 |
-| [System design](docs/system-design/index.md) | 67 | 2026-12-11 |
-| [Software architecture](docs/architecture/index.md) | 33 | 2026-12-11 |
-| [Databases](docs/databases/index.md) | 28 | 2026-12-10 |
-| [Backend, APIs & networking](docs/backend-apis/index.md) | 38 | 2026-12-12 |
-| [Security](docs/security/index.md) | 31 | 2026-12-11 |
-| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 153 | 2026-12-12 |
-| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 54 | 2026-12-09 |
-| [ML fundamentals](docs/ml-fundamentals/index.md) | 47 | 2026-12-12 |
-| [Engineering leadership & career](docs/engineering-career/index.md) | 54 | 2026-12-12 |
+| [Cloud & AWS](docs/cloud-aws/index.md) | 15 | 2026-12-16 |
+| [DevOps, CI/CD & observability](docs/devops-observability/index.md) | 27 | 2026-12-16 |
+| [System design](docs/system-design/index.md) | 83 | 2026-12-17 |
+| [Software architecture](docs/architecture/index.md) | 34 | 2026-12-14 |
+| [Databases](docs/databases/index.md) | 35 | 2026-12-17 |
+| [Backend, APIs & networking](docs/backend-apis/index.md) | 45 | 2026-12-16 |
+| [Security](docs/security/index.md) | 34 | 2026-12-15 |
+| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 192 | 2026-12-17 |
+| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 65 | 2026-12-16 |
+| [ML fundamentals](docs/ml-fundamentals/index.md) | 51 | 2026-12-16 |
+| [Engineering leadership & career](docs/engineering-career/index.md) | 71 | 2026-12-17 |
 
 ## Latest 15 notes
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
-| 2026-12-12 | [TDS Daily: 40 translation systems, one hard test (plus DuckDB vs Athena on 316 GB)](docs/ai-engineering/2026-12-12-tds-translation-systems-duckdb-athena.md) | Towards Data Science | `agents` `context-engineering` `local-llms` `duckdb` `evaluation` |
-| 2026-12-12 | [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](docs/backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md) | The Coding Gopher | `http` `http2` `http3` `quic` `head-of-line-blocking` `tls` |
-| 2026-12-12 | [Five Principles to Tell If AI Taught You Something](docs/engineering-career/2026-12-12-hungrymindsdev-tell-if-ai-taught-you-something.md) | Hungry Minds | `learning` `ai-assisted-coding` `career-growth` `mentoring` |
-| 2026-12-12 | [4 Stages of Training LLMs from Scratch](docs/ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md) | Daily Dose of Data Science | `llm-training` `pre-training` `instruction-tuning` `rlhf` `grpo` |
-| 2026-12-11 | [This Week in AI Engineering: Your Agent Can Stop Waiting on Slow Tools](docs/ai-engineering/2026-12-11-thecodinggopher-async-tools-slow-agent-tools.md) | The Coding Gopher | `agents` `tool-use` `claude-api` `async` |
-| 2026-12-11 | [The life of one request inside vLLM](docs/ai-engineering/2026-12-11-avichawla-life-of-one-request-inside-vllm.md) | Daily Dose of Data Science | `vllm` `llm-inference` `continuous-batching` `kv-cache` `observability` |
-| 2026-12-11 | [On NemesIIS](docs/security/2026-12-11-secpro-nemesiis-aspnet-code-injection.md) | SecPro | `vulnerability` `code-injection` `incident-response` `aspnet` `iis` |
-| 2026-12-11 | [Lesson 3: The Network Is Not Your Friend](docs/system-design/2026-12-11-javatsc-network-is-not-your-friend.md) | Hands-on System Design with Java Spring Boot | `distributed-systems` `fallacies` `timeouts` `fault-injection` `retries` |
-| 2026-12-11 | [Job Scheduler — System Design](docs/system-design/2026-12-11-betterengineers-job-scheduler-system-design.md) | Better Engineering from Better Engineers | `job-scheduler` `cron` `exactly-once` `distributed-locks` `retries` |
-| 2026-12-11 | [Idempotency Keys](docs/backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md) | The Coding Gopher | `idempotency` `payments` `retries` `api-design` |
-| 2026-12-11 | [How to Escape the Build Trap — with Melissa Perri](docs/engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md) | Refactoring | `product-management` `build-trap` `engineering-leadership` `ai-assisted-coding` |
-| 2026-12-11 | [How to Design a URL Shortener](docs/system-design/2026-12-11-cracksystemdesign-how-to-design-url-shortener.md) | System Design A to Z | `system-design-interview` `url-shortener` `capacity-estimation` `read-heavy` `base62` |
-| 2026-12-11 | [How to Become the Developer Companies Still Want to Hire in 2027](docs/engineering-career/2026-12-11-dglearning-developer-companies-want-to-hire-2027.md) | Cracking the Tech Interview | `job-market` `interviews` `career-growth` `system-design` `ai-assisted-coding` |
-| 2026-12-11 | [Google Cloud Developers Newsletter - December 2026](docs/cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md) | Google Cloud Developers Newsletter | `google-cloud` `agents` `cloud-run` `observability` `mcp` |
-| 2026-12-11 | [Domain-Driven Design (DDD) Demystified](docs/architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md) | ByteByteGo | `ddd` `bounded-contexts` `domain-modelling` `aggregates` |
+| 2026-12-17 | [TDS Daily: Data science split. Pick your side (plus 5 ways to build an AI-native team)](docs/engineering-career/2026-12-17-tds-data-science-split-pick-your-side.md) | Towards Data Science | `career` `ai-adoption` `prompting` `retrieval` `agents` |
+| 2026-12-17 | [Read-Your-Writes Consistency: Why Your Post Vanishes When You Pull to Refresh](docs/databases/2026-12-17-systemdesignprimer-read-your-writes-consistency.md) | System Design Primer | `read-your-writes` `replication-lag` `consistency` `mobile` `idempotency` |
+| 2026-12-17 | [Load Balancing: Round Robin, Least Connections, and the Power of Two Choices](docs/system-design/2026-12-17-systemdr-load-balancing-power-of-two-choices.md) | systemdr | `load-balancing` `envoy` `interview-prep` `scalability` `health-checks` |
+| 2026-12-17 | [How to Get a RAG Engineer Offer at Google, OpenAI or Anthropic in 90 Days: 50 Real Interview Questions](docs/ai-engineering/2026-12-17-aiengineeringinsider-rag-engineer-offer-50-questions.md) | AI Engineering Insider | `rag` `graphrag` `interview-prep` `evals` `access-control` `hybrid-search` |
+| 2026-12-17 | [How Production LLMs Reason Better At Inference Time](docs/ai-engineering/2026-12-17-avichawla-llms-reason-better-inference-time.md) | Daily Dose of Data Science | `test-time-compute` `reasoning` `agents` `coding-agents` `reinforcement-learning` |
+| 2026-12-17 | [A Deep Dive into Cassandra's Architecture](docs/databases/2026-12-17-thecodinggopher-cassandra-architecture-deep-dive.md) | The Coding Gopher | `cassandra` `consistent-hashing` `lsm-tree` `tunable-consistency` `replication` |
+| 2026-12-16 | [The Next Chapter of Agent Memory!](docs/ai-engineering/2026-12-16-avichawla-next-chapter-agent-memory-llm-evals.md) | Daily Dose of Data Science | `agent-memory` `evals` `llm-as-judge` `redis` `context-engineering` |
+| 2026-12-16 | [The AI Skills an AWS Solutions Architect Needs in 2027](docs/cloud-aws/2026-12-16-thecloudengineers-ai-skills-aws-solutions-architect-2027.md) | The AI Cloud Engineers | `aws` `amazon-bedrock` `agentcore` `rag` `interview-prep` `agents` |
+| 2026-12-16 | [TDS Daily: 20 pipelines later, design is hard (plus fixing Power BI totals)](docs/llm-usage/2026-12-16-tds-20-pipelines-later-design-is-hard.md) | Towards Data Science | `ai-assisted-development` `data-pipelines` `data-modelling` `agents` `evaluation` |
+| 2026-12-16 | [Rust vs Flutter, TypeScript's escape hatches, nginx to Caddy, and more!](docs/backend-apis/2026-12-16-devto-dev-digest-typescript-escape-hatches-caddy.md) | DEV Community | `dev-digest` `typescript` `caddy` `idempotency` `ai-agents` |
+| 2026-12-16 | [Lesson 85: End-to-End Latency](docs/kafka-messaging/2026-12-16-handsonkafka-lesson-85-end-to-end-latency.md) | Hands On Kafka | `latency` `clock-skew` `websockets` `observability` `kafka` |
+| 2026-12-16 | [JavaScript Weekly #815: Vite finally beats webpack in the State of JS](docs/nodejs/2026-12-16-javascript-weekly-815-vite-beats-webpack-state-of-js.md) | JavaScript Weekly | `javascript` `build-tools` `bun` `npm` `typescript` `supply-chain` |
+| 2026-12-16 | [How Uber Evaluates A Million Agentic Skill Calls Every Month](docs/ai-engineering/2026-12-16-bytebytego-uber-evaluates-million-agent-skill-calls.md) | ByteByteGo | `agent-skills` `agent-evals` `llm-as-judge` `ai-cost` `mcp` |
+| 2026-12-16 | [Feature management in the age of AI](docs/devops-observability/2026-12-16-refactoring-feature-management-age-of-ai.md) | Refactoring | `feature-flags` `progressive-delivery` `ci-cd` `ai-coding` `release-engineering` |
+| 2026-12-16 | [Cache-Aside vs. Write-Through vs. Write-Behind](docs/system-design/2026-12-16-thecodinggopher-cache-aside-write-through-write-behind.md) | The Coding Gopher | `caching` `cache-invalidation` `cache-stampede` `redis` `consistency` |
 
 _This file is generated by `scripts/build_home.py`. Don't edit it by hand._

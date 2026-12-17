@@ -1,9 +1,16 @@
 # Databases
 
-28 notes, newest first.
+35 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-17 | [Read-Your-Writes Consistency: Why Your Post Vanishes When You Pull to Refresh](../databases/2026-12-17-systemdesignprimer-read-your-writes-consistency.md) | System Design Primer | `read-your-writes` `replication-lag` `consistency` `mobile` `idempotency` |
+| 2026-12-17 | [A Deep Dive into Cassandra's Architecture](../databases/2026-12-17-thecodinggopher-cassandra-architecture-deep-dive.md) | The Coding Gopher | `cassandra` `consistent-hashing` `lsm-tree` `tunable-consistency` `replication` |
+| 2026-12-15 | [How to Upgrade a Database Without Taking It Down](../databases/2026-12-15-designgurus-upgrade-database-without-downtime.md) | System Design Nuggets | `postgres` `logical-replication` `blue-green` `zero-downtime` `mysql` |
+| 2026-12-14 | [Quorum Intersection: Why Two Wrong Answers Can't Both Win](../databases/2026-12-14-systemdesignprimer-quorum-intersection.md) | System Design Primer | `quorum` `replication` `consistency` `cassandra` `distributed-systems` |
+| 2026-12-14 | [Pagination: Offset vs Cursor vs Keyset](../databases/2026-12-14-thecodinggopher-pagination-offset-cursor-keyset.md) | The Coding Gopher | `pagination` `sql` `postgres` `indexing` `api-design` |
+| 2026-12-13 | [One iPhone, Two Buyers: The Race Condition](../databases/2026-12-13-betterengineers-one-iphone-two-buyers-race-condition.md) | Better Engineering from Better Engineers | `race-conditions` `concurrency` `inventory` `system-design-interview` |
+| 2026-12-10 | [The Full Spectrum Of Data Consistency Models](../databases/2026-12-10-bytebytego-full-spectrum-data-consistency-models.md) | ByteByteGo | `consistency` `eventual-consistency` `linearizability` `replication` `distributed-systems` |
 | 2026-12-10 | [Day 194: Sloppy Quorums and Hinted Handoff](../databases/2026-12-10-sdcourse-sloppy-quorums-hinted-handoff.md) | System Design Course (sdcourse) | `quorum` `dynamo` `replication` `eventual-consistency` `cassandra` |
 | 2026-12-07 | [How Datadog Cut a Metrics Query From 420ms to 42ms](../databases/2026-12-07-hungrymindsdev-datadog-metrics-query-420ms-to-42ms.md) | Hungry Minds | `query-engines` `distributed-systems` `postgres` `observability` |
 | 2026-12-07 | [Edge SQL: Querying the Planet's Growing Data Gravity](../databases/2026-12-07-thebackenddevelopers-edge-sql-data-gravity.md) | The Backend Developers | `edge-computing` `sqlite` `replication` `consistency` `data-residency` |

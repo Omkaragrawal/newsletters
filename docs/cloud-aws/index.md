@@ -1,11 +1,15 @@
 # Cloud & AWS
 
-11 notes, newest first.
+15 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [The AI Skills an AWS Solutions Architect Needs in 2027](../cloud-aws/2026-12-16-thecloudengineers-ai-skills-aws-solutions-architect-2027.md) | The AI Cloud Engineers | `aws` `amazon-bedrock` `agentcore` `rag` `interview-prep` `agents` |
 | 2026-12-11 | [Google Cloud Developers Newsletter - December 2026](../cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md) | Google Cloud Developers Newsletter | `google-cloud` `agents` `cloud-run` `observability` `mcp` |
+| 2026-12-10 | [From local Docker to live app](../cloud-aws/2026-12-10-tds-from-local-docker-to-live-app.md) | Towards Data Science | `aws` `docker` `ecs-fargate` `deployments` `digest` |
 | 2026-12-09 | [Building a bare-metal cloud provider with 48 people: Railway](../cloud-aws/2026-12-09-pragmaticengineer-railway-bare-metal-cloud-provider.md) | The Pragmatic Engineer | `bare-metal` `cloud-infrastructure` `formal-verification` `incident-response` `engineering-culture` |
+| 2026-12-08 | [Azure AI Foundry Engineer: The 2026 Roadmap, What Companies Hire For, and 50 Interview Questions](../cloud-aws/2026-12-08-aiengineeringinsider-azure-ai-foundry-engineer-roadmap.md) | AI Engineering Insider | `azure` `rag` `ai-agents` `interview-prep` `managed-identity` |
+| 2026-12-02 | [How I Build AWS Architecture Diagrams with Claude Code and My Custom Skill](../cloud-aws/2026-12-02-thecloudengineers-aws-diagrams-claude-code-skill.md) | The AI Cloud Engineers | `aws` `claude-code` `agent-skills` `architecture-docs` |
 | 2026-11-25 | [I Analysed 753 AWS Job Descriptions. Here's What They Want.](../cloud-aws/2026-11-25-thecloudengineers-753-aws-job-descriptions.md) | The AI Cloud Engineers | `aws` `career` `terraform` `serverless` `infrastructure-as-code` |
 | 2026-11-18 | [The One Cloud Interview Question Every Candidate Should Know](../cloud-aws/2026-11-18-thecloudengineers-3-tier-architecture-aws-interview.md) | The AI Cloud Engineers | `aws` `three-tier-architecture` `vpc` `serverless` `interview-prep` |
 | 2026-11-07 | [Egress Economics: Why Cloud Exit Fees Are the New Vendor Lock-In](../cloud-aws/2026-11-07-thebackenddevelopers-egress-economics-cloud-lock-in.md) | The Backend Developers | `aws` `cost-optimization` `finops` `vendor-lock-in` |

@@ -1,13 +1,20 @@
 # Backend, APIs & networking
 
-38 notes, newest first.
+45 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [Rust vs Flutter, TypeScript's escape hatches, nginx to Caddy, and more!](../backend-apis/2026-12-16-devto-dev-digest-typescript-escape-hatches-caddy.md) | DEV Community | `dev-digest` `typescript` `caddy` `idempotency` `ai-agents` |
+| 2026-12-16 | [API Design in 90 Minutes: 50 Concepts From HTTP to Production](../backend-apis/2026-12-16-designgurus-api-design-50-concepts.md) | System Design Nuggets | `api-design` `http` `idempotency` `rest` `status-codes` |
+| 2026-12-15 | [Lesson 4: The Request Lifecycle and Latency Budgets](../backend-apis/2026-12-15-javatsc-request-lifecycle-latency-budgets.md) | Hands-on System Design with Java Spring Boot | `latency` `observability` `timeouts` `spring-boot` |
+| 2026-12-15 | [Day 89: logctl, the Client You Can't Redeploy](../backend-apis/2026-12-15-sdcourse-logctl-cli-client-retries-idempotency.md) | sdcourse (Java) | `cli` `idempotency` `backoff` `jitter` `sse` `versioning` |
+| 2026-12-12 | [Lesson 84: Frontend Visualization](../backend-apis/2026-12-12-handsonkafka-lesson-84-frontend-visualization.md) | Hands On Kafka | `websockets` `frontend` `memory-leaks` `real-time` `staleness` |
 | 2026-12-12 | [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](../backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md) | The Coding Gopher | `http` `http2` `http3` `quic` `head-of-line-blocking` `tls` |
+| 2026-12-12 | [Coding Challenge #150 - WebSocket Server](../backend-apis/2026-12-12-codingchallenges-150-websocket-server.md) | Coding Challenges | `websockets` `coding-challenges` `networking` `protocols` `tdd` |
 | 2026-12-11 | [Idempotency Keys](../backend-apis/2026-12-11-thecodinggopher-idempotency-keys.md) | The Coding Gopher | `idempotency` `payments` `retries` `api-design` |
 | 2026-12-10 | [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](../backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md) | The Backend Developers | `serialization` `protobuf` `avro` `json` `performance` |
 | 2026-12-09 | [Lesson 83: Handling Disconnects](../backend-apis/2026-12-09-handsonkafka-handling-websocket-disconnects.md) | Hands On Kafka | `websockets` `heartbeats` `connection-management` `idempotency` |
+| 2026-12-08 | [How to Build Low-Maintenance Software in an Era of AI Slop](../backend-apis/2026-12-08-ipenewsletter-low-maintenance-software-ai-slop.md) | Last Week in Plain English | `api-design` `error-handling` `vendor-lock-in` `post-quantum` `digest` |
 | 2026-12-08 | [Day 88: Client SDKs for Java, Python and JavaScript](../backend-apis/2026-12-08-sdcourse-client-sdks-java-python-javascript.md) | System Design Course (sdcourse) | `sdk-design` `retries` `idempotency` `batching` `backpressure` |
 | 2026-12-08 | [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](../backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md) | DEV Community | `background-jobs` `idempotency` `sqlite` `modular-monolith` `opentelemetry` `digest` |
 | 2026-12-07 | [What NGINX actually Does in Production](../backend-apis/2026-12-07-betterengineers-what-nginx-does-in-production.md) | Better Engineering from Better Engineers | `nginx` `reverse-proxy` `load-balancing` `tls` `caching` |

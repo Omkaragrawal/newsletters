@@ -1,9 +1,10 @@
 # Software architecture
 
-33 notes, newest first.
+34 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-14 | [How Shopify's Rust Renderer Served 80B Requests on Black Friday](../architecture/2026-12-14-hungrymindsdev-shopify-rust-renderer-80b-requests.md) | Hungry Minds | `rewrites` `contract-testing` `rust` `postgres` `case-study` |
 | 2026-12-11 | [Domain-Driven Design (DDD) Demystified](../architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md) | ByteByteGo | `ddd` `bounded-contexts` `domain-modelling` `aggregates` |
 | 2026-12-10 | [20 System Design Questions That Help You Avoid Overengineering](../architecture/2026-12-10-designgurus-20-questions-avoid-overengineering.md) | System Design Nuggets | `overengineering` `design-review` `architecture-decisions` `tradeoffs` |
 | 2026-12-09 | [When CRUD Isn't Enough: Moving to Event Sourcing](../architecture/2026-12-09-thecodinggopher-event-sourcing-vs-crud.md) | The Coding Gopher | `event-sourcing` `cqrs` `crud` `optimistic-concurrency` |

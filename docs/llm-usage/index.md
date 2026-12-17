@@ -1,15 +1,26 @@
 # Using LLMs & coding agents better
 
-54 notes, newest first.
+65 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [TDS Daily: 20 pipelines later, design is hard (plus fixing Power BI totals)](../llm-usage/2026-12-16-tds-20-pipelines-later-design-is-hard.md) | Towards Data Science | `ai-assisted-development` `data-pipelines` `data-modelling` `agents` `evaluation` |
+| 2026-12-15 | [One dev, a new language, three months: the story of Exact](../llm-usage/2026-12-15-pragmaticengineer-story-of-exact.md) | The Pragmatic Engineer | `coding-agents` `compilers` `case-study` `ai-assisted-development` `documentation` |
+| 2026-12-15 | [Agent Loop vs. Harness vs. Factory](../llm-usage/2026-12-15-avichawla-agent-loop-harness-factory.md) | Daily Dose of Data Science | `coding-agents` `software-factory` `agent-harness` `prompt-optimization` `agent-evals` |
+| 2026-12-14 | [The AI Coding Workflow Every Junior Developer Should Learn](../llm-usage/2026-12-14-dglearning-ai-coding-workflow-junior-developers.md) | Cracking the Tech Interview | `ai-assisted-coding` `code-review` `pagination` `developer-workflow` |
+| 2026-12-14 | [Human Need: Beauty](../llm-usage/2026-12-14-tidyfirst-human-need-beauty.md) | Software Design: Tidy First? | `coding-agents` `code-quality` `ai-assisted-coding` `refactoring` |
+| 2026-12-14 | [How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide](../llm-usage/2026-12-14-lenny-how-i-ai-astra-review-metaview-adoption.md) | Lenny's Newsletter (How I AI) | `coding-agents` `long-running-agents` `ai-adoption` `mcp` `agent-costs` |
+| 2026-12-12 | [The Ultimate Guide to Cutting Your AI Bill](../llm-usage/2026-12-12-aakashgupta-ultimate-guide-cutting-ai-bill.md) | Product Growth (Aakash Gupta) | `claude-code` `ai-cost` `prompt-caching` `mcp` `context-engineering` |
+| 2026-12-12 | [Claude Code cuts the fat](../llm-usage/2026-12-12-thenewstack-550-claude-code-cuts-fat.md) | The New Stack | `coding-agents` `agent-harness` `claude-code` `token-costs` `bun` |
+| 2026-12-10 | [10 Ways Software Engineers Can Use AI Without Becoming Dependent on It](../llm-usage/2026-12-10-dglearning-10-ways-use-ai-without-dependency.md) | Cracking the Tech Interview | `ai-assisted-coding` `deliberate-practice` `code-review` `developer-productivity` |
 | 2026-12-09 | [Your Agents Need a Discord, Not a Terminal](../llm-usage/2026-12-09-avichawla-agents-need-discord-not-terminal.md) | Daily Dose of Data Science | `coding-agents` `human-in-the-loop` `team-workflows` `claude-code` |
 | 2026-12-09 | [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](../llm-usage/2026-12-09-bytebytego-spotify-portal-reduce-claude-code-tokens.md) | ByteByteGo | `claude-code` `token-optimization` `model-routing` `hooks` `coding-agents` |
 | 2026-12-08 | [What's a 'software factory' anyway?](../llm-usage/2026-12-08-pragmaticengineer-what-is-a-software-factory.md) | The Pragmatic Engineer | `software-factory` `coding-agents` `ci-cd` `engineering-practices` |
 | 2026-12-08 | [Human Need: Flow](../llm-usage/2026-12-08-tidyfirst-human-need-flow.md) | Software Design: Tidy First? | `coding-agents` `developer-productivity` `flow` `agent-metrics` |
 | 2026-12-07 | [DEV Community: I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉 | DEV Digest](../llm-usage/2026-12-07-devto-dev-digest-necoz-github-follow-back.md) | DEV Community | `coding-agents` `data-pipelines` `post-quantum` `developer-hardware` `digest` |
 | 2026-12-07 | [Anatomy of an AI Software Factory](../llm-usage/2026-12-07-avichawla-anatomy-of-ai-software-factory.md) | Daily Dose of Data Science | `coding-agents` `claude-code` `workflows` `llm-routing` `guardrails` |
+| 2026-12-06 | [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](../llm-usage/2026-12-06-peteryang-most-ai-pilled-company-spawn.md) | Peter Yang (Behind the Craft) | `coding-agents` `ai-adoption` `ai-spend` `agent-design` |
+| 2026-12-04 | [Human Needs >> Genie Needs](../llm-usage/2026-12-04-tidyfirst-human-needs-over-genie-needs.md) | Software Design: Tidy First? | `coding-agents` `developer-productivity` `flow` `ai-assisted-coding` |
 | 2026-12-03 | [My Playbook to Turn One Repetitive Task Into Your First AI Agent (Steal These 4 Prompts)](../llm-usage/2026-12-03-abhijayvuyyuru-repetitive-task-into-ai-agent.md) | AI Action Letter (Abhijay Vuyyuru) | `agents` `prompting` `agent-skills` `definition-of-done` `workflows` |
 | 2026-12-03 | [How Ramp and Uber Build Software Factories](../llm-usage/2026-12-03-gregorojstersek-ramp-uber-software-factories.md) | Engineering Leadership (Gregor Ojstersek) | `coding-agents` `software-factory` `developer-productivity` `engineering-leadership` |
 | 2026-12-02 | [We are (still) not giving agents good context](../llm-usage/2026-12-02-refactoring-not-giving-agents-good-context.md) | Refactoring | `coding-agents` `context-engineering` `developer-productivity` `ai-adoption` |

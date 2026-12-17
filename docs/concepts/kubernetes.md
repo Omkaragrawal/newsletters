@@ -1,7 +1,7 @@
 ---
 title: "Kubernetes: concepts"
 topic: kubernetes
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Kubernetes
@@ -69,6 +69,7 @@ Coverage here is thin: only 3 notes sit in `kubernetes/` (the control-plane walk
 - Advertising pod IPs for stateful routing, which sends queries to the wrong pod after restarts. Use StatefulSet plus headless Service DNS names. Sources: [Service discovery for Kafka Streams](../kafka-messaging/2026-10-22-handsonkafka-lesson-70-service-discovery.md)
 - Rolling deploys with non-backward-compatible APIs, events or schemas: for a few minutes old and new pods serve together. Sources: [Deployment patterns: 10 strategies](../devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md)
 - Rolling out without readiness probes, so traffic reaches pods that are not ready. Sources: [Deployment patterns: 10 strategies](../devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md)
+- Liveness probes that check the database. A database blip then restarts every pod at once. Liveness should check only the process; readiness should fail only for problems specific to that instance. Sources: [liveness, readiness and startup probes](../kubernetes/2026-12-13-thecodinggopher-liveness-readiness-startup-probes.md)
 - Treating an ambassador sidecar as low-risk plumbing; it is on the request path and its outage is your outage. Sources: [Sidecar vs ambassador vs adapter](../kubernetes/2026-12-02-thecodinggopher-sidecar-ambassador-adapter.md)
 - Autoscaling Kafka consumers on CPU or recycling them often, causing rebalance storms and duplicate work. Sources: [Kafka for multi-agent systems](../kafka-messaging/2026-12-01-aiengineeringinsider-kafka-event-driven-multi-agent.md)
 - Cluster-admin credentials stored in CI. Sources: [GitOps: how ArgoCD works](../kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md)
@@ -76,7 +77,7 @@ Coverage here is thin: only 3 notes sit in `kubernetes/` (the control-plane walk
 
 ## Open questions
 - The ArgoCD note is a teaser that stops before the reconciliation loop, sync waves, ApplicationSets and production concerns, so those parts are not covered. Sources: [GitOps: how ArgoCD works](../kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md)
-- Big gaps in the archive: resource requests and limits (and how Node.js heap sizing interacts with a memory limit), probes in depth (readiness vs liveness vs startup), HPA configuration, PodDisruptionBudgets, graceful shutdown on SIGTERM during rolling deploys, Helm vs Kustomize, NetworkPolicies, and secrets management (Sealed Secrets, External Secrets with AWS Secrets Manager).
+- Big gaps in the archive: resource requests and limits (and how Node.js heap sizing interacts with a memory limit), probes beyond one explainer ([liveness, readiness and startup probes](../kubernetes/2026-12-13-thecodinggopher-liveness-readiness-startup-probes.md)), HPA configuration, PodDisruptionBudgets, graceful shutdown on SIGTERM during rolling deploys, Helm vs Kustomize, NetworkPolicies, and secrets management (Sealed Secrets, External Secrets with AWS Secrets Manager).
 - The 8% CPU utilisation figure is from a weekly digest with no method given; treat as an order of magnitude. Sources: [The New Stack 549](../ai-engineering/2026-12-05-thenewstack-weekly-549-semantic-layer.md)
 - Running Kafka itself on Kubernetes (Strimzi, rack-aware placement) is only mentioned as a follow-up, never explained. Sources: [Replication and ISR](../kafka-messaging/2026-10-16-handsonkafka-day-20-replication-isr.md)
 - Worth testing yourself: kill a pod mid-request during a rolling update of a Node.js service and see whether in-flight requests fail without a preStop hook and SIGTERM handling.

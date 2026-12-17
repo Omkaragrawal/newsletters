@@ -24,7 +24,7 @@ Part of a course building an Uber-like system on Kafka, this lesson consolidates
 ## Links
 
 - [Lesson 81 source code](https://github.com/sysdr/uber-lite-p/tree/main/lesson81/lesson-81-smart-consumer) — The course repository folder with the SmartMatchingConsumer class, its tests and the scripts to run the demo. (not read: failed)
-- [Lesson 81 demo video](https://www.youtube.com/watch?v=ruWQ1ZYZah0) — A video walkthrough of the consolidated smart consumer running under load. (not read: failed)
+- [Lesson 81 demo video](https://www.youtube.com/watch?v=ruWQ1ZYZah0) — A short video for Lesson 81 that folds bounded queues, congestion detection, hysteresis-based pause/resume, dispatcher threads and rebalance safety into one SmartMatchingConsumer, with a single source for its thresholds and read-only metrics getters.
 
 ## Packages and tools
 

@@ -1,7 +1,7 @@
 ---
 title: "Software architecture: concepts"
 topic: architecture
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # Software architecture
@@ -77,8 +77,8 @@ This page condenses the 32 notes in the architecture folder (October to December
   Sources: [Strangler fig](../architecture/2026-11-25-thecodinggopher-strangler-fig-design-pattern.md), [Facade pattern](../architecture/2026-12-06-thecodinggopher-the-facade-pattern.md)
 - Decide data ownership before writing code. In order of preference: a single owner with reads through its API, CDC or outbox into the new store, and a dual write only briefly, with a reconciliation job that alerts on drift. Schema changes go through expand, migrate, contract, each as a separate deploy.
   Sources: [Strangler fig](../architecture/2026-11-25-thecodinggopher-strangler-fig-design-pattern.md), [Zero-downtime DB migrations](../databases/2026-12-01-designgurus-zero-downtime-database-migrations.md)
-- Shadow traffic beats ported tests. Anthropic found more than 100 weakened assertions across about 700 ported integration tests. Instead it ran real requests through both paths, compared checkpoints and called the model only once. The result was about 70% less CPU per request and 20% lower median time to first token. LinkedIn and DoorDash used the same compare-then-cut-over approach.
-  Sources: [Anthropic API Rust migration](../architecture/2026-11-30-hungrymindsdev-anthropic-api-rust-migration.md), [LinkedIn tracking rewrite](../kafka-messaging/2026-10-26-hungrymindsdev-linkedin-tracking-infrastructure-rewrite.md), [Architecture Weekly #207](../architecture/2026-11-27-softwarearchitectureweekly-207-git-5000-agents.md)
+- Shadow traffic beats ported tests. Anthropic found more than 100 weakened assertions across about 700 ported integration tests. Instead it ran real requests through both paths, compared checkpoints and called the model only once. The result was about 70% less CPU per request and 20% lower median time to first token. LinkedIn and DoorDash used the same compare-then-cut-over approach. Shopify did the same for its storefront renderer: it captured old behaviour as fast, data-driven specs run against both implementations and shifted traffic shop by shop at the proxy; the Rust renderer halved CPU and median latency.
+  Sources: [Anthropic API Rust migration](../architecture/2026-11-30-hungrymindsdev-anthropic-api-rust-migration.md), [LinkedIn tracking rewrite](../kafka-messaging/2026-10-26-hungrymindsdev-linkedin-tracking-infrastructure-rewrite.md), [Architecture Weekly #207](../architecture/2026-11-27-softwarearchitectureweekly-207-git-5000-agents.md), [Shopify Rust renderer](../architecture/2026-12-14-hungrymindsdev-shopify-rust-renderer-80b-requests.md)
 - Agents change the economics of rewrites. GitHub's Copilot runtime (about 400K lines of TypeScript on Node) was ported to Rust incrementally in main. The team prototyped six languages first, kept NAPI-RS interop shims until none were left, and used end-to-end tests as the oracle. It took about 14 weeks and about 136B tokens. Shopify went greenfield to native in 12 weeks with small reviewed checkpoints. Decide on business value against cost, not fashion.
   Sources: [Porting a codebase to Rust](../architecture/2026-11-02-ryanlpeterman-port-codebase-to-rust-stephen-toub.md), [Shopify leaves React Native](../architecture/2026-10-20-bytebytego-why-shopify-migrated-from-react-native.md)
 - Deploy and release are separate steps. Rolling and blue-green deploys mean old and new versions run at the same time against one database, so contracts and schemas must work for both.

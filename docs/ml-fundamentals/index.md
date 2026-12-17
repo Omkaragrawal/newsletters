@@ -1,17 +1,21 @@
 # ML fundamentals
 
-47 notes, newest first.
+51 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-16 | [A Deep Dive into DeepSeek V4.1 Flash's Architecture](../ml-fundamentals/2026-12-16-thecodinggopher-deepseek-v4-1-flash-architecture.md) | The Coding Gopher | `mixture-of-experts` `kv-cache` `deepseek` `llm-architecture` `inference` |
+| 2026-12-15 | [TDS Daily: Same correlations, 32.6 points apart (plus a 5-level layer for company expertise)](../ml-fundamentals/2026-12-15-tds-same-correlations-32-points-apart.md) | Towards Data Science | `data-analysis` `neural-networks` `knowledge-graphs` `evaluation` `forecasting` |
 | 2026-12-12 | [4 Stages of Training LLMs from Scratch](../ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md) | Daily Dose of Data Science | `llm-training` `pre-training` `instruction-tuning` `rlhf` `grpo` |
 | 2026-12-10 | [Does Looping a Transformer Beat Training a Bigger One at the Same Compute?](../ml-fundamentals/2026-12-10-llmsresearch-looping-transformer-vs-bigger-model.md) | LLMs Research | `transformers` `looped-models` `scaling-laws` `kv-cache` `inference` |
+| 2026-12-09 | [The Statistics Roadmap for Data Analysts and AI Engineers](../ml-fundamentals/2026-12-09-aiengineeringinsider-statistics-roadmap-ai-engineers.md) | AI Engineering Insider | `statistics` `ab-testing` `evals` `interview-prep` `calibration` |
 | 2026-12-07 | [What Is Machine Unlearning And How It Works](../ml-fundamentals/2026-12-07-bytebytego-what-is-machine-unlearning.md) | ByteByteGo | `machine-unlearning` `privacy` `llm-training` `evals` |
 | 2026-12-07 | [Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O'Neill](../ml-fundamentals/2026-12-07-ryanlpeterman-primer-key-concepts-ai-research.md) | The Peterman Pod | `llm-training` `reinforcement-learning` `mixture-of-experts` `distillation` `context-window` |
 | 2026-12-04 | [What Is a World Model, and Why Is Everyone Suddenly Building One?](../ml-fundamentals/2026-12-04-llmsresearch-what-is-a-world-model.md) | LLMs Research | `world-models` `ai-research` `reinforcement-learning` `agents` |
 | 2026-12-02 | [What Is Mixture of Experts?](../ml-fundamentals/2026-12-02-llmsresearch-what-is-mixture-of-experts.md) | LLMs Research | `mixture-of-experts` `llm` `inference` `model-architecture` |
 | 2026-12-02 | [How to actually read an LLM's name](../ml-fundamentals/2026-12-02-avichawla-read-llm-name-rlhf-dpo-grpo.md) | Daily Dose of Data Science | `quantization` `gguf` `mixture-of-experts` `rlhf` `local-llms` |
 | 2026-12-02 | [How LLMs See a Picture](../ml-fundamentals/2026-12-02-bytebytego-how-llms-see-a-picture.md) | ByteByteGo | `multimodal` `vision-transformer` `transformers` `embeddings` `llm` |
+| 2026-12-01 | [What Does It Mean When a Model "Beats" a Benchmark?](../ml-fundamentals/2026-12-01-llmsresearch-model-beats-a-benchmark.md) | LLMs Research | `benchmarks` `model-evaluation` `statistics` `model-selection` |
 | 2026-11-30 | [When Are Diffusion Language Models Actually Faster Than Autoregressive Decoding?](../ml-fundamentals/2026-11-30-llmsresearch-diffusion-lms-vs-autoregressive-decoding.md) | LLMs Research | `inference` `diffusion-models` `speculative-decoding` `gpu` `throughput` |
 | 2026-11-28 | [How LLM Tokenization Actually Works](../ml-fundamentals/2026-11-28-thecodinggopher-how-llm-tokenization-works.md) | The Coding Gopher | `tokenization` `bpe` `llm-fundamentals` `token-costs` |
 | 2026-11-25 | [Issue #149 - Probability Distributions for Data Science](../ml-fundamentals/2026-11-25-mlpills-probability-distributions-data-science.md) | Machine Learning Pills | `statistics` `probability` `ab-testing` `python` |
