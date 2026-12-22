@@ -1,9 +1,10 @@
 # Cloud & AWS
 
-15 notes, newest first.
+16 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-21 | [How Azure Storage Actually Works](../cloud-aws/2026-12-21-thecodinggopher-how-azure-storage-works.md) | The Coding Gopher | `azure` `object-storage` `replication` `outages` `incidents` |
 | 2026-12-16 | [The AI Skills an AWS Solutions Architect Needs in 2027](../cloud-aws/2026-12-16-thecloudengineers-ai-skills-aws-solutions-architect-2027.md) | The AI Cloud Engineers | `aws` `amazon-bedrock` `agentcore` `rag` `interview-prep` `agents` |
 | 2026-12-11 | [Google Cloud Developers Newsletter - December 2026](../cloud-aws/2026-12-11-google-cloud-developers-newsletter-december-2026.md) | Google Cloud Developers Newsletter | `google-cloud` `agents` `cloud-run` `observability` `mcp` |
 | 2026-12-10 | [From local Docker to live app](../cloud-aws/2026-12-10-tds-from-local-docker-to-live-app.md) | Towards Data Science | `aws` `docker` `ecs-fargate` `deployments` `digest` |

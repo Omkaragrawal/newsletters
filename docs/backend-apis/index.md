@@ -1,9 +1,11 @@
 # Backend, APIs & networking
 
-45 notes, newest first.
+47 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-21 | [Internet Co-Creator: What He'd Change, Agent Swarms, Interplanetary Networks | Vint Cerf](../backend-apis/2026-12-21-ryanlpeterman-vint-cerf-tcp-ip-redesign.md) | The Peterman Pod | `networking` `protocols` `quic` `ipv6` `agent-security` |
+| 2026-12-19 | [REST vs gRPC vs GraphQL](../backend-apis/2026-12-19-thecodinggopher-rest-vs-grpc-vs-graphql.md) | The Coding Gopher | `rest` `grpc` `graphql` `api-design` `http-caching` `n-plus-one` |
 | 2026-12-16 | [Rust vs Flutter, TypeScript's escape hatches, nginx to Caddy, and more!](../backend-apis/2026-12-16-devto-dev-digest-typescript-escape-hatches-caddy.md) | DEV Community | `dev-digest` `typescript` `caddy` `idempotency` `ai-agents` |
 | 2026-12-16 | [API Design in 90 Minutes: 50 Concepts From HTTP to Production](../backend-apis/2026-12-16-designgurus-api-design-50-concepts.md) | System Design Nuggets | `api-design` `http` `idempotency` `rest` `status-codes` |
 | 2026-12-15 | [Lesson 4: The Request Lifecycle and Latency Budgets](../backend-apis/2026-12-15-javatsc-request-lifecycle-latency-budgets.md) | Hands-on System Design with Java Spring Boot | `latency` `observability` `timeouts` `spring-boot` |

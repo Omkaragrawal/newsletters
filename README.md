@@ -7,7 +7,7 @@
 
 Personal knowledge base built from tech newsletters: one short note per useful issue, filed by topic. Focus: Node.js backend, Kafka, Kubernetes, Docker, cloud, system design, and using LLMs well.
 
-**1151 notes** from 86 newsletters, covering 2019-11-05 to 2026-12-17, plus 2996 packages and tools.
+**1228 notes** from 87 newsletters, covering 2019-11-05 to 2026-12-22, plus 3027 packages and tools.
 
 Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · [packages and tools](docs/packages/index.md)
 
@@ -19,40 +19,40 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 
 | Topic | Notes | Latest |
 |---|---|---|
-| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 462 | 2026-12-16 |
-| [Kafka & messaging](docs/kafka-messaging/index.md) | 31 | 2026-12-16 |
+| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 465 | 2026-12-22 |
+| [Kafka & messaging](docs/kafka-messaging/index.md) | 34 | 2026-12-22 |
 | [Kubernetes](docs/kubernetes/index.md) | 4 | 2026-12-13 |
 | [Docker & containers](docs/docker-containers/index.md) | 2 | 2026-11-21 |
-| [Cloud & AWS](docs/cloud-aws/index.md) | 15 | 2026-12-16 |
-| [DevOps, CI/CD & observability](docs/devops-observability/index.md) | 27 | 2026-12-16 |
-| [System design](docs/system-design/index.md) | 83 | 2026-12-17 |
-| [Software architecture](docs/architecture/index.md) | 34 | 2026-12-14 |
-| [Databases](docs/databases/index.md) | 35 | 2026-12-17 |
-| [Backend, APIs & networking](docs/backend-apis/index.md) | 45 | 2026-12-16 |
-| [Security](docs/security/index.md) | 34 | 2026-12-15 |
-| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 192 | 2026-12-17 |
-| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 65 | 2026-12-16 |
-| [ML fundamentals](docs/ml-fundamentals/index.md) | 51 | 2026-12-16 |
-| [Engineering leadership & career](docs/engineering-career/index.md) | 71 | 2026-12-17 |
+| [Cloud & AWS](docs/cloud-aws/index.md) | 16 | 2026-12-21 |
+| [DevOps, CI/CD & observability](docs/devops-observability/index.md) | 28 | 2026-12-21 |
+| [System design](docs/system-design/index.md) | 96 | 2026-12-22 |
+| [Software architecture](docs/architecture/index.md) | 36 | 2026-12-22 |
+| [Databases](docs/databases/index.md) | 37 | 2026-12-22 |
+| [Backend, APIs & networking](docs/backend-apis/index.md) | 47 | 2026-12-21 |
+| [Security](docs/security/index.md) | 36 | 2026-12-22 |
+| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 212 | 2026-12-22 |
+| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 78 | 2026-12-22 |
+| [ML fundamentals](docs/ml-fundamentals/index.md) | 55 | 2026-12-22 |
+| [Engineering leadership & career](docs/engineering-career/index.md) | 82 | 2026-12-22 |
 
 ## Latest 15 notes
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
-| 2026-12-17 | [TDS Daily: Data science split. Pick your side (plus 5 ways to build an AI-native team)](docs/engineering-career/2026-12-17-tds-data-science-split-pick-your-side.md) | Towards Data Science | `career` `ai-adoption` `prompting` `retrieval` `agents` |
-| 2026-12-17 | [Read-Your-Writes Consistency: Why Your Post Vanishes When You Pull to Refresh](docs/databases/2026-12-17-systemdesignprimer-read-your-writes-consistency.md) | System Design Primer | `read-your-writes` `replication-lag` `consistency` `mobile` `idempotency` |
-| 2026-12-17 | [Load Balancing: Round Robin, Least Connections, and the Power of Two Choices](docs/system-design/2026-12-17-systemdr-load-balancing-power-of-two-choices.md) | systemdr | `load-balancing` `envoy` `interview-prep` `scalability` `health-checks` |
-| 2026-12-17 | [How to Get a RAG Engineer Offer at Google, OpenAI or Anthropic in 90 Days: 50 Real Interview Questions](docs/ai-engineering/2026-12-17-aiengineeringinsider-rag-engineer-offer-50-questions.md) | AI Engineering Insider | `rag` `graphrag` `interview-prep` `evals` `access-control` `hybrid-search` |
-| 2026-12-17 | [How Production LLMs Reason Better At Inference Time](docs/ai-engineering/2026-12-17-avichawla-llms-reason-better-inference-time.md) | Daily Dose of Data Science | `test-time-compute` `reasoning` `agents` `coding-agents` `reinforcement-learning` |
-| 2026-12-17 | [A Deep Dive into Cassandra's Architecture](docs/databases/2026-12-17-thecodinggopher-cassandra-architecture-deep-dive.md) | The Coding Gopher | `cassandra` `consistent-hashing` `lsm-tree` `tunable-consistency` `replication` |
-| 2026-12-16 | [The Next Chapter of Agent Memory!](docs/ai-engineering/2026-12-16-avichawla-next-chapter-agent-memory-llm-evals.md) | Daily Dose of Data Science | `agent-memory` `evals` `llm-as-judge` `redis` `context-engineering` |
-| 2026-12-16 | [The AI Skills an AWS Solutions Architect Needs in 2027](docs/cloud-aws/2026-12-16-thecloudengineers-ai-skills-aws-solutions-architect-2027.md) | The AI Cloud Engineers | `aws` `amazon-bedrock` `agentcore` `rag` `interview-prep` `agents` |
-| 2026-12-16 | [TDS Daily: 20 pipelines later, design is hard (plus fixing Power BI totals)](docs/llm-usage/2026-12-16-tds-20-pipelines-later-design-is-hard.md) | Towards Data Science | `ai-assisted-development` `data-pipelines` `data-modelling` `agents` `evaluation` |
-| 2026-12-16 | [Rust vs Flutter, TypeScript's escape hatches, nginx to Caddy, and more!](docs/backend-apis/2026-12-16-devto-dev-digest-typescript-escape-hatches-caddy.md) | DEV Community | `dev-digest` `typescript` `caddy` `idempotency` `ai-agents` |
-| 2026-12-16 | [Lesson 85: End-to-End Latency](docs/kafka-messaging/2026-12-16-handsonkafka-lesson-85-end-to-end-latency.md) | Hands On Kafka | `latency` `clock-skew` `websockets` `observability` `kafka` |
-| 2026-12-16 | [JavaScript Weekly #815: Vite finally beats webpack in the State of JS](docs/nodejs/2026-12-16-javascript-weekly-815-vite-beats-webpack-state-of-js.md) | JavaScript Weekly | `javascript` `build-tools` `bun` `npm` `typescript` `supply-chain` |
-| 2026-12-16 | [How Uber Evaluates A Million Agentic Skill Calls Every Month](docs/ai-engineering/2026-12-16-bytebytego-uber-evaluates-million-agent-skill-calls.md) | ByteByteGo | `agent-skills` `agent-evals` `llm-as-judge` `ai-cost` `mcp` |
-| 2026-12-16 | [Feature management in the age of AI](docs/devops-observability/2026-12-16-refactoring-feature-management-age-of-ai.md) | Refactoring | `feature-flags` `progressive-delivery` `ci-cd` `ai-coding` `release-engineering` |
-| 2026-12-16 | [Cache-Aside vs. Write-Through vs. Write-Behind](docs/system-design/2026-12-16-thecodinggopher-cache-aside-write-through-write-behind.md) | The Coding Gopher | `caching` `cache-invalidation` `cache-stampede` `redis` `consistency` |
+| 2026-12-22 | [Your RAG demo is not a launch check](docs/ai-engineering/2026-12-22-newline-rag-demo-not-launch-check.md) | newline | `rag` `evals` `access-control` `citations` `latency` |
+| 2026-12-22 | [The unknown upper bound](docs/engineering-career/2026-12-22-theengineeringmanager-the-unknown-upper-bound.md) | The Engineering Manager | `burnout` `ai-productivity` `engineering-management` `engineering-culture` |
+| 2026-12-22 | [The Sequence Knowledge - Issue #998: Decision Models: One Input, a Hundred Decisions](docs/ai-engineering/2026-12-22-thesequence-knowledge-998-decision-models-gemini-decision-2.md) | TheSequence | `decision-models` `structured-output` `multimodal` `evals` `ai-product` |
+| 2026-12-22 | [The SDLC is now a loop](docs/ai-engineering/2026-12-22-tds-sdlc-is-now-a-loop.md) | Towards Data Science | `ai-agents` `hallucination` `forecasting` `digest` |
+| 2026-12-22 | [The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)](docs/engineering-career/2026-12-22-pragmaticengineer-essay-challenge-winners-part-2.md) | The Pragmatic Engineer | `software-factory` `coding-agents` `guardrails` `ai-adoption` `engineering-culture` `code-review` |
+| 2026-12-22 | [The 10 Risks When an AI Agent Acts in Your Name](docs/security/2026-12-22-thecodinggopher-10-risks-ai-agent-acts-your-name.md) | The Coding Gopher | `agent-security` `prompt-injection` `owasp` `agent-permissions` `agent-memory` `human-in-the-loop` |
+| 2026-12-22 | [System Design Is Not HARD: A Practical 5-Step Roadmap to Master It](docs/system-design/2026-12-22-betterengineers-system-design-5-step-roadmap.md) | Better Engineering from Better Engineers | `system-design` `interview-prep` `scalability` `caching` `replication` `load-balancing` |
+| 2026-12-22 | [Shopify's 90-Day Rust Rewrite, Sandboxing AI Agents at Netflix, Uber's 750 PB Cloud Migration and more in Architecture Weekly #209](docs/architecture/2026-12-22-softwarearchitectureweekly-209-shopify-rust-netflix-agents.md) | Architecture Weekly | `rust` `strangler-fig` `agent-security` `mcp` `postgres` `migration` |
+| 2026-12-22 | [Lesson 6 — Load Balancing Fundamentals](docs/system-design/2026-12-22-javatsc-lesson-6-load-balancing-fundamentals.md) | Hands-on System Design with Java Spring Boot | `load-balancing` `nginx` `spring-boot` `docker-compose` `latency` |
+| 2026-12-22 | [I've changed my mind about CS degrees](docs/engineering-career/2026-12-22-gregorojstersek-changed-my-mind-cs-degrees.md) | Engineering Leadership | `career-growth` `fundamentals` `ai-assisted-engineering` `junior-developers` `learning` |
+| 2026-12-22 | [Human Need: Significance](docs/llm-usage/2026-12-22-tidyfirst-human-need-significance.md) | Software Design: Tidy First? | `coding-agents` `ai-assisted-coding` `engineering-culture` `leadership` |
+| 2026-12-22 | [How To Make A Stronger Model By Stitching Together Multiple Models](docs/ml-fundamentals/2026-12-22-bytebytego-stronger-model-stitching-models.md) | ByteByteGo | `model-merging` `fine-tuning` `open-weight-models` `llm-fundamentals` |
+| 2026-12-22 | [How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste](docs/llm-usage/2026-12-22-lenny-how-i-ai-opus-56-sonnet-56-review.md) | Lenny's Newsletter (How I AI) | `claude-code` `coding-agents` `llm-models` `ai-assisted-coding` `prompting` |
+| 2026-12-22 | [Guess Who in Chrome, a CSS mystery, 22 years of tt_news & more](docs/nodejs/2026-12-22-devto-weekly-guess-who-chrome-css-mystery.md) | DEV Community | `fastify` `decision-models` `type-checking` `open-source` `digest` |
+| 2026-12-22 | [Genie Session Recap: Using Google's Antigravity to Search for Beauty](docs/llm-usage/2026-12-22-tidyfirst-genie-session-antigravity-beauty.md) | Software Design: Tidy First? | `coding-agents` `code-quality` `refactoring` `rust` `b-tree` |
 
 _This file is generated by `scripts/build_home.py`. Don't edit it by hand._

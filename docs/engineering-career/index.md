@@ -1,10 +1,21 @@
 # Engineering leadership & career
 
-71 notes, newest first.
+82 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [The unknown upper bound](../engineering-career/2026-12-22-theengineeringmanager-the-unknown-upper-bound.md) | The Engineering Manager | `burnout` `ai-productivity` `engineering-management` `engineering-culture` |
+| 2026-12-22 | [The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)](../engineering-career/2026-12-22-pragmaticengineer-essay-challenge-winners-part-2.md) | The Pragmatic Engineer | `software-factory` `coding-agents` `guardrails` `ai-adoption` `engineering-culture` `code-review` |
+| 2026-12-22 | [I've changed my mind about CS degrees](../engineering-career/2026-12-22-gregorojstersek-changed-my-mind-cs-degrees.md) | Engineering Leadership | `career-growth` `fundamentals` `ai-assisted-engineering` `junior-developers` `learning` |
+| 2026-12-21 | [How to Turn a Small Side Project Into a Strong Resume Bullet](../engineering-career/2026-12-21-dglearning-side-project-strong-resume-bullet.md) | Cracking the Tech Interview | `resumes` `career` `interviews` `career-growth` |
+| 2026-12-20 | [Mock Interview Mistakes: What I See from the Outside](../engineering-career/2026-12-20-systemdr-mock-interview-mistakes-from-outside.md) | systemdr | `system-design-interview` `interview-prep` `interviews` `communication` |
+| 2026-12-19 | [How to Become a Credible Engineer](../engineering-career/2026-12-19-gregorojstersek-how-to-become-credible-engineer.md) | Engineering Leadership | `career-growth` `engineering-leadership` `influence` `multiplier` `communication` |
+| 2026-12-19 | [12 Coding Patterns Still Worth Mastering in the AI Era](../engineering-career/2026-12-19-dglearning-12-coding-patterns-ai-era.md) | Cracking the Tech Interview | `coding-interviews` `interview-prep` `algorithms` `data-structures` `ai-code-review` |
+| 2026-12-18 | [Why Memorizing LeetCode Solutions Is Becoming a Bigger Mistake](../engineering-career/2026-12-18-dglearning-memorizing-leetcode-bigger-mistake.md) | Cracking the Tech Interview | `coding-interviews` `interview-prep` `deliberate-practice` `learning` |
+| 2026-12-18 | [Anthropic Is Spending $100 Million to Train 10,000 of Forward Deployed Engineer. Here Is How to Start for Free.](../engineering-career/2026-12-18-aiengineeringinsider-forward-deployed-engineer-start-free.md) | AI Engineering Insider | `career` `ai-engineering` `mcp` `agent-skills` `interview-prep` |
 | 2026-12-17 | [TDS Daily: Data science split. Pick your side (plus 5 ways to build an AI-native team)](../engineering-career/2026-12-17-tds-data-science-split-pick-your-side.md) | Towards Data Science | `career` `ai-adoption` `prompting` `retrieval` `agents` |
+| 2026-12-17 | [Is Your Team More Capable, or Just More Dependent on You?](../engineering-career/2026-12-17-behavioralosfortechies-team-capable-or-dependent-on-you.md) | Big Tech Careers | `leadership` `mentoring` `ownership` `career-growth` |
+| 2026-12-17 | [Find a broader version of yourself](../engineering-career/2026-12-17-refactoring-find-broader-version-of-yourself.md) | Refactoring | `career-growth` `ai-adoption` `engineering-leadership` `career` |
 | 2026-12-15 | [The podium of errors](../engineering-career/2026-12-15-theengineeringmanager-podium-of-errors.md) | The Engineering Manager | `engineering-leadership` `decision-making` `career-growth` `engineering-management` |
 | 2026-12-14 | [The identity shift you need to make as a software engineer](../engineering-career/2026-12-14-gregorojstersek-identity-shift-software-engineer.md) | Engineering Leadership | `career-growth` `ai-assisted-engineering` `communication` `ownership` |
 | 2026-12-14 | [How To Be A Great Engineer In The AI Era | Mitchell Hashimoto](../engineering-career/2026-12-14-ryanlpeterman-great-engineer-ai-era-mitchell-hashimoto.md) | The Peterman Pod | `ai-assisted-engineering` `code-review` `agent-orchestration` `fundamentals` `performance` |

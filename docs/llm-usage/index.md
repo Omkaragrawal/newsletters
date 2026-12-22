@@ -1,9 +1,22 @@
 # Using LLMs & coding agents better
 
-65 notes, newest first.
+78 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [Human Need: Significance](../llm-usage/2026-12-22-tidyfirst-human-need-significance.md) | Software Design: Tidy First? | `coding-agents` `ai-assisted-coding` `engineering-culture` `leadership` |
+| 2026-12-22 | [How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste](../llm-usage/2026-12-22-lenny-how-i-ai-opus-56-sonnet-56-review.md) | Lenny's Newsletter (How I AI) | `claude-code` `coding-agents` `llm-models` `ai-assisted-coding` `prompting` |
+| 2026-12-22 | [Genie Session Recap: Using Google's Antigravity to Search for Beauty](../llm-usage/2026-12-22-tidyfirst-genie-session-antigravity-beauty.md) | Software Design: Tidy First? | `coding-agents` `code-quality` `refactoring` `rust` `b-tree` |
+| 2026-12-21 | [How to Give Your Coding Agent a Reliable Feedback Loop](../llm-usage/2026-12-21-hungrymindsdev-coding-agent-reliable-feedback-loop.md) | Hungry Minds | `coding-agents` `testing` `property-based-testing` `code-review` `digest` |
+| 2026-12-20 | [WTF is Software Factory?](../llm-usage/2026-12-20-systemdesignfromscratch-wtf-is-software-factory.md) | System Design From Scratch | `software-factory` `coding-agents` `ai-assisted-development` `automation` |
+| 2026-12-20 | [Skydive.](../llm-usage/2026-12-20-aibyaakash-skydive-tested-compared.md) | AI by Aakash | `computer-use` `voice-ai` `ai-agents` `ai-news` |
+| 2026-12-20 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja](../llm-usage/2026-12-20-peteryang-claude-duet-10-use-cases.md) | Peter Yang (Behind the Craft) | `ai-agents` `ai-productivity` `agent-evals` `workflows` |
+| 2026-12-19 | [The New Stack Weekly #551: AI agents need an editor](../llm-usage/2026-12-19-thenewstack-weekly-551-ai-agents-need-editor.md) | The New Stack | `coding-agents` `agent-harness` `ai-testing` `human-in-the-loop` `digest` |
+| 2026-12-18 | [How to Build Production Software With AI Agents](../llm-usage/2026-12-18-aimadesimple-build-production-software-ai-agents.md) | Artificial Intelligence Made Simple | `coding-agents` `ai-assisted-development` `code-quality` `team-workflows` |
+| 2026-12-17 | [What xQc's Vibe-Coding Stream Teaches About Building with AI Agents](../llm-usage/2026-12-17-thecodinggopher-xqc-vibe-coding-ai-agents.md) | The Coding Gopher | `coding-agents` `vibe-coding` `prompting` `multi-agent` `claude-code` |
+| 2026-12-17 | [The 30-Day AI Skills Plan for Software Engineers](../llm-usage/2026-12-17-dglearning-30-day-ai-skills-plan.md) | Cracking the Tech Interview | `learning` `ai-coding` `evals` `context-engineering` `tool-calling` |
+| 2026-12-17 | [Human Need: Mastery](../llm-usage/2026-12-17-tidyfirst-human-need-mastery.md) | Software Design: Tidy First? | `coding-agents` `learning` `deliberate-practice` `ai-assisted-coding` |
+| 2026-12-17 | [2026 Must-Reads: Agents and Context Engineering Still Dominate](../llm-usage/2026-12-17-tds-2026-must-reads-agents-context-engineering.md) | Towards Data Science | `claude-code` `context-engineering` `agents` `year-in-review` `digest` |
 | 2026-12-16 | [TDS Daily: 20 pipelines later, design is hard (plus fixing Power BI totals)](../llm-usage/2026-12-16-tds-20-pipelines-later-design-is-hard.md) | Towards Data Science | `ai-assisted-development` `data-pipelines` `data-modelling` `agents` `evaluation` |
 | 2026-12-15 | [One dev, a new language, three months: the story of Exact](../llm-usage/2026-12-15-pragmaticengineer-story-of-exact.md) | The Pragmatic Engineer | `coding-agents` `compilers` `case-study` `ai-assisted-development` `documentation` |
 | 2026-12-15 | [Agent Loop vs. Harness vs. Factory](../llm-usage/2026-12-15-avichawla-agent-loop-harness-factory.md) | Daily Dose of Data Science | `coding-agents` `software-factory` `agent-harness` `prompt-optimization` `agent-evals` |

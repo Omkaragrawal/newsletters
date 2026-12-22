@@ -1,9 +1,11 @@
 # Security
 
-34 notes, newest first.
+36 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [The 10 Risks When an AI Agent Acts in Your Name](../security/2026-12-22-thecodinggopher-10-risks-ai-agent-acts-your-name.md) | The Coding Gopher | `agent-security` `prompt-injection` `owasp` `agent-permissions` `agent-memory` `human-in-the-loop` |
+| 2026-12-17 | [How Modern Apps Manage Passwords, API Keys, and Secrets](../security/2026-12-17-systemdesignone-hashicorp-vault-secrets-management.md) | System Design One | `secrets-management` `kubernetes` `authentication` `access-control` `aws` |
 | 2026-12-15 | [How AI Agent Identity Actually Works](../security/2026-12-15-thecodinggopher-how-ai-agent-identity-works.md) | The Coding Gopher | `agent-security` `oauth` `jwt` `mcp` `authorization` |
 | 2026-12-14 | [Your browser agent needs the password. Your LLM doesn't. | DEV Digest](../security/2026-12-14-devto-dev-digest-browser-agent-password.md) | DEV Community | `agent-security` `secrets-management` `webhooks` `observability` `digest` |
 | 2026-12-14 | [AI Code Reviews: The Security Risk Masked as a Productivity Win](../security/2026-12-14-thebackenddevelopers-ai-code-reviews-security-risk.md) | The Backend Developers | `ai-code-review` `prompt-injection` `ai-security` `supply-chain` `code-review` |

@@ -1,10 +1,23 @@
 # System design
 
-83 notes, newest first.
+96 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [System Design Is Not HARD: A Practical 5-Step Roadmap to Master It](../system-design/2026-12-22-betterengineers-system-design-5-step-roadmap.md) | Better Engineering from Better Engineers | `system-design` `interview-prep` `scalability` `caching` `replication` `load-balancing` |
+| 2026-12-22 | [Lesson 6 — Load Balancing Fundamentals](../system-design/2026-12-22-javatsc-lesson-6-load-balancing-fundamentals.md) | Hands-on System Design with Java Spring Boot | `load-balancing` `nginx` `spring-boot` `docker-compose` `latency` |
+| 2026-12-22 | [Design a Distributed File System (HDFS-style) — Walkthrough](../system-design/2026-12-22-systemdr-design-distributed-file-system-hdfs.md) | systemdr | `system-design` `file-system` `replication` `fault-tolerance` `interview-prep` |
+| 2026-12-21 | [TLA+ for Consensus Verification](../system-design/2026-12-21-systemdesignprimer-tla-plus-consensus-verification.md) | System Design Primer | `formal-methods` `formal-verification` `consensus` `distributed-systems` `testing` |
+| 2026-12-21 | [Design a Notification System](../system-design/2026-12-21-thecodinggopher-design-a-notification-system.md) | The Coding Gopher | `notifications` `idempotency` `retries` `message-queues` `system-design-interview` |
+| 2026-12-21 | [Day 90: Webhooks, or Pushing Log Events at Servers You Don't Control](../system-design/2026-12-21-sdcourse-day-90-webhooks-servers-you-dont-control.md) | System Design Course | `webhooks` `kafka` `retries` `circuit-breaker` `idempotency` `hmac` |
+| 2026-12-20 | [Stateless vs Stateful, Explained With One Login](../system-design/2026-12-20-betterengineers-stateless-vs-stateful-one-login.md) | Better Engineering from Better Engineers | `sessions` `jwt` `redis` `load-balancing` `scalability` `stateless` |
+| 2026-12-20 | [Backpressure Explained](../system-design/2026-12-20-thecodinggopher-backpressure-explained.md) | The Coding Gopher | `backpressure` `load-shedding` `flow-control` `bounded-queues` `kafka` `grpc` |
+| 2026-12-18 | [Rate Limiting: Token Bucket vs. Leaky Bucket vs. Sliding Window](../system-design/2026-12-18-thecodinggopher-rate-limiting-token-bucket-leaky-bucket-sliding-window.md) | The Coding Gopher | `rate-limiting` `token-bucket` `redis` `api-gateway` |
+| 2026-12-18 | [Lesson 5: Vertical vs. Horizontal Scaling](../system-design/2026-12-18-javatsc-vertical-vs-horizontal-scaling.md) | Hands-on System Design with Java Spring Boot | `scalability` `load-testing` `capacity-planning` `queueing` `java` |
+| 2026-12-18 | [High Availability in System Design: 12 Patterns and Their Trade-offs](../system-design/2026-12-18-designgurus-high-availability-12-patterns.md) | System Design Nuggets | `availability` `fault-tolerance` `redundancy` `load-balancing` `health-checks` `reliability` |
+| 2026-12-17 | [What Happens When Your Cache Goes Down? Redis vs Memcached](../system-design/2026-12-17-designgurus-redis-vs-memcached-cache-goes-down.md) | System Design Nuggets | `caching` `redis` `cache-stampede` `interview-prep` `concurrency` |
 | 2026-12-17 | [Load Balancing: Round Robin, Least Connections, and the Power of Two Choices](../system-design/2026-12-17-systemdr-load-balancing-power-of-two-choices.md) | systemdr | `load-balancing` `envoy` `interview-prep` `scalability` `health-checks` |
+| 2026-12-17 | [Day 195: The Phi Accrual Failure Detector](../system-design/2026-12-17-sdcourse-day-195-phi-accrual-failure-detector.md) | System Design Course | `failure-detection` `heartbeats` `distributed-systems` `cassandra` `fault-tolerance` |
 | 2026-12-16 | [Cache-Aside vs. Write-Through vs. Write-Behind](../system-design/2026-12-16-thecodinggopher-cache-aside-write-through-write-behind.md) | The Coding Gopher | `caching` `cache-invalidation` `cache-stampede` `redis` `consistency` |
 | 2026-12-15 | [System Design Interview: Design a Chat App](../system-design/2026-12-15-thecodinggopher-design-a-chat-app.md) | The Coding Gopher | `websockets` `real-time` `cassandra` `fan-out` `interview-prep` `idempotency` |
 | 2026-12-15 | [Design iCloud Photos / Photo Storage Service - Walkthrough](../system-design/2026-12-15-systemdr-design-icloud-photos-storage.md) | systemdr | `object-storage` `image-processing` `cdn` `kafka` `interview-prep` |

@@ -1,9 +1,12 @@
 # Kafka & messaging
 
-31 notes, newest first.
+34 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [Event-Driven Architecture: 20 Principles Every Backend Engineer Should Know](../kafka-messaging/2026-12-22-designgurus-event-driven-architecture-20-principles.md) | System Design Nuggets | `event-driven` `idempotency` `transactional-outbox` `saga` `schema-evolution` `backpressure` |
+| 2026-12-22 | [Day 39: Database Integration Patterns](../kafka-messaging/2026-12-22-handsonkafka-day-39-database-integration-patterns.md) | Hands On Kafka | `kafka-connect` `cdc` `postgres` `conflict-resolution` `kafka` |
+| 2026-12-19 | [Lesson 86: Prometheus Metrics](../kafka-messaging/2026-12-19-handsonkafka-lesson-86-prometheus-metrics.md) | Hands On Kafka | `prometheus` `metrics` `consumer-lag` `monitoring` `kafka` |
 | 2026-12-16 | [Lesson 85: End-to-End Latency](../kafka-messaging/2026-12-16-handsonkafka-lesson-85-end-to-end-latency.md) | Hands On Kafka | `latency` `clock-skew` `websockets` `observability` `kafka` |
 | 2026-12-15 | [Day 37: Custom Connector Development](../kafka-messaging/2026-12-15-handsonkafka-custom-connector-config-validation.md) | Hands On Kafka | `kafka` `kafka-connect` `webhooks` `java` |
 | 2026-12-11 | [Day 36: Connect Monitoring & Observability](../kafka-messaging/2026-12-11-handsonkafka-day-36-connect-monitoring-observability.md) | Hands On Kafka | `kafka-connect` `observability` `prometheus` `jmx` |

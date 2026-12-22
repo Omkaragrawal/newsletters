@@ -1,11 +1,31 @@
 # AI engineering (building with LLMs)
 
-192 notes, newest first.
+212 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [Your RAG demo is not a launch check](../ai-engineering/2026-12-22-newline-rag-demo-not-launch-check.md) | newline | `rag` `evals` `access-control` `citations` `latency` |
+| 2026-12-22 | [The Sequence Knowledge - Issue #998: Decision Models: One Input, a Hundred Decisions](../ai-engineering/2026-12-22-thesequence-knowledge-998-decision-models-gemini-decision-2.md) | TheSequence | `decision-models` `structured-output` `multimodal` `evals` `ai-product` |
+| 2026-12-22 | [The SDLC is now a loop](../ai-engineering/2026-12-22-tds-sdlc-is-now-a-loop.md) | Towards Data Science | `ai-agents` `hallucination` `forecasting` `digest` |
+| 2026-12-22 | [Build an AI Software Factory with Claude Code and Codex](../ai-engineering/2026-12-22-avichawla-ai-software-factory-claude-code-codex.md) | Daily Dose of Data Science | `software-factory` `coding-agents` `agent-harness` `grpo` `reinforcement-learning` |
+| 2026-12-22 | [10 Essential AI Evaluation Concepts Explained, Simply](../ai-engineering/2026-12-22-systemdesignone-10-ai-evaluation-concepts.md) | System Design One | `evals` `llm-as-judge` `rag` `agent-evals` `guardrails` `llm-testing` |
+| 2026-12-21 | [AI Agent Engineering Interview #75 - The Capability-Gap Trap](../ai-engineering/2026-12-21-aiinterviewprep-capability-gap-trap.md) | AI Interview Prep | `model-distillation` `small-models` `agent-evals` `interview-prep` |
+| 2026-12-20 | [The Sequence Radar - Issue 996: The Week AI Stopped Waiting for Us](../ai-engineering/2026-12-20-thesequence-radar-996-ai-stopped-waiting.md) | TheSequence | `ai-news` `computer-use` `decision-models` `voice-ai` `formal-verification` `open-models` |
+| 2026-12-20 | [AI Agent Engineering Interview #74 - The Greedy Average Trap](../ai-engineering/2026-12-20-aiinterviewprep-greedy-average-trap.md) | AI Interview Prep | `prompt-optimization` `dspy` `evals` `interview-prep` |
+| 2026-12-19 | [TDS Daily: Guard your AI crown jewels (plus judging text-to-SQL for less)](../ai-engineering/2026-12-19-tds-guard-your-ai-crown-jewels.md) | Towards Data Science | `ai-security` `llm-evaluation` `agent-harness` `evals` `duckdb` `digest` |
+| 2026-12-19 | [How AI Agent Guardrails Actually Work](../ai-engineering/2026-12-19-thecodinggopher-ai-agent-guardrails-work.md) | The Coding Gopher | `guardrails` `agent-security` `agent-permissions` `audit-log` `saga` `mcp` |
+| 2026-12-19 | [EP237: Top AI Lab Model Families](../ai-engineering/2026-12-19-bytebytego-ep237-ai-lab-model-families.md) | ByteByteGo | `agent-skills` `llm-serving` `evals` `ssh` `model-selection` `digest` |
+| 2026-12-19 | [Coding Challenge #151 - Open Source Maintainer Agent](../ai-engineering/2026-12-19-codingchallenges-151-open-source-maintainer-agent.md) | Coding Challenges | `coding-challenge` `ai-agents` `a2a` `mcp` `tool-calling` `open-source` |
+| 2026-12-19 | [10 LLM Latency and Throughput Metrics](../ai-engineering/2026-12-19-avichawla-10-llm-latency-throughput-metrics.md) | Daily Dose of Data Science | `llm-inference` `inference-latency` `llm-serving` `metrics` `kv-cache` `latency` |
+| 2026-12-18 | [Weekly Dose #31 - Mistral 5, Skydive, and what happens after the first demo](../ai-engineering/2026-12-18-mlpills-weekly-dose-31-mistral-5-skydive.md) | Machine Learning Pills | `ai-news` `open-weight-models` `coding-agents` `agent-permissions` `claude-api` |
+| 2026-12-18 | [The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](../ai-engineering/2026-12-18-pragmaticengineer-anthropic-microsoft-vs-open-models.md) | The Pragmatic Engineer | `open-models` `llm-cost` `ai-policy` `ai-spend` |
+| 2026-12-18 | [GraphRAG: Combining Knowledge Graphs with Vector Search](../ai-engineering/2026-12-18-systemdr-graphrag-knowledge-graphs-vector-search.md) | System Design Roadmap | `graphrag` `knowledge-graphs` `vector-search` `hybrid-search` `rag` |
+| 2026-12-18 | [Before you pay for longer cache retention, fix the order](../ai-engineering/2026-12-18-newline-cache-retention-fix-prompt-order.md) | newline | `prompt-caching` `prefix-caching` `prompt-design` `llm-cost` `token-cost` |
+| 2026-12-18 | [AI Agent Engineering Interview #73 - The Scalar Score Trap](../ai-engineering/2026-12-18-aiinterviewprep-scalar-score-trap.md) | AI Interview Prep | `prompt-optimization` `agent-evals` `dspy` `interview-prep` `observability` |
+| 2026-12-17 | [The Sequence Opinion - Issue #995: How Much Data Is in Two Words?](../ai-engineering/2026-12-17-thesequence-opinion-995-data-in-two-words.md) | TheSequence | `agent-evals` `evals` `distillation` `llm-training` `benchmarks` |
 | 2026-12-17 | [How to Get a RAG Engineer Offer at Google, OpenAI or Anthropic in 90 Days: 50 Real Interview Questions](../ai-engineering/2026-12-17-aiengineeringinsider-rag-engineer-offer-50-questions.md) | AI Engineering Insider | `rag` `graphrag` `interview-prep` `evals` `access-control` `hybrid-search` |
 | 2026-12-17 | [How Production LLMs Reason Better At Inference Time](../ai-engineering/2026-12-17-avichawla-llms-reason-better-inference-time.md) | Daily Dose of Data Science | `test-time-compute` `reasoning` `agents` `coding-agents` `reinforcement-learning` |
+| 2026-12-17 | [Four things that look like proof a tool call succeeded. Only one of them is. | DEV Digest](../ai-engineering/2026-12-17-devto-dev-digest-tool-call-proof.md) | DEV Community | `tool-calling` `verification` `coding-agents` `guardrails` `digest` |
 | 2026-12-16 | [The Next Chapter of Agent Memory!](../ai-engineering/2026-12-16-avichawla-next-chapter-agent-memory-llm-evals.md) | Daily Dose of Data Science | `agent-memory` `evals` `llm-as-judge` `redis` `context-engineering` |
 | 2026-12-16 | [How Uber Evaluates A Million Agentic Skill Calls Every Month](../ai-engineering/2026-12-16-bytebytego-uber-evaluates-million-agent-skill-calls.md) | ByteByteGo | `agent-skills` `agent-evals` `llm-as-judge` `ai-cost` `mcp` |
 | 2026-12-16 | [Building AI agents with Angie Jones](../ai-engineering/2026-12-16-pragmaticengineer-building-ai-agents-angie-jones.md) | The Pragmatic Engineer | `agents` `mcp` `agent-skills` `ai-adoption` `agent-evals` |

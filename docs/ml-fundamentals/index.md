@@ -1,9 +1,13 @@
 # ML fundamentals
 
-51 notes, newest first.
+55 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [How To Make A Stronger Model By Stitching Together Multiple Models](../ml-fundamentals/2026-12-22-bytebytego-stronger-model-stitching-models.md) | ByteByteGo | `model-merging` `fine-tuning` `open-weight-models` `llm-fundamentals` |
+| 2026-12-21 | [The Sequence Chat - Issue 997: Goodfire's Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment](../ml-fundamentals/2026-12-21-thesequence-chat-997-goodfire-mechanistic-interpretability.md) | TheSequence | `alignment` `ai-research` `llm-security` `monitoring` |
+| 2026-12-18 | [Ring Attention in LLMs](../ml-fundamentals/2026-12-18-avichawla-ring-attention-in-llms.md) | Daily Dose of Data Science | `long-context` `transformers` `quantization` `llm-inference` |
+| 2026-12-18 | [Part 2: Making LLMs Useful: Fine-Tuning, Alignment, and Prompting](../ml-fundamentals/2026-12-18-cracksystemdesign-fine-tuning-alignment-prompting.md) | System Design A to Z | `fine-tuning` `lora` `qlora` `instruction-tuning` `rlhf` |
 | 2026-12-16 | [A Deep Dive into DeepSeek V4.1 Flash's Architecture](../ml-fundamentals/2026-12-16-thecodinggopher-deepseek-v4-1-flash-architecture.md) | The Coding Gopher | `mixture-of-experts` `kv-cache` `deepseek` `llm-architecture` `inference` |
 | 2026-12-15 | [TDS Daily: Same correlations, 32.6 points apart (plus a 5-level layer for company expertise)](../ml-fundamentals/2026-12-15-tds-same-correlations-32-points-apart.md) | Towards Data Science | `data-analysis` `neural-networks` `knowledge-graphs` `evaluation` `forecasting` |
 | 2026-12-12 | [4 Stages of Training LLMs from Scratch](../ml-fundamentals/2026-12-12-avichawla-4-stages-training-llms-from-scratch.md) | Daily Dose of Data Science | `llm-training` `pre-training` `instruction-tuning` `rlhf` `grpo` |

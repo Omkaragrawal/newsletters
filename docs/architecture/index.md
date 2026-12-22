@@ -1,9 +1,11 @@
 # Software architecture
 
-34 notes, newest first.
+36 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [Shopify's 90-Day Rust Rewrite, Sandboxing AI Agents at Netflix, Uber's 750 PB Cloud Migration and more in Architecture Weekly #209](../architecture/2026-12-22-softwarearchitectureweekly-209-shopify-rust-netflix-agents.md) | Architecture Weekly | `rust` `strangler-fig` `agent-security` `mcp` `postgres` `migration` |
+| 2026-12-21 | [Flutter Monorepo Lessons: How Our Modules Got Tangled | DEV Digest](../architecture/2026-12-21-devto-dev-digest-flutter-monorepo-lessons.md) | DEV Community | `monorepo` `dependency-management` `local-llm` `digest` `dev-digest` |
 | 2026-12-14 | [How Shopify's Rust Renderer Served 80B Requests on Black Friday](../architecture/2026-12-14-hungrymindsdev-shopify-rust-renderer-80b-requests.md) | Hungry Minds | `rewrites` `contract-testing` `rust` `postgres` `case-study` |
 | 2026-12-11 | [Domain-Driven Design (DDD) Demystified](../architecture/2026-12-11-bytebytego-domain-driven-design-demystified.md) | ByteByteGo | `ddd` `bounded-contexts` `domain-modelling` `aggregates` |
 | 2026-12-10 | [20 System Design Questions That Help You Avoid Overengineering](../architecture/2026-12-10-designgurus-20-questions-avoid-overengineering.md) | System Design Nuggets | `overengineering` `design-review` `architecture-decisions` `tradeoffs` |

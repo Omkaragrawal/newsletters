@@ -1,9 +1,11 @@
 # Databases
 
-35 notes, newest first.
+37 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-22 | [A Deep Dive into MongoDB's Architecture](../databases/2026-12-22-thecodinggopher-mongodb-architecture-deep-dive.md) | The Coding Gopher | `mongodb` `replication` `sharding` `data-modeling` `wal` |
+| 2026-12-20 | [Data Lake vs Data Warehouse vs Lakehouse: How to Choose the Right Analytics Architecture](../databases/2026-12-20-designgurus-data-lake-warehouse-lakehouse.md) | System Design Nuggets | `data-engineering` `olap` `columnar` `object-storage` `lakehouse` |
 | 2026-12-17 | [Read-Your-Writes Consistency: Why Your Post Vanishes When You Pull to Refresh](../databases/2026-12-17-systemdesignprimer-read-your-writes-consistency.md) | System Design Primer | `read-your-writes` `replication-lag` `consistency` `mobile` `idempotency` |
 | 2026-12-17 | [A Deep Dive into Cassandra's Architecture](../databases/2026-12-17-thecodinggopher-cassandra-architecture-deep-dive.md) | The Coding Gopher | `cassandra` `consistent-hashing` `lsm-tree` `tunable-consistency` `replication` |
 | 2026-12-15 | [How to Upgrade a Database Without Taking It Down](../databases/2026-12-15-designgurus-upgrade-database-without-downtime.md) | System Design Nuggets | `postgres` `logical-replication` `blue-green` `zero-downtime` `mysql` |
