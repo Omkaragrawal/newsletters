@@ -1,16 +1,20 @@
 ---
 title: "Docker & containers: concepts"
 topic: docker-containers
-updated: 2026-12-12
+updated: 2026-12-23
 ---
 
 # Docker & containers
 
-Coverage here is thin: only 2 notes sit in `docker-containers/`, and both are digests with short items. This page therefore leans on 24 related notes from devops-observability, security, cloud-aws, ai-engineering, kafka-messaging (the Kafka courses use Docker Compose and Testcontainers as their lab) and a few other folders. It covers what a container actually is, building and shipping images, local and test environments, isolating untrusted code, and startup cost. Treat it as a map of what the archive touches, not a complete Docker guide.
+Coverage here is thin: only 3 notes sit in `docker-containers/`: two digests with short items and the free half of a virtualization crash course. This page therefore leans on 24 related notes from devops-observability, security, cloud-aws, ai-engineering, kafka-messaging (the Kafka courses use Docker Compose and Testcontainers as their lab) and a few other folders. It covers what a container actually is, building and shipping images, local and test environments, isolating untrusted code, and startup cost. Treat it as a map of what the archive touches, not a complete Docker guide.
 
 ## Key ideas
 
 ### What a container is
+- Why containers exist: virtualization raised server utilisation from about 10-15% to 70-80% by making the VM the unit of isolation; containers moved that unit down to the process, starting in seconds with megabytes instead of minutes and gigabytes. A Linux VM takes 30-60 s to boot, almost all of it the guest OS boot that containers skip by sharing the host kernel.
+  Sources: [Crash course: virtualization and containerization](../docker-containers/2026-09-28-designgurus-crash-course-virtualization-containerization.md)
+- VMs underneath: Type 1 hypervisors run on bare metal (KVM, ESXi, Hyper-V, Xen behind older EC2) and serve production; Type 2 (VirtualBox, Parallels) run on a host OS for development. Hardware support (VT-x/AMD-V for CPU, nested page tables for memory) keeps the overhead low, and virtual disks are host files (QCOW2, VMDK), which is what makes snapshots and thin provisioning cheap.
+  Sources: [Crash course: virtualization and containerization](../docker-containers/2026-09-28-designgurus-crash-course-virtualization-containerization.md)
 - A container is not a virtual machine: it is an ordinary host process that the kernel isolates. Namespaces control what the process can see (process IDs, network, hostname, mounts); cgroups limit what it can use (CPU, memory, process count), which is what stops a fork bomb inside a container from taking down the host.
   Sources: [DEV Digest: Docker namespaces](../docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md)
 - cgroup v2 is now the baseline: Kubernetes put cgroup v1 into maintenance mode in v1.31, and v2 (stable since v1.25) gives one unified hierarchy and better resource isolation. Check that hosts and base images assume v2.
@@ -48,7 +52,9 @@ Coverage here is thin: only 2 notes sit in `docker-containers/`, and both are di
 
 ### Isolation for untrusted code (agents and builds)
 - Plain containers share the kernel, so they are a weak boundary for code you did not write. The options in the notes, from weaker to stronger: containers with command allowlists and path restrictions, gVisor (a user-space kernel, now under CNCF), and hardware-isolated microVMs (Google Cloud now offers a managed microVM service for agents; Firecracker is the usual comparison point).
-  Sources: [The New Stack 545](../ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md), [The New Stack: gVisor to CNCF](../ai-engineering/2026-11-14-thenewstack-fable-52-gvisor-weekly.md), [Cheap intelligence radar](../ai-engineering/2026-10-25-thesequence-radar-958-cheap-intelligence.md), [Building an AI code assistant](../ai-engineering/2026-11-24-systemdesignone-how-to-build-ai-code-assistant.md)
+  Sources: [The New Stack 545](../ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md), [Monthly Build Oct 2026: Cloud Run gVisor sandboxes](../cloud-aws/2026-10-06-googledev-monthly-build-october-2026.md), [The New Stack: gVisor to CNCF](../ai-engineering/2026-11-14-thenewstack-fable-52-gvisor-weekly.md), [Cheap intelligence radar](../ai-engineering/2026-10-25-thesequence-radar-958-cheap-intelligence.md), [Building an AI code assistant](../ai-engineering/2026-11-24-systemdesignone-how-to-build-ai-code-assistant.md)
+- AWS now sells the microVM directly: Lambda MicroVMs (July 2026) run on the same Firecracker as every Lambda invocation, build from a Dockerfile, snapshot initialised memory and disk, and give each session its own HTTPS endpoint, suspending when idle and resuming in seconds for up to 8 hours. Rule of thumb: code that only reacts to events is a function; code that needs its own long-lived isolated machine per user or session (agent sandboxes, notebooks, CI builds) is a microVM, often launched by a function acting as control plane.
+  Sources: [Lambda functions vs MicroVMs](../cloud-aws/2026-10-07-thecloudengineers-lambda-functions-vs-microvms.md)
 - Sandbox rules for agent execution: one sandbox per task, destroyed afterwards, with no production credentials inside. Idle agent containers cost real money, so platforms snapshot idle agents and return workers to a pool.
   Sources: [650 tools, 36 layers of the agent stack](../ai-engineering/2026-10-25-aiengineeringinsider-650-tools-36-layers-agent-stack.md), [AI security weekly](../ai-engineering/2026-11-06-mlpills-weekly-dose-25-ai-security-new-era.md)
 - Shared build hosts concentrate credentials: Railway's breach began with a build-sandbox escape. Their lesson is to run each build in a throwaway VM rather than a shared machine with sandboxes.

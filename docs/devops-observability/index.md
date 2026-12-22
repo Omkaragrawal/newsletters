@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-28 notes, newest first.
+38 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -32,3 +32,13 @@
 | 2026-10-22 | [The Pulse: Anthropic builds its own source control system](../devops-observability/2026-10-22-pragmaticengineer-pulse-anthropic-own-source-control.md) | The Pragmatic Engineer | `developer-productivity` `coding-agents` `scalability` `ci` `case-study` |
 | 2026-10-17 | [Leap Seconds: The Backend Time Zone You Never Knew You Had](../devops-observability/2026-10-17-thebackenddevelopers-leap-seconds-backend.md) | The Backend Developers | `time` `ntp` `distributed-systems` `outages` `reliability` |
 | 2026-10-17 | [Coding Challenge #141 - Tail](../devops-observability/2026-10-17-codingchallenges-141-build-your-own-tail.md) | Coding Challenges | `coding-challenge` `logging` `file-io` `linux` |
+| 2026-10-08 | [The Pulse: Firebase’s global outage & poor response](../devops-observability/2026-10-08-pragmaticengineer-pulse-firebase-global-outage.md) | The Pragmatic Engineer | `incidents` `postmortems` `status-pages` `config-changes` `sre` |
+| 2026-10-07 | [Do You Need Staging in 2026?](../devops-observability/2026-10-07-refactoring-do-you-need-staging-2026.md) | Refactoring | `staging` `deployments` `feature-flags` `preview-environments` `ci-cd` |
+| 2026-10-06 | [SRE in 90 Minutes: 15 Concepts Every Backend Engineer Should Know](../devops-observability/2026-10-06-designgurus-sre-15-concepts-backend-engineer.md) | System Design Nuggets | `sre` `slo` `sli` `sla` `golden-signals` `reliability` |
+| 2026-10-06 | [Day 79: Clustering for Pattern Discovery in Log Streams](../devops-observability/2026-10-06-sdcourse-day-79-clustering-pattern-discovery-logs.md) | System Design Course | `log-processing` `clustering` `kafka` `anomaly-detection` `stream-processing` |
+| 2026-09-29 | [Day 78: Build a Machine Learning Pipeline for Log Classification](../devops-observability/2026-09-29-sdcourse-day-78-ml-pipeline-log-classification.md) | System Design Course from Systemdr | `logging` `ml-inference` `feature-store` `drift-detection` `spring-boot` |
+| 2026-09-26 | [Week 15: Advanced Operational Features](../devops-observability/2026-09-26-sdcourse-week-15-advanced-operational-features.md) | System Design Course from Systemdr | `control-plane` `blue-green` `autoscaling` `feature-flags` `backups` |
+| 2026-09-25 | [The Hidden Cost of Database Observability: When Instrumentation Slows Your Queries](../devops-observability/2026-09-25-thebackenddevelopers-hidden-cost-database-observability.md) | The Backend Developers | `observability` `sampling` `slow-query-log` `opentelemetry` `cost-optimization` |
+| 2026-09-24 | [Spotify Doubled Its Engineering Output. The Bottleneck Just Moved.](../devops-observability/2026-09-24-bytesizeddesign-spotify-doubled-output-bottleneck-moved.md) | Byte-Sized Design | `ai-coding` `delivery-pipeline` `incidents` `capacity-planning` `queues` |
+| 2026-09-23 | [Week 9: Observability & Monitoring (Days 41–45)](../devops-observability/2026-09-23-javatsc-week-9-observable-task-scheduler.md) | Hands-on System Design with Java Spring Boot | `observability` `metrics-cardinality` `prometheus` `structured-logging` `job-scheduling` |
+| 2026-09-23 | [20 Essential Git Commands for Software Engineers: From Rookie to Pro](../devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md) | Pragmatic Engineers | `git` `version-control` `developer-tools` |

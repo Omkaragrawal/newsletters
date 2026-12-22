@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-47 notes, newest first.
+69 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -51,3 +51,25 @@
 | 2026-10-18 | [MUST-KNOW Concurrency Concepts for System Design Interviews](../backend-apis/2026-10-18-systemdesignfromscratch-must-know-concurrency-concepts.md) | System Design From Scratch | `concurrency` `threads` `locking` `deadlocks` `thread-pools` `system-design-interview` |
 | 2026-10-17 | [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](../backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md) | System Design One | `http` `http3` `quic` `networking` `performance` |
 | 2026-10-15 | [HTTP1 vs HTTP2 vs HTTP3 (Part 1)](../backend-apis/2026-10-15-systemdesignone-http1-vs-http2-vs-http3-part-1.md) | System Design One | `http` `networking` `performance` `http-caching` `tls` `nginx` |
+| 2026-10-10 | [Coding Challenge #140 - Bluetooth Proximity Finder](../backend-apis/2026-10-10-codingchallenges-140-bluetooth-proximity-finder.md) | Coding Challenges | `coding-challenge` `cli` `bluetooth` `signal-smoothing` |
+| 2026-10-08 | [The Complete API Protocol Guide for the AI Era](../backend-apis/2026-10-08-designgurus-api-protocol-guide-ai-era.md) | System Design Nuggets | `rest` `api-design` `streaming` `sse` `system-design-interview` |
+| 2026-10-07 | [Python Decorators Explained](../backend-apis/2026-10-07-thecodinggopher-python-decorators-explained.md) | The Coding Gopher | `python` `design-patterns` `clean-code` `cross-cutting-concerns` |
+| 2026-10-03 | [Taming Temporaries: When Objects Live Past the Semicolon](../backend-apis/2026-10-03-chessman7-taming-temporaries-cpp-lifetimes.md) | Low-Level Lore | `cpp` `memory-management` `object-lifetimes` |
+| 2026-10-03 | [Day 75: Voice Quality Metrics - What RTCP Actually Tells You](../backend-apis/2026-10-03-javatsc-day-75-voice-quality-rtcp.md) | Build Discord With Java | `webrtc` `rtp` `observability` `concurrency` `java` |
+| 2026-10-03 | [C++ Smart Pointers Explained](../backend-apis/2026-10-03-thecodinggopher-cpp-smart-pointers-explained.md) | The Coding Gopher | `cpp` `memory-management` `raii` `concurrency` |
+| 2026-10-03 | [API design was HARD until I learned these 33 concepts](../backend-apis/2026-10-03-systemdesignone-33-api-design-concepts-part-2.md) | The System Design Newsletter | `api-design` `jwt` `timeouts` `openapi` `microservices` `throttling` |
+| 2026-10-02 | [I struggled with "API design" until I learned these 33 concepts](../backend-apis/2026-10-02-systemdesignone-33-api-design-concepts-part-1.md) | The System Design Newsletter | `api-design` `rest` `graphql` `authentication` `rate-limiting` `caching` |
+| 2026-10-01 | [Beyond REST: 20 API Design Patterns for System Design Interviews](../backend-apis/2026-10-01-designgurus-20-api-design-patterns.md) | System Design Nuggets | `api-design` `rest` `pagination` `idempotency` `versioning` `system-design-interview` |
+| 2026-09-30 | [Week 10: Management, Security & Testing (Days 46–50)](../backend-apis/2026-09-30-javatsc-week-10-secure-scheduler-control-plane.md) | Hands-on System Design with Java Spring Boot | `job-scheduler` `leader-election` `idempotency` `rbac` `spring-boot` |
+| 2026-09-29 | [Day 74: Region Selection - Geography Gets You Close, Measurement Gets You Right](../backend-apis/2026-09-29-javatsc-day-74-region-selection-measurement.md) | Build Discord With Java | `voice` `latency` `region-selection` `java` `caching` |
+| 2026-09-28 | [AI Agents Can Think. Now They Can Pay.](../backend-apis/2026-09-28-bytebytego-ai-agents-can-pay-mpp.md) | ByteByteGo | `payments` `http-402` `agents` `protocols` `micropayments` |
+| 2026-09-25 | [When Lifetimes Actually Start: Initialization, UB, and the Heap](../backend-apis/2026-09-25-chessman7-lifetimes-initialization-ub-heap.md) | Low-Level Lore | `cpp` `memory-management` `undefined-behavior` `initialization` |
+| 2026-09-25 | [Federated GraphQL: The Distributed Schema That's Rewriting Microservices](../backend-apis/2026-09-25-thebackenddevelopers-federated-graphql-distributed-schema.md) | The Backend Developers | `graphql` `microservices` `api-gateway` `schema-evolution` |
+| 2026-09-25 | [30 Networking Concepts for System Design Interviews in 90 Minutes [2026 Edition]](../backend-apis/2026-09-25-designgurus-30-networking-concepts-system-design.md) | System Design Nuggets | `networking` `system-design-interview` `latency` `cdn` `dns` `tls` |
+| 2026-09-24 | [Real-Time Communication Patterns for System Design Interviews](../backend-apis/2026-09-24-algomaster-real-time-communication-patterns.md) | AlgoMaster | `websockets` `sse` `long-polling` `webhooks` `real-time` |
+| 2026-09-24 | [Beyond Busting Caches: Transactional Outbox Patterns for Invalidation](../backend-apis/2026-09-24-thebackenddevelopers-transactional-outbox-cache-invalidation.md) | The Backend Developers | `caching` `outbox-pattern` `cdc` `idempotency` `consistency` |
+| 2026-09-19 | [EP226: API Concepts Every Software Engineer Should Know](../backend-apis/2026-09-19-bytebytego-ep226-api-concepts-prompt-injection.md) | ByteByteGo | `api-design` `prompt-injection` `microservices` `serverless` `load-balancing` |
+| 2026-09-18 | [MCP vs API: What They Are, How They Work, and When to Use Each](../backend-apis/2026-09-18-designgurus-mcp-vs-api.md) | System Design Nuggets | `mcp` `api-design` `json-rpc` `agent-security` `grpc` |
+| 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
+| 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
+| 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |

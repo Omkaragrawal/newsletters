@@ -1,18 +1,20 @@
 ---
 title: "Kubernetes: concepts"
 topic: kubernetes
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 # Kubernetes
 
-Coverage here is thin: only 3 notes sit in `kubernetes/` (the control-plane walkthrough, GitOps with ArgoCD, and multi-container pod patterns). This page leans on 29 related notes from kafka-messaging, system-design, devops-observability, architecture, cloud-aws, security, ai-engineering and a few other folders that touch Kubernetes in passing. It covers the reconciliation model, how traffic finds pods, stateful workloads, pod patterns, rollouts, autoscaling and cost, and security. It is a map of what the archive says, not a full Kubernetes course.
+Coverage here is thin: only 5 notes sit in `kubernetes/` (a 40-concept primer, the control-plane walkthrough, GitOps with ArgoCD, multi-container pod patterns and probes). This page leans on 29 related notes from kafka-messaging, system-design, devops-observability, architecture, cloud-aws, security, ai-engineering and a few other folders that touch Kubernetes in passing. It covers the reconciliation model, how traffic finds pods, stateful workloads, pod patterns, rollouts, autoscaling and cost, and security. It is a map of what the archive says, not a full Kubernetes course.
 
 ## Key ideas
 
 ### The control plane is a reconciliation loop
 - The path from manifest to running service: `kubectl apply` sends a Deployment to the API server, which validates it and stores desired state in etcd; the controller manager creates ReplicaSets and pods to match; the scheduler places pods by resources and constraints; the kubelet on each node starts them through the container runtime; a Service gives a stable endpoint and an Ingress or Gateway exposes it outside the cluster.
   Sources: [Kubernetes explained for busy engineers](../kubernetes/2026-11-14-bytebytego-kubernetes-explained-busy-engineers.md)
+- What runs where: each node runs the kubelet, a container runtime (containerd; Kubernetes no longer runs Docker directly) and kube-proxy, and production clusters mix general, memory-optimised, GPU and spot node pools. The cluster is the unit of administration and a security boundary, so environments are usually separate clusters rather than namespaces in one.
+  Sources: [Kubernetes in 90 minutes: 40 core concepts](../kubernetes/2026-09-24-designgurus-kubernetes-40-core-concepts.md)
 - Everything is reconciliation: controllers keep comparing actual state to desired state and act on the difference. That is why you edit desired state (YAML in Git) rather than poke at running pods, and why operators (custom controllers plus CRDs) extend Kubernetes the same way.
   Sources: [Kubernetes explained for busy engineers](../kubernetes/2026-11-14-bytebytego-kubernetes-explained-busy-engineers.md), [GitOps: how ArgoCD works](../kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md)
 - etcd runs Raft: writes commit once a majority acknowledges, so 3 members tolerate 1 failure and 5 tolerate 2, and slow disks (fsync per write) are the most common etcd problem. Controller-manager leadership uses a lease (15 s lease, 10 s renew deadline, 2 s retry), so failover takes about one lease duration.
@@ -65,6 +67,7 @@ Coverage here is thin: only 3 notes sit in `kubernetes/` (the control-plane walk
   Sources: [The New Stack 545](../ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md)
 
 ## Common pitfalls
+- Keeping anything you need on a pod's local filesystem. A replaced pod gets a new name, IP and empty disk; state belongs in a persistent volume, database or external cache. How your code handles startup, shutdown and health endpoints decides how it behaves here, so this is backend work, not only ops. Sources: [Kubernetes in 90 minutes: 40 core concepts](../kubernetes/2026-09-24-designgurus-kubernetes-40-core-concepts.md)
 - Hand-editing live resources: the cluster drifts from Git and the next deploy reverts or fights the fix. Use GitOps with drift detection or self-heal. Sources: [GitOps: how ArgoCD works](../kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md)
 - Advertising pod IPs for stateful routing, which sends queries to the wrong pod after restarts. Use StatefulSet plus headless Service DNS names. Sources: [Service discovery for Kafka Streams](../kafka-messaging/2026-10-22-handsonkafka-lesson-70-service-discovery.md)
 - Rolling deploys with non-backward-compatible APIs, events or schemas: for a few minutes old and new pods serve together. Sources: [Deployment patterns: 10 strategies](../devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md)
@@ -83,7 +86,7 @@ Coverage here is thin: only 3 notes sit in `kubernetes/` (the control-plane walk
 - Worth testing yourself: kill a pod mid-request during a rolling update of a Node.js service and see whether in-flight requests fail without a preStop hook and SIGTERM handling.
 
 ## What to learn next
-1. Get the mental model first: read [Kubernetes explained for busy engineers](../kubernetes/2026-11-14-bytebytego-kubernetes-explained-busy-engineers.md), then [Docker vs Kubernetes](../docker-containers/2026-11-21-bytebytego-ep234-docker-vs-kubernetes.md).
+1. Get the mental model first: read [Kubernetes explained for busy engineers](../kubernetes/2026-11-14-bytebytego-kubernetes-explained-busy-engineers.md) and [Kubernetes in 90 minutes: 40 core concepts](../kubernetes/2026-09-24-designgurus-kubernetes-40-core-concepts.md), then [Docker vs Kubernetes](../docker-containers/2026-11-21-bytebytego-ep234-docker-vs-kubernetes.md).
 2. On a local kind or minikube cluster, deploy a Node.js API as a Deployment plus Service plus Ingress, with readiness and liveness probes and graceful SIGTERM shutdown, and do a rolling update under load. Read [Deployment patterns: 10 strategies](../devops-observability/2026-11-10-designgurus-deployment-patterns-10-strategies.md).
 3. Install ArgoCD, point it at a Git repo for that service and try drift with self-heal on and off. Read [GitOps: how ArgoCD works](../kubernetes/2026-10-26-systemdesignone-gitops-how-argocd-works.md).
 4. Run a Kafka consumer as a Deployment, scale it up and down, and watch rebalances and lag; then run a stateful component as a StatefulSet with a headless Service. Read [Service discovery for Kafka Streams](../kafka-messaging/2026-10-22-handsonkafka-lesson-70-service-discovery.md).

@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-465 notes, newest first.
+476 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -37,11 +37,22 @@
 | 2026-10-15 | [Node Weekly #644: The NodeConf EU 2026 talks are online](../nodejs/2026-10-15-node-weekly-644-nodeconf-eu-talks.md) | Node Weekly | `node-weekly` `nodejs-releases` `aws-lambda` `websockets` `performance` |
 | 2026-10-14 | [Bytes: A Eulogy for Deno](../nodejs/2026-10-14-bytes-eulogy-for-deno.md) | Bytes | `bytes` `nodejs` `javascript-ecosystem` `typescript` |
 | 2026-10-13 | [Ryan Dahl: 'Why reimplement Node? It works.'](../nodejs/2026-10-13-javascript-weekly-806-deno-joins-cloudflare.md) | JavaScript Weekly | `javascript-weekly` `nodejs` `nodejs-releases` `aws-lambda` `security-releases` `websockets` |
+| 2026-10-10 | [Bytes: Deno Joins Cloudflare](../nodejs/2026-10-10-bytes-528-deno-joins-cloudflare.md) | Bytes | `deno` `cloudflare-workers` `javascript-runtimes` `npm` |
 | 2026-10-08 | [Node Weekly #643: When worker threads beat processes for Node efficiency](../nodejs/2026-10-08-node-weekly-643-worker-threads-beat-processes.md) | Node Weekly | `node-weekly` `worker-threads` `performance` `nodejs-releases` `v8` `esm` |
+| 2026-10-08 | [Meme Monday | DEV Digest](../nodejs/2026-10-08-devto-dev-digest-meme-monday-typescript-crashes.md) | DEV Community | `typescript` `build-tooling` `ai-agents` `community-digest` |
+| 2026-10-06 | [Why don't more developers 'use the platform'?](../nodejs/2026-10-06-javascript-weekly-805-use-the-platform.md) | JavaScript Weekly | `javascript-weekly` `nodejs` `http-clients` `frameworks` `open-source-maintenance` `coding-agents` |
+| 2026-10-05 | [Booking.com found a 38% Node.js performance win](../nodejs/2026-10-05-hungrymindsdev-booking-38-nodejs-performance-win.md) | Hungry Minds | `nodejs` `performance` `worker-threads` `load-balancing` `cost-optimization` |
+| 2026-09-29 | [Why Is Vite Creator Evan You Sounding the Alarm on AI Forks?](../nodejs/2026-09-29-ipenewsletter-vite-creator-ai-forks.md) | Last Week in Plain English | `vite` `open-source` `tc39` `typescript-tooling` `npm` |
+| 2026-09-29 | [JavaScript Weekly #804: Vite+ 1.0, optimizing objects with null prototypes, and Cloudflare's cf CLI](../nodejs/2026-09-29-javascript-weekly-804-vite-plus-null-prototypes.md) | JavaScript Weekly | `javascript` `v8-performance` `build-tools` `node-builtins` `tc39` |
 | 2026-09-24 | [Node Weekly #642: 12 Node built-ins that replace npm packages](../nodejs/2026-09-24-node-weekly-642-built-ins-replace-npm-packages.md) | Node Weekly | `node-weekly` `built-in-apis` `nodejs-releases` `npm` `sandboxing` `testing` |
+| 2026-09-22 | [JavaScript desktop apps in under 10MB](../nodejs/2026-09-22-javascript-weekly-803-tinyjs-desktop-apps.md) | JavaScript Weekly | `javascript` `desktop-apps` `npm-security` `ci` `supply-chain-security` |
 | 2026-09-17 | [Node Weekly #641: Node 26.9 turns on FFI by default](../nodejs/2026-09-17-node-weekly-641-node-26-9-ffi-default.md) | Node Weekly | `node-weekly` `nodejs-releases` `ffi` `worker-threads` `rust` `http-clients` |
+| 2026-09-16 | [Functional programming jargon, mapped out](../nodejs/2026-09-16-javascript-weekly-802-fp-jargon-react-19-3.md) | JavaScript Weekly | `javascript-weekly` `javascript` `typescript` `npm-security` `node-releases` |
+| 2026-09-11 | [Bytes: Tailwind joins Shopify](../nodejs/2026-09-11-bytes-520-tailwind-joins-shopify.md) | Bytes | `javascript` `frontend` `open-source` `ai-productivity` `digest` |
 | 2026-09-10 | [Node Weekly #640: Node is getting a built-in benchmark runner](../nodejs/2026-09-10-node-weekly-640-built-in-benchmark-runner.md) | Node Weekly | `node-weekly` `benchmarking` `cloudflare-workers` `security-releases` `orms` `build-tooling` |
+| 2026-09-08 | [When 8 chunks weigh more than 355](../nodejs/2026-09-08-javascript-weekly-801-turbopack-chunks-vitest-5.md) | JavaScript Weekly | `javascript` `build-tools` `testing` `bun` `supply-chain` |
 | 2026-09-03 | [Node Weekly #639: Bun now passes 80.5% of Node's test suite](../nodejs/2026-09-03-node-weekly-639-bun-passes-node-test-suite.md) | Node Weekly | `node-weekly` `bun` `nestjs` `ffi` `supply-chain-security` `http-clients` |
+| 2026-09-02 | [How to fit Minesweeper into 247 bytes](../nodejs/2026-09-02-javascript-weekly-800-minesweeper-pnpm-12-rust.md) | JavaScript Weekly | `javascript-weekly` `pnpm` `data-validation` `nodejs-releases` `web-frameworks` |
 | 2026-08-27 | [Node Weekly #638: Node 26.8 reads and writes ZIP files](../nodejs/2026-08-27-node-weekly-638-node-26-8-zip-files.md) | Node Weekly | `node-weekly` `nodejs-releases` `zip` `ai-policy` `pnpm` `postgres` |
 | 2026-08-13 | [Node Weekly #637: Building terminal UIs with HTML and CSS](../nodejs/2026-08-13-node-weekly-637-terminal-uis-html-css.md) | Node Weekly | `node-weekly` `terminal-ui` `fastify` `nodejs-releases` `deprecations` `ai-agents` |
 | 2026-08-06 | [Node Weekly #636: Node.js 26.7, vlt 1.0, and Shai-Hulud Returns](../nodejs/2026-08-06-node-weekly-636-node-26-7-vlt-shai-hulud.md) | Node Weekly | `node-weekly` `nodejs-releases` `supply-chain-security` `package-managers` `redis` `debugging` |

@@ -1,6 +1,6 @@
 # Databases
 
-37 notes, newest first.
+51 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -41,3 +41,17 @@
 | 2026-10-12 | [Redis Data Types Explained: 8 Types and When to Use Each](../databases/2026-10-12-designgurus-redis-data-types-explained.md) | System Design Nuggets | `redis` `caching` `data-structures` `message-queues` `rate-limiting` |
 | 2026-10-12 | [Quorum Reads/Writes](../databases/2026-10-12-systemdesignprimer-quorum-reads-writes.md) | System Design Primer | `consistency` `distributed-systems` `dynamo` `latency` |
 | 2026-10-12 | [Airbnb Tested DB Migrations With Real Production Traffic](../databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md) | Hungry Minds | `mysql` `migrations` `testing` `postgres` `digest` |
+| 2026-10-09 | [MVCC, WAL, Raft, and 7 More Database Concepts](../databases/2026-10-09-thecodinggopher-mvcc-wal-raft-database-concepts.md) | The Coding Gopher | `mvcc` `wal` `consensus` `concurrency-control` `postgres` |
+| 2026-10-09 | [ACID vs BASE Databases](../databases/2026-10-09-thecodinggopher-acid-vs-base-databases.md) | The Coding Gopher | `acid` `consistency` `transactions` `eventual-consistency` |
+| 2026-10-02 | [How to Choose a Database Index: 8 Types and Their Trade-offs](../databases/2026-10-02-designgurus-choose-database-index-8-types.md) | System Design Nuggets | `indexing` `b-tree` `postgresql` `query-performance` `system-design-interview` |
+| 2026-09-30 | [Distributed databases with Peter Mattis](../databases/2026-09-30-pragmaticengineer-distributed-databases-peter-mattis.md) | The Pragmatic Engineer | `distributed-databases` `cockroachdb` `b-trees` `lsm-trees` `raft` |
+| 2026-09-29 | [7 Types of Databases Every Engineer Should Know: From SQL to Vector Stores](../databases/2026-09-29-designgurus-7-types-of-databases.md) | System Design Nuggets | `database-selection` `postgresql` `key-value` `lsm-tree` `system-design-interview` |
+| 2026-09-26 | [Coding Challenge #138 - DMB](../databases/2026-09-26-codingchallenges-138-build-your-own-dbm.md) | Coding Challenges | `coding-challenge` `key-value-store` `hashing` `storage-engines` |
+| 2026-09-25 | [How Tickets system Sync DATA?](../databases/2026-09-25-betterengineers-how-tickets-system-sync-data-cdc.md) | Better Engineering from Better Engineers | `cdc` `kafka` `dual-write` `data-pipelines` |
+| 2026-09-25 | [Data Contracts in Motion: Schema-on-Read's Quiet Coup](../databases/2026-09-25-thebackenddevelopers-data-contracts-schema-on-read.md) | The Backend Developers | `data-contracts` `schema-evolution` `data-validation` `event-driven` `data-pipelines` |
+| 2026-09-25 | [Change Data Capture: The Hidden Engine of Real-Time Backends](../databases/2026-09-25-thebackenddevelopers-change-data-capture-real-time-backends.md) | The Backend Developers | `cdc` `postgres` `kafka` `idempotency` `data-pipelines` |
+| 2026-09-23 | [Redis in System Design: 8 Patterns, Their Trade-offs, and When to Use Them](../databases/2026-09-23-designgurus-redis-8-patterns-trade-offs.md) | System Design Nuggets | `redis` `caching` `session-management` `cache-stampede` `rate-limiting` |
+| 2026-09-20 | [ACID, Indexes, Sharding, and 6 Other Database Concepts Every Developer Should Actually Understand](../databases/2026-09-20-thecodinggopher-acid-indexes-sharding-database-concepts.md) | The Coding Gopher | `acid` `indexing` `isolation-levels` `replication` `sharding` `cap-theorem` |
+| 2026-09-18 | [Database Types - A Deep Dive](../databases/2026-09-18-systemdesignone-database-types-deep-dive.md) | System Design One (Neo Kim) | `databases` `nosql` `data-modeling` `key-value-store` `time-series` |
+| 2026-09-17 | [Migrations at Scale: Changing the Application Engine at 30,000 Feet](../databases/2026-09-17-bytebytego-migrations-at-scale.md) | ByteByteGo | `migrations` `zero-downtime` `legacy-migration` `data-migration` |
+| 2026-09-03 | [How Databases Keep Their Sanity with Concurrency Control](../databases/2026-09-03-bytebytego-databases-concurrency-control.md) | ByteByteGo | `concurrency` `mvcc` `isolation-anomalies` `transactions` `payments` |

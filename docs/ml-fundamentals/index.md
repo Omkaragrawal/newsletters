@@ -1,6 +1,6 @@
 # ML fundamentals
 
-55 notes, newest first.
+85 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -59,3 +59,33 @@
 | 2026-10-14 | [The Terminator Problem: How Teaching an LLM One Bad Habit Can Change Its Behavior](../ml-fundamentals/2026-10-14-bytebytego-terminator-problem-emergent-misalignment.md) | ByteByteGo | `fine-tuning` `alignment` `llm-training` `evals` `guardrails` |
 | 2026-10-13 | [How the Math Used in 19th-Century Heat Physics Helps LLMs Understand Sentences](../ml-fundamentals/2026-10-13-bytebytego-heat-physics-positional-encoding.md) | ByteByteGo | `transformers` `positional-encoding` `llm-fundamentals` `embeddings` |
 | 2026-10-12 | [How to Build Models Without Language, with Logical Intelligence](../ml-fundamentals/2026-10-12-bytebytego-build-models-without-language.md) | ByteByteGo | `model-architecture` `ai-research` `formal-verification` `reasoning` |
+| 2026-10-11 | [An Animated Guide to Vector Stores (and How Similarity Search Really Works)](../ml-fundamentals/2026-10-11-mlpills-animated-guide-vector-stores.md) | Machine Learning Pills | `vector-databases` `embeddings` `ann-search` `rag` |
+| 2026-10-09 | [An Animated Guide to Choosing the Right ML Model](../ml-fundamentals/2026-10-09-mlpills-animated-guide-choosing-ml-model.md) | Machine Learning Pills | `model-selection` `supervised-learning` `baselines` `ml-basics` |
+| 2026-10-08 | [Why GLM 5.3 refused AI-generated data for math](../ml-fundamentals/2026-10-08-newline-glm-5-3-refused-synthetic-math-data.md) | newline | `pretraining` `training-data` `open-models` `code-models` |
+| 2026-10-08 | [An Animated Guide to Time Series Decomposition](../ml-fundamentals/2026-10-08-mlpills-animated-guide-time-series-decomposition.md) | Machine Learning Pills | `time-series` `seasonality` `anomaly-detection` `statistics` |
+| 2026-10-07 | [An Animated Guide to Large Language Models](../ml-fundamentals/2026-10-07-mlpills-animated-guide-large-language-models.md) | Machine Learning Pills | `llm` `transformers` `tokenization` `next-token-prediction` |
+| 2026-10-06 | [Issue #142 - Overfitting and How to Detect It](../ml-fundamentals/2026-10-06-mlpills-142-overfitting-how-to-detect.md) | Machine Learning Pills | `overfitting` `model-evaluation` `cross-validation` `early-stopping` |
+| 2026-10-06 | [Fine-tune Meta AI's Muse Glimmer 100% locally](../ml-fundamentals/2026-10-06-avichawla-fine-tune-muse-glimmer-locally.md) | Daily Dose of Data Science | `fine-tuning` `lora` `unsloth` `vision-language-models` `kv-cache` |
+| 2026-10-05 | [Why GLM 5.3 ignores 248 of its 256 experts](../ml-fundamentals/2026-10-05-newline-glm-5-3-ignores-248-of-256-experts.md) | newline | `mixture-of-experts` `open-models` `inference-cost` `llm-architecture` |
+| 2026-10-05 | [An Animated Guide to Linear Regression](../ml-fundamentals/2026-10-05-mlpills-animated-guide-linear-regression.md) | Machine Learning Pills | `linear-regression` `ml-basics` `regularization` `model-evaluation` |
+| 2026-10-04 | [How Work is Organized Inside a GPU](../ml-fundamentals/2026-10-04-avichawla-how-work-organized-inside-gpu.md) | Daily Dose of Data Science | `gpu` `cuda` `structured-output` `decision-models` `document-extraction` |
+| 2026-10-04 | [An Animated Guide to Time Series](../ml-fundamentals/2026-10-04-mlpills-animated-guide-time-series.md) | Machine Learning Pills | `time-series` `forecasting` `backtesting` `ml-basics` |
+| 2026-10-03 | [What is a GPU Kernel?](../ml-fundamentals/2026-10-03-theaiengineer-what-is-a-gpu-kernel.md) | The AI Engineer | `gpu` `cuda` `pytorch` `kernel-fusion` `llm-inference` |
+| 2026-09-30 | [Issue #142 - Data Leakage: When Historical Data Gives Your Model an Unfair Advantage](../ml-fundamentals/2026-09-30-mlpills-142-data-leakage-historical-data.md) | Machine Learning Pills | `data-leakage` `lookahead-bias` `point-in-time-joins` `pandas` `evaluation` |
+| 2026-09-29 | [#2 - An Animated Guide to Decision Trees](../ml-fundamentals/2026-09-29-mlpills-animated-guide-decision-trees.md) | Machine Learning Pills | `decision-trees` `gini-impurity` `overfitting` `random-forests` |
+| 2026-09-25 | [Quantization & Pruning — Optimizing Models for Edge Deployment](../ml-fundamentals/2026-09-25-systemdr-quantization-pruning-edge-deployment.md) | System Design Roadmap | `quantization` `pruning` `edge-computing` `llm-inference` |
+| 2026-09-25 | [An Animated Guide to Causal Inference](../ml-fundamentals/2026-09-25-mlpills-animated-guide-causal-inference.md) | Machine Learning Pills | `causal-inference` `statistics` `experimentation` |
+| 2026-09-24 | [The Sequence Opinion - Issue 939: Beyond the Next Token](../ml-fundamentals/2026-09-24-thesequence-opinion-939-text-diffusion-beyond-next-token.md) | TheSequence | `diffusion-models` `llm` `text-generation` `transformers` |
+| 2026-09-23 | [Issue #141 - SHAP Values: Useful, Misleading, or Both?](../ml-fundamentals/2026-09-23-mlpills-141-shap-values-useful-misleading.md) | Machine Learning Pills | `explainability` `shap` `causal-inference` `feature-importance` |
+| 2026-09-22 | [The Sequence Knowledge - Issue 937: RSI in Post-Training: The Loop That Already Shipped](../ml-fundamentals/2026-09-22-thesequence-knowledge-937-rsi-post-training.md) | TheSequence | `post-training` `reinforcement-learning` `self-improvement` `llm-training` |
+| 2026-09-22 | [14 Research Papers Every AI Engineer Should Read](../ml-fundamentals/2026-09-22-aiengineeringinsider-14-research-papers-ai-engineers.md) | AI Engineering Insider | `research-papers` `transformers` `fine-tuning` `rag` `generative-models` |
+| 2026-09-18 | [Members-only: We trained a model without giving it the right answer. Open for 24 hours](../ml-fundamentals/2026-09-18-newline-grpo-train-without-right-answer.md) | newline (fullstack.io) | `grpo` `fine-tuning` `reinforcement-learning` `llm-training` |
+| 2026-09-15 | [Extra - The Model Calibration Companion Notebook](../ml-fundamentals/2026-09-15-mlpills-model-calibration-companion-notebook.md) | Machine Learning Pills | `calibration` `classification` `python` `model-evaluation` |
+| 2026-09-11 | [The Sequence Opinion - Issue 931: Robotics Is Waiting for Its ChatGPT Moment](../ml-fundamentals/2026-09-11-thesequence-opinion-931-robotics-chatgpt-moment.md) | TheSequence | `robotics` `generalist-models` `ai-research` |
+| 2026-09-09 | [Momentum in ML, Explained Visually and Intuitively!](../ml-fundamentals/2026-09-09-avichawla-momentum-ml-grpo-reasoning.md) | Daily Dose of Data Science | `optimization` `gradient-descent` `grpo` `fine-tuning` `reinforcement-learning` |
+| 2026-09-09 | [Issue #140 - Your Model Says 80%. Should You Believe It?](../ml-fundamentals/2026-09-09-mlpills-140-model-says-80-percent-calibration.md) | Machine Learning Pills | `calibration` `classification` `model-evaluation` `python` |
+| 2026-09-08 | [The Sequence Knowledge - 928: The Missing 5%: Why Distillation Is Harder Than It Looks](../ml-fundamentals/2026-09-08-thesequence-knowledge-928-missing-5-percent-distillation.md) | TheSequence | `distillation` `evals` `small-models` `llm-training` |
+| 2026-09-04 | [Attention Mechanisms in LLMs, clearly explained](../ml-fundamentals/2026-09-04-avichawla-attention-mechanisms-llms-explained.md) | Daily Dose of Data Science | `transformers` `kv-cache` `llm-serving` `vllm` `prefix-caching` |
+| 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
+| 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
+| 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |

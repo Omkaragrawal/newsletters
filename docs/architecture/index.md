@@ -1,6 +1,6 @@
 # Software architecture
 
-36 notes, newest first.
+48 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -40,3 +40,15 @@
 | 2026-10-14 | [Mastering the Strategy Design Pattern](../architecture/2026-10-14-thecodinggopher-strategy-design-pattern.md) | The Coding Gopher | `design-patterns` `refactoring` `abstraction` `payments` |
 | 2026-10-13 | [Decompose Run-On Tests](../architecture/2026-10-13-tidyfirst-decompose-run-on-tests.md) | Software Design: Tidy First? | `testing` `refactoring` `tdd` `engineering-practices` |
 | 2026-10-13 | [10 Software Architecture Patterns and When to Use Each](../architecture/2026-10-13-designgurus-10-software-architecture-patterns.md) | System Design Nuggets | `architecture-patterns` `microservices` `modular-monolith` `cqrs` `event-driven` `layered-architecture` |
+| 2026-10-10 | [Week 16 : Multi-tenancy and Enterprise Features](../architecture/2026-10-10-sdcourse-week-16-multi-tenancy-enterprise.md) | System Design Course | `multi-tenancy` `saas` `sso` `quotas` `billing` |
+| 2026-10-08 | [How Software Boundaries Are The Most Important Skill for Developers](../architecture/2026-10-08-bytebytego-software-boundaries-most-important-skill.md) | ByteByteGo | `modularity` `boundaries` `software-design` `coupling` |
+| 2026-10-07 | [Building resilient systems with Sam Newman](../architecture/2026-10-07-pragmaticengineer-resilient-systems-sam-newman.md) | The Pragmatic Engineer | `microservices` `resilience` `idempotency` `distributed-systems` `podcast` |
+| 2026-10-05 | [Security in the AI era, Why has Shopify dropped React Native, FTS for PostgreSQL and many more in Architecture Weekly #204](../architecture/2026-10-05-softwarearchitectureweekly-204-security-ai-era-shopify-react-native.md) | Software Architecture Weekly | `architecture-digest` `postgres` `full-text-search` `payments` `mcp` `ai-evals` |
+| 2026-10-02 | [Saga Pattern vs Two-Phase Commit (distributed transactions)](../architecture/2026-10-02-thecodinggopher-saga-vs-two-phase-commit.md) | The Coding Gopher | `distributed-transactions` `saga-pattern` `two-phase-commit` `microservices` `consistency` |
+| 2026-10-01 | [Why State is the Hardest Thing in Software Design](../architecture/2026-10-01-bytebytego-why-state-is-hardest-thing.md) | ByteByteGo | `state-management` `stateless-services` `distributed-systems` `scalability` |
+| 2026-09-30 | [How We Built a Production AI Agent for Tax Compliance: Architecture, Guardrails, and What It Costs](../architecture/2026-09-30-softwarearchitectureweekly-production-ai-agent-tax-compliance.md) | Architecture Weekly | `agents` `langgraph` `system-prompts` `guardrails` `production-ai` |
+| 2026-09-30 | [After the State Machine: Why Orchestrators Are Becoming Compilers](../architecture/2026-09-30-thebackenddevelopers-orchestrators-becoming-compilers.md) | The Backend Developers | `workflow-orchestration` `durable-execution` `temporal` `state-machines` `step-functions` |
+| 2026-09-25 | [The Stateful Server Renaissance: Why Backend Statelessness Is Fading for AI Workloads](../architecture/2026-09-25-thebackenddevelopers-stateful-server-renaissance-ai.md) | The Backend Developers | `stateful-services` `twelve-factor` `llm-serving` `sticky-sessions` `kubernetes` |
+| 2026-09-16 | [20 Design Patterns Every Software Engineer Should Learn, in the Right Order](../architecture/2026-09-16-designgurus-20-design-patterns-right-order.md) | System Design Nuggets | `design-patterns` `object-oriented-design` `overengineering` `career-growth` |
+| 2026-09-14 | [Casey Muratori: Surprises In Computer History And Where Bad Code Comes From](../architecture/2026-09-14-ryanlpeterman-casey-muratori-where-bad-code-comes-from.md) | The Peterman Pod | `code-quality` `performance` `conways-law` `design-docs` `software-history` |
+| 2026-09-02 | [Reject Change, Sometimes](../architecture/2026-09-02-tidyfirst-reject-change-sometimes.md) | Software Design: Tidy First? | `decision-making` `trade-offs` `javascript` `engineering-leadership` |

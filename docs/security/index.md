@@ -1,6 +1,6 @@
 # Security
 
-36 notes, newest first.
+54 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -40,3 +40,21 @@
 | 2026-10-16 | [How Modern Login Systems Work: SSO vs OAuth vs OIDC vs SAML](../security/2026-10-16-designgurus-sso-oauth-oidc-saml.md) | System Design Nuggets | `authentication` `authorization` `oauth` `oidc` `sessions` |
 | 2026-10-16 | [#256: FortiBleed and the reuse of stolen firewall credentials](../security/2026-10-16-secpro-256-fortibleed-stolen-firewall-credentials.md) | SecPro | `incident-response` `authentication` `hashing` `security-operations` `vulnerability-management` |
 | 2026-10-12 | [DEV Community: AI Got Better While I Was Away. Software Didn't. | DEV Digest](../security/2026-10-12-devto-dev-digest-ai-better-software-didnt.md) | DEV Community | `telegram` `command-injection` `agent-payments` `ipv6` `audit-logs` `digest` |
+| 2026-10-09 | [#255: SharePoint Server exploitation](../security/2026-10-09-secpro-255-sharepoint-server-exploitation.md) | SecPro | `vulnerabilities` `code-injection` `deserialization` `ransomware` `incident-response` |
+| 2026-10-07 | [Post-Quantum TLS: The Backend's Looming Key Exchange](../security/2026-10-07-thebackenddevelopers-post-quantum-tls-key-exchange.md) | The Backend Developers | `tls` `cryptography` `post-quantum` `key-exchange` |
+| 2026-10-05 | [_secpro CISO Update, episode 1](../security/2026-10-05-secpro-ciso-update-episode-1.md) | _secpro | `vulnerability-management` `ransomware` `patching` `asset-inventory` |
+| 2026-10-03 | [EP228: How SSH Works](../security/2026-10-03-bytebytego-ep228-how-ssh-works.md) | ByteByteGo | `ssh` `cryptography` `llm-serving` `ai-agents` `evals` |
+| 2026-10-03 | [Beyond Authentication: 8 Security Topics for System Design Interviews](../security/2026-10-03-designgurus-8-security-topics-system-design.md) | System Design Nuggets | `authentication` `authorization` `oauth` `password-hashing` `system-design-interview` |
+| 2026-10-02 | [#254: TeamCity, Ransomware and the New Value of Development Infrastructure](../security/2026-10-02-secpro-teamcity-ransomware-dev-infrastructure.md) | _secpro | `ci-cd-security` `deserialization` `ransomware` `vulnerability-management` `supply-chain-security` |
+| 2026-10-01 | [A 404 is the easy half. Scoring a package that actually exists is where we got it wrong. | DEV Digest](../security/2026-10-01-devto-dev-digest-hallucinated-packages-code-review.md) | DEV Digest | `supply-chain-security` `slopsquatting` `least-privilege` `aws-bedrock` `typescript` `digest` |
+| 2026-09-29 | [DEV Community: Sharing DEV Followers Count on Github Profile | DEV Digest](../security/2026-09-29-devto-dev-digest-prompt-injection-new-sql-injection.md) | DEV Community | `prompt-injection` `github-actions` `open-source-funding` `developer-wellbeing` `digest` |
+| 2026-09-25 | [Day 73: DTLS/SRTP - Encrypting Voice Without Trusting a Certificate Authority](../security/2026-09-25-javatsc-day-73-dtls-srtp-encrypting-voice.md) | Build Discord With Java | `webrtc` `tls` `cryptography` `real-time` |
+| 2026-09-25 | [#253: Why Ransomware Gangs Are Targeting TeamCity](../security/2026-09-25-secpro-253-ransomware-targeting-teamcity.md) | SecPro | `ci-cd` `deserialization` `ransomware` `supply-chain-security` `vulnerability-management` |
+| 2026-09-21 | [Post-Quantum Cryptography Migration: Hybrid TLS and Crypto-Agility for Backend Infrastructure](../security/2026-09-21-thebackenddevelopers-post-quantum-hybrid-tls-crypto-agility.md) | The Backend Developers | `post-quantum-cryptography` `tls` `crypto-agility` `mtls` `key-management` |
+| 2026-09-20 | [API Authentication Explained: Keys, JWTs, Access Tokens, and Refresh Tokens](../security/2026-09-20-designgurus-api-keys-vs-tokens-authentication.md) | System Design Nuggets | `api-keys` `authentication` `jwt` `api-security` `system-design-interview` |
+| 2026-09-18 | [#252: How Security Operations Will Adapt to a Changing Threat Landscape](../security/2026-09-18-secpro-252-soc-2036-security-operations.md) | SecPro | `security-operations` `detection-engineering` `agent-security` `incident-response` `automation` |
+| 2026-09-16 | [Getting started with AI governance](../security/2026-09-16-refactoring-getting-started-ai-governance.md) | Refactoring | `governance` `agent-security` `mcp` `least-privilege` `ai-adoption` |
+| 2026-09-11 | [#251: Where Is Day-to-Day Cybersecurity Going These Days?](../security/2026-09-11-secpro-251-day-to-day-cybersecurity-going.md) | SecPro | `security-operations` `ai-agents` `agent-identity` `threat-landscape` |
+| 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
+| 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
+| 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |

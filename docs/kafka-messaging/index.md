@@ -1,6 +1,6 @@
 # Kafka & messaging
 
-34 notes, newest first.
+48 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -38,3 +38,17 @@
 | 2026-10-16 | [Day 20: Replication & ISR Management](../kafka-messaging/2026-10-16-handsonkafka-day-20-replication-isr.md) | Hands On Kafka | `kafka` `replication` `durability` `leader-election` `fault-tolerance` |
 | 2026-10-15 | [Inside Apache Kafka: How Partitions, Brokers, and Consumers Work Together](../kafka-messaging/2026-10-15-designgurus-inside-apache-kafka-partitions-brokers-consumers.md) | System Design Nuggets | `kafka` `partitioning` `consumer-groups` `system-design-interview` `throughput` |
 | 2026-10-13 | [Day 80: Predictive Analytics for Forecasting](../kafka-messaging/2026-10-13-sdcourse-day-80-predictive-analytics-forecasting.md) | System Design Course | `kafka-streams` `monitoring` `alerting` `redis` `postgres` |
+| 2026-10-11 | [The Outbox Design Pattern](../kafka-messaging/2026-10-11-thecodinggopher-outbox-design-pattern.md) | The Coding Gopher | `outbox-pattern` `dual-writes` `cdc` `debezium` `event-driven` |
+| 2026-10-10 | [Lesson 67: The Scatter-Gather Pattern](../kafka-messaging/2026-10-10-handsonkafka-lesson-67-scatter-gather.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `scatter-gather` `partial-results` |
+| 2026-10-09 | [Push vs Pull: The Trade-offs You Should Explain in a System Design Interview](../kafka-messaging/2026-10-09-designgurus-push-vs-pull-system-design.md) | System Design Nuggets | `push-vs-pull` `kafka` `long-polling` `backpressure` `system-design-interview` |
+| 2026-10-06 | [Kafka for System Design Interviews: 7 Concepts You Should Be Able to Explain](../kafka-messaging/2026-10-06-designgurus-kafka-7-concepts-system-design.md) | System Design Nuggets | `kafka` `event-streaming` `append-only-log` `system-design-interview` |
+| 2026-10-04 | [Message Queues: The Backbone of Every Scalable System](../kafka-messaging/2026-10-04-betterengineers-message-queues-backbone-scalable-systems.md) | Better Engineering | `message-queues` `kafka` `rabbitmq` `sqs` `idempotency` `dead-letter-queue` |
+| 2026-10-04 | [Lesson 65: Querying Local RocksDB](../kafka-messaging/2026-10-04-handsonkafka-lesson-65-querying-local-rocksdb.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `rocksdb` `bloom-filters` `rebalancing` |
+| 2026-10-01 | [Day 16: Batching & Throughput Optimization](../kafka-messaging/2026-10-01-handsonkafka-day-16-batching-throughput.md) | Hands On Kafka | `kafka` `producer-tuning` `throughput` `batching` |
+| 2026-09-30 | [Pub-Sub vs Request-Response: Which Architecture Should Your Microservices Use?](../kafka-messaging/2026-09-30-betterengineers-pub-sub-vs-request-response.md) | Better Engineering from Better Engineers | `pub-sub` `microservices` `kafka` `rabbitmq` `outbox-pattern` |
+| 2026-09-29 | [Lesson 64: Building the REST Controller](../kafka-messaging/2026-09-29-handsonkafka-lesson-64-building-rest-controller.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `virtual-threads` `java` `scatter-gather` |
+| 2026-09-28 | [The Inbox Pattern: Guaranteed Idempotency in Distributed Systems](../kafka-messaging/2026-09-28-pragmaticengineers-inbox-pattern-idempotency.md) | Pragmatic Engineers | `idempotency` `inbox-pattern` `transactional-outbox` `event-driven` |
+| 2026-09-27 | [Day 15: Custom Partitioning Logic](../kafka-messaging/2026-09-27-handsonkafka-day-15-custom-partitioning-logic.md) | Hands On Kafka | `kafka` `partitioning` `testing` `data-locality` |
+| 2026-09-25 | [Lesson 63: Local vs. Remote Queries — The In-Process Fast Path](../kafka-messaging/2026-09-25-handsonkafka-lesson-63-local-vs-remote-queries.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `latency` `connection-pooling` |
+| 2026-09-22 | [Day 77: Adaptive Resource Allocation for Log Processing Pipelines](../kafka-messaging/2026-09-22-sdcourse-day-77-adaptive-resource-allocation-log-pipelines.md) | sdcourse (System Design Course with Java) | `kafka` `autoscaling` `consumer-lag` `backpressure` `control-loops` |
+| 2026-09-21 | [Message Queue vs. Event Bus vs. Broker: A System Design Interview Guide](../kafka-messaging/2026-09-21-designgurus-message-queue-vs-event-bus-vs-broker.md) | System Design Nuggets | `message-queues` `pub-sub` `dead-letter-queue` `delivery-semantics` `system-design-interview` |

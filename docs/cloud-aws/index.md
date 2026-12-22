@@ -1,6 +1,6 @@
 # Cloud & AWS
 
-16 notes, newest first.
+23 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -20,3 +20,10 @@
 | 2026-10-21 | [Lambda Web Functions: Is AWS Finally Making Lambda Web-Native?](../cloud-aws/2026-10-21-thecloudengineers-lambda-web-functions.md) | The AI Cloud Engineers | `aws-lambda` `serverless` `aws` `express` `fastify` `cost-optimization` |
 | 2026-10-19 | [Networking - A Deep Dive](../cloud-aws/2026-10-19-systemdesignone-networking-concepts-part-1.md) | System Design One | `networking` `vpc` `ipv6` `latency` `connection-pooling` |
 | 2026-10-14 | [10 Most Common Cloud Interview Questions (and How to Answer Them)](../cloud-aws/2026-10-14-thecloudengineers-10-common-cloud-interview-questions.md) | The AI Cloud Engineers | `interview-prep` `aws` `scalability` `resilience` `infrastructure-as-code` `security` |
+| 2026-10-07 | [AWS Lambda Functions vs MicroVMs: Which One Should You Use?](../cloud-aws/2026-10-07-thecloudengineers-lambda-functions-vs-microvms.md) | The AI Cloud Engineers | `aws-lambda` `serverless` `firecracker` `sandboxing` `ai-agents` |
+| 2026-10-06 | [The Monthly Build - Google Developer Program - Oct 2026](../cloud-aws/2026-10-06-googledev-monthly-build-october-2026.md) | Google Developer Program | `google-cloud` `coding-agents` `firebase` `gemini` `agent-platform` |
+| 2026-09-30 | [I Built a Serverless Project with the Agent Toolkit for AWS in Minutes](../cloud-aws/2026-09-30-thecloudengineers-agent-toolkit-aws-serverless.md) | The AI Cloud Engineers | `aws` `mcp` `lambda` `api-gateway` `coding-agents` |
+| 2026-09-28 | [Vector-Aware Object Storage: Making S3 Smart for AI](../cloud-aws/2026-09-28-thebackenddevelopers-vector-aware-object-storage-s3.md) | The Backend Developers | `aws` `vector-search` `rag` `cost-optimization` `s3` |
+| 2026-09-24 | [The Pulse: a new trend of CPU shortages](../cloud-aws/2026-09-24-pragmaticengineer-pulse-cpu-shortages.md) | The Pragmatic Engineer | `cloud` `capacity-planning` `cpu` `spot-instances` `ai-agents` |
+| 2026-09-22 | [Direct Liquid Cooling (DLC) Constraints](../cloud-aws/2026-09-22-systemdesignprimer-direct-liquid-cooling-constraints.md) | System Design Primer | `data-centers` `hardware` `storage` `capacity-planning` |
+| 2026-09-05 | [The Monthly Build - Google Developer Program - September 2026](../cloud-aws/2026-09-05-googledev-monthly-build-september-2026.md) | Google Developer Program | `google-cloud` `llm-routing` `cost-optimization` `agent-security` `mcp` |
