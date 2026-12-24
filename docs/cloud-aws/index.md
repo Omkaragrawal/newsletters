@@ -1,6 +1,6 @@
 # Cloud & AWS
 
-25 notes, newest first.
+26 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -27,5 +27,6 @@
 | 2026-09-24 | [The Pulse: a new trend of CPU shortages](../cloud-aws/2026-09-24-pragmaticengineer-pulse-cpu-shortages.md) | The Pragmatic Engineer | `cloud` `capacity-planning` `cpu` `spot-instances` `ai-agents` |
 | 2026-09-22 | [Direct Liquid Cooling (DLC) Constraints](../cloud-aws/2026-09-22-systemdesignprimer-direct-liquid-cooling-constraints.md) | System Design Primer | `data-centers` `hardware` `storage` `capacity-planning` |
 | 2026-09-05 | [The Monthly Build - Google Developer Program - September 2026](../cloud-aws/2026-09-05-googledev-monthly-build-september-2026.md) | Google Developer Program | `google-cloud` `llm-routing` `cost-optimization` `agent-security` `mcp` |
+| 2026-02-10 | [Claude, Heroku, and Vercel Mark the Post-Convenience Era](../cloud-aws/2026-02-10-ipenewsletter-claude-heroku-vercel-post-convenience.md) | Last Week in Plain English | `paas` `heroku` `ai-coding-agents` `multi-agent` `release-notes` |
 | 2026-01-21 | [How AWS S3 is built](../cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md) | The Pragmatic Engineer | `aws` `distributed-systems` `durability` `consistency` `formal-methods` `vector-search` |
 | 2026-01-03 | [EP196: Cloud Load Balancer Cheat Sheet](../cloud-aws/2026-01-03-bytebytego-ep196-cloud-load-balancer-cheat-sheet.md) | ByteByteGo | `load-balancing` `cqrs` `docker` `aws-lambda` `serverless` `containers` |

@@ -1,6 +1,6 @@
 # ML fundamentals
 
-95 notes, newest first.
+101 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,12 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-02-15 | [The Sequence Radar #807: Last Week in AI: From Mega-Rounds to Mathematical Breakthrough](../ml-fundamentals/2026-02-15-thesequence-radar-807-mega-rounds-math-breakthrough.md) | TheSequence | `ai-research` `ai-agents` `open-weight-models` `prompt-injection` `benchmarks` `ai-news` |
+| 2026-02-13 | [How Do LLMs Work?](../ml-fundamentals/2026-02-13-avichawla-how-do-llms-work.md) | Daily Dose of Data Science | `llm-fundamentals` `next-token-prediction` `sampling` `temperature` `generative-ui` |
+| 2026-02-13 | [DeepSeek's Next Move: What V4 Will Look Like](../ml-fundamentals/2026-02-13-aisupremacy-deepseek-next-move-v4.md) | AI Supremacy | `deepseek` `open-weights` `long-context` `kv-cache` `model-architecture` |
+| 2026-02-10 | [Prevent Data Leakage in ML Pipelines](../ml-fundamentals/2026-02-10-avichawla-prevent-data-leakage-ml-pipelines.md) | Daily Dose of Data Science | `data-leakage` `ml-pipelines` `mlops` `model-evaluation` `feature-engineering` |
+| 2026-02-08 | [The Sequence Radar #803: Last Week in AI: Anthropic and OpenAI's Battle for the Long Horizon, Goodfire and LayerLens Push AI Accountability](../ml-fundamentals/2026-02-08-thesequence-radar-803-long-horizon-accountability.md) | TheSequence | `ai-news` `coding-agents` `agent-evals` `llm-as-judge` `reinforcement-learning` `ai-research` |
+| 2026-02-02 | [How Transformers Architecture Powers Modern LLMs](../ml-fundamentals/2026-02-02-bytebytego-how-transformers-architecture-powers-llms.md) | ByteByteGo | `transformers` `attention` `embeddings` `tokenization` |
 | 2026-01-30 | [Phases of ML Modeling](../ml-fundamentals/2026-01-30-avichawla-phases-of-ml-modeling.md) | Daily Dose of Data Science | `baselines` `mlops` `model-selection` `classical-ml` |
 | 2026-01-27 | [Introduction to Quantile regression](../ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md) | Daily Dose of Data Science | `ml-basics` `statistics` `classical-ml` `regression` `loss-functions` |
 | 2026-01-20 | [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](../ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md) | TheSequence | `synthetic-data` `llm-training` `data-generation` `reinforcement-learning` `world-models` |

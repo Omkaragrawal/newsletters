@@ -1,6 +1,6 @@
 # System design
 
-149 notes, newest first.
+153 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,10 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-02-14 | [I struggled with system design until I learned these 114 concepts](../system-design/2026-02-14-systemdesignone-114-concepts-part-2.md) | System Design One | `websockets` `api-gateway` `caching` `reverse-proxy` `networking` `system-design-fundamentals` |
+| 2026-02-11 | [The Architecture Behind Atlas: OpenAI's New ChatGPT-based Browser](../system-design/2026-02-11-bytebytego-architecture-behind-atlas-openai-browser.md) | ByteByteGo | `case-study` `ipc` `sandboxing` `browser-automation` `agent-security` `desktop-apps` |
+| 2026-02-10 | [How LinkedIn Built a Next-Gen Service Discovery for 1000s of Services](../system-design/2026-02-10-bytebytego-linkedin-next-gen-service-discovery.md) | ByteByteGo | `service-discovery` `kafka` `zookeeper` `grpc` `migration` `case-study` |
+| 2026-02-07 | [I struggled with system design until I learned these 114 concepts (Part 1)](../system-design/2026-02-07-systemdesignone-114-concepts-part-1.md) | System Design One | `scalability` `availability` `latency` `database-selection` `system-design-fundamentals` |
 | 2026-01-29 | [System Design Interview: Design YouTube](../system-design/2026-01-29-systemdesignone-design-youtube-interview.md) | The System Design Newsletter | `system-design-interview` `video-streaming` `object-storage` `pagination` `cdn` |
 | 2026-01-29 | [How I'd Scale a System from 0 to 10 million+ Users](../system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md) | AlgoMaster (Ashish Pratap Singh) | `scalability` `caching` `read-replicas` `sharding` `autoscaling` `connection-pooling` |
 | 2026-01-27 | [How Google Manages Trillions of Authorizations with Zanzibar](../system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md) | ByteByteGo | `authorization` `access-control` `consistency` `caching` `distributed-systems` `case-study` |

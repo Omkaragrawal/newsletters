@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-77 notes, newest first.
+82 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,11 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-02-13 | [The programming language after Kotlin – with the creator of Kotlin](../backend-apis/2026-02-13-pragmaticengineer-programming-language-after-kotlin.md) | The Pragmatic Engineer | `programming-languages` `java` `podcast` `ai-coding` `developer-tools` |
+| 2026-02-12 | [What is (was?) GIL in Python?](../backend-apis/2026-02-12-avichawla-what-is-was-gil-python.md) | Daily Dose of Data Science | `python` `concurrency` `multithreading` `agent-memory` `agent-skills` `knowledge-graphs` |
+| 2026-02-10 | [GraphQL Weekly - Issue 403](../backend-apis/2026-02-10-graphql-weekly-403-hive-laboratory-apollo-skills.md) | GraphQL Weekly | `graphql` `api-security` `agent-skills` `mcp` `supabase` |
+| 2026-02-05 | [4 Parallel Processing Techniques in Python](../backend-apis/2026-02-05-avichawla-4-parallel-processing-techniques-python.md) | Daily Dose of Data Science | `python` `concurrency` `parallelism` `multiprocessing` `reinforcement-learning` |
+| 2026-02-03 | [Polling vs. Long Polling vs. SSE vs. WebSockets vs. Webhooks](../backend-apis/2026-02-03-algomaster-polling-long-polling-sse-websockets-webhooks.md) | AlgoMaster | `polling` `long-polling` `sse` `websockets` `webhooks` `real-time` |
 | 2026-01-31 | [GraphQL Weekly - Issue 402](../backend-apis/2026-01-31-graphql-weekly-402-schema-principles-response-caching.md) | GraphQL Weekly | `graphql` `api-design` `caching` `federation` |
 | 2026-01-31 | [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](../backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md) | ByteByteGo | `http2` `http3` `quic` `head-of-line-blocking` `networking` `git` |
 | 2026-01-26 | [GraphQL Weekly - Issue 401](../backend-apis/2026-01-26-graphql-weekly-401-persisted-queries-stream-ai-wg.md) | GraphQL Weekly | `graphql` `api-design` `api-security` `ai-agents` |

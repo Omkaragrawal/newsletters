@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-368 notes, newest first.
+385 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,23 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-02-14 | [EP202: MCP vs RAG vs AI Agents](../ai-engineering/2026-02-14-bytebytego-ep202-mcp-vs-rag-vs-agents.md) | ByteByteGo | `mcp` `rag` `ai-agents` `agent-skills` `deployment-strategies` `llm-routing` |
+| 2026-02-13 | [prompt: make a movie](../ai-engineering/2026-02-13-stayingahead-seedance-2-make-a-movie.md) | Staying Ahead (Vaibhav Sisinty) | `video-generation` `ai-news` `multimodal` |
+| 2026-02-13 | [How Fractals Can Improve How AI Models Internally Represent Information](../ai-engineering/2026-02-13-aimadesimple-fractals-hierarchical-embeddings.md) | Artificial Intelligence Made Simple | `embeddings` `vector-search` `hnsw` `retrieval` `research-papers` |
+| 2026-02-10 | [[GUIDE] elevenlabs scribe v2](../ai-engineering/2026-02-10-stayingahead-elevenlabs-scribe-v2-guide.md) | Staying Ahead | `speech-to-text` `voice-agents` `ai-tools` `ai-news` |
+| 2026-02-10 | [The era of "AI as text" is over. Execution is the new interface.](../ai-engineering/2026-02-10-github-branching-out-ai-text-execution-interface.md) | GitHub (Branching Out, LinkedIn) | `ai-agents` `mcp` `github-copilot` `agent-harness` |
+| 2026-02-10 | [New thread from Devansh: Fractal Embeddings](../ai-engineering/2026-02-10-aimadesimple-fractal-embeddings-semantic-zoom.md) | Artificial Intelligence Made Simple | `embeddings` `vector-search` `matryoshka-embeddings` `retrieval` `hnsw` |
+| 2026-02-10 | [Build Agents That Never Forget](../ai-engineering/2026-02-10-avichawla-build-agents-that-never-forget.md) | Daily Dose of Data Science | `agent-memory` `knowledge-graph` `vector-search` `fine-tuning` `reinforcement-learning` |
+| 2026-02-09 | [How Yelp Built "Yelp Assistant"](../ai-engineering/2026-02-09-bytebytego-how-yelp-built-yelp-assistant.md) | ByteByteGo | `rag` `case-study` `llm-latency` `guardrails` `hybrid-search` `llm-as-judge` |
+| 2026-02-07 | [Build an automatic form-filling agent](../ai-engineering/2026-02-07-avichawla-automatic-form-filling-agent.md) | Daily Dose of Data Science | `crewai` `multi-agent` `document-extraction` `ocr` `llm-routing` `agent-infrastructure` |
+| 2026-02-06 | [Week in Review: Tackling Token Bloat](../ai-engineering/2026-02-06-thenewstack-weekly-506-tackling-token-bloat.md) | The New Stack | `digest` `mcp` `context-engineering` `coding-agents` `kubernetes` `ingress` |
+| 2026-02-06 | [OpenClaw/Clawdbot Masterclass](../ai-engineering/2026-02-06-avichawla-openclaw-clawdbot-masterclass.md) | Daily Dose of Data Science | `ai-agents` `openclaw` `agent-skills` `automation` `multi-agent` |
+| 2026-02-06 | [Inside Zhipu: How One of China's AI Tigers Thinks About Building Models [Livestreams]](../ai-engineering/2026-02-06-aimadesimple-inside-zhipu-building-models.md) | Artificial Intelligence Made Simple | `llm-strategy` `ai-agents` `tool-use` `training-data` `coding-agents` `open-weights` |
+| 2026-02-05 | [A quick note about this newsletter](../ai-engineering/2026-02-05-aimadesimple-ai-demand-polarizing-verification-retention.md) | Artificial Intelligence Made Simple | `ai-industry` `kv-cache` `ai-evals` `agent-memory` `inference-cost` |
+| 2026-02-04 | [Web AI Monthly #30: 2.5B downloads, WebMCP, share GPUs for LLM inference, vector search in browser for RAG, Gemma 3 270M in LiteRT.js](../ai-engineering/2026-02-04-webai-monthly-30-webmcp-browser-vector-search.md) | Web AI Monthly (Jason Mayes) | `browser-ai` `webgpu` `mcp` `vector-search` `rag` `on-device-ai` |
+| 2026-02-03 | [How Grab Built a Vision LLM to Scan Images](../ai-engineering/2026-02-03-bytebytego-grab-vision-llm-scan-documents.md) | ByteByteGo | `case-study` `ocr` `fine-tuning` `lora` `multimodal` `small-models` |
+| 2026-02-02 | [[BUILD] ai commerce developer tools](../ai-engineering/2026-02-02-stayingahead-build-ai-commerce-ucp.md) | Staying Ahead (Vaibhav Sisinty) | `agent-protocols` `agent-payments` `api-design` `idempotency` |
+| 2026-02-02 | [What is OpenClaw?](../ai-engineering/2026-02-02-aisupremacy-what-is-openclaw.md) | AI Supremacy (Michael Spencer) | `personal-agents` `agent-security` `open-weight-models` `ai-news` |
 | 2026-02-01 | [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](../ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md) | TheSequence | `ai-news` `multi-agent` `world-models` `reasoning-models` `reinforcement-learning` `ai-research` |
 | 2026-01-30 | [Why Similarity Isn't Enough for Memory](../ai-engineering/2026-01-30-avichawla-why-similarity-isnt-enough-memory.md) | Daily Dose of Data Science | `agent-memory` `vector-databases` `knowledge-graphs` `embeddings` |
 | 2026-01-29 | [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](../ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md) | TheSequence | `reasoning` `agent-loop` `multi-agent` `self-improving-agents` `research-papers` |

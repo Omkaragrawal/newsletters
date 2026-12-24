@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-486 notes, newest first.
+492 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -80,8 +80,14 @@
 | 2026-03-05 | [Node Weekly #614: Node 25.8 adds permission model audit mode](../nodejs/2026-03-05-node-weekly-614-permission-model-audit-mode.md) | Node Weekly | `node-weekly` `nodejs-releases` `permission-model` `streams` `release-schedule` `fastify` |
 | 2026-02-26 | [Node Weekly #613: AdonisJS v7 brings batteries-included framework upgrades](../nodejs/2026-02-26-node-weekly-613-adonisjs-v7-framework-upgrades.md) | Node Weekly | `node-weekly` `adonisjs` `web-frameworks` `nodejs-releases` `security` `structured-concurrency` |
 | 2026-02-19 | [Node Weekly #612: Halving Node.js memory usage with pointer compression](../nodejs/2026-02-19-node-weekly-612-halving-memory-pointer-compression.md) | Node Weekly | `node-weekly` `memory` `v8` `npm-security` `single-executable-apps` `benchmarks` |
+| 2026-02-14 | [Issue #632: Countdown to Gamedev.js Jam 2026, Fluorite Game Engine, and Woodlock](../nodejs/2026-02-14-gamedevjs-weekly-632-fluorite-woodlock.md) | Gamedev.js Weekly | `javascript` `digest` `algorithms` `canvas` `game-development` |
 | 2026-02-12 | [Node Weekly #611: An experimental Node environment in the browser](../nodejs/2026-02-12-node-weekly-611-experimental-node-in-browser.md) | Node Weekly | `node-weekly` `typescript` `explicit-resource-management` `eslint` `http-clients` `ai-llm` |
+| 2026-02-11 | [A fast, modern way to browse and compare npm packages](../nodejs/2026-02-11-javascript-weekly-772-npmx-browse-compare-packages.md) | JavaScript Weekly | `javascript-weekly` `npm` `javascript` `digest` `explicit-resource-management` |
+| 2026-02-07 | [Bytes: Breaking Babel](../nodejs/2026-02-07-bytes-460-breaking-babel.md) | Bytes | `babel` `esm` `build-tooling` `state-of-js` `nodejs-performance` `agent-loop` |
+| 2026-02-05 | [Stop Installing Libraries: 10 Browser APIs That Already Solve Your Problems | DEV Digest](../nodejs/2026-02-05-devto-dev-digest-browser-apis-instead-of-libraries.md) | DEV Community | `digest` `javascript` `web-platform` `server-sent-events` `websockets` `ai-coding` |
 | 2026-02-05 | [Node Weekly #610: Hono tops developer satisfaction, but Express still leads](../nodejs/2026-02-05-node-weekly-610-hono-satisfaction-express-leads.md) | Node Weekly | `node-weekly` `web-frameworks` `state-of-js` `nodejs-releases` `explicit-resource-management` `security` |
+| 2026-02-04 | [JavaScript Weekly #771: Babel 8 RC arrives, Gatsby lives, Lodash resets](../nodejs/2026-02-04-javascript-weekly-771-babel-8-rc-gatsby-lodash.md) | JavaScript Weekly | `babel` `lodash` `supply-chain-security` `nodejs-releases` `explicit-resource-management` `weekly-digest` |
+| 2026-02-03 | [OpenAI Burns Nvidia, Academia, and User Trust in One Week](../nodejs/2026-02-03-ipenewsletter-openai-burns-nvidia-academia-trust.md) | Last Week in Plain English | `ai-news` `security-releases` `hono` `bun` `react` `claude-code` |
 | 2026-01-29 | [Node Weekly #609: A smoother way to ship Node apps](../nodejs/2026-01-29-node-weekly-609-smoother-way-ship-node-apps.md) | Node Weekly | `node-weekly` `single-executable-apps` `nodejs-releases` `benchmarks` `redis` `security` |
 | 2026-01-28 | [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](../nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md) | JavaScript Weekly | `javascript` `nodejs-releases` `bun` `bundlers` `typescript` `claude-code` |
 | 2026-01-23 | [Bytes: Nothing can kill jQuery](../nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md) | Bytes | `javascript` `jquery` `trusted-types` `esm` `unicode` `bytes` |

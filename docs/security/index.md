@@ -1,6 +1,6 @@
 # Security
 
-63 notes, newest first.
+66 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,9 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-02-13 | [#233: Who's Who?](../security/2026-02-13-secpro-233-whos-who.md) | SecPro | `security-news` `threat-landscape` `ai-security` `supply-chain-security` `research-papers` |
+| 2026-02-06 | [The 2026 Rogue's Gallery](../security/2026-02-06-secpro-2026-rogues-gallery.md) | _secpro (Packt) | `ransomware` `threat-landscape` `data-exfiltration` `threat-actors` |
+| 2026-02-06 | [#232: Peering at the Rogue's Gallery...](../security/2026-02-06-secpro-232-peering-rogues-gallery.md) | _secpro (Packt) | `security-news` `threat-landscape` `ransomware` `ai-security` `research-papers` |
 | 2026-01-30 | [Batten Down the Hatches: Cl0p](../security/2026-01-30-secpro-batten-down-hatches-cl0p.md) | SecPro | `ransomware` `incident-response` `backups` `threat-landscape` |
 | 2026-01-30 | [#231: Practical Advice for Dealing with Cl0p](../security/2026-01-30-secpro-231-practical-advice-cl0p.md) | SecPro | `ransomware` `supply-chain-security` `vscode-extensions` `ai-security` `threat-landscape` |
 | 2026-01-23 | [Week in Review: AI Slop in Bug Bounties](../security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md) | The New Stack | `open-source` `ai-coding` `agent-skills` `platform-engineering` `ai-regulation` `weekly-digest` |
