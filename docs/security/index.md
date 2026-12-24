@@ -1,6 +1,6 @@
 # Security
 
-88 notes, newest first.
+93 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,11 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-05-05 | [5 Practical Defenses for Prompt Injection in LLMs](../security/2026-05-05-avichawla-practical-defenses-prompt-injection.md) | Daily Dose of Data Science | `prompt-injection` `agent-security` `least-privilege` `human-in-the-loop` `owasp` |
+| 2026-05-04 | [[GUIDE] MCP Audit](../security/2026-05-04-stayingahead-guide-mcp-audit.md) | Staying Ahead | `mcp` `supply-chain-security` `npm-security` `prompt-injection` `agent-security` |
+| 2026-05-01 | [#242: Using Wazuh, Learning from 2025](../security/2026-05-01-secpro-242-using-wazuh-learning-2025.md) | SecPro (Packt) | `wazuh` `siem` `detection-engineering` `prompt-injection` `vibe-coding` `file-integrity-monitoring` |
+| 2026-04-24 | [#241: How Open-Source Cybersecurity Tools Could Have Helped Prevent the Kido International Cyberattack](../security/2026-04-24-secpro-open-source-tools-kido-cyberattack.md) | SecPro | `ransomware` `incident-response` `threat-detection` `open-source` `third-party-risk` |
+| 2026-04-21 | [Your Google Account Is Now Your Biggest Security Risk.](../security/2026-04-21-ipenewsletter-google-account-biggest-security-risk.md) | Last Week in Plain English | `oauth` `supply-chain-security` `vercel` `data-privacy` `release-notes` |
 | 2026-04-20 | [The Security Architecture of GitHub Agentic Workflow](../security/2026-04-20-bytebytego-security-architecture-github-agentic-workflows.md) | ByteByteGo | `agent-security` `github-actions` `sandboxing` `secrets-management` `prompt-injection` `ci-security` |
 | 2026-04-17 | [Anthropic's Claude Mythos Launch Is Built on Misinformation](../security/2026-04-17-aimadesimple-claude-mythos-launch-misinformation.md) | Artificial Intelligence Made Simple | `ai-security` `vulnerability-research` `llm-security` `fuzzing` `static-analysis` `anthropic` |
 | 2026-04-17 | [#240: Learning More Lilith](../security/2026-04-17-secpro-240-learning-more-lilith.md) | Packt SecPro | `threat-intelligence` `supply-chain-security` `npm` `infostealers` `post-quantum` `identity-security` |

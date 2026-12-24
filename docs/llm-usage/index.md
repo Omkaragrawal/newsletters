@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-298 notes, newest first.
+326 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,7 +128,35 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-05-05 | [deepseek again?](../llm-usage/2026-05-05-stayingahead-deepseek-v4-retested.md) | Staying Ahead | `deepseek` `model-comparison` `long-context` `open-weights` `llm-cost` |
+| 2026-05-05 | [The IDE Era Is Over. The Agent Orchestration Era is Now.](../llm-usage/2026-05-05-ipenewsletter-ide-era-over-agent-orchestration.md) | Last Week in Plain English | `agent-orchestration` `coding-agents` `cursor` `codex` `ai-pricing` `vendor-lock-in` |
+| 2026-05-04 | [This week on How I AI: The internal AI tool that's transforming how Stripe designs products](../llm-usage/2026-05-04-lenny-how-i-ai-stripe-protodash-prototyping.md) | Lenny's Newsletter (How I AI) | `ai-prototyping` `design-systems` `cursor` `mcp` `context-management` |
+| 2026-05-04 | [I Love Tailwind. Sorry Not Sorry | DEV Digest](../llm-usage/2026-05-04-devto-dev-digest-tailwind-ai-setup-cursor-cve.md) | DEV Community | `ai-coding-agents` `agent-security` `llm-cost` `cost-tracking` `css` `digest` |
+| 2026-05-03 | [Full Tutorial: 3 Layer System for Context Engineering in 40 Minutes | Ravi Mehta](../llm-usage/2026-05-03-peteryang-3-layer-context-engineering-ravi-mehta.md) | Peter Yang (Creator Economy) | `context-engineering` `ai-prototyping` `prompting` `mcp` `claude-code` |
+| 2026-05-01 | [Two Skills to Fix the Context Gap in Claude Code](../llm-usage/2026-05-01-avichawla-two-skills-context-gap-claude-code.md) | Daily Dose of Data Science | `claude-code` `agent-skills` `context-engineering` `web-scraping` `rag` |
+| 2026-05-01 | [How to Build a Full AI Dev Team in Claude Code | Guide from Google PM Gabor Meyer](../llm-usage/2026-05-01-aakashgupta-full-ai-dev-team-claude-code.md) | Product Growth (Aakash Gupta) | `claude-code` `multi-agent` `spec-driven-development` `context-engineering` `code-quality` |
+| 2026-05-01 | [Cursor harnesses $60 billion](../llm-usage/2026-05-01-thenewstack-weekly-518-cursor-harnesses-60-billion.md) | The New Stack | `digest` `cursor` `agent-harness` `coding-agents` `mcp` `incident-response` |
+| 2026-05-01 | [CODE Connections 21: May–July Training + Q‑Day (Quantum security) + State of Fabric Houston](../llm-usage/2026-05-01-codemag-connections-21-qday-local-ai.md) | CODE Magazine | `local-llm` `ai-cost` `implementation-prompts` `post-quantum-cryptography` `microsoft-fabric` |
+| 2026-04-29 | [The Compounding Software Factory](../llm-usage/2026-04-29-refactoring-compounding-software-factory.md) | Refactoring | `compound-engineering` `ai-coding-agents` `code-quality` `knowledge-management` `engineering-management` |
+| 2026-04-29 | [The Best Google AI Products You Haven't Tried Yet](../llm-usage/2026-04-29-peteryang-best-google-ai-products-labs.md) | Peter Yang (Behind the Craft) | `ai-tools` `google` `ai-prototyping` `notebooklm` |
+| 2026-04-29 | [Rethinking AI instructions, investigating the Linux file system, and exploring the question: is hand-written code art now? Plus more!](../llm-usage/2026-04-29-devto-dev-newsletter-ai-instructions-linux-fs-code-art.md) | DEV Community | `agent-instructions` `agent-memory` `coding-agents` `linux` `community-digest` |
+| 2026-04-29 | [Genie Tarpit](../llm-usage/2026-04-29-tidyfirst-genie-tarpit.md) | Software Design: Tidy First? | `ai-coding-agents` `code-quality` `optionality` `software-design` |
+| 2026-04-29 | [Building Pi, and what makes self-modifying software so fascinating](../llm-usage/2026-04-29-pragmaticengineer-building-pi-self-modifying-software.md) | The Pragmatic Engineer | `coding-agents` `agent-harness` `automation-bias` `code-quality` `podcast` |
+| 2026-04-28 | [Your Couch-to-5K for AI](../llm-usage/2026-04-28-lenny-couch-to-5k-for-ai.md) | Lenny's Newsletter | `ai-adoption` `habits` `claude-code` `ai-productivity` |
+| 2026-04-27 | [is gpt better than claude?](../llm-usage/2026-04-27-stayingahead-gpt-55-vs-opus-47-tests.md) | Staying Ahead | `model-comparison` `claude` `gpt` `code-review` `ai-coding` `benchmarks` |
+| 2026-04-27 | [This week on How I AI: GPT 5.5, Claude Design, and GPT Images 2.0 hands-on reviews](../llm-usage/2026-04-27-lenny-how-i-ai-gpt-55-claude-design-images-2.md) | Lenny's Newsletter (How I AI) | `model-comparison` `coding-agents` `codex` `ai-design-tools` `vibe-coding` `api-first` |
+| 2026-04-27 | [Salesforce is Going All-In on AI, Neglecting User Interfaces](../llm-usage/2026-04-27-gregorojstersek-salesforce-all-in-ai-agents.md) | Engineering Leadership | `ai-agents` `mcp` `ai-adoption` `code-quality` `ai-workflow` `agent-evals` |
+| 2026-04-25 | [Claude Design.](../llm-usage/2026-04-25-aibyaakash-claude-design-complete-guide.md) | AI by Aakash | `claude` `ai-prototyping` `ai-news` `ai-pricing` `ai-pm` |
+| 2026-04-25 | [8 Techniques to Generate Better LLM Outputs](../llm-usage/2026-04-25-avichawla-8-techniques-better-llm-outputs.md) | Daily Dose of Data Science | `prompting` `chain-of-thought` `structured-output` `llm-usage` |
+| 2026-04-24 | [gpt image 2.0](../llm-usage/2026-04-24-stayingahead-gpt-image-2-tested.md) | Staying Ahead | `image-generation` `openai` `ai-tools` `model-selection` |
+| 2026-04-23 | [Genie Lessons: Nobody Wants Agents](../llm-usage/2026-04-23-tidyfirst-genie-lessons-nobody-wants-agents.md) | Software Design: Tidy First? | `multi-agent` `coding-agents` `ai-assisted-coding` `developer-productivity` |
+| 2026-04-23 | [Claude Opus 4.7 Isn't a Drop-in Replacement for 4.6](../llm-usage/2026-04-23-avichawla-opus-47-not-drop-in-replacement.md) | Daily Dose of Data Science | `claude-code` `claude-api` `model-migration` `prompting` `context-management` `open-weights` |
+| 2026-04-22 | [Introducing Tolaria](../llm-usage/2026-04-22-refactoring-introducing-tolaria.md) | Refactoring | `knowledge-management` `ai-coding` `markdown` `adr` `coding-agents` |
+| 2026-04-22 | [How to Build for AI Agents and a Claude Code Second Brain in 25 Min | Ryan Wiggins](../llm-usage/2026-04-22-peteryang-claude-code-second-brain-ryan-wiggins.md) | Behind the Craft (Peter Yang) | `claude-code` `knowledge-management` `mcp` `hooks` `personal-os` |
+| 2026-04-21 | [claude design 101](../llm-usage/2026-04-21-stayingahead-claude-design-101.md) | Staying Ahead | `claude` `ai-prototyping` `design-systems` `ai-tools` `ai-news` |
+| 2026-04-21 | [How We Cut Our Claude Code Token Usage 2.8x!](../llm-usage/2026-04-21-avichawla-cut-claude-code-token-usage.md) | Daily Dose of Data Science | `claude-code` `context-engineering` `mcp` `agent-costs` `agent-skills` `supabase` |
 | 2026-04-20 | [[GUIDE] /ultrareview](../llm-usage/2026-04-20-stayingahead-guide-ultrareview.md) | Staying Ahead | `claude-code` `ai-code-review` `subagents` `mcp` |
+| 2026-04-20 | [This week on How I AI: How Intercom 2x'd their engineering velocity with Claude Code](../llm-usage/2026-04-20-lenny-intercom-2x-engineering-velocity-claude-code.md) | How I AI (Lenny's Podcast Network) | `claude-code` `agent-skills` `developer-productivity` `ai-adoption` `engineering-leadership` |
 | 2026-04-18 | [Claude Routines and Managed Agents + Opus-4.7 = Magic](../llm-usage/2026-04-18-aibyaakash-claude-routines-managed-agents.md) | AI by Aakash | `claude-code` `agent-infrastructure` `automation` `code-review` `anthropic` `ai-news` |
 | 2026-04-18 | [Claude Design: Everything You Can Build in 16 Minutes (5 Real Use Cases)](../llm-usage/2026-04-18-peteryang-claude-design-five-use-cases.md) | Peter Yang (Behind the Craft) | `claude` `ai-tools` `prototyping` `design-systems` |
 | 2026-04-17 | [“AI psychosis”](../llm-usage/2026-04-17-thenewstack-weekly-516-ai-psychosis.md) | The New Stack | `ai-coding-agents` `developer-wellbeing` `claude-code` `cursor` `codex` `inference` |

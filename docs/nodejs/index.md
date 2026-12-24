@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-510 notes, newest first.
+516 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -69,8 +69,14 @@
 | 2026-05-21 | [Node Weekly #625: Should we rewrite Node.js in Rust?](../nodejs/2026-05-21-node-weekly-625-rewrite-node-in-rust.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `express` `orms` `nodejs-releases` |
 | 2026-05-14 | [Node Weekly #624: Let's go deep into Node's internals](../nodejs/2026-05-14-node-weekly-624-deep-into-node-internals.md) | Node Weekly | `node-weekly` `nodejs-internals` `observability` `bun` `http3` `monorepo-tooling` |
 | 2026-05-07 | [Node Weekly #623: Node 26.0 ships Temporal; Node 26.1 brings FFI](../nodejs/2026-05-07-node-weekly-623-node-26-temporal-ffi.md) | Node Weekly | `node-weekly` `nodejs-releases` `temporal-api` `ffi` `bundlers` `data-validation` |
+| 2026-05-05 | [Remix 3 drops React](../nodejs/2026-05-05-javascript-weekly-784-remix-3-drops-react.md) | JavaScript Weekly | `javascript-weekly` `nodejs-releases` `remix` `temporal-api` `bun` `digest` |
+| 2026-05-02 | [Bytes: Zed's not dead](../nodejs/2026-05-02-bytes-483-zeds-not-dead.md) | Bytes | `digest` `code-editors` `coding-agents` `supply-chain-security` `javascript` |
 | 2026-04-30 | [Node Weekly #622: pnpm 11.0, AVA 8.0, and a Node 26 delay](../nodejs/2026-04-30-node-weekly-622-pnpm-11-ava-8.md) | Node Weekly | `node-weekly` `pnpm` `testing` `nodejs-releases` `supply-chain-security` `javascript-language` |
+| 2026-04-30 | [Bytes: The Spiritual Successor to JSX](../nodejs/2026-04-30-bytes-482-spiritual-successor-to-jsx.md) | Bytes | `typescript` `jsx` `frontend-frameworks` `react` `compilers` |
+| 2026-04-28 | [What's actually new in JavaScript (and what's coming next)](../nodejs/2026-04-28-javascript-weekly-783-whats-new-in-javascript.md) | JavaScript Weekly | `javascript` `ecmascript` `pnpm` `typescript` `supply-chain-security` `bundlers` |
+| 2026-04-24 | [Issue #642: SameGame, floaties, and GOTO Town](../nodejs/2026-04-24-gamedevjs-weekly-642-samegame-floaties-goto-town.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `typescript` |
 | 2026-04-23 | [Node Weekly #621: Playwright's exciting new page.screencast API](../nodejs/2026-04-23-node-weekly-621-playwright-page-screencast-api.md) | Node Weekly | `node-weekly` `playwright` `package-managers` `typescript` `native-addons` `databases` |
+| 2026-04-21 | [JavaScript Weekly #782: Create videos with HTML and JavaScript via HyperFrames](../nodejs/2026-04-21-javascript-weekly-782-hyperframes-vercel-breach-git-254.md) | JavaScript Weekly | `javascript` `supply-chain` `bun` `node-releases` `typescript` `git` |
 | 2026-04-18 | [Issue #641: Bots learn to move like players, Gamedev.js Jam 2026 started, and Phaser 4 released](../nodejs/2026-04-18-gamedevjs-weekly-641-bots-jam-phaser-4.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` |
 | 2026-04-16 | [Node Weekly #620: Node moves toward Temporal by default](../nodejs/2026-04-16-node-weekly-620-node-temporal-by-default.md) | Node Weekly | `node-weekly` `temporal-api` `nodejs-releases` `npm-security` `webassembly` `aws-lambda` |
 | 2026-04-14 | [MDN ditches React for web components in frontend rebuild](../nodejs/2026-04-14-javascript-weekly-781-mdn-ditches-react-web-components.md) | JavaScript Weekly | `javascript` `web-components` `bun` `promises` `typescript` `react` |

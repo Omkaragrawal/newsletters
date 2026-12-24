@@ -1,6 +1,6 @@
 # ML fundamentals
 
-125 notes, newest first.
+132 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,13 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-05-06 | [Train Classical ML Models on Large Datasets](../ml-fundamentals/2026-05-06-avichawla-train-classical-ml-large-datasets.md) | Daily Dose of Data Science | `classical-ml` `decision-trees` `random-forest` `bagging` `generative-ui` |
+| 2026-05-03 | [Markov Decision Processes and Value Functions in RL](../ml-fundamentals/2026-05-03-avichawla-markov-decision-processes-value-functions.md) | Daily Dose of Data Science | `reinforcement-learning` `markov-decision-process` `value-functions` `rlhf` |
+| 2026-05-02 | [How to Beat GRPO Without Touching Model Weights](../ml-fundamentals/2026-05-02-avichawla-beat-grpo-without-touching-weights.md) | Daily Dose of Data Science | `gepa` `grpo` `prompt-optimization` `dspy` `reinforcement-learning` `knowledge-distillation` |
+| 2026-04-28 | [How Top AI Labs Are Building RL Agents in 2026](../ml-fundamentals/2026-04-28-avichawla-rl-agents-ruler-grpo-rewards.md) | Daily Dose of Data Science | `reinforcement-learning` `grpo` `llm-as-judge` `reward-models` `fine-tuning` |
+| 2026-04-26 | [Reinforcement Learning Nanodegree](../ml-fundamentals/2026-04-26-avichawla-reinforcement-learning-course-part-1.md) | Daily Dose of Data Science | `reinforcement-learning` `multi-armed-bandits` `exploration-exploitation` `rlhf` |
+| 2026-04-22 | [Google's Gemma 4 will Change How AI Models are Built](../ml-fundamentals/2026-04-22-aimadesimple-gemma-4-edge-vs-server-architecture.md) | Artificial Intelligence Made Simple | `model-architecture` `kv-cache` `attention` `mixture-of-experts` `edge-ai` `inference` |
+| 2026-04-21 | [Neural Networks Explained In Plain English](../ml-fundamentals/2026-04-21-algomaster-neural-networks-explained-plain-english.md) | AlgoMaster Newsletter | `neural-networks` `backpropagation` `deep-learning` `ml-basics` |
 | 2026-04-16 | [Google solved an Old RNN Problem](../ml-fundamentals/2026-04-16-avichawla-google-solved-old-rnn-problem.md) | Daily Dose of Data Science | `transformers` `long-context` `attention` `agent-memory` |
 | 2026-04-15 | [What if World Models and Quantum Computing complemented LLMs?](../ml-fundamentals/2026-04-15-aisupremacy-world-models-quantum-computing-llms.md) | AI Supremacy | `world-models` `quantum-computing` `physical-ai` `benchmarks` `bitter-lesson` |
 | 2026-04-14 | [The Sequence Knowledge #842: Everything You Need to Know About World Models](../ml-fundamentals/2026-04-14-thesequence-knowledge-842-world-models-summary.md) | TheSequence | `world-models` `physical-ai` `reinforcement-learning` `robotics` `simulation` |

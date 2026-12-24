@@ -1,6 +1,6 @@
 # Kafka & messaging
 
-53 notes, newest first.
+54 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,6 +52,7 @@
 | 2026-09-25 | [Lesson 63: Local vs. Remote Queries — The In-Process Fast Path](../kafka-messaging/2026-09-25-handsonkafka-lesson-63-local-vs-remote-queries.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `latency` `connection-pooling` |
 | 2026-09-22 | [Day 77: Adaptive Resource Allocation for Log Processing Pipelines](../kafka-messaging/2026-09-22-sdcourse-day-77-adaptive-resource-allocation-log-pipelines.md) | sdcourse (System Design Course with Java) | `kafka` `autoscaling` `consumer-lag` `backpressure` `control-loops` |
 | 2026-09-21 | [Message Queue vs. Event Bus vs. Broker: A System Design Interview Guide](../kafka-messaging/2026-09-21-designgurus-message-queue-vs-event-bus-vs-broker.md) | System Design Nuggets | `message-queues` `pub-sub` `dead-letter-queue` `delivery-semantics` `system-design-interview` |
+| 2026-04-25 | [Event-Driven Systems Are Easy to Build but Hard to Keep Correct](../kafka-messaging/2026-04-25-systemdesignclassroom-event-driven-systems-hard-to-keep-correct.md) | System Design Classroom | `event-driven` `idempotency` `outbox-pattern` `ordering` `schema-evolution` |
 | 2026-03-28 | [Async systems scale your system… and your problems.](../kafka-messaging/2026-03-28-systemdesignclassroom-async-systems-ordering-grouping-key.md) | System Design Classroom | `event-driven` `partitioning` `kafka` `sqs` `consistency` `hot-keys` |
 | 2026-03-17 | [How Reddit Migrated Petabyte-Scale Kafka from EC2 to Kubernetes](../kafka-messaging/2026-03-17-bytebytego-reddit-kafka-ec2-to-kubernetes.md) | ByteByteGo | `kafka` `kubernetes` `migrations` `zero-downtime` `case-study` |
 | 2026-02-28 | [A Single Subscriber Doesn’t Turn Pub/Sub Into a Queue](../kafka-messaging/2026-02-28-systemdesignclassroom-single-subscriber-pubsub-not-queue.md) | System Design Classroom | `pub-sub` `queues` `idempotency` `at-least-once` `event-driven` `delivery-semantics` |

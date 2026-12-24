@@ -1,6 +1,6 @@
 # Software architecture
 
-57 notes, newest first.
+58 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,6 +52,7 @@
 | 2026-09-16 | [20 Design Patterns Every Software Engineer Should Learn, in the Right Order](../architecture/2026-09-16-designgurus-20-design-patterns-right-order.md) | System Design Nuggets | `design-patterns` `object-oriented-design` `overengineering` `career-growth` |
 | 2026-09-14 | [Casey Muratori: Surprises In Computer History And Where Bad Code Comes From](../architecture/2026-09-14-ryanlpeterman-casey-muratori-where-bad-code-comes-from.md) | The Peterman Pod | `code-quality` `performance` `conways-law` `design-docs` `software-history` |
 | 2026-09-02 | [Reject Change, Sometimes](../architecture/2026-09-02-tidyfirst-reject-change-sometimes.md) | Software Design: Tidy First? | `decision-making` `trade-offs` `javascript` `engineering-leadership` |
+| 2026-04-27 | [Bad code, progressive complexity, and weekly readings](../architecture/2026-04-27-refactoring-bad-code-progressive-complexity.md) | Refactoring | `tech-debt` `code-quality` `ai-coding` `api-design` `claude-md` |
 | 2026-04-11 | [EP210: Monolithic vs Microservices vs Serverless](../architecture/2026-04-11-bytebytego-ep210-monolith-microservices-serverless.md) | ByteByteGo | `microservices` `monolith` `serverless` `mcp` `aws` `jwt` |
 | 2026-04-09 | [The nerds are building a new internet](../architecture/2026-04-09-overreacted-nerds-building-new-internet.md) | Overreacted (Dan Abramov) | `at-protocol` `protocol-design` `conference-talks` `npmx` |
 | 2026-04-01 | [Scaling Uber with Thuan Pham (Uber's first CTO)](../architecture/2026-04-01-pragmaticengineer-scaling-uber-thuan-pham.md) | The Pragmatic Engineer | `microservices` `monolith-decomposition` `team-topologies` `cto` `hypergrowth` `case-study` |

@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-93 notes, newest first.
+95 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,8 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-04-27 | [GraphQL Weekly - Issue 413](../backend-apis/2026-04-27-graphql-weekly-413-semantic-introspection-cardinal.md) | GraphQL Weekly | `graphql` `api-design` `persisted-queries` `graphql-federation` `llm-tools` |
+| 2026-04-21 | [Hacking with a Pi Zero, building a talking robot, and a backend showdown. Plus: watch Google Cloud NEXT Live right on the DEV homepage!](../backend-apis/2026-04-21-devto-dev-newsletter-pi-zero-talking-robot-backend-showdown.md) | DEV Community Newsletter | `dev-digest` `vibe-coding` `ai-coding` `performance` `sycophancy` |
 | 2026-04-18 | [EP211: How the JVM Works](../backend-apis/2026-04-18-bytebytego-ep211-how-the-jvm-works.md) | ByteByteGo | `jvm` `java` `garbage-collection` `load-balancing` `locking` `mcp` |
 | 2026-04-12 | [Top 10 API Gateway Use Cases in System Design](../backend-apis/2026-04-12-algomaster-top-10-api-gateway-use-cases.md) | AlgoMaster | `api-gateway` `rate-limiting` `circuit-breaker` `api-versioning` `caching` `microservices` |
 | 2026-04-09 | [GraphQL Weekly - Issue 411](../backend-apis/2026-04-09-graphql-weekly-411-internal-gateways-event-sourcing.md) | GraphQL Weekly | `graphql` `api-gateway` `event-sourcing` `postgresql` |

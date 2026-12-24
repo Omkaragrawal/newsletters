@@ -1,9 +1,22 @@
 # Business, startups & the tech economy
 
-41 notes, newest first.
+54 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-05-04 | [What AI Infographics say about the future of AI?](../business-strategy/2026-05-04-aisupremacy-ai-infographics-future-of-ai.md) | AI Supremacy | `ai-industry` `ai-capex` `jevons-paradox` `ai-jobs` `ai-policy` |
+| 2026-05-02 | [⛰️ How To Be Contrarian And Right](../business-strategy/2026-05-02-foundingjourney-how-to-be-contrarian-and-right.md) | Founding Journey | `startups` `business-models` `incentive-alignment` `defensibility` `llm-products` |
+| 2026-04-30 | [The Landowners of AI](../business-strategy/2026-04-30-aisupremacy-the-landowners-of-ai.md) | AI Supremacy | `ai-industry` `big-tech` `ai-infrastructure` `data-centers` |
+| 2026-04-30 | [AI-First Teams](../business-strategy/2026-04-30-foundingjourney-ai-first-teams.md) | Founding Journey (Michael Houck) | `startups` `ai-native-teams` `hiring` `venture-capital` |
+| 2026-04-29 | [7 Attributes of AI-Native Startups](../business-strategy/2026-04-29-foundingjourney-7-attributes-ai-native-startups.md) | Founding Journey | `ai-native` `startups` `org-design` `ai-agents` |
+| 2026-04-28 | [Summary of the AI Index Report 2026, Part II](../business-strategy/2026-04-28-aisupremacy-ai-index-report-2026-part-2.md) | AI Supremacy | `ai-industry` `ai-adoption` `labor-market` `gen-z` `ai-research` |
+| 2026-04-26 | [You Are The Pitch](../business-strategy/2026-04-26-foundingjourney-you-are-the-pitch.md) | Founding Journey | `startups` `fundraising` `context-engineering` `gtm` |
+| 2026-04-26 | [We speak with an AI tech lead!](../business-strategy/2026-04-26-mindstream-interview-kolin-koehl-hubspot.md) | Mindstream | `ai-industry` `ai-adoption` `ai-agents` `ai-news` |
+| 2026-04-26 | [Snapchat CEO: Why distribution has become the most important moat | Evan Spiegel](../business-strategy/2026-04-26-lenny-snapchat-ceo-distribution-moat.md) | Lenny's Newsletter | `distribution` `moats` `consumer-ai` `product-design` `startups` |
+| 2026-04-26 | [How This Solo Founder Bootstrapped 5 AI Products to 1M+ / Month | Tibo Louis-Lucas](../business-strategy/2026-04-26-peteryang-solo-founder-5-ai-products-1m-month.md) | Peter Yang (Behind the Craft) | `solo-founder` `bootstrapping` `ai-product` `pricing` `seo` |
+| 2026-04-24 | [Massive Layoffs, Meta Surveillance, DeepSeek-V4 in AI News](../business-strategy/2026-04-24-aisupremacy-layoffs-meta-surveillance-deepseek-v4.md) | AI Supremacy | `ai-industry` `ai-news` `open-models` `layoffs` `ai-security` |
+| 2026-04-22 | [Why Cursor is the Enterprise AI Darkhorse of Generative AI](../business-strategy/2026-04-22-aisupremacy-cursor-enterprise-ai-darkhorse.md) | AI Supremacy | `ai-industry` `cursor` `coding-agents` `ai-funding` |
+| 2026-04-21 | [Seven Days in Costa Rica (Mastermind Recap)](../business-strategy/2026-04-21-foundingjourney-seven-days-costa-rica-mastermind.md) | Founding Journey | `founders` `startups` `sales` `pivots` `custom-software` |
 | 2026-04-20 | [Summary of the AI Index Report 2026](../business-strategy/2026-04-20-aisupremacy-ai-index-report-2026-summary.md) | AI Supremacy | `ai-industry` `venture-capital` `ai-governance` `open-weights` |
 | 2026-04-19 | [How a Head of Design drives an AI company](../business-strategy/2026-04-19-mindstream-head-of-design-replit.md) | Mindstream | `product-design` `replit` `vibe-coding` `hiring` `ai-news` `ai-security` |
 | 2026-04-16 | [AI just made Chrome even more useful](../business-strategy/2026-04-16-mindstream-ai-chrome-skills-quantum-superatoms.md) | Mindstream | `browser-ai` `quantum-computing` `ai-industry` |

@@ -1,6 +1,6 @@
 # System design
 
-172 notes, newest first.
+176 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,10 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-05-05 | [How Instacart Built a Search for Billions of Products](../system-design/2026-05-05-bytebytego-instacart-search-billions-products.md) | ByteByteGo | `postgres` `pgvector` `hybrid-search` `elasticsearch` `case-study` |
+| 2026-04-29 | [The Tech Stack Powering Wise](../system-design/2026-04-29-bytebytego-tech-stack-powering-wise.md) | ByteByteGo | `case-study` `platform-engineering` `canary-deployment` `kafka` `observability` `fintech` |
+| 2026-04-28 | [How Stripe Detects Fraudulent Transactions Within 100 ms](../system-design/2026-04-28-bytebytego-stripe-radar-fraud-detection-100ms.md) | ByteByteGo | `fraud-detection` `case-study` `machine-learning` `feature-store` `precision-recall` `payments` |
+| 2026-04-21 | [How DoorDash Launches a New Country in One Week](../system-design/2026-04-21-bytebytego-doordash-launches-new-country-one-week.md) | ByteByteGo | `case-study` `workflow-orchestration` `modular-architecture` `state-management` `migration` |
 | 2026-04-18 | [Consistency is negotiable. But the bill always lands somewhere.](../system-design/2026-04-18-systemdesignclassroom-consistency-is-negotiable.md) | System Design Classroom | `consistency` `cap-theorem` `quorum` `replication` `distributed-systems` `trade-offs` |
 | 2026-04-13 | [How LinkedIn Feed Uses LLMs to Serve 1.3 Billion Users](../system-design/2026-04-13-bytebytego-linkedin-feed-llms-1-3-billion.md) | ByteByteGo | `recommendation-systems` `news-feed` `embeddings` `retrieval` `transformers` `case-study` |
 | 2026-04-04 | [Good System Design Starts With Constraints, Not Diagrams, Not Tools](../system-design/2026-04-04-systemdesignclassroom-starts-with-constraints-not-diagrams.md) | System Design Classroom | `system-design-fundamentals` `trade-offs` `timeouts` `retries` `caching` `postmortems` |

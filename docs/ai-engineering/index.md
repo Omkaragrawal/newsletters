@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-468 notes, newest first.
+490 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,28 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-05-04 | [Design a personal AI chat assistant](../ai-engineering/2026-05-04-systemdesignone-design-personal-ai-chat-assistant.md) | System Design One | `genai-system-design` `tokenization` `kv-cache` `model-routing` `prompt-caching` `rlhf` |
+| 2026-05-04 | [Connecting LLMs to the Real World: Tool Use, Function Calling, and MCP](../ai-engineering/2026-05-04-bytebytego-llm-tool-use-function-calling-mcp.md) | ByteByteGo | `tool-calling` `mcp` `agent-loop` `llm-security` `supply-chain-security` |
+| 2026-05-03 | [The Sequence Radar #853: Last Week in AI: The Great AI Fundraising Wars and a New Frontier Lab](../ai-engineering/2026-05-03-thesequence-radar-853-ai-fundraising-wars.md) | TheSequence | `ai-news` `ai-research` `multi-agent` `ai-infrastructure` `legal-ai` |
+| 2026-05-02 | [Hermes Agent.](../ai-engineering/2026-05-02-aibyaakash-hermes-agent.md) | AI by Aakash | `ai-agents` `agent-memory` `background-agents` `self-hosted` `claude` `ai-news` |
+| 2026-05-02 | [EP213: MCP vs Skills, Clearly Explained](../ai-engineering/2026-05-02-bytebytego-ep213-mcp-vs-skills.md) | ByteByteGo | `mcp` `agent-skills` `prompt-injection` `recommendation-systems` `agent-security` |
+| 2026-05-01 | [dj sisinty](../ai-engineering/2026-05-01-stayingahead-elevenmusic-dj-sisinty-test.md) | Staying Ahead | `generative-ai` `ai-tools` `music-generation` `elevenlabs` `ai-news` |
+| 2026-04-30 | [[Hands-on] Build OpenClaw's Core In a Single Visual Workflow](../ai-engineering/2026-04-30-avichawla-openclaw-core-visual-workflow.md) | Daily Dose of Data Science | `openclaw` `workflow-orchestration` `graphrag` `knowledge-graphs` `agent-memory` |
+| 2026-04-30 | [The Sequence Opinion #852: The Bitter Lessons for Agentic Interfaces: A CLI for EVERYTHING](../ai-engineering/2026-04-30-thesequence-opinion-852-cli-for-everything.md) | TheSequence | `cli` `mcp` `agent-design` `bitter-lesson` `agent-infrastructure` |
+| 2026-04-30 | [Multi-Agent Architectures, Clearly Explained](../ai-engineering/2026-04-30-systemdesignone-multi-agent-architectures-explained.md) | System Design One | `multi-agent` `agent-architecture` `agent-orchestration` `agent-design` |
+| 2026-04-29 | [Why OpenClaw Feels Different](../ai-engineering/2026-04-29-aisupremacy-why-openclaw-feels-different.md) | AI Supremacy | `openclaw` `ai-agents` `agent-memory` `agent-architecture` `agent-security` |
+| 2026-04-29 | [Who Actually Builds AI Image Models (and Who Builds on Top)](../ai-engineering/2026-04-29-avichawla-who-builds-ai-image-models.md) | Daily Dose of Data Science | `image-generation` `ai-industry` `model-selection` `llm-as-judge` |
+| 2026-04-29 | [How the Next Generation of AI Models are Going to Completely Change AI Inference](../ai-engineering/2026-04-29-aimadesimple-diffusion-models-change-ai-inference.md) | Artificial Intelligence Made Simple | `diffusion-models` `inference` `ai-hardware` `kv-cache` `inference-time-scaling` |
+| 2026-04-28 | [ai haggles too?](../ai-engineering/2026-04-28-stayingahead-ai-haggles-project-deal.md) | Staying Ahead | `agentic-commerce` `ai-agents` `model-comparison` `claude` `agent-evals` |
+| 2026-04-28 | [Meta Spying on Employees to Train AI That Will Replace Them](../ai-engineering/2026-04-28-ipenewsletter-meta-employee-tracking-palantir-anthropic.md) | Last Week in Plain English | `ai-industry` `data-privacy` `agent-safety` `backups` `typescript` `release-notes` |
+| 2026-04-28 | [How will AI change operating systems? Part 1: Ubuntu and Linux](../ai-engineering/2026-04-28-pragmaticengineer-ai-operating-systems-ubuntu-linux.md) | The Pragmatic Engineer | `local-llm` `ai-hardware` `linux` `cuda` `sandboxing` `developer-tools` |
+| 2026-04-27 | [How Amazon Uses LLMs to Recommend Products](../ai-engineering/2026-04-27-bytebytego-amazon-cosmo-llm-recommendations.md) | ByteByteGo | `knowledge-graphs` `recommendation-systems` `case-study` `llm-distillation` `caching` `search` |
+| 2026-04-27 | [29 LLM Evaluation Concepts Every Engineer Needs to Know](../ai-engineering/2026-04-27-systemdesignone-29-llm-evaluation-concepts.md) | System Design One | `llm-evals` `llm-as-judge` `rag-evaluation` `golden-set` `regression-testing` |
+| 2026-04-26 | [The Sequence Radar #849: Last Week in AI: OpenAI Ships Agents, xAI Eyes Cursor, DeepSeek and Kimi Advance](../ai-engineering/2026-04-26-thesequence-radar-849-openai-agents-xai-cursor.md) | TheSequence | `ai-news` `coding-agents` `distributed-training` `ai-research` `ai-industry` |
+| 2026-04-25 | [Vector Database - A Deep Dive](../ai-engineering/2026-04-25-systemdesignone-vector-database-deep-dive.md) | The System Design Newsletter | `vector-search` `hnsw` `embeddings` `pgvector` `quantization` |
+| 2026-04-24 | [Top AI Labs Share an Agent Memory Trick Most Miss](../ai-engineering/2026-04-24-avichawla-agent-memory-trick-most-miss.md) | Daily Dose of Data Science | `agent-memory` `knowledge-graphs` `vector-search` `graph-rag` `context-window` |
+| 2026-04-24 | [The messy reality of AI pricing](../ai-engineering/2026-04-24-thenewstack-weekly-517-messy-reality-ai-pricing.md) | The New Stack | `agent-harness` `llm-cost` `postgres` `kubernetes` `weekly-digest` |
+| 2026-04-22 | [9 Agentic Patterns, Simply Explained](../ai-engineering/2026-04-22-systemdesignone-9-agentic-patterns-explained.md) | System Design One | `agent-design` `workflows` `llm-routing` `agent-orchestration` `design-patterns` |
 | 2026-04-19 | [The Sequence Radar #845: Last Week in AI: Anthropic and OpenAI Enter a New Phase](../ai-engineering/2026-04-19-thesequence-radar-845-anthropic-openai-new-phase.md) | TheSequence | `ai-news` `frontier-models` `codex` `diffusion-llm` `reinforcement-learning` `prompt-injection` |
 | 2026-04-18 | [72 Techniques to Optimize LLMs in Production](../ai-engineering/2026-04-18-avichawla-72-techniques-optimize-llms-production.md) | Daily Dose of Data Science | `inference-serving` `kv-cache` `quantization` `llm-cost` `caching` `rag` |
 | 2026-04-17 | [Your Personalized Developer News from NVIDIA](../ai-engineering/2026-04-17-nvidia-dev-news-deepstream-nvbandwidth-slurm.md) | NVIDIA Developer News | `gpu` `cuda` `kubernetes` `checkpointing` `ai-infrastructure` `computer-vision` |

@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-275 notes, newest first.
+297 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,6 +132,28 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-05-06 | [Building a LAN speaker, Tailwind hot takes, AI at the wrong scale, and more!](../engineering-career/2026-05-06-devto-weekly-lan-speaker-tailwind-ai-scale.md) | DEV Community | `ai-impact` `small-models` `websockets` `testing` `community-digest` |
+| 2026-05-05 | [Why SaaS freemium playbooks don’t work in AI, and what to do instead](../engineering-career/2026-05-05-lenny-saas-freemium-playbooks-dont-work-ai.md) | Lenny's Newsletter | `ai-pricing` `ai-product` `unit-economics` `growth` `monetization` |
+| 2026-05-04 | [Takeaways from PyTorch Eng Director at MSL](../engineering-career/2026-05-04-ryanlpeterman-pytorch-eng-director-msl-takeaways.md) | The Peterman Pod | `career-growth` `promotions` `big-tech` `engineering-culture` |
+| 2026-05-04 | [Personal leverage, junior engineers, and weekly reading](../engineering-career/2026-05-04-refactoring-personal-leverage-junior-engineers.md) | Refactoring | `career-growth` `ai-productivity` `junior-engineers` `team-composition` |
+| 2026-05-03 | [Why cultivating agency matters more than cultivating skills in the AI era | Max Schoening (Head of Product, Notion)](../engineering-career/2026-05-03-lenny-max-schoening-agency-over-skills.md) | Lenny's Newsletter | `high-agency` `product-engineering` `ai-prototyping` `vibe-coding` `product-design` |
+| 2026-05-03 | [How to Thrive as an EM in the AI Era](../engineering-career/2026-05-03-gregorojstersek-thrive-as-em-ai-era.md) | Engineering Leadership | `engineering-management` `product-mindset` `ai-adoption` `team-autonomy` `claude-code` |
+| 2026-05-03 | [AI PM Safety + Ethics Interviews: Complete Guide](../engineering-career/2026-05-03-aakashgupta-ai-pm-safety-ethics-interviews.md) | Product Growth (Aakash Gupta) | `interview-prep` `ai-safety` `product-management` `ai-interview` |
+| 2026-05-01 | [365 Days Ago I Left Google: 3 Lessons I've Learned in Self-Employment](../engineering-career/2026-05-01-kevinnaughton-365-days-left-google.md) | The Software Engineer Weekly | `career` `self-employment` `leverage` `risk` `big-tech` |
+| 2026-04-30 | [The AI Product Sense Interview Guide](../engineering-career/2026-04-30-aakashgupta-ai-product-sense-interview-guide.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `interview-prep` `ai-interview` |
+| 2026-04-30 | [Should You Become a Forward Deployed Engineer?](../engineering-career/2026-04-30-gregorojstersek-should-you-become-forward-deployed-engineer.md) | Engineering Leadership (Gregor Ojstersek) | `forward-deployed-engineering` `career` `career-growth` `b2b` |
+| 2026-04-30 | [Is Software Development Just a Side Quest? A Jira Story | DEV Digest](../engineering-career/2026-04-30-devto-dev-digest-jira-side-quest-multi-account-github.md) | DEV Community Digest | `dev-digest` `developer-productivity` `process-overhead` `git` |
+| 2026-04-29 | [The product skill you must now master: Reinvention](../engineering-career/2026-04-29-lenny-product-skill-reinvention.md) | Lenny's Newsletter (The Skip with Nikhyl Singhal) | `career` `career-transition` `product-management` `ai-era` `layoffs` |
+| 2026-04-27 | [What was your win this week!? | DEV Digest](../engineering-career/2026-04-27-devto-dev-digest-win-this-week-readme.md) | DEV Community | `career` `documentation` `ai-coding` `developer-experience` `digest` |
+| 2026-04-24 | [Leverage is Everything](../engineering-career/2026-04-24-kevinnaughton-leverage-is-everything.md) | The Software Engineer Weekly | `career` `leverage` `prioritization` `developer-productivity` |
+| 2026-04-24 | [In-App Surveys: The Playbook from 4M PostHog Responses](../engineering-career/2026-04-24-aakashgupta-in-app-surveys-posthog-playbook.md) | Product Growth (Aakash Gupta) | `product-management` `user-research` `product-analytics` `ai-pm` |
+| 2026-04-23 | [Tune In and Join the Google Cloud NEXT '26 Writing Challenge | DEV Digest](../engineering-career/2026-04-23-devto-dev-digest-google-cloud-next-writing-challenge.md) | DEV Community | `dev-digest` `digest` `websockets` `server-hardening` `vibe-coding` `job-market` |
+| 2026-04-23 | [The Pulse: 'Tokenmaxxing' as a weird new trend](../engineering-career/2026-04-23-pragmaticengineer-pulse-tokenmaxxing.md) | The Pragmatic Engineer | `ai-adoption` `llm-cost` `developer-productivity` `engineering-culture` `metrics` |
+| 2026-04-23 | [The Differences Between US and EU Tech Companies](../engineering-career/2026-04-23-gregorojstersek-us-vs-eu-tech-companies.md) | Engineering Leadership (Gregor Ojstersek) | `company-culture` `engineering-culture` `startups` `career-growth` |
+| 2026-04-23 | [How Anthropic's product team moves faster than anyone else | Cat Wu (Head of Product, Claude Code)](../engineering-career/2026-04-23-lenny-anthropic-product-team-cat-wu.md) | Lenny's Newsletter | `product-management` `ai-pm` `claude-code` `podcast` `shipping-velocity` |
+| 2026-04-21 | [Join the OpenClaw Challenge: $1,200 Prize Pool! | DEV Digest](../engineering-career/2026-04-21-devto-dev-digest-openclaw-challenge-defluffer-webgpu.md) | DEV Community Digest | `dev-digest` `prompt-compression` `webassembly` `webgpu` `performance` |
+| 2026-04-21 | [How to Become a "Builder PM" with n8n, Claude Code, and OpenClaw | Mahesh Yadav](../engineering-career/2026-04-21-aakashgupta-become-builder-pm-n8n-claude-code-openclaw.md) | Product Growth (Aakash Gupta) | `ai-pm` `ai-agents` `claude-code` `n8n` `openclaw` `agent-memory` |
+| 2026-04-21 | [Extreme Time Value of Money: Late-stage Career Planning](../engineering-career/2026-04-21-tidyfirst-extreme-time-value-money-late-career.md) | Tidy First? (Kent Beck) | `career` `time-value-of-money` `compensation` `equity` `personal-finance` |
 | 2026-04-20 | [How an AI-Native Startup From SF Works and Builds Its Product](../engineering-career/2026-04-20-gregorojstersek-ai-native-startup-weave.md) | Engineering Leadership (Gregor Ojstersek) | `ai-native-teams` `ai-code-review` `engineering-culture` `internal-tools` `debugging` `startups` |
 | 2026-04-20 | [Devex floor, saving the day, and weekly reading](../engineering-career/2026-04-20-refactoring-devex-floor-saving-the-day.md) | Refactoring | `developer-experience` `ai-productivity` `engineering-management` `feedback-loops` `open-source` |
 | 2026-04-19 | [Why half of product managers are in trouble | Nikhyl Singhal (Meta, Google)](../engineering-career/2026-04-19-lenny-half-of-product-managers-in-trouble.md) | Lenny's Newsletter | `product-management` `career-growth` `ai-adoption` `job-market` |

@@ -1,9 +1,10 @@
 # Self-growth, philosophy & ideas
 
-7 notes, newest first.
+8 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-04-26 | [therapy did not fix this. neither will the next book.](../self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md) | SELFLEDCLUB | `habits` `behavior-change` `deliberate-practice` `stress` |
 | 2026-04-19 | [the person who makes you stupid](../self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md) | SELFLEDCLUB | `stress` `communication` `wellbeing` `habits` |
 | 2026-04-16 | [Parkinson's](../self-growth/2026-04-16-tidyfirst-parkinsons-time-value-of-time.md) | Software Design: Tidy First? | `productivity` `career` |
 | 2026-04-12 | [the conversation ended three days ago. you're still in it.](../self-growth/2026-04-12-selfledclub-conversation-ended-still-in-it.md) | SELFLEDCLUB | `communication` `stress` `habits` `wellbeing` |
