@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-402 notes, newest first.
+421 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,25 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-03-19 | [Context Engineering for Agents](../ai-engineering/2026-03-19-avichawla-context-engineering-for-agents.md) | Daily Dose of Data Science | `context-engineering` `ai-agents` `agent-memory` `ocr` `document-parsing` |
+| 2026-03-18 | [I struggled with AI agents until I built an incident response agent](../ai-engineering/2026-03-18-systemdesignone-incident-response-ai-agent.md) | System Design One | `ai-agents` `incident-response` `mcp` `agent-skills` `agents-md` `human-in-the-loop` |
+| 2026-03-18 | [How OpenAI Codex Works](../ai-engineering/2026-03-18-bytebytego-how-openai-codex-works.md) | ByteByteGo | `codex` `agent-harness` `agent-loop` `prompt-caching` `context-compaction` `json-rpc` |
+| 2026-03-16 | [How Stripe’s Minions Ship 1,300 PRs a Week](../ai-engineering/2026-03-16-bytebytego-stripe-minions-1300-prs-week.md) | ByteByteGo | `coding-agents` `agent-harness` `developer-productivity` `mcp` `ci` |
+| 2026-03-15 | [The Sequence Radar #824: Last Week in AI: Sovereign Lobsters, Self-Coding Agents, and Gigawatt Factories](../ai-engineering/2026-03-15-thesequence-radar-824-sovereign-lobsters-self-coding-agents.md) | TheSequence | `ai-news` `ai-code-review` `embeddings` `world-models` `llm-as-judge` `openclaw` |
+| 2026-03-12 | [[Hands-on] A Federated Query Engine Over Your Entire Data](../ai-engineering/2026-03-12-avichawla-federated-query-engine-verbalized-sampling.md) | Daily Dose of Data Science | `data-agents` `text-to-sql` `federated-query` `mcp` `prompting` `mode-collapse` |
+| 2026-03-11 | [How Vimeo Implemented AI-Powered Subtitles](../ai-engineering/2026-03-11-bytebytego-vimeo-ai-powered-subtitles.md) | ByteByteGo | `case-study` `llm-pipelines` `structured-output` `fallbacks` `translation` |
+| 2026-03-10 | [Prompt Caching in LLMs!](../ai-engineering/2026-03-10-avichawla-prompt-caching-in-llms.md) | Daily Dose of Data Science | `prompt-caching` `kv-cache` `agent-costs` `claude-code` `llm-inference` |
+| 2026-03-10 | [Paged Attention in LLMs](../ai-engineering/2026-03-10-avichawla-paged-attention-in-llms.md) | Daily Dose of Data Science | `kv-cache` `inference-serving` `vllm` `gpu-memory` `llm-inference` |
+| 2026-03-09 | [Top AI GitHub Repositories in 2026](../ai-engineering/2026-03-09-bytebytego-top-ai-github-repositories-2026.md) | ByteByteGo | `open-source` `ai-agents` `local-llm` `agent-frameworks` `rag` `ai-tools` |
+| 2026-03-09 | [How Long Context Inference Is Rewriting the Future of Transformers](../ai-engineering/2026-03-09-aimadesimple-long-context-inference-rewriting-transformers.md) | Artificial Intelligence Made Simple | `long-context` `kv-cache` `llm-inference` `inference-cost` `attention` `quantization` |
+| 2026-03-08 | [The Sequence Radar #820: GPT-5.4, Cursor, and the New Desktop](../ai-engineering/2026-03-08-thesequence-radar-820-gpt-54-cursor-desktop.md) | TheSequence | `ai-news` `computer-use` `coding-agents` `open-weight-models` `ai-research` |
+| 2026-03-07 | [The PM's Guide to Agent Distribution: MCP Servers, CLIs, and AGENTS.md](../ai-engineering/2026-03-07-aakashgupta-pm-guide-agent-distribution-mcp.md) | Product Growth (Aakash Gupta) | `mcp` `agents-md` `agent-skills` `api-design` `cli` `idempotency` |
+| 2026-03-07 | [CODE Magazine 2026 - March/April Issue Now Available! Learn About Ollama, Angular, and More!](../ai-engineering/2026-03-07-codemag-mar-apr-issue-ollama-angular.md) | CODE Magazine | `local-llms` `ollama` `algorithms` `angular` `csharp` `remote-debugging` |
+| 2026-03-06 | [Your Personalized Developer News from NVIDIA](../ai-engineering/2026-03-06-nvidia-dev-news-flash-attention-nvfp4-runai.md) | NVIDIA Developer News | `gpu` `inference-serving` `cuda` `attention` `llm-training` `determinism` |
+| 2026-03-06 | [MCP & Skills for AI agents](../ai-engineering/2026-03-06-avichawla-mcp-and-skills-for-ai-agents.md) | Daily Dose of Data Science | `mcp` `agent-skills` `ai-agents` `agent-design` `tool-calling` |
+| 2026-03-06 | [Anthropic, OpenAI, the Pentagon, and you](../ai-engineering/2026-03-06-thenewstack-weekly-510-anthropic-openai-pentagon.md) | The New Stack | `ai-news` `ai-agents` `agent-security` `open-source` `databases` `digest` |
+| 2026-03-05 | [The Monthly Build - Google Developer Program - March 2026](../ai-engineering/2026-03-05-googledev-monthly-build-march-2026.md) | Google Developer Program | `gemini` `mcp` `webmcp` `multi-agent` `google-cloud` `observability` |
+| 2026-03-04 | [What’s Next in AI: Five Trends to Watch in 2026](../ai-engineering/2026-03-04-bytebytego-five-ai-trends-2026.md) | ByteByteGo | `reasoning-models` `ai-agents` `coding-agents` `open-weight-models` `multimodal` `world-models` |
 | 2026-03-04 | [Production-grade Error Monitoring Agent](../ai-engineering/2026-03-04-avichawla-production-error-monitoring-agent.md) | Daily Dose of Data Science (Avi Chawla) | `ai-agents` `observability` `incident-response` `alerting` `agentic-rag` |
 | 2026-03-03 | [Web AI Monthly #31: Feel like AI is moving too fast? Check these 20 coffee break sized videos to catch up now!](../ai-engineering/2026-03-03-webai-monthly-31-coffee-break-videos.md) | Web AI Monthly (Jason Mayes) | `browser-ai` `on-device-ai` `webgpu` `mcp` `conference-talks` |
 | 2026-03-03 | [Context Engineering vs Prompt Engineering](../ai-engineering/2026-03-03-systemdesignone-context-engineering-vs-prompt-engineering.md) | System Design Newsletter | `context-engineering` `prompt-engineering` `ai-agents` `rag` `agent-memory` |

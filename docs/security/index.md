@@ -1,6 +1,6 @@
 # Security
 
-71 notes, newest first.
+77 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,12 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-03-13 | [Who is MuddyWater?](../security/2026-03-13-secpro-who-is-muddywater.md) | SecPro | `threat-landscape` `malware` `phishing` `mitre-attack` `telegram` |
+| 2026-03-13 | [Set Up a Secure OpenClaw Deployment!](../security/2026-03-13-avichawla-secure-openclaw-deployment.md) | Daily Dose of Data Science | `agent-security` `openclaw` `vps` `tailscale` `firewall` `ai-agents` |
+| 2026-03-10 | [Gemini, Cline & Claude Prove Our Security Model Is Broken](../security/2026-03-10-ipenewsletter-gemini-cline-claude-security-model-broken.md) | Last Week in Plain English | `ai-security` `prompt-injection` `supply-chain-security` `browser-security` `github-actions` `vulnerability-research` |
+| 2026-03-06 | [Operation Olalampo: Indicators of Compromise, Mitigation Strategies, and Implications for the 2026 Threat Landscape](../security/2026-03-06-secpro-operation-olalampo-iocs-mitigation.md) | _secpro (Packt) | `threat-intelligence` `malware` `phishing` `detection-engineering` `apt` |
+| 2026-03-06 | [5 Key Learnings concerning the Iranian Crisis](../security/2026-03-06-secpro-5-key-learnings-iranian-crisis.md) | SecPro | `threat-actors` `threat-landscape` `geopolitics` `malware` `incident-response` |
+| 2026-03-06 | [#235: Defending Against Olalampo](../security/2026-03-06-secpro-235-defending-against-olalampo.md) | SecPro | `threat-actors` `threat-landscape` `geopolitics` `phishing` `oauth` `security-leadership` |
 | 2026-03-02 | [What You Don't See! JWT Labs, Unicode and 9 Code Review challenges!](../security/2026-03-02-pentesterlab-what-you-dont-see-rewrites.md) | PentesterLab | `appsec` `code-review` `url-parsing` `ai-coding` `jwt` `caching` |
 | 2026-02-27 | [MuddyWater: Operation Olalampo](../security/2026-02-27-secpro-muddywater-operation-olalampo.md) | SecPro | `malware` `phishing` `threat-landscape` `telegram` `rust` `security-operations` |
 | 2026-02-27 | [#234: What is Olalampo?](../security/2026-02-27-secpro-234-what-is-olalampo.md) | SecPro | `threat-landscape` `ransomware` `malware` `security-operations` `ai-security` |

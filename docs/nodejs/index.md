@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-497 notes, newest first.
+500 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -76,7 +76,10 @@
 | 2026-04-02 | [Node Weekly #618: Node.js 25.9 brings --max-heap-size and better, iterable streams](../nodejs/2026-04-02-node-weekly-618-node-25-9-max-heap-size.md) | Node Weekly | `node-weekly` `nodejs-releases` `streams` `supply-chain-security` `npm` `ai-llm` |
 | 2026-03-26 | [Node Weekly #617: How TypeScript 6.0 affects Node developers](../nodejs/2026-03-26-node-weekly-617-typescript-6-node-developers.md) | Node Weekly | `node-weekly` `typescript` `security-releases` `nodejs-releases` `dependency-bloat` `databases` |
 | 2026-03-19 | [Node Weekly #616: Petition calls for ban on AI-generated code in Node.js core](../nodejs/2026-03-19-node-weekly-616-petition-ban-ai-code.md) | Node Weekly | `node-weekly` `ai-assisted-development` `virtual-file-system` `worker-threads` `webassembly` `tc39` |
+| 2026-03-18 | [JavaScript Weekly #777: It’s about time: Temporal advances, Vite accelerates](../nodejs/2026-03-18-javascript-weekly-777-temporal-advances-vite-8.md) | JavaScript Weekly | `javascript` `temporal` `tc39` `vite` `build-tools` `source-maps` |
+| 2026-03-13 | [Issue #636: Tactical RPG, new Flash, and SN@KELIKE](../nodejs/2026-03-13-gamedevjs-weekly-636-tactical-rpg-new-flash.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` `css` |
 | 2026-03-12 | [Node Weekly #615: Can we all code Node like Matteo Collina?](../nodejs/2026-03-12-node-weekly-615-code-node-like-matteo-collina.md) | Node Weekly | `node-weekly` `ai-assisted-development` `temporal-api` `blocking-io` `orms` `sqlite` |
+| 2026-03-10 | [JavaScript Weekly #776: TypeScript 6.0 RC and Solid 2.0 beta arrive](../nodejs/2026-03-10-javascript-weekly-776-typescript-6-rc-solid-2-beta.md) | JavaScript Weekly | `typescript` `node-permissions` `supply-chain-security` `prompt-injection` `weekly-digest` |
 | 2026-03-05 | [Node Weekly #614: Node 25.8 adds permission model audit mode](../nodejs/2026-03-05-node-weekly-614-permission-model-audit-mode.md) | Node Weekly | `node-weekly` `nodejs-releases` `permission-model` `streams` `release-schedule` `fastify` |
 | 2026-03-04 | [JavaScript Weekly #775: External import maps, a big Bun release, and Node.js schedule changes](../nodejs/2026-03-04-javascript-weekly-775-external-import-maps-bun.md) | JavaScript Weekly | `javascript-weekly` `bun` `nodejs-releases` `import-maps` `web-streams` `webassembly` |
 | 2026-02-28 | [Issue #634: Level selection screen, PixUI, and AR Templates](../nodejs/2026-02-28-gamedevjs-weekly-634-level-selection-pixui-ar.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `claude-code` `typescript` |

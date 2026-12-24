@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-86 notes, newest first.
+90 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,10 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-03-18 | [NET 11 preview 2, GitHub Agentic Workflows and SQL 2025 updates](../backend-apis/2026-03-18-microsoft-source-dotnet-11-agentic-workflows-sql-2025.md) | Microsoft.Source | `dotnet` `github-actions` `coding-agents` `vector-search` `github-copilot` `digest` |
+| 2026-03-17 | [GraphQL Weekly - Issue 408](../backend-apis/2026-03-17-graphql-weekly-408-breadth-first-execution-agents.md) | GraphQL Weekly | `graphql` `performance` `mcp` `ai-agents` `caching` |
+| 2026-03-07 | [GraphQL Weekly - Issue 407](../backend-apis/2026-03-07-graphql-weekly-407-graphos-mcp-wundergraph-hub.md) | GraphQL Weekly | `graphql` `graphql-federation` `mcp` `api-security` `schema-evolution` |
+| 2026-03-07 | [EP205: CPU vs GPU vs TPU](../backend-apis/2026-03-07-bytebytego-ep205-cpu-vs-gpu-vs-tpu.md) | ByteByteGo | `gpu` `tpu` `oauth` `distributed-tracing` `api-gateway` `hardware` |
 | 2026-03-03 | [Git-Native API Development using New Postman!](../backend-apis/2026-03-03-avichawla-git-native-api-development-postman.md) | Daily Dose of Data Science | `postman` `api-testing` `git` `ci-cd` `openapi` |
 | 2026-03-02 | [GraphQL Weekly - Issue 406](../backend-apis/2026-03-02-graphql-weekly-406-codegen-v6-mcp-streaming.md) | GraphQL Weekly | `graphql` `mcp` `schema-evolution` `api-gateway` `typescript` |
 | 2026-02-23 | [GraphQL Weekly - Issue 405](../backend-apis/2026-02-23-graphql-weekly-405-apollo-skills-agoda-api-agent.md) | GraphQL Weekly | `graphql` `mcp` `agent-skills` `api-security` `duckdb` |

@@ -1,6 +1,6 @@
 # Kafka & messaging
 
-51 notes, newest first.
+52 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,6 +52,7 @@
 | 2026-09-25 | [Lesson 63: Local vs. Remote Queries — The In-Process Fast Path](../kafka-messaging/2026-09-25-handsonkafka-lesson-63-local-vs-remote-queries.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `latency` `connection-pooling` |
 | 2026-09-22 | [Day 77: Adaptive Resource Allocation for Log Processing Pipelines](../kafka-messaging/2026-09-22-sdcourse-day-77-adaptive-resource-allocation-log-pipelines.md) | sdcourse (System Design Course with Java) | `kafka` `autoscaling` `consumer-lag` `backpressure` `control-loops` |
 | 2026-09-21 | [Message Queue vs. Event Bus vs. Broker: A System Design Interview Guide](../kafka-messaging/2026-09-21-designgurus-message-queue-vs-event-bus-vs-broker.md) | System Design Nuggets | `message-queues` `pub-sub` `dead-letter-queue` `delivery-semantics` `system-design-interview` |
+| 2026-03-17 | [How Reddit Migrated Petabyte-Scale Kafka from EC2 to Kubernetes](../kafka-messaging/2026-03-17-bytebytego-reddit-kafka-ec2-to-kubernetes.md) | ByteByteGo | `kafka` `kubernetes` `migrations` `zero-downtime` `case-study` |
 | 2026-02-28 | [A Single Subscriber Doesn’t Turn Pub/Sub Into a Queue](../kafka-messaging/2026-02-28-systemdesignclassroom-single-subscriber-pubsub-not-queue.md) | System Design Classroom | `pub-sub` `queues` `idempotency` `at-least-once` `event-driven` `delivery-semantics` |
 | 2026-02-21 | [EP203: RabbitMQ vs Kafka vs Pulsar](../kafka-messaging/2026-02-21-bytebytego-ep203-rabbitmq-vs-kafka-vs-pulsar.md) | ByteByteGo | `kafka` `rabbitmq` `pulsar` `graphql` `rest` `message-brokers` |
 | 2026-01-31 | [What a Supermarket Checkout Line Can Teach You About Message Queues](../kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md) | System Design One | `message-queues` `queues` `throughput` `latency` `horizontal-scaling` |

@@ -1,6 +1,6 @@
 # ML fundamentals
 
-113 notes, newest first.
+117 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,10 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-03-18 | [A New Way to Handle Residual Connections in Transformers](../ml-fundamentals/2026-03-18-avichawla-attention-residuals-transformers.md) | Daily Dose of Data Science | `transformers` `attention` `model-architecture` `llm-training` `research-papers` |
+| 2026-03-14 | [How to Actually Use Train, Validation, and Test Sets in ML](../ml-fundamentals/2026-03-14-avichawla-train-validation-test-sets.md) | Daily Dose of Data Science | `cross-validation` `data-leakage` `model-evaluation` `reinforcement-learning` |
+| 2026-03-14 | [21 Reinforcement Learning (RL) Concepts Explained Simply](../ml-fundamentals/2026-03-14-systemdesignone-21-reinforcement-learning-concepts.md) | The System Design Newsletter (Neo Kim) | `reinforcement-learning` `ml-basics` `llm-training` `agents` |
+| 2026-03-05 | [16 Techniques to Optimize Neural Network Training](../ml-fundamentals/2026-03-05-avichawla-16-techniques-optimize-neural-network-training.md) | Daily Dose of Data Science | `neural-networks` `pytorch` `gpu-memory` `checkpointing` `reinforcement-learning` `llm-as-judge` |
 | 2026-03-02 | [The Architecture Behind Open-Source LLMs](../ml-fundamentals/2026-03-02-bytebytego-architecture-behind-open-source-llms.md) | ByteByteGo | `mixture-of-experts` `open-weight-models` `attention` `kv-cache` `post-training` |
 | 2026-03-01 | [The Sequence Radar #816: Last Week in AI: $110B Bets, Nano Banana 2, and the New Economic Reality](../ml-fundamentals/2026-03-01-thesequence-radar-816-110b-bets-nano-banana-2.md) | TheSequence | `ai-news` `ai-research` `ai-agents` `agent-safety` `ai-infrastructure` `open-weight-models` |
 | 2026-02-26 | [The Sequence Chat #814: Z.ai's Zixuan Li Talks About GLM](../ml-fundamentals/2026-02-26-thesequence-chat-zai-zixuan-li-glm.md) | TheSequence | `open-weight-models` `mixture-of-experts` `model-architecture` `ai-industry` `interview` |
