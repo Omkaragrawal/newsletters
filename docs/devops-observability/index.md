@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-52 notes, newest first.
+53 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -42,6 +42,7 @@
 | 2026-09-24 | [Spotify Doubled Its Engineering Output. The Bottleneck Just Moved.](../devops-observability/2026-09-24-bytesizeddesign-spotify-doubled-output-bottleneck-moved.md) | Byte-Sized Design | `ai-coding` `delivery-pipeline` `incidents` `capacity-planning` `queues` |
 | 2026-09-23 | [Week 9: Observability & Monitoring (Days 41–45)](../devops-observability/2026-09-23-javatsc-week-9-observable-task-scheduler.md) | Hands-on System Design with Java Spring Boot | `observability` `metrics-cardinality` `prometheus` `structured-logging` `job-scheduling` |
 | 2026-09-23 | [20 Essential Git Commands for Software Engineers: From Rookie to Pro](../devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md) | Pragmatic Engineers | `git` `version-control` `developer-tools` |
+| 2026-06-26 | [Too cheap to be good? Think again. | DEV Digest](../devops-observability/2026-06-26-devto-dev-digest-too-cheap-to-be-good.md) | DEV Community Digest | `caddy` `self-hosting` `cloud-cost` `polling` `ai-generated-code` `javascript` |
 | 2026-06-17 | [CI/CD with Robert Erez](../devops-observability/2026-06-17-pragmaticengineer-cicd-robert-erez.md) | The Pragmatic Engineer | `ci-cd` `gitops` `feature-flags` `progressive-delivery` `platform-engineering` `deployment-strategies` |
 | 2026-06-07 | [Yesterday's errors tell me what to fix today](../devops-observability/2026-06-07-newline-yesterdays-errors-what-to-fix.md) | newline | `error-tracking` `sentry` `ai-agents` `bug-triage` `prioritization` |
 | 2026-05-26 | [How Vercel Cut Build Wait Times From 90 Seconds To 5](../devops-observability/2026-05-26-bytebytego-vercel-build-wait-90-to-5-seconds.md) | ByteByteGo | `ci-cd` `firecracker` `microvms` `multi-tenancy` `case-study` `cold-start` |

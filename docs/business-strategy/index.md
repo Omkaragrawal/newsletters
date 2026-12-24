@@ -1,9 +1,14 @@
 # Business, startups & the tech economy
 
-85 notes, newest first.
+90 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-07-06 | [The Token Apocalypse](../business-strategy/2026-07-06-aisupremacy-token-apocalypse.md) | AI Supremacy | `ai-industry` `llm-cost` `open-weight-models` `neoclouds` `ai-bubble` `opinion` |
+| 2026-07-04 | [Will AI Destroy Your Jobs [Livestreams]](../business-strategy/2026-07-04-aimadesimple-martin-ford-jobs-consolidation.md) | Artificial Intelligence Made Simple | `ai-impact` `future-of-work` `automation` `economics` `livestream` |
+| 2026-07-01 | [18 Hot Takes On Where AI is Headed Next](../business-strategy/2026-07-01-peteryang-18-hot-takes-where-ai-headed.md) | Behind the Craft (Peter Yang) | `ai-industry` `ai-costs` `open-models` `cloud-agents` `agent-first` `saas` |
+| 2026-06-30 | [Neo Labs and The Limits of AI Math & Science](../business-strategy/2026-06-30-aisupremacy-neo-labs-limits-ai-math-science.md) | AI Supremacy | `ai-industry` `neo-labs` `ai-for-science` `ai-capex` `mathematics` |
+| 2026-06-25 | [How Google's Waymo is Scaling Robotaxis in 2026](../business-strategy/2026-06-25-aisupremacy-waymo-scaling-robotaxis-2026.md) | AI Supremacy | `autonomous-vehicles` `physical-ai` `robotaxis` `unit-economics` `china` |
 | 2026-06-18 | [The Mom-and-Pop SaaS era has arrived](../business-strategy/2026-06-18-lenny-mom-and-pop-saas-era.md) | Lenny's Newsletter | `saas` `founders` `vibe-coding` `business-models` `ai-impact` |
 | 2026-06-18 | [Open Tab: Hunter Harris](../business-strategy/2026-06-18-onsubstack-open-tab-hunter-harris.md) | On Substack (Open Tab) | `creator-economy` `creator-business` `media` |
 | 2026-06-17 | [Codex, Cursor and the Great Beyond](../business-strategy/2026-06-17-aisupremacy-codex-cursor-great-beyond.md) | AI Supremacy | `ai-industry` `openai` `codex` `cursor` `ai-market-share` `claude-code` |

@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-533 notes, newest first.
+538 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -60,8 +60,13 @@
 | 2026-07-23 | [Node Weekly #634: Domenic Denicola's modern dev setup](../nodejs/2026-07-23-node-weekly-634-domenic-denicola-dev-setup.md) | Node Weekly | `node-weekly` `prototype-pollution` `supply-chain-security` `sqlite` `ai-agents` `security-releases` |
 | 2026-07-16 | [Node Weekly #633: The life of a ~200ms HTTP request to a Node app](../nodejs/2026-07-16-node-weekly-633-life-of-http-request.md) | Node Weekly | `node-weekly` `event-loop` `fetch` `github-actions` `pdf-parsing` `javascript-runtimes` |
 | 2026-07-09 | [Node Weekly #632: npm v12 and TypeScript 7 released](../nodejs/2026-07-09-node-weekly-632-npm-12-typescript-7.md) | Node Weekly | `node-weekly` `npm` `typescript` `nodejs-releases` `supply-chain-security` `linting` |
+| 2026-07-07 | [What's new in ECMAScript 2026 (and usable today)](../nodejs/2026-07-07-javascript-weekly-793-ecmascript-2026-vite-plus.md) | JavaScript Weekly | `javascript` `ecmascript` `vite` `build-tooling` `typescript` `mcp` |
 | 2026-07-02 | [Node Weekly #631: 37 CLI best practices for Node devs](../nodejs/2026-07-02-node-weekly-631-cli-best-practices.md) | Node Weekly | `node-weekly` `cli` `open-source-contribution` `npm` `typescript` `electron` |
+| 2026-07-01 | [Bytes #500: By the numbers](../nodejs/2026-07-01-bytes-500-by-the-numbers.md) | Bytes | `bytes` `javascript` `nextjs` `turbopack` `mcp` `frontend` |
+| 2026-06-30 | [JavaScript Weekly #792: Will npm v12 reject your .npmrc?](../nodejs/2026-06-30-javascript-weekly-792-npm-v12-npmrc.md) | JavaScript Weekly | `javascript` `npm` `deno` `typescript` `supply-chain` `nodejs-releases` |
+| 2026-06-29 | [Issue #651: The 2026 State Of Web Gaming Report, through the layers, and cssQuake](../nodejs/2026-06-29-gamedevjs-weekly-651-state-web-gaming-cssquake.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` |
 | 2026-06-25 | [Node Weekly #630: Node.js 26.4 lands package maps](../nodejs/2026-06-25-node-weekly-630-node-26-4-package-maps.md) | Node Weekly | `node-weekly` `nodejs-releases` `package-maps` `npm` `typescript` `websockets` |
+| 2026-06-23 | [JavaScript Weekly #791: Babel 8.0, Vite 8.1, and TypeScript 7.0 RC](../nodejs/2026-06-23-javascript-weekly-791-babel-8-vite-8-1-typescript-7-rc.md) | JavaScript Weekly | `javascript` `typescript` `build-tools` `deno` `github-actions` `supply-chain` |
 | 2026-06-19 | [Issue #650: Fish pond, Rivalis, and In the Hall of the Gear Machines](../nodejs/2026-06-19-gamedevjs-weekly-650-fish-pond-rivalis-gear-machines.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` `websockets` |
 | 2026-06-18 | [Node Weekly #629: Extending Node instead of replacing it](../nodejs/2026-06-18-node-weekly-629-extending-node-not-replacing.md) | Node Weekly | `node-weekly` `security-releases` `nub` `babel` `supply-chain-security` `linting` |
 | 2026-06-16 | [Flow vs TypeScript in 2026](../nodejs/2026-06-16-javascript-weekly-790-flow-vs-typescript.md) | JavaScript Weekly | `javascript` `typescript` `npm` `supply-chain-security` `eslint` `testing` |

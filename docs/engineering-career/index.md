@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-366 notes, newest first.
+391 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,7 +132,32 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-07-10 | [How OpenAI Builds Infrastructure Teams](../engineering-career/2026-07-10-gregorojstersek-how-openai-builds-infrastructure-teams.md) | Engineering Leadership (Gregor Ojstersek) | `platform-engineering` `infrastructure` `prioritization` `openai` `engineering-leadership` `ai-generated-code` |
+| 2026-07-09 | [Should I quit IT or just live through the burnout? | DEV Digest](../engineering-career/2026-07-09-devto-quit-it-or-live-through-burnout.md) | DEV Community Digest | `burnout` `career` `community-digest` `deep-understanding` `webrtc` |
+| 2026-07-09 | [Adam Mosseri: AI is a tailwind for authenticity](../engineering-career/2026-07-09-lenny-adam-mosseri-ai-tailwind-authenticity.md) | Lenny's Newsletter | `team-structure` `product-teams` `generalists` `ai-generated-content` `product-failures` |
+| 2026-07-08 | [The Pragmatic Engineer AMA](../engineering-career/2026-07-08-pragmaticengineer-ama.md) | The Pragmatic Engineer | `career` `hiring` `coding-interviews` `mcp` `skill-atrophy` `ai-productivity` |
+| 2026-07-08 | [Customer work vs product work](../engineering-career/2026-07-08-refactoring-customer-work-vs-product-work.md) | Refactoring | `b2b-saas` `product-strategy` `team-structure` `forward-deployed-engineering` `roadmap` |
+| 2026-07-08 | [Brainrot on a $15 board, an API call's journey, coding as an artform, and more!](../engineering-career/2026-07-08-devto-dev-newsletter-brainrot-api-call-journey.md) | DEV Community | `llm-api` `local-llm` `ai-gateway` `agent-architecture` `coding-agents` |
+| 2026-07-07 | [It's You. / DEV Digest](../engineering-career/2026-07-07-devto-dev-digest-its-you-webmcp-agent.md) | DEV Community | `career-growth` `interview-prep` `webmcp` `playwright` `harness-engineering` |
+| 2026-07-07 | [How tech workers are feeling in 2026: a workforce splitting in two](../engineering-career/2026-07-07-lenny-how-tech-workers-feeling-2026.md) | Lenny's Newsletter | `burnout` `career-growth` `ai-and-jobs` `engineering-management` `survey` |
+| 2026-07-07 | [A Lot of Software Engineering Is Becoming Engineering Leadership](../engineering-career/2026-07-07-gregorojstersek-software-engineering-becoming-leadership.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `career-growth` `ai-assisted-coding` `ownership` `communication` |
+| 2026-07-06 | [Code hygiene, personal identity, and weekly readings!](../engineering-career/2026-07-06-refactoring-code-hygiene-personal-identity.md) | Refactoring | `code-quality` `coding-agents` `quality-gates` `career-growth` `abstractions` |
+| 2026-07-04 | [AI and the Death of Activation Energy](../engineering-career/2026-07-04-kevinnaughton-ai-death-of-activation-energy.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `learning` `ai-impact` `career-growth` `mindset` |
+| 2026-07-03 | [Please stop the AI Confidence Theater](../engineering-career/2026-07-03-lenny-stop-ai-confidence-theater.md) | Lenny's Newsletter | `ai-adoption` `ai-hype` `hiring` `ai-culture` `career-growth` |
+| 2026-07-01 | [What's Next for AI? | DEV Digest](../engineering-career/2026-07-01-devto-dev-digest-whats-next-for-ai.md) | DEV Community Digest | `community-digest` `ai-impact` `local-llms` `ai-security` `agent-loop` |
+| 2026-07-01 | [How Kent Beck shapes the software engineering industry](../engineering-career/2026-07-01-pragmaticengineer-how-kent-beck-shapes-software-engineering.md) | The Pragmatic Engineer | `podcast` `tdd` `extreme-programming` `agile` `ai-era` `career-growth` |
+| 2026-07-01 | [How Anthropic Builds AI-Native Engineering Teams](../engineering-career/2026-07-01-gregorojstersek-anthropic-ai-native-engineering-teams.md) | Engineering Leadership (Gregor Ojstersek) | `ai-native-teams` `engineering-management` `team-structure` `product-management` `testing` `ai-evals` |
+| 2026-07-01 | [Air Traffic Control](../engineering-career/2026-07-01-tidyfirst-air-traffic-control.md) | Kent Beck — Still Burning Podcast | `ai-impact` `ai-era` `software-craft` `ai-economics` `flow` |
+| 2026-06-30 | [My Product Almost Died.](../engineering-career/2026-06-30-kevinnaughton-my-product-almost-died.md) | The Software Engineer Weekly | `indie-hacking` `saas` `side-projects` `founder-lessons` |
+| 2026-06-30 | [How top PMs increase their leverage with AI](../engineering-career/2026-06-30-lenny-top-pms-increase-leverage-ai.md) | Lenny's Newsletter | `ai-pm` `ai-productivity` `mcp` `ai-prototyping` `product-management` |
+| 2026-06-29 | [Monday Ideas #214](../engineering-career/2026-06-29-refactoring-monday-ideas-214-action-code-health.md) | Refactoring | `knowledge-management` `code-health` `engineering-metrics` `ai-skepticism` `career` |
+| 2026-06-28 | [GitHub for PMs: Version Control for Everything You Build With AI](../engineering-career/2026-06-28-aakashgupta-github-for-pms-version-control-ai.md) | Product Growth (Aakash Gupta) | `version-control` `git` `claude-md` `agent-skills` `ai-pm` `claude-code` |
+| 2026-06-25 | [Building Trust and Credibility is the New Moat for Engineering Leaders](../engineering-career/2026-06-25-gregorojstersek-trust-credibility-new-moat.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `stakeholder-management` `ai-adoption` `career-growth` `trust` |
+| 2026-06-24 | [Tech interviews with NeetCode](../engineering-career/2026-06-24-pragmaticengineer-tech-interviews-neetcode.md) | The Pragmatic Engineer | `interviews` `career-growth` `cap-theorem` `hiring` `ai-era` |
+| 2026-06-24 | [How Meta Is Reinventing Product Management](../engineering-career/2026-06-24-lenny-meta-reinventing-product-management.md) | Lenny's Newsletter | `ai-pm` `ai-native-teams` `ai-adoption` `product-management` `podcast` |
+| 2026-06-24 | [Acceleration whiplash 📉](../engineering-career/2026-06-24-refactoring-acceleration-whiplash.md) | Refactoring | `ai-adoption` `developer-productivity` `code-review` `dora-metrics` `software-quality` |
 | 2026-06-23 | [The new inner game: Your unfair advantage in the age of AI](../engineering-career/2026-06-23-lenny-new-inner-game-unfair-advantage-ai.md) | Lenny's Newsletter | `career-growth` `ai-era` `emotional-intelligence` `decision-making` `team-culture` |
+| 2026-06-23 | [Slow down to speed up: so much has changed in 6 months’ time](../engineering-career/2026-06-23-pragmaticengineer-slow-down-to-speed-up.md) | The Pragmatic Engineer | `ai-coding-agents` `ai-code-review` `software-quality` `engineering-culture` `ai-adoption` |
 | 2026-06-23 | [I Wish I Had Started Documenting My Tech Journey Earlier | DEV Digest](../engineering-career/2026-06-23-devto-dev-digest-documenting-tech-journey-least-ai.md) | DEV Community Digest | `career-growth` `legacy-migration` `strangler-fig` `ai-skepticism` `productivity` |
 | 2026-06-22 | [Your Default Answer Should Be "No"](../engineering-career/2026-06-22-thesweekly-default-answer-should-be-no.md) | The Software Engineer Weekly | `productivity` `focus` `time-management` `decision-making` |
 | 2026-06-22 | [Validation, async vs sync, and weekly readings!](../engineering-career/2026-06-22-refactoring-validation-async-vs-sync.md) | Refactoring | `ai-coding-agents` `code-review` `async-communication` `remote-work` `engineering-leadership` |

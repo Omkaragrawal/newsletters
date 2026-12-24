@@ -1,6 +1,6 @@
 # Security
 
-103 notes, newest first.
+109 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,12 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-07-10 | [From Defending Systems to Governing Autonomous Enterprises](../security/2026-07-10-secpro-defending-systems-governing-autonomous-enterprises.md) | Packt SecPro | `ai-governance` `agent-identity` `security-operations` `policy-as-code` |
+| 2026-07-07 | [How FIFA Flunked Web Security 101 During the World Cup](../security/2026-07-07-ipenewsletter-fifa-flunked-web-security-101.md) | Last Week in Plain English | `authorization` `appsec` `privacy` `llm-evals` `mcp` `context-window` |
+| 2026-07-06 | [Turing Award Winner: NSA, Public Key Cryptography, Crypto Wars | Martin Hellman](../security/2026-07-06-ryanlpeterman-martin-hellman-public-key-crypto-wars.md) | The Peterman Pod | `cryptography` `public-key-cryptography` `diffie-hellman` `history` `podcast` |
+| 2026-07-04 | [Proof of Human: How to Verify a Person Is Real and Unique](../security/2026-07-04-bytebytego-proof-of-human-verify-unique-person.md) | ByteByteGo | `identity` `bot-detection` `privacy` `multi-party-computation` `zero-knowledge-proofs` `ai-agents` |
+| 2026-07-03 | [Identity Became the New Perimeter](../security/2026-07-03-secpro-identity-became-new-perimeter.md) | SecPro | `identity` `zero-trust` `mfa` `machine-identities` `social-engineering` |
+| 2026-06-26 | [#250: Security Became Autonomous](../security/2026-06-26-secpro-250-security-became-autonomous.md) | SecPro | `security-operations` `ai-security` `incident-response` `vulnerability-management` `agent-governance` `automation-bias` |
 | 2026-06-19 | [#249: Vibe Coding Changed the Security Perimeter](../security/2026-06-19-secpro-249-vibe-coding-changed-security-perimeter.md) | SecPro | `appsec` `vibe-coding` `guardrails` `supply-chain-security` `ai-coding-agents` |
 | 2026-06-12 | [Which Open Source Tools Can Help Us with Vibe Coding in Cybersecurity?](../security/2026-06-12-secpro-open-source-tools-vibe-coding-security.md) | SecPro | `vibe-coding` `appsec` `coding-agents` `local-llms` `ollama` |
 | 2026-06-05 | [#247: You Built It with AI - Here's Why It Isn’t Secure Yet](../security/2026-06-05-secpro-247-built-with-ai-not-secure.md) | SecPro | `appsec` `vibe-coding` `owasp` `ai-security` `authorization` |

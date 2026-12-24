@@ -1,6 +1,6 @@
 # Software architecture
 
-59 notes, newest first.
+60 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,6 +52,7 @@
 | 2026-09-16 | [20 Design Patterns Every Software Engineer Should Learn, in the Right Order](../architecture/2026-09-16-designgurus-20-design-patterns-right-order.md) | System Design Nuggets | `design-patterns` `object-oriented-design` `overengineering` `career-growth` |
 | 2026-09-14 | [Casey Muratori: Surprises In Computer History And Where Bad Code Comes From](../architecture/2026-09-14-ryanlpeterman-casey-muratori-where-bad-code-comes-from.md) | The Peterman Pod | `code-quality` `performance` `conways-law` `design-docs` `software-history` |
 | 2026-09-02 | [Reject Change, Sometimes](../architecture/2026-09-02-tidyfirst-reject-change-sometimes.md) | Software Design: Tidy First? | `decision-making` `trade-offs` `javascript` `engineering-leadership` |
+| 2026-06-25 | [The Cost YAGNI Was Never About](../architecture/2026-06-25-tidyfirst-cost-yagni-was-never-about.md) | Software Design: Tidy First? | `yagni` `software-design` `ai-generated-code` `ai-coding` |
 | 2026-05-12 | [Monolith vs Microservices vs Modular Monoliths](../architecture/2026-05-12-algomaster-monolith-vs-microservices-vs-modular-monolith.md) | AlgoMaster | `microservices` `modular-monolith` `monolith` `migration` `strangler-fig` |
 | 2026-04-27 | [Bad code, progressive complexity, and weekly readings](../architecture/2026-04-27-refactoring-bad-code-progressive-complexity.md) | Refactoring | `tech-debt` `code-quality` `ai-coding` `api-design` `claude-md` |
 | 2026-04-11 | [EP210: Monolithic vs Microservices vs Serverless](../architecture/2026-04-11-bytebytego-ep210-monolith-microservices-serverless.md) | ByteByteGo | `microservices` `monolith` `serverless` `mcp` `aws` `jwt` |

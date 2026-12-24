@@ -1,6 +1,6 @@
 # ML fundamentals
 
-153 notes, newest first.
+159 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,12 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-07-09 | [How to Build an RL Environment](../ml-fundamentals/2026-07-09-avichawla-how-to-build-rl-environment.md) | Daily Dose of Data Science | `reinforcement-learning` `rl-environments` `grpo` `reward-design` `verifiers` |
+| 2026-07-07 | [ChatGPT vs Gemini vs Claude: How They Differ](../ml-fundamentals/2026-07-07-bytebytego-chatgpt-gemini-claude-how-differ.md) | ByteByteGo | `llm-architecture` `mixture-of-experts` `multimodal` `reasoning-models` `alignment` `context-window` |
+| 2026-07-06 | [The Reward Signal Problem for Agents](../ml-fundamentals/2026-07-06-avichawla-reward-signal-problem-agents.md) | Daily Dose of Data Science | `reinforcement-learning` `grpo` `llm-as-judge` `reward-modeling` `agents` `course` |
+| 2026-07-01 | [The Sequence AI of the Week #887: Meta's Autodata: When Models Learn to Make Their Own Lessons](../ml-fundamentals/2026-07-01-thesequence-ai-of-the-week-887-meta-autodata.md) | TheSequence | `synthetic-data` `training-data` `research-papers` `agentic-workflows` |
+| 2026-06-30 | [Verifiable Rewards and GRPO in RL](../ml-fundamentals/2026-06-30-avichawla-verifiable-rewards-grpo-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `grpo` `rlvr` `knowledge-graphs` `agent-memory` `course` |
+| 2026-06-26 | [The 4 Secrets that make GLM 5.2 Special (and what they mean for the Future of AI)](../ml-fundamentals/2026-06-26-aimadesimple-4-secrets-glm-5-2.md) | Artificial Intelligence Made Simple | `sparse-attention` `speculative-decoding` `reinforcement-learning` `reward-hacking` `distillation` |
 | 2026-06-23 | [RLHF: Aligning Language Models with Human Feedback](../ml-fundamentals/2026-06-23-avichawla-rlhf-aligning-language-models.md) | Daily Dose of Data Science | `reinforcement-learning` `rlhf` `alignment` `reward-modeling` `dpo` `course` |
 | 2026-06-16 | [The Sequence Knowledge #878: Beyond Transformer: What We Learned](../ml-fundamentals/2026-06-16-thesequence-knowledge-878-beyond-transformer-learned.md) | TheSequence | `transformers` `state-space-models` `diffusion-models` `attention` `kv-cache` `distillation` |
 | 2026-06-15 | [Proximal Policy Optimization in RL](../ml-fundamentals/2026-06-15-avichawla-proximal-policy-optimization-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `ppo` `rlhf` `alignment` |

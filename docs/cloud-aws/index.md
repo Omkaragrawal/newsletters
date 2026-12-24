@@ -1,6 +1,6 @@
 # Cloud & AWS
 
-32 notes, newest first.
+33 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | 2026-09-24 | [The Pulse: a new trend of CPU shortages](../cloud-aws/2026-09-24-pragmaticengineer-pulse-cpu-shortages.md) | The Pragmatic Engineer | `cloud` `capacity-planning` `cpu` `spot-instances` `ai-agents` |
 | 2026-09-22 | [Direct Liquid Cooling (DLC) Constraints](../cloud-aws/2026-09-22-systemdesignprimer-direct-liquid-cooling-constraints.md) | System Design Primer | `data-centers` `hardware` `storage` `capacity-planning` |
 | 2026-09-05 | [The Monthly Build - Google Developer Program - September 2026](../cloud-aws/2026-09-05-googledev-monthly-build-september-2026.md) | Google Developer Program | `google-cloud` `llm-routing` `cost-optimization` `agent-security` `mcp` |
+| 2026-07-04 | [The New Stack Weekly #527: AWS, Google, and Microsoft walk into a session](../cloud-aws/2026-07-04-thenewstack-weekly-527-session-unit-of-compute.md) | The New Stack | `agent-runtime` `sandboxing` `microvms` `open-source-security` `spec-driven-development` `digest` |
 | 2026-06-19 | [The Secret Architecture Behind AI Data Centers](../cloud-aws/2026-06-19-systemdesignone-secret-architecture-ai-data-centers.md) | System Design One (Neo Kim) | `ai-infrastructure` `data-centers` `gpus` `networking` `distributed-training` `storage` |
 | 2026-06-18 | [How We Saved Big and Simplified Our Image Pipeline: Adopting bunny.net on DEV | DEV Digest](../cloud-aws/2026-06-18-devto-dev-digest-bunny-image-pipeline.md) | DEV Community Digest | `cdn` `cloud-cost` `edge-computing` `ci-cd` `sast` `vibe-coding` |
 | 2026-05-25 | [How Virtual Machines Work - A Deep Dive](../cloud-aws/2026-05-25-systemdesignone-how-virtual-machines-work.md) | The System Design Newsletter (Neo Kim) | `virtualization` `hypervisors` `numa` `cloud-infrastructure` |
