@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-82 notes, newest first.
+86 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,10 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-03-03 | [Git-Native API Development using New Postman!](../backend-apis/2026-03-03-avichawla-git-native-api-development-postman.md) | Daily Dose of Data Science | `postman` `api-testing` `git` `ci-cd` `openapi` |
+| 2026-03-02 | [GraphQL Weekly - Issue 406](../backend-apis/2026-03-02-graphql-weekly-406-codegen-v6-mcp-streaming.md) | GraphQL Weekly | `graphql` `mcp` `schema-evolution` `api-gateway` `typescript` |
+| 2026-02-23 | [GraphQL Weekly - Issue 405](../backend-apis/2026-02-23-graphql-weekly-405-apollo-skills-agoda-api-agent.md) | GraphQL Weekly | `graphql` `mcp` `agent-skills` `api-security` `duckdb` |
+| 2026-02-18 | [The First 10-Year Evolution of Stripe's Payments API](../backend-apis/2026-02-18-bytebytego-stripe-payments-api-evolution.md) | ByteByteGo | `api-design` `payments` `state-machines` `webhooks` `case-study` |
 | 2026-02-13 | [The programming language after Kotlin – with the creator of Kotlin](../backend-apis/2026-02-13-pragmaticengineer-programming-language-after-kotlin.md) | The Pragmatic Engineer | `programming-languages` `java` `podcast` `ai-coding` `developer-tools` |
 | 2026-02-12 | [What is (was?) GIL in Python?](../backend-apis/2026-02-12-avichawla-what-is-was-gil-python.md) | Daily Dose of Data Science | `python` `concurrency` `multithreading` `agent-memory` `agent-skills` `knowledge-graphs` |
 | 2026-02-10 | [GraphQL Weekly - Issue 403](../backend-apis/2026-02-10-graphql-weekly-403-hive-laboratory-apollo-skills.md) | GraphQL Weekly | `graphql` `api-security` `agent-skills` `mcp` `supabase` |

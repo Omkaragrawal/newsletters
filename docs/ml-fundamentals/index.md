@@ -1,6 +1,6 @@
 # ML fundamentals
 
-101 notes, newest first.
+113 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,18 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-03-02 | [The Architecture Behind Open-Source LLMs](../ml-fundamentals/2026-03-02-bytebytego-architecture-behind-open-source-llms.md) | ByteByteGo | `mixture-of-experts` `open-weight-models` `attention` `kv-cache` `post-training` |
+| 2026-03-01 | [The Sequence Radar #816: Last Week in AI: $110B Bets, Nano Banana 2, and the New Economic Reality](../ml-fundamentals/2026-03-01-thesequence-radar-816-110b-bets-nano-banana-2.md) | TheSequence | `ai-news` `ai-research` `ai-agents` `agent-safety` `ai-infrastructure` `open-weight-models` |
+| 2026-02-26 | [The Sequence Chat #814: Z.ai's Zixuan Li Talks About GLM](../ml-fundamentals/2026-02-26-thesequence-chat-zai-zixuan-li-glm.md) | TheSequence | `open-weight-models` `mixture-of-experts` `model-architecture` `ai-industry` `interview` |
+| 2026-02-24 | [The Sequence Knowledge #812: The Sora Moment: When Video Models Became Physics Engines](../ml-fundamentals/2026-02-24-thesequence-knowledge-812-sora-physics-engines.md) | TheSequence | `world-models` `video-generation` `diffusion-models` `ai-research` |
+| 2026-02-24 | [Fine-tune Ultralytics YOLO26 Object Detection Model](../ml-fundamentals/2026-02-24-avichawla-fine-tune-yolo26-object-detection.md) | Daily Dose of Data Science | `computer-vision` `object-detection` `fine-tuning` `experiment-tracking` |
+| 2026-02-23 | [Most Important AI Updates of the week. Feb 16th 2026-Feb 22 2026 [Livestreams]](../ml-fundamentals/2026-02-23-aimadesimple-ai-updates-feb-16-22-2026.md) | Artificial Intelligence Made Simple | `ai-news` `multi-agent` `benchmarks` `reinforcement-learning` `ai-hardware` `context-window` |
+| 2026-02-23 | [How Large Language Models Learn](../ml-fundamentals/2026-02-23-bytebytego-how-large-language-models-learn.md) | ByteByteGo | `llm-training` `loss-functions` `gradient-descent` `next-token-prediction` `hallucinations` |
+| 2026-02-22 | [The Sequence Radar #811: Last Week in AI: OpenAI's Capital Leap, India's Summit, and the Next Frontier of Models](../ml-fundamentals/2026-02-22-thesequence-radar-811-openai-capital-india-summit.md) | TheSequence | `ai-news` `agent-reliability` `ai-infrastructure` `research-papers` `reinforcement-learning` |
+| 2026-02-21 | [Ensuring Reproducibility in Machine Learning Systems](../ml-fundamentals/2026-02-21-avichawla-ensuring-reproducibility-ml-systems.md) | Daily Dose of Data Science | `mlops` `reproducibility` `versioning` `agent-skills` `experiment-tracking` |
+| 2026-02-20 | [Researchers Solved a Decade-old Problem in Object Detection](../ml-fundamentals/2026-02-20-avichawla-yolo26-nms-free-object-detection.md) | Daily Dose of Data Science | `object-detection` `computer-vision` `inference` `model-deployment` |
+| 2026-02-19 | [How are QQ Plots Created?](../ml-fundamentals/2026-02-19-avichawla-how-are-qq-plots-created.md) | Daily Dose of Data Science | `statistics` `data-visualization` `distributions` `agent-identity` `fine-tuning` |
+| 2026-02-17 | [Fine-tuning Gemma 3 270M Locally](../ml-fundamentals/2026-02-17-avichawla-fine-tuning-gemma-3-270m-locally.md) | Daily Dose of Data Science | `fine-tuning` `lora` `small-language-models` `unsloth` `local-llms` |
 | 2026-02-15 | [The Sequence Radar #807: Last Week in AI: From Mega-Rounds to Mathematical Breakthrough](../ml-fundamentals/2026-02-15-thesequence-radar-807-mega-rounds-math-breakthrough.md) | TheSequence | `ai-research` `ai-agents` `open-weight-models` `prompt-injection` `benchmarks` `ai-news` |
 | 2026-02-13 | [How Do LLMs Work?](../ml-fundamentals/2026-02-13-avichawla-how-do-llms-work.md) | Daily Dose of Data Science | `llm-fundamentals` `next-token-prediction` `sampling` `temperature` `generative-ui` |
 | 2026-02-13 | [DeepSeek's Next Move: What V4 Will Look Like](../ml-fundamentals/2026-02-13-aisupremacy-deepseek-next-move-v4.md) | AI Supremacy | `deepseek` `open-weights` `long-context` `kv-cache` `model-architecture` |

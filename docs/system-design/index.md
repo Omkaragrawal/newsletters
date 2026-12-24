@@ -1,6 +1,6 @@
 # System design
 
-153 notes, newest first.
+159 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,12 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-03-01 | [300+ Engineering Articles to Level Up Your System Design Skills](../system-design/2026-03-01-algomaster-300-engineering-articles-system-design.md) | AlgoMaster | `case-study` `architecture` `databases` `learning` |
+| 2026-02-28 | [A Crash Course on High Availability](../system-design/2026-02-28-systemdesignone-crash-course-high-availability.md) | System Design One | `availability` `sla` `slo` `sli` `reliability` `disaster-recovery` |
+| 2026-02-25 | [The Algorithm That Powers Your X (Twitter) Post](../system-design/2026-02-25-bytebytego-algorithm-powers-x-for-you-feed.md) | ByteByteGo | `recommendation-systems` `case-study` `embeddings` `kafka` `ranking` `pipelines` |
+| 2026-02-25 | [System Design Interview: Design ChatGPT](../system-design/2026-02-25-systemdesignone-design-chatgpt.md) | System Design One | `system-design-interview` `capacity-estimation` `sse` `streaming` `postgresql` `llm-serving` |
+| 2026-02-21 | [System Design Interview: Design Web Crawler and Search Engine](../system-design/2026-02-21-systemdesignone-design-web-crawler-search-engine.md) | The System Design Newsletter | `system-design-interview` `web-crawler` `bloom-filters` `deduplication` `rate-limiting` `orchestration` |
+| 2026-02-19 | [Timsort Algorithm - A Deep Dive](../system-design/2026-02-19-systemdesignone-timsort-algorithm-deep-dive.md) | The System Design Newsletter (Neo Kim) | `algorithms` `sorting` `data-structures` `javascript` `performance` |
 | 2026-02-14 | [I struggled with system design until I learned these 114 concepts](../system-design/2026-02-14-systemdesignone-114-concepts-part-2.md) | System Design One | `websockets` `api-gateway` `caching` `reverse-proxy` `networking` `system-design-fundamentals` |
 | 2026-02-11 | [The Architecture Behind Atlas: OpenAI's New ChatGPT-based Browser](../system-design/2026-02-11-bytebytego-architecture-behind-atlas-openai-browser.md) | ByteByteGo | `case-study` `ipc` `sandboxing` `browser-automation` `agent-security` `desktop-apps` |
 | 2026-02-10 | [How LinkedIn Built a Next-Gen Service Discovery for 1000s of Services](../system-design/2026-02-10-bytebytego-linkedin-next-gen-service-discovery.md) | ByteByteGo | `service-discovery` `kafka` `zookeeper` `grpc` `migration` `case-study` |

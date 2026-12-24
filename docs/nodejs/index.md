@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-492 notes, newest first.
+497 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -78,8 +78,13 @@
 | 2026-03-19 | [Node Weekly #616: Petition calls for ban on AI-generated code in Node.js core](../nodejs/2026-03-19-node-weekly-616-petition-ban-ai-code.md) | Node Weekly | `node-weekly` `ai-assisted-development` `virtual-file-system` `worker-threads` `webassembly` `tc39` |
 | 2026-03-12 | [Node Weekly #615: Can we all code Node like Matteo Collina?](../nodejs/2026-03-12-node-weekly-615-code-node-like-matteo-collina.md) | Node Weekly | `node-weekly` `ai-assisted-development` `temporal-api` `blocking-io` `orms` `sqlite` |
 | 2026-03-05 | [Node Weekly #614: Node 25.8 adds permission model audit mode](../nodejs/2026-03-05-node-weekly-614-permission-model-audit-mode.md) | Node Weekly | `node-weekly` `nodejs-releases` `permission-model` `streams` `release-schedule` `fastify` |
+| 2026-03-04 | [JavaScript Weekly #775: External import maps, a big Bun release, and Node.js schedule changes](../nodejs/2026-03-04-javascript-weekly-775-external-import-maps-bun.md) | JavaScript Weekly | `javascript-weekly` `bun` `nodejs-releases` `import-maps` `web-streams` `webassembly` |
+| 2026-02-28 | [Issue #634: Level selection screen, PixUI, and AR Templates](../nodejs/2026-02-28-gamedevjs-weekly-634-level-selection-pixui-ar.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `claude-code` `typescript` |
 | 2026-02-26 | [Node Weekly #613: AdonisJS v7 brings batteries-included framework upgrades](../nodejs/2026-02-26-node-weekly-613-adonisjs-v7-framework-upgrades.md) | Node Weekly | `node-weekly` `adonisjs` `web-frameworks` `nodejs-releases` `security` `structured-concurrency` |
+| 2026-02-25 | [JavaScript Weekly #774: Oxfmt beta: 30x faster than Prettier, 100% compatible](../nodejs/2026-02-25-javascript-weekly-774-oxfmt-beta.md) | JavaScript Weekly | `javascript-weekly` `code-formatting` `oxc` `memory` `npm` `xss` |
+| 2026-02-20 | [Issue #633: Phaser Editor v5 Beta, 3 web game frameworks, and Three.js Descent](../nodejs/2026-02-20-gamedevjs-weekly-633-phaser-editor-v5-frameworks.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `open-source` `ai-coding-agents` |
 | 2026-02-19 | [Node Weekly #612: Halving Node.js memory usage with pointer compression](../nodejs/2026-02-19-node-weekly-612-halving-memory-pointer-compression.md) | Node Weekly | `node-weekly` `memory` `v8` `npm-security` `single-executable-apps` `benchmarks` |
+| 2026-02-18 | [Electrobun v1: Bun-powered desktop apps in 12MB bundles](../nodejs/2026-02-18-javascript-weekly-773-electrobun-typescript-6-beta.md) | JavaScript Weekly | `javascript-weekly` `typescript` `bun` `desktop-apps` `fetch` `digest` |
 | 2026-02-14 | [Issue #632: Countdown to Gamedev.js Jam 2026, Fluorite Game Engine, and Woodlock](../nodejs/2026-02-14-gamedevjs-weekly-632-fluorite-woodlock.md) | Gamedev.js Weekly | `javascript` `digest` `algorithms` `canvas` `game-development` |
 | 2026-02-12 | [Node Weekly #611: An experimental Node environment in the browser](../nodejs/2026-02-12-node-weekly-611-experimental-node-in-browser.md) | Node Weekly | `node-weekly` `typescript` `explicit-resource-management` `eslint` `http-clients` `ai-llm` |
 | 2026-02-11 | [A fast, modern way to browse and compare npm packages](../nodejs/2026-02-11-javascript-weekly-772-npmx-browse-compare-packages.md) | JavaScript Weekly | `javascript-weekly` `npm` `javascript` `digest` `explicit-resource-management` |

@@ -1,6 +1,6 @@
 # Security
 
-66 notes, newest first.
+71 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,11 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-03-02 | [What You Don't See! JWT Labs, Unicode and 9 Code Review challenges!](../security/2026-03-02-pentesterlab-what-you-dont-see-rewrites.md) | PentesterLab | `appsec` `code-review` `url-parsing` `ai-coding` `jwt` `caching` |
+| 2026-02-27 | [MuddyWater: Operation Olalampo](../security/2026-02-27-secpro-muddywater-operation-olalampo.md) | SecPro | `malware` `phishing` `threat-landscape` `telegram` `rust` `security-operations` |
+| 2026-02-27 | [#234: What is Olalampo?](../security/2026-02-27-secpro-234-what-is-olalampo.md) | SecPro | `threat-landscape` `ransomware` `malware` `security-operations` `ai-security` |
+| 2026-02-24 | [How Uber Reinvented Access Control for Microservices](../security/2026-02-24-bytebytego-uber-abac-access-control-microservices.md) | ByteByteGo | `authorization` `access-control` `abac` `microservices` `case-study` |
+| 2026-02-19 | [Your Cerbos update for February 2026](../security/2026-02-19-cerbos-update-february-2026.md) | Cerbos | `authorization` `agent-permissions` `policy-as-code` `compliance` |
 | 2026-02-13 | [#233: Who's Who?](../security/2026-02-13-secpro-233-whos-who.md) | SecPro | `security-news` `threat-landscape` `ai-security` `supply-chain-security` `research-papers` |
 | 2026-02-06 | [The 2026 Rogue's Gallery](../security/2026-02-06-secpro-2026-rogues-gallery.md) | _secpro (Packt) | `ransomware` `threat-landscape` `data-exfiltration` `threat-actors` |
 | 2026-02-06 | [#232: Peering at the Rogue's Gallery...](../security/2026-02-06-secpro-232-peering-rogues-gallery.md) | _secpro (Packt) | `security-news` `threat-landscape` `ransomware` `ai-security` `research-papers` |

@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-385 notes, newest first.
+402 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,23 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-03-04 | [Production-grade Error Monitoring Agent](../ai-engineering/2026-03-04-avichawla-production-error-monitoring-agent.md) | Daily Dose of Data Science (Avi Chawla) | `ai-agents` `observability` `incident-response` `alerting` `agentic-rag` |
+| 2026-03-03 | [Web AI Monthly #31: Feel like AI is moving too fast? Check these 20 coffee break sized videos to catch up now!](../ai-engineering/2026-03-03-webai-monthly-31-coffee-break-videos.md) | Web AI Monthly (Jason Mayes) | `browser-ai` `on-device-ai` `webgpu` `mcp` `conference-talks` |
+| 2026-03-03 | [Context Engineering vs Prompt Engineering](../ai-engineering/2026-03-03-systemdesignone-context-engineering-vs-prompt-engineering.md) | System Design Newsletter | `context-engineering` `prompt-engineering` `ai-agents` `rag` `agent-memory` |
+| 2026-03-02 | [[BUILD] shopping with ai agents](../ai-engineering/2026-03-02-stayingahead-build-shopping-with-ai-agents.md) | Staying Ahead | `webmcp` `mcp` `agentic-commerce` `ucp` `ai-agents` |
+| 2026-02-28 | [Upgrading the HuggingFace Fine-Tuning Skill](../ai-engineering/2026-02-28-avichawla-upgrading-huggingface-fine-tuning-skill.md) | Daily Dose of Data Science | `fine-tuning` `agent-skills` `mcp` `coding-agents` `context-engineering` |
+| 2026-02-27 | [ART: Train Agents That Can Learn From Experience](../ai-engineering/2026-02-27-avichawla-art-train-agents-learn-experience.md) | Daily Dose of Data Science | `grpo` `reinforcement-learning` `agents` `llm-as-judge` `mcp` `text-to-sql` |
+| 2026-02-26 | [20 AI Concepts Explained Simply](../ai-engineering/2026-02-26-algomaster-20-ai-concepts-explained-simply.md) | AlgoMaster | `llm-fundamentals` `ai-glossary` `rag` `embeddings` `quantization` `ai-agents` |
+| 2026-02-25 | [The deprecated ghosts haunting AI, a "dreamer genome" for agents, community wins & more! | DEV Digest](../ai-engineering/2026-02-25-devto-dev-digest-deprecated-ghosts-dreamer-genome.md) | DEV Community Digest | `dev-digest` `ai-agents` `agent-memory` `ai-coding` `amazon-bedrock` `code-review` |
+| 2026-02-20 | [[PDF] Prompt a Song](../ai-engineering/2026-02-20-stayingahead-lyria-3-prompt-a-song.md) | Staying Ahead (Vaibhav Sisinty) | `music-generation` `multimodal` `gemini` `ai-news` |
+| 2026-02-20 | [The Monthly Build - Google Developer Program - February 2026](../ai-engineering/2026-02-20-googledev-monthly-build-february-2026.md) | Google Developer Program | `agent-frameworks` `gemini` `google-cloud` `agent-harness` `firestore` |
+| 2026-02-19 | [prompt docx: qwen image](../ai-engineering/2026-02-19-stayingahead-qwen-firered-gpt-image-text-test.md) | Staying Ahead (Vaibhav Sisinty) | `image-generation` `benchmarking` `multimodal` `ai-news` |
+| 2026-02-19 | [The Real Cost of Running AI](../ai-engineering/2026-02-19-aimadesimple-real-cost-of-running-ai.md) | Artificial Intelligence Made Simple | `inference` `kv-cache` `inference-economics` `transformers` `gpu` `edge-ai` |
+| 2026-02-19 | [AI Evals Explained Simply by Ankit Shukla](../ai-engineering/2026-02-19-aakashgupta-ai-evals-explained-simply.md) | Product Growth (Aakash Gupta) | `ai-evals` `llm-as-judge` `evaluation-rubrics` `production-monitoring` `ai-pm` |
+| 2026-02-18 | [[GUIDE] AI Agent in 10 mins](../ai-engineering/2026-02-18-stayingahead-langchain-rag-agent-guide.md) | Staying Ahead (Vaibhav Sisinty) | `langchain` `rag` `chunking` `agents` `langsmith` |
+| 2026-02-18 | [OpenClaw's Memory Is Broken. Here's how to fix it](../ai-engineering/2026-02-18-avichawla-openclaw-memory-broken-fix.md) | Daily Dose of Data Science | `agent-memory` `knowledge-graphs` `graphrag` `hybrid-search` `sqlite` |
+| 2026-02-18 | [Build Multi-Agent Systems with ADK + Top 7 posts from last week + Community Wins!](../ai-engineering/2026-02-18-devto-dev-newsletter-multi-agent-adk-top-7.md) | DEV Community | `dev-digest` `multi-agent` `knowledge-graphs` `agent-memory` `developer-tools` |
+| 2026-02-17 | [How Codex is built](../ai-engineering/2026-02-17-pragmaticengineer-how-codex-is-built.md) | The Pragmatic Engineer | `coding-agents` `agent-loop` `codex` `rust` `ai-code-review` `agents-md` |
 | 2026-02-14 | [EP202: MCP vs RAG vs AI Agents](../ai-engineering/2026-02-14-bytebytego-ep202-mcp-vs-rag-vs-agents.md) | ByteByteGo | `mcp` `rag` `ai-agents` `agent-skills` `deployment-strategies` `llm-routing` |
 | 2026-02-13 | [prompt: make a movie](../ai-engineering/2026-02-13-stayingahead-seedance-2-make-a-movie.md) | Staying Ahead (Vaibhav Sisinty) | `video-generation` `ai-news` `multimodal` |
 | 2026-02-13 | [How Fractals Can Improve How AI Models Internally Represent Information](../ai-engineering/2026-02-13-aimadesimple-fractals-hierarchical-embeddings.md) | Artificial Intelligence Made Simple | `embeddings` `vector-search` `hnsw` `retrieval` `research-papers` |
