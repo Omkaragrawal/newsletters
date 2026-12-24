@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-678 notes, newest first.
+679 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -475,6 +475,7 @@
 | 2026-05-29 | [Why Agent Crashes Are Nothing Like Database Crashes](../ai-engineering/2026-05-29-avichawla-agent-crashes-vs-database-crashes.md) | Daily Dose of Data Science | `agent-reliability` `checkpointing` `crash-recovery` `agent-memory` `google-adk` |
 | 2026-05-28 | [RAG vs. Graph RAG vs. Agentic RAG](../ai-engineering/2026-05-28-avichawla-rag-vs-graph-rag-vs-agentic-rag.md) | Daily Dose of Data Science | `rag` `graph-rag` `agentic-rag` `knowledge-graphs` `retrieval` |
 | 2026-05-26 | [The No. 1 Deep Researcher Beats Claude and ChatGPT Using a Counterintuitive Trick](../ai-engineering/2026-05-26-avichawla-no-1-deep-researcher-counterintuitive-trick.md) | Daily Dose of Data Science | `deep-research` `multi-agent` `ai-agents` `agent-architecture` |
+| 2026-05-25 | [Why AI bills rise as costs fall](../ai-engineering/2026-05-25-exponentialview-why-ai-bills-rise-as-costs-fall.md) | Exponential View | `ai-agents` `token-costs` `inference` `llm-economics` |
 | 2026-05-24 | [The Sequence Radar #865: Last Week in AI: Karpathy, Google, Colossus, and the Coming IPO Wave](../ai-engineering/2026-05-24-thesequence-radar-865-karpathy-colossus-ipo-wave.md) | TheSequence | `ai-news` `ai-industry` `ai-research` `diffusion-llm` `ai-infrastructure` |
 | 2026-05-23 | [How to Run Evals in Claude Code with Aparna Dhinakaran, Founder and CPO of Arize](../ai-engineering/2026-05-23-aakashgupta-evals-claude-code-aparna-dhinakaran.md) | Product Growth (Aakash Gupta) | `evals` `claude-code` `agent-evals` `observability` `self-improving-agents` `ai-pm` |
 | 2026-05-23 | [EP216: RAGs vs Agents](../ai-engineering/2026-05-23-bytebytego-ep216-rags-vs-agents.md) | ByteByteGo | `rag` `agents` `claude-code` `context-compaction` `reverse-proxy` `api-gateway` |

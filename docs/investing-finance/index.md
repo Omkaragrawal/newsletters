@@ -1,6 +1,6 @@
 # Investing, markets & fintech
 
-75 notes, newest first.
+96 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -8,6 +8,27 @@
 | 2026-07-31 | [The Genius of Leopold Aschenbrenner](../investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md) | AI Supremacy | `hedge-funds` `leverage` `ai-bubble` `semiconductors` `concentration-risk` |
 | 2026-07-02 | [How Big Banks (and their Friends) Fund the Climate Crisis](../investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md) | Artificial Intelligence Made Simple | `climate` `banking` `lobbying` `greenwashing` `incentives` |
 | 2026-06-11 | [How Elon Musk Found is about to Steal from Your 401(k)](../investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md) | Artificial Intelligence Made Simple | `ipo` `index-funds` `passive-investing` `governance` `spacex` |
+| 2026-06-03 | [Fintech Recap: Everyone Wants To Be Bank](../investing-finance/2026-06-03-fintechbusinessweekly-fintech-recap-everyone-wants-to-be-bank.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `banking` `regulation` `podcast` |
+| 2026-06-02 | [The Mango Strategy](../investing-finance/2026-06-02-qualitycompounding-mango-strategy-microcaps.md) | Compounding Quality | `investing` `microcaps` `small-caps` `management-quality` |
+| 2026-05-31 | [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](../investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md) | Fintech Business Weekly | `fintech` `crypto` `regulation` `stablecoins` `banking` |
+| 2026-05-27 | [My biggest investing mistake ever](../investing-finance/2026-05-27-qualitycompounding-my-biggest-investing-mistake.md) | Compounding Quality | `quality-investing` `small-caps` `valuation` `long-term-investing` |
+| 2026-05-27 | [Interview: zerohash's Founder & CEO Edward Woodford](../investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md) | Fintech Business Weekly | `fintech` `stablecoins` `crypto` `regulation` `podcast` `banking` |
+| 2026-05-26 | [Why We Are Partners](../investing-finance/2026-05-26-qualitycompounding-why-we-are-partners.md) | Compounding Quality | `quality-investing` `incentives` `portfolio` `long-term-investing` `compounding` |
+| 2026-05-24 | [Portfolio Update May 2026](../investing-finance/2026-05-24-qualitycompounding-portfolio-update-may-2026.md) | Compounding Quality | `investing` `quality-investing` `valuation` `portfolio-update` `long-term` |
+| 2026-05-24 | [CFSB Hit With BSA/AML Enforcement Action](../investing-finance/2026-05-24-fintechbusinessweekly-cfsb-bsa-aml-enforcement.md) | Fintech Business Weekly | `fintech` `banking-as-a-service` `aml-compliance` `regulation` `consumer-finance` |
+| 2026-05-21 | [Interview: Knot CEO Rory O'Reilly](../investing-finance/2026-05-21-fintechbusinessweekly-interview-knot-ceo-rory-oreilly.md) | Fintech Business Weekly | `fintech` `payments` `card-switching` `apis` `podcasts` |
+| 2026-05-21 | [Fair Isaac: A 114-page Deep Dive](../investing-finance/2026-05-21-qualitycompounding-fair-isaac-deep-dive.md) | Compounding Quality | `investing` `stock-analysis` `moats` `buybacks` `fintech` |
+| 2026-05-20 | [Two Engines Behind 100-Baggers](../investing-finance/2026-05-20-qualitycompounding-two-engines-behind-100-baggers.md) | Compounding Quality | `investing` `small-caps` `multibaggers` `serial-acquirers` |
+| 2026-05-19 | [What I learned from the Berkshire Meeting](../investing-finance/2026-05-19-qualitycompounding-learned-from-berkshire-meeting.md) | Compounding Quality | `investing` `berkshire-hathaway` `insurance-float` `compounding` `valuation` |
+| 2026-05-17 | [“Synapse Is Gonna F— Everything Up,” Yotta CEO Worried Before Brokerage Migration](../investing-finance/2026-05-17-fintechbusinessweekly-synapse-yotta-brokerage-migration.md) | Fintech Business Weekly | `fintech` `banking-as-a-service` `synapse` `regulation` `neobanks` |
+| 2026-05-14 | [Can Arista Networks win the AI-race?](../investing-finance/2026-05-14-qualitycompounding-arista-networks-ai-race.md) | Compounding Quality | `quality-investing` `stock-analysis` `ai-infrastructure` `valuation` `networking` |
+| 2026-05-11 | [Why Your Haircut Costs More Every Year (And Your TV Set Costs Less)](../investing-finance/2026-05-11-nextbigideaclub-why-haircut-costs-more.md) | Book of the Day (Next Big Idea Club) | `economics` `books` `automation` `labor-market` `big-ideas` |
+| 2026-05-10 | [ETF Portfolio Update: An S&P 500 Alternative From Omaha](../investing-finance/2026-05-10-qualitycompounding-etf-update-sp500-alternative-omaha.md) | Compounding Quality | `berkshire-hathaway` `index-funds` `valuation` `ai-capex` `portfolio` |
+| 2026-05-10 | [Another Fintech Bankruptcy: SMB Banking & Credit Card Startup Parker Files Chapter 7](../investing-finance/2026-05-10-fintechbusinessweekly-parker-files-chapter-7.md) | Fintech Business Weekly | `fintech` `banking` `stablecoins` `crypto` `regulation` |
+| 2026-05-06 | [Fintech Recap: Is AI the Unlock PFM Has Been Waiting For?](../investing-finance/2026-05-06-fintechbusinessweekly-fintech-recap-ai-unlock-pfm.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `personal-finance` `regulation` `podcast` |
+| 2026-05-03 | [Partner Banking is: a) Back b) Broken c) Obsolete d) All of the above](../investing-finance/2026-05-03-fintechbusinessweekly-partner-banking-back-broken-obsolete.md) | Fintech Business Weekly | `fintech` `banking-as-a-service` `stablecoins` `bank-charters` `compliance` |
+| 2026-05-03 | [Best Buys: May 2026](../investing-finance/2026-05-03-qualitycompounding-best-buys-may-2026.md) | Compounding Quality | `stocks` `quality-investing` `serial-acquirers` `moats` `luxury` |
+| 2026-05-01 | [Clouded Judgement 5.1.26 - The Death of Per-Seat Pricing?](../investing-finance/2026-05-01-cloudedjudgement-death-of-per-seat-pricing.md) | Clouded Judgement | `saas` `pricing` `usage-based-pricing` `ai-agents` `valuations` |
 | 2026-04-30 | [Adding To Our Portfolio](../investing-finance/2026-04-30-qualitycompounding-adding-to-our-portfolio.md) | Compounding Quality | `quality-investing` `berkshire-hathaway` `fairfax` `portfolio` |
 | 2026-04-28 | [How to Get Rich: Take the Long View](../investing-finance/2026-04-28-nextbigideaclub-how-to-get-rich-long-view.md) | Book of the Day (Next Big Idea Club) | `books` `personal-finance` `financial-history` `retirement` |
 | 2026-04-28 | [How We're Going Forward](../investing-finance/2026-04-28-qualitycompounding-how-were-going-forward.md) | Compounding Quality | `quality-investing` `portfolio` `stocks` `long-term-investing` |

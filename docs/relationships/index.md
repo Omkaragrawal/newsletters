@@ -1,10 +1,24 @@
 # Relationships & dating
 
-42 notes, newest first.
+56 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-06-03 | [Why Good Men Struggle On Dating Apps (And How To Fix It)](../relationships/2026-06-03-godtierdating-why-good-men-struggle-dating-apps.md) | GodTier Dating (Kieren Brown) | `dating` `dating-apps` `communication` `curiosity` |
+| 2026-06-02 | [The Brutal Truth About Leagues, Self-Worth & Why Women Eventually See You The Way You See Yourself](../relationships/2026-06-02-godtierdating-leagues-self-worth-self-image.md) | GodTier Dating (Kieren Brown) | `dating` `self-worth` `confidence` `identity` |
+| 2026-06-02 | [She went cold and then this happened](../relationships/2026-06-02-limo-she-went-cold-reset-frame.md) | Limo Guide | `dating` `texting` `neediness` |
+| 2026-06-01 | [What Spending A Day With A Beautiful Woman Taught Me About Attraction](../relationships/2026-06-01-godtierdating-day-with-beautiful-woman-attraction.md) | GodTier Dating (Kieren Brown) | `dating` `attraction` `confidence` `authenticity` |
+| 2026-05-26 | [Every test has a right answer](../relationships/2026-05-26-limo-every-test-has-a-right-answer.md) | Limo Guide | `dating` `confidence` `texting` `psychology` |
+| 2026-05-22 | [Why Men Don't Make Moves Anymore](../relationships/2026-05-22-godtierdating-why-men-dont-make-moves.md) | GodTier Dating (Kieren Brown) | `dating` `confidence` `approach-anxiety` `attraction` `psychology` |
+| 2026-05-20 | [Why Most Men Are Socially Paralysed Around Women](../relationships/2026-05-20-godtierdating-men-socially-paralysed-around-women.md) | GodTier Dating (Kieren Brown) | `dating` `confidence` `social-skills` `rejection` |
+| 2026-05-19 | [Confidence is overrated](../relationships/2026-05-19-limo-confidence-is-overrated.md) | Limo Guide | `relationships` `dating` `attraction` `mindset` |
+| 2026-05-16 | [Why We Sabotage The People We Love](../relationships/2026-05-16-godtierdating-why-we-sabotage-people-we-love.md) | GodTier Dating (Kieren Brown) | `relationships` `attachment-styles` `vulnerability` `self-awareness` `psychology` |
+| 2026-05-14 | [It happened slowly then all at once](../relationships/2026-05-14-limo-it-happened-slowly-then-all-at-once.md) | The Limo Guide | `relationships` `long-term-relationships` `attraction` `effort` |
 | 2026-05-12 | [Open Tab: Esther Perel](../relationships/2026-05-12-onsubstack-open-tab-esther-perel.md) | On Substack (Open Tab) | `relationships` `therapy` `ai-tools` `leadership` `meaning` |
+| 2026-05-12 | [Men Don't Fear Commitment They Fear THIS](../relationships/2026-05-12-godtierdating-men-dont-fear-commitment.md) | GodTier Dating (Kieren Brown) | `dating` `commitment` `vulnerability` `emotional-safety` `psychology` |
+| 2026-05-11 | [Modern relationships have become emotionally chaotic](../relationships/2026-05-11-godtierdating-modern-relationships-emotionally-chaotic.md) | GodTier Dating (Kieren Brown) | `dating` `relationships` `masculinity` `attraction` `communication` |
+| 2026-05-06 | [She Was Into You… Then You Did This](../relationships/2026-05-06-godtierdating-she-was-into-you-then.md) | The Man Manual (Kieren Brown) | `dating` `confidence` `attraction` `date-ideas` |
+| 2026-05-02 | [Why Modern Dating Feels Impossible In 2026](../relationships/2026-05-02-godtierdating-why-modern-dating-feels-impossible.md) | The Man Manual by Kieren Brown | `dating` `attraction` `masculinity` `gender-roles` |
 | 2026-04-29 | [Men Don't Actually Want Sex, Here's What They Really Want](../relationships/2026-04-29-godtierdating-men-dont-actually-want-sex.md) | GodTier Dating (Kieren Brown) | `dating` `self-worth` `vulnerability` `psychology` |
 | 2026-04-28 | [You text different than you talk](../relationships/2026-04-28-limo-you-text-different-than-you-talk.md) | Limo Guide | `dating` `texting` `overthinking` `communication` |
 | 2026-04-26 | [Why Leonardo DiCaprio Date Women Half His Age](../relationships/2026-04-26-godtierdating-why-dicaprio-dates-younger-women.md) | GodTier Dating (Kieren Brown) | `dating` `attraction` `evolutionary-psychology` `hypergamy` |

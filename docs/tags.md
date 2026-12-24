@@ -1,6 +1,6 @@
 # Tags
 
-[a2a](#a2a) (4) · [ab-testing](#ab-testing) (4) · [abac](#abac) (1) · [abortcontroller](#abortcontroller) (7) · [abortsignal](#abortsignal) (1) · [abstraction](#abstraction) (6) · [abstractions](#abstractions) (1) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (10) · [accessibility](#accessibility) (3) · [accountability](#accountability) (8) · [acid](#acid) (3) · [acquisitions](#acquisitions) (9) · [activation-steering](#activation-steering) (1) · [active-learning](#active-learning) (1) · [actor-critic](#actor-critic) (1) · [ad-systems](#ad-systems) (1) · [adaptability](#adaptability) (3) · [admin-panels](#admin-panels) (1) · [adonisjs](#adonisjs) (2) · [adr](#adr) (9) · [adversarial-ml](#adversarial-ml) (2) · [advertising](#advertising) (1) · [ag-ui](#ag-ui) (1) · [agency](#agency) (1) · [agent-architecture](#agent-architecture) (13) · [agent-costs](#agent-costs) (22) · [agent-deployment](#agent-deployment) (1) · [agent-design](#agent-design) (27) · [agent-economy](#agent-economy) (3) · [agent-evals](#agent-evals) (48) · [agent-evaluation](#agent-evaluation) (1) · [agent-experience](#agent-experience) (1) · [agent-first](#agent-first) (2) · [agent-frameworks](#agent-frameworks) (7) · [agent-gateway](#agent-gateway) (2) · [agent-governance](#agent-governance) (3) · [agent-guardrails](#agent-guardrails) (8) · [agent-harness](#agent-harness) (83) · [agent-identity](#agent-identity) (9) · [agent-infrastructure](#agent-infrastructure) (8) · [agent-instructions](#agent-instructions) (8) · [agent-loop](#agent-loop) (19) · [agent-loops](#agent-loops) (5) · [agent-memory](#agent-memory) (116) · [agent-metrics](#agent-metrics) (2) · [agent-observability](#agent-observability) (13) · [agent-orchestration](#agent-orchestration) (21) · [agent-payments](#agent-payments) (6) · [agent-permissions](#agent-permissions) (17) · [agent-platform](#agent-platform) (7) · [agent-protocols](#agent-protocols) (3) · [agent-reliability](#agent-reliability) (7) · [agent-runtime](#agent-runtime) (2) · [agent-safety](#agent-safety) (10) · [agent-sandboxes](#agent-sandboxes) (5) · [agent-scaffolding](#agent-scaffolding) (1) · [agent-security](#agent-security) (84) · [agent-skills](#agent-skills) (119) · [agent-tools](#agent-tools) (5) · [agent-workflows](#agent-workflows) (8) · [agentcore](#agentcore) (1) · [agentic-commerce](#agentic-commerce) (7) · [agentic-engineering](#agentic-engineering) (8) · [agentic-rag](#agentic-rag) (17) · [agentic-search](#agentic-search) (1) · [agentic-workflows](#agentic-workflows) (3) · [agents](#agents) (78) · [agents-in-production](#agents-in-production) (3) · [agents-md](#agents-md) (13) · [aggregates](#aggregates) (1) · [agi](#agi) (4) · [agile](#agile) (2) · [aging](#aging) (1) · [ai](#ai) (1) · [ai-adoption](#ai-adoption) (120) · [ai-agent-testing](#ai-agent-testing) (1) · [ai-agents](#ai-agents) (209) · [ai-and-jobs](#ai-and-jobs) (14) · [ai-and-society](#ai-and-society) (1) · [ai-and-work](#ai-and-work) (2) · [ai-app-builders](#ai-app-builders) (6) · [ai-applications](#ai-applications) (1) · [ai-assisted-coding](#ai-assisted-coding) (35) · [ai-assisted-development](#ai-assisted-development) (31) · [ai-assisted-engineering](#ai-assisted-engineering) (6) · [ai-attacks](#ai-attacks) (1) · [ai-automation](#ai-automation) (1) · [ai-bubble](#ai-bubble) (13) · [ai-capex](#ai-capex) (23) · [ai-chips](#ai-chips) (2) · [ai-code-review](#ai-code-review) (43) · [ai-coding](#ai-coding) (73) · [ai-coding-agents](#ai-coding-agents) (27) · [ai-coding-memory](#ai-coding-memory) (1) · [ai-collaboration](#ai-collaboration) (3) · [ai-compute](#ai-compute) (5) · [ai-cost](#ai-cost) (18) · [ai-costs](#ai-costs) (3) · [ai-culture](#ai-culture) (2) · [ai-design-tools](#ai-design-tools) (4) · [ai-disruption](#ai-disruption) (3) · [ai-economics](#ai-economics) (33) · [ai-engineering](#ai-engineering) (5) · [ai-era](#ai-era) (17) · [ai-ethics](#ai-ethics) (2) · [ai-evals](#ai-evals) (24) · [ai-for-science](#ai-for-science) (5) · [ai-funding](#ai-funding) (20) · [ai-gateway](#ai-gateway) (4) · [ai-generated-code](#ai-generated-code) (18) · [ai-generated-content](#ai-generated-content) (1) · [ai-glossary](#ai-glossary) (2) · [ai-governance](#ai-governance) (9) · [ai-hardware](#ai-hardware) (21) · [ai-history](#ai-history) (2) · [ai-hype](#ai-hype) (1) · [ai-impact](#ai-impact) (36) · [ai-industry](#ai-industry) (146) · [ai-inference](#ai-inference) (1) · [ai-infrastructure](#ai-infrastructure) (35) · [ai-interview](#ai-interview) (6) · [ai-jobs](#ai-jobs) (17) · [ai-labs](#ai-labs) (1) · [ai-llm](#ai-llm) (3) · [ai-market-share](#ai-market-share) (3) · [ai-native](#ai-native) (10) · [ai-native-teams](#ai-native-teams) (28) · [ai-news](#ai-news) (133) · [ai-oversight](#ai-oversight) (1) · [ai-pm](#ai-pm) (45) · [ai-policy](#ai-policy) (11) · [ai-pricing](#ai-pricing) (16) · [ai-product](#ai-product) (29) · [ai-productivity](#ai-productivity) (26) · [ai-prototyping](#ai-prototyping) (27) · [ai-refactoring](#ai-refactoring) (2) · [ai-regulation](#ai-regulation) (6) · [ai-research](#ai-research) (35) · [ai-safety](#ai-safety) (11) · [ai-search](#ai-search) (1) · [ai-security](#ai-security) (43) · [ai-skepticism](#ai-skepticism) (3) · [ai-slop](#ai-slop) (8) · [ai-spend](#ai-spend) (12) · [ai-sre](#ai-sre) (1) · [ai-teams](#ai-teams) (2) · [ai-testing](#ai-testing) (5) · [ai-tools](#ai-tools) (41) · [ai-training](#ai-training) (1) · [ai-training-data](#ai-training-data) (3) · [ai-video](#ai-video) (1) · [ai-wearables](#ai-wearables) (3) · [ai-workflow](#ai-workflow) (23) · [ai-workflows](#ai-workflows) (34) · [ai-writing](#ai-writing) (7) · [alerting](#alerting) (5) · [algorithms](#algorithms) (19) · [alignment](#alignment) (8) · [amaro](#amaro) (1) · [amazon-bedrock](#amazon-bedrock) (4) · [aml](#aml) (2) · [analytics](#analytics) (2) · [android](#android) (1) · [anger](#anger) (1) · [angular](#angular) (3) · [ann](#ann) (1) · [ann-search](#ann-search) (3) · [anomaly-detection](#anomaly-detection) (5) · [anthropic](#anthropic) (23) · [anti-slapp](#anti-slapp) (1) · [antigravity](#antigravity) (3) · [anxiety](#anxiety) (3) · [anycast](#anycast) (1) · [api-design](#api-design) (46) · [api-documentation](#api-documentation) (1) · [api-first](#api-first) (1) · [api-gateway](#api-gateway) (24) · [api-keys](#api-keys) (3) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (9) · [api-testing](#api-testing) (5) · [api-versioning](#api-versioning) (3) · [apis](#apis) (1) · [append-only-log](#append-only-log) (1) · [apple](#apple) (3) · [applied-ai](#applied-ai) (1) · [approval-seeking](#approval-seeking) (1) · [approximate-nearest-neighbor](#approximate-nearest-neighbor) (1) · [appsec](#appsec) (10) · [apt](#apt) (2) · [arbitrary-precision](#arbitrary-precision) (1) · [architecture](#architecture) (4) · [architecture-decisions](#architecture-decisions) (6) · [architecture-digest](#architecture-digest) (1) · [architecture-docs](#architecture-docs) (3) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (4) · [arrays](#arrays) (1) · [aspnet](#aspnet) (1) · [asset-inventory](#asset-inventory) (1) · [ast](#ast) (2) · [async](#async) (3) · [async-await](#async-await) (3) · [async-communication](#async-communication) (1) · [async-context](#async-context) (1) · [async-hooks](#async-hooks) (3) · [async-local-storage](#async-local-storage) (1) · [async-tools](#async-tools) (1) · [asynclocalstorage](#asynclocalstorage) (1) · [at-least-once](#at-least-once) (4) · [at-protocol](#at-protocol) (3) · [atomic-commits](#atomic-commits) (1) · [ats](#ats) (1) · [ats-parsing](#ats-parsing) (1) · [attachment-styles](#attachment-styles) (1) · [attack-surface](#attack-surface) (1) · [attention](#attention) (29) · [attraction](#attraction) (15) · [audio](#audio) (2) · [audit-log](#audit-log) (2) · [audit-logs](#audit-logs) (2) · [authentication](#authentication) (24) · [authenticity](#authenticity) (3) · [authorization](#authorization) (25) · [automation](#automation) (34) · [automation-bias](#automation-bias) (2) · [autonomous-driving](#autonomous-driving) (1) · [autonomous-vehicles](#autonomous-vehicles) (8) · [autonomy](#autonomy) (4) · [autoregressive-models](#autoregressive-models) (1) · [autoresearch](#autoresearch) (2) · [autoscaling](#autoscaling) (5) · [availability](#availability) (4) · [aviation](#aviation) (1) · [avoidance](#avoidance) (1) · [avro](#avro) (4) · [aws](#aws) (24) · [aws-bedrock](#aws-bedrock) (1) · [aws-lambda](#aws-lambda) (28) · [axios](#axios) (1) · [azure](#azure) (6) · [b-tree](#b-tree) (4) · [b-trees](#b-trees) (1) · [b2b](#b2b) (3) · [b2b-saas](#b2b-saas) (2) · [baas](#baas) (1) · [babel](#babel) (18) · [backend](#backend) (1) · [backend-for-frontend](#backend-for-frontend) (1) · [backfill](#backfill) (1) · [background-agents](#background-agents) (8) · [background-jobs](#background-jobs) (10) · [backlog](#backlog) (2) · [backoff](#backoff) (7) · [backpressure](#backpressure) (16) · [backpropagation](#backpropagation) (1) · [backtesting](#backtesting) (1) · [backups](#backups) (5) · [bagging](#bagging) (1) · [bank-charters](#bank-charters) (2) · [banking](#banking) (9) · [banking-as-a-service](#banking-as-a-service) (7) · [bare-metal](#bare-metal) (2) · [base62](#base62) (2) · [baselines](#baselines) (2) · [batching](#batching) (12) · [bayesian-inference](#bayesian-inference) (1) · [bayesian-networks](#bayesian-networks) (1) · [bdd](#bdd) (1) · [behavior-change](#behavior-change) (17) · [behavioral-finance](#behavioral-finance) (1) · [behavioral-interviews](#behavioral-interviews) (10) · [behaviour-change](#behaviour-change) (1) · [behavioural-economics](#behavioural-economics) (1) · [beliefs](#beliefs) (3) · [bellman-equations](#bellman-equations) (1) · [benchmarking](#benchmarking) (13) · [benchmarks](#benchmarks) (38) · [berkshire-hathaway](#berkshire-hathaway) (1) · [berlin](#berlin) (16) · [best-practices](#best-practices) (6) · [bias](#bias) (1) · [big-ideas](#big-ideas) (49) · [big-tech](#big-tech) (13) · [bigdecimal](#bigdecimal) (1) · [bigint](#bigint) (1) · [billing](#billing) (1) · [binary-formats](#binary-formats) (1) · [binary-search](#binary-search) (1) · [biome](#biome) (1) · [biotech](#biotech) (9) · [bitmasks](#bitmasks) (1) · [bitter-lesson](#bitter-lesson) (7) · [bittorrent](#bittorrent) (1) · [blocking-io](#blocking-io) (1) · [bloom-filters](#bloom-filters) (5) · [blue-green](#blue-green) (5) · [bluetooth](#bluetooth) (1) · [bnpl](#bnpl) (1) · [book-marketing](#book-marketing) (1) · [books](#books) (107) · [bootstrapping](#bootstrapping) (4) · [bot-detection](#bot-detection) (2) · [bottlenecks](#bottlenecks) (1) · [boundaries](#boundaries) (17) · [bounded-contexts](#bounded-contexts) (2) · [bounded-queues](#bounded-queues) (4) · [bpe](#bpe) (1) · [brain-computer-interface](#brain-computer-interface) (1) · [brain-computer-interfaces](#brain-computer-interfaces) (1) · [brain-health](#brain-health) (1) · [brand-strategy](#brand-strategy) (1) · [branding](#branding) (2) · [browser-agents](#browser-agents) (2) · [browser-ai](#browser-ai) (7) · [browser-automation](#browser-automation) (15) · [browser-fingerprinting](#browser-fingerprinting) (1) · [browser-security](#browser-security) (2) · [bug-bounty](#bug-bounty) (1) · [bug-triage](#bug-triage) (5) · [build-caching](#build-caching) (2) · [build-tooling](#build-tooling) (15) · [build-tools](#build-tools) (14) · [build-trap](#build-trap) (1) · [build-vs-buy](#build-vs-buy) (1) · [building-in-public](#building-in-public) (1) · [built-in-apis](#built-in-apis) (1) · [bulkhead](#bulkhead) (2) · [bun](#bun) (35) · [bundlers](#bundlers) (14) · [burnout](#burnout) (27) · [business-continuity](#business-continuity) (2) · [business-models](#business-models) (3) · [business-news](#business-news) (5) · [buybacks](#buybacks) (1) · [bytes](#bytes) (12) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (10) · [cache-stampede](#cache-stampede) (6) · [caching](#caching) (66) · [caddy](#caddy) (2) · [calibration](#calibration) (6) · [callbacks](#callbacks) (1) · [canary-deployment](#canary-deployment) (5) · [canvas](#canvas) (2) · [cap-theorem](#cap-theorem) (4) · [capacity-estimation](#capacity-estimation) (8) · [capacity-planning](#capacity-planning) (10) · [capital-allocation](#capital-allocation) (1) · [cardinality](#cardinality) (1) · [career](#career) (66) · [career-advice](#career-advice) (11) · [career-change](#career-change) (1) · [career-growth](#career-growth) (165) · [career-transition](#career-transition) (5) · [careers](#careers) (3) · [cascades](#cascades) (1) · [cascading](#cascading) (1) · [cascading-failure](#cascading-failure) (4) · [case-study](#case-study) (83) · [cassandra](#cassandra) (9) · [catastrophic-forgetting](#catastrophic-forgetting) (1) · [causal-forests](#causal-forests) (1) · [causal-inference](#causal-inference) (3) · [causal-ordering](#causal-ordering) (2) · [causality](#causality) (1) · [cdc](#cdc) (15) · [cdn](#cdn) (13) · [cell-based-architecture](#cell-based-architecture) (1) · [ceo-succession](#ceo-succession) (2) · [certificate-pinning](#certificate-pinning) (1) · [ces](#ces) (1) · [chain-of-thought](#chain-of-thought) (11) · [change](#change) (1) · [change-data-capture](#change-data-capture) (1) · [change-management](#change-management) (9) · [chaos-engineering](#chaos-engineering) (3) · [chat-templates](#chat-templates) (1) · [chatgpt](#chatgpt) (9) · [checkpointing](#checkpointing) (12) · [child-process](#child-process) (3) · [child-processes](#child-processes) (2) · [childcare](#childcare) (1) · [china](#china) (12) · [chunking](#chunking) (5) · [ci](#ci) (9) · [ci-cd](#ci-cd) (27) · [ci-cd-security](#ci-cd-security) (2) · [ci-security](#ci-security) (3) · [circuit-breaker](#circuit-breaker) (17) · [circuit-breakers](#circuit-breakers) (1) · [circular-financing](#circular-financing) (1) · [citations](#citations) (3) · [classes](#classes) (3) · [classical-ml](#classical-ml) (6) · [classification](#classification) (13) · [claude](#claude) (39) · [claude-agent-sdk](#claude-agent-sdk) (1) · [claude-api](#claude-api) (6) · [claude-code](#claude-code) (204) · [claude-cowork](#claude-cowork) (8) · [claude-md](#claude-md) (23) · [claude-skills](#claude-skills) (2) · [clean-code](#clean-code) (3) · [cli](#cli) (13) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (26) · [climate](#climate) (2) · [climate-tech](#climate-tech) (1) · [clock-skew](#clock-skew) (2) · [clock-synchronization](#clock-synchronization) (1) · [cloud](#cloud) (3) · [cloud-agents](#cloud-agents) (5) · [cloud-cost](#cloud-cost) (3) · [cloud-infrastructure](#cloud-infrastructure) (4) · [cloud-run](#cloud-run) (4) · [cloud-security](#cloud-security) (1) · [cloudflare](#cloudflare) (2) · [cloudflare-workers](#cloudflare-workers) (11) · [clustering](#clustering) (4) · [cms](#cms) (1) · [coaching](#coaching) (4) · [cockroachdb](#cockroachdb) (3) · [code-agents](#code-agents) (1) · [code-completion](#code-completion) (1) · [code-coverage](#code-coverage) (1) · [code-editors](#code-editors) (1) · [code-formatting](#code-formatting) (2) · [code-generation](#code-generation) (4) · [code-health](#code-health) (7) · [code-injection](#code-injection) (4) · [code-models](#code-models) (3) · [code-ownership](#code-ownership) (1) · [code-quality](#code-quality) (21) · [code-review](#code-review) (91) · [code-search](#code-search) (3) · [codemods](#codemods) (4) · [codex](#codex) (46) · [coding-agents](#coding-agents) (292) · [coding-challenge](#coding-challenge) (8) · [coding-challenges](#coding-challenges) (2) · [coding-interview](#coding-interview) (4) · [coding-interviews](#coding-interviews) (15) · [cognitive-science](#cognitive-science) (2) · [cold-start](#cold-start) (9) · [collab-summit](#collab-summit) (1) · [collaboration](#collaboration) (7) · [collaboration-summit](#collaboration-summit) (1) · [collaborative-editing](#collaborative-editing) (2) · [columnar](#columnar) (1) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (8) · [communication](#communication) (37) · [community-digest](#community-digest) (27) · [compaction](#compaction) (3) · [company-culture](#company-culture) (5) · [compare-and-swap](#compare-and-swap) (2) · [compensation](#compensation) (3) · [competition](#competition) (1) · [compilers](#compilers) (11) · [complexity](#complexity) (1) · [compliance](#compliance) (8) · [component-libraries](#component-libraries) (1) · [composition](#composition) (1) · [compound-engineering](#compound-engineering) (2) · [compounding](#compounding) (6) · [compression](#compression) (3) · [compromise](#compromise) (1) · [compute](#compute) (1) · [computer-architecture](#computer-architecture) (1) · [computer-use](#computer-use) (17) · [computer-use-agents](#computer-use-agents) (3) · [computer-vision](#computer-vision) (6) · [concentration-risk](#concentration-risk) (2) · [concurrency](#concurrency) (27) · [concurrency-control](#concurrency-control) (1) · [conference-talks](#conference-talks) (4) · [confidence](#confidence) (16) · [confidential-ai](#confidential-ai) (2) · [config-changes](#config-changes) (1) · [config-driven](#config-driven) (1) · [configuration](#configuration) (1) · [confirmation-bias](#confirmation-bias) (1) · [conflict](#conflict) (2) · [conflict-resolution](#conflict-resolution) (7) · [connection](#connection) (2) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (8) · [consciousness](#consciousness) (2) · [consensus](#consensus) (10) · [consent](#consent) (1) · [consistency](#consistency) (27) · [consistent-hashing](#consistent-hashing) (10) · [constraints](#constraints) (1) · [consumer](#consumer) (5) · [consumer-ai](#consumer-ai) (4) · [consumer-brands](#consumer-brands) (1) · [consumer-credit](#consumer-credit) (1) · [consumer-groups](#consumer-groups) (5) · [consumer-lag](#consumer-lag) (2) · [consumer-protection](#consumer-protection) (2) · [consumer-tech](#consumer-tech) (8) · [containerd](#containerd) (2) · [containers](#containers) (7) · [context-compaction](#context-compaction) (6) · [context-engineering](#context-engineering) (124) · [context-management](#context-management) (8) · [context-switching](#context-switching) (2) · [context-window](#context-window) (22) · [continual-learning](#continual-learning) (1) · [continuous-batching](#continuous-batching) (6) · [continuous-delivery](#continuous-delivery) (2) · [contract-testing](#contract-testing) (2) · [contracting](#contracting) (1) · [contracts](#contracts) (2) · [contrarian-investing](#contrarian-investing) (1) · [contrastive-learning](#contrastive-learning) (1) · [control-loops](#control-loops) (2) · [control-plane](#control-plane) (5) · [conversation](#conversation) (1) · [conways-law](#conways-law) (4) · [cookies](#cookies) (1) · [coordination](#coordination) (4) · [corepack](#corepack) (6) · [corporate-governance](#corporate-governance) (2) · [corporate-politics](#corporate-politics) (1) · [cors](#cors) (1) · [cost](#cost) (2) · [cost-optimization](#cost-optimization) (19) · [cost-tracking](#cost-tracking) (2) · [count-min-sketch](#count-min-sketch) (1) · [coupling](#coupling) (1) · [course](#course) (9) · [cpp](#cpp) (4) · [cpu](#cpu) (3) · [cpu-cache](#cpu-cache) (2) · [cqrs](#cqrs) (7) · [craft](#craft) (1) · [craftsmanship](#craftsmanship) (1) · [crash-recovery](#crash-recovery) (2) · [crdt](#crdt) (7) · [creativity](#creativity) (21) · [creator-business](#creator-business) (8) · [creator-economy](#creator-economy) (10) · [credit](#credit) (1) · [credit-cards](#credit-cards) (1) · [crewai](#crewai) (12) · [crisis-management](#crisis-management) (1) · [critical-thinking](#critical-thinking) (6) · [cron](#cron) (4) · [cross-cutting-concerns](#cross-cutting-concerns) (1) · [cross-validation](#cross-validation) (2) · [crud](#crud) (1) · [crypto](#crypto) (5) · [crypto-agility](#crypto-agility) (1) · [cryptography](#cryptography) (10) · [csharp](#csharp) (1) · [csp](#csp) (2) · [csrf](#csrf) (3) · [css](#css) (8) · [cto](#cto) (4) · [cuda](#cuda) (8) · [culture](#culture) (3) · [curiosity](#curiosity) (1) · [cursor](#cursor) (17) · [custom-instructions](#custom-instructions) (1) · [custom-software](#custom-software) (1) · [customer-discovery](#customer-discovery) (1) · [customer-facing-agents](#customer-facing-agents) (2) · [customer-facing-engineering](#customer-facing-engineering) (1) · [customer-feedback](#customer-feedback) (1) · [customer-support](#customer-support) (3) · [cvss](#cvss) (1) · [cybercrime](#cybercrime) (1) · [cybersecurity](#cybersecurity) (2) · [dark-patterns](#dark-patterns) (1) · [data-agents](#data-agents) (1) · [data-analysis](#data-analysis) (3) · [data-breach](#data-breach) (1) · [data-centers](#data-centers) (24) · [data-cleaning](#data-cleaning) (1) · [data-contracts](#data-contracts) (2) · [data-deletion](#data-deletion) (1) · [data-engineering](#data-engineering) (7) · [data-enrichment](#data-enrichment) (1) · [data-exfiltration](#data-exfiltration) (3) · [data-fetching](#data-fetching) (1) · [data-generation](#data-generation) (1) · [data-leakage](#data-leakage) (5) · [data-lifecycle](#data-lifecycle) (1) · [data-locality](#data-locality) (1) · [data-loss](#data-loss) (1) · [data-migration](#data-migration) (1) · [data-modeling](#data-modeling) (11) · [data-modelling](#data-modelling) (2) · [data-pipelines](#data-pipelines) (13) · [data-platform](#data-platform) (1) · [data-privacy](#data-privacy) (11) · [data-processing](#data-processing) (1) · [data-quality](#data-quality) (3) · [data-residency](#data-residency) (2) · [data-retention](#data-retention) (1) · [data-sovereignty](#data-sovereignty) (2) · [data-structures](#data-structures) (15) · [data-teams](#data-teams) (1) · [data-validation](#data-validation) (7) · [data-versioning](#data-versioning) (1) · [data-visualization](#data-visualization) (4) · [database-internals](#database-internals) (2) · [database-selection](#database-selection) (2) · [databases](#databases) (12) · [dataloader](#dataloader) (1) · [dates](#dates) (2) · [dates-and-time](#dates-and-time) (2) · [dating](#dating) (30) · [dating-apps](#dating-apps) (6) · [ddd](#ddd) (2) · [dead-letter-queue](#dead-letter-queue) (2) · [deadlocks](#deadlocks) (1) · [debezium](#debezium) (2) · [debt-financing](#debt-financing) (1) · [debugging](#debugging) (28) · [decision-making](#decision-making) (50) · [decision-models](#decision-models) (13) · [decision-records](#decision-records) (1) · [decision-trees](#decision-trees) (3) · [declarative-configuration](#declarative-configuration) (1) · [decoding](#decoding) (4) · [deduplication](#deduplication) (5) · [deep-learning](#deep-learning) (4) · [deep-research](#deep-research) (3) · [deep-tech](#deep-tech) (8) · [deep-understanding](#deep-understanding) (1) · [deep-work](#deep-work) (1) · [deepeval](#deepeval) (1) · [deepmind](#deepmind) (1) · [deepseek](#deepseek) (11) · [defamation-law](#defamation-law) (1) · [defense-tech](#defense-tech) (3) · [defensibility](#defensibility) (2) · [definition-of-done](#definition-of-done) (1) · [delegation](#delegation) (6) · [deliberate-practice](#deliberate-practice) (11) · [delivery](#delivery) (1) · [delivery-pipeline](#delivery-pipeline) (1) · [delivery-semantics](#delivery-semantics) (3) · [democracy](#democracy) (1) · [demographics](#demographics) (1) · [deno](#deno) (52) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (7) · [dependency-bloat](#dependency-bloat) (2) · [dependency-graphs](#dependency-graphs) (2) · [dependency-management](#dependency-management) (7) · [dependency-upgrades](#dependency-upgrades) (1) · [deployment](#deployment) (3) · [deployment-strategies](#deployment-strategies) (3) · [deployments](#deployments) (9) · [deprecations](#deprecations) (1) · [deserialization](#deserialization) (3) · [design](#design) (6) · [design-docs](#design-docs) (1) · [design-engineering](#design-engineering) (3) · [design-industry](#design-industry) (1) · [design-leadership](#design-leadership) (1) · [design-patterns](#design-patterns) (14) · [design-review](#design-review) (4) · [design-systems](#design-systems) (12) · [design-thinking](#design-thinking) (2) · [deskilling](#deskilling) (4) · [desktop-apps](#desktop-apps) (5) · [detection](#detection) (1) · [detection-engineering](#detection-engineering) (4) · [detection-rules](#detection-rules) (1) · [determinism](#determinism) (5) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [dev-community](#dev-community) (5) · [dev-digest](#dev-digest) (30) · [developer-experience](#developer-experience) (15) · [developer-hardware](#developer-hardware) (1) · [developer-platforms](#developer-platforms) (1) · [developer-productivity](#developer-productivity) (46) · [developer-survey](#developer-survey) (4) · [developer-tools](#developer-tools) (11) · [developer-wellbeing](#developer-wellbeing) (13) · [developer-workflow](#developer-workflow) (7) · [devin](#devin) (1) · [devops](#devops) (3) · [devsecops](#devsecops) (1) · [diagnosis](#diagnosis) (1) · [diagnostics](#diagnostics) (1) · [diagrams](#diagrams) (2) · [dichotomy-of-control](#dichotomy-of-control) (1) · [diffie-hellman](#diffie-hellman) (1) · [diffusion-llm](#diffusion-llm) (6) · [diffusion-models](#diffusion-models) (12) · [digest](#digest) (154) · [digital-habits](#digital-habits) (2) · [dimensionality-reduction](#dimensionality-reduction) (1) · [disaster-recovery](#disaster-recovery) (2) · [discipline](#discipline) (5) · [distillation](#distillation) (25) · [distributed-databases](#distributed-databases) (1) · [distributed-locks](#distributed-locks) (7) · [distributed-sql](#distributed-sql) (1) · [distributed-systems](#distributed-systems) (52) · [distributed-tracing](#distributed-tracing) (2) · [distributed-training](#distributed-training) (2) · [distributed-transactions](#distributed-transactions) (5) · [distribution](#distribution) (6) · [distributions](#distributions) (1) · [diversification](#diversification) (2) · [dividends](#dividends) (2) · [dns](#dns) (9) · [dnt](#dnt) (1) · [docker](#docker) (23) · [docker-compose](#docker-compose) (2) · [docker-desktop](#docker-desktop) (1) · [document-extraction](#document-extraction) (2) · [document-parsing](#document-parsing) (8) · [documentation](#documentation) (18) · [dogfooding](#dogfooding) (1) · [dollar-cost-averaging](#dollar-cost-averaging) (2) · [domain-expertise](#domain-expertise) (1) · [domain-modelling](#domain-modelling) (3) · [domain-models](#domain-models) (1) · [domain-specific-ai](#domain-specific-ai) (1) · [dora-metrics](#dora-metrics) (3) · [dotenv](#dotenv) (2) · [dotnet](#dotnet) (8) · [double-descent](#double-descent) (1) · [double-machine-learning](#double-machine-learning) (1) · [downsampling](#downsampling) (1) · [dpo](#dpo) (6) · [dqn](#dqn) (1) · [drift-detection](#drift-detection) (1) · [dropbox](#dropbox) (1) · [dsa](#dsa) (4) · [dspy](#dspy) (6) · [dual-publishing](#dual-publishing) (1) · [dual-write](#dual-write) (3) · [dual-writes](#dual-writes) (2) · [duckdb](#duckdb) (3) · [durability](#durability) (5) · [durable-execution](#durable-execution) (14) · [durable-objects](#durable-objects) (1) · [dynamic-programming](#dynamic-programming) (3) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [early-stopping](#early-stopping) (1) · [ecma](#ecma) (1) · [ecmascript](#ecmascript) (5) · [ecmascript-2021](#ecmascript-2021) (4) · [ecmascript-2022](#ecmascript-2022) (2) · [ecmascript-proposals](#ecmascript-proposals) (8) · [ecmascript-spec](#ecmascript-spec) (1) · [economic-moats](#economic-moats) (1) · [economics](#economics) (6) · [ecs-fargate](#ecs-fargate) (1) · [edge-ai](#edge-ai) (4) · [edge-computing](#edge-computing) (7) · [edtech](#edtech) (2) · [education](#education) (4) · [ego](#ego) (1) · [elasticsearch](#elasticsearch) (2) · [electron](#electron) (17) · [elevenlabs](#elevenlabs) (1) · [embeddings](#embeddings) (43) · [emerging-markets](#emerging-markets) (2) · [emotional-control](#emotional-control) (1) · [emotional-intelligence](#emotional-intelligence) (7) · [emotional-regulation](#emotional-regulation) (1) · [emotional-stability](#emotional-stability) (1) · [emotions](#emotions) (2) · [employee-ownership](#employee-ownership) (1) · [encryption](#encryption) (4) · [end-of-life](#end-of-life) (2) · [energy](#energy) (24) · [energy-transition](#energy-transition) (1) · [engine-internals](#engine-internals) (1) · [engineering-culture](#engineering-culture) (42) · [engineering-identity](#engineering-identity) (2) · [engineering-leadership](#engineering-leadership) (64) · [engineering-management](#engineering-management) (77) · [engineering-metrics](#engineering-metrics) (5) · [engineering-practices](#engineering-practices) (5) · [engineering-productivity](#engineering-productivity) (2) · [engineering-teams](#engineering-teams) (2) · [enterprise-ai](#enterprise-ai) (9) · [enterprise-sales](#enterprise-sales) (1) · [entrepreneurship](#entrepreneurship) (4) · [environment-variables](#environment-variables) (2) · [envoy](#envoy) (1) · [envy](#envy) (1) · [eol](#eol) (1) · [eol-cve](#eol-cve) (1) · [equity](#equity) (2) · [equity-compensation](#equity-compensation) (1) · [erlang](#erlang) (1) · [error-analysis](#error-analysis) (4) · [error-handling](#error-handling) (17) · [error-tracking](#error-tracking) (1) · [es-modules](#es-modules) (30) · [es2020](#es2020) (2) · [esbuild](#esbuild) (4) · [eslint](#eslint) (22) · [esm](#esm) (26) · [esnext-news](#esnext-news) (143) · [estimation](#estimation) (6) · [etcd](#etcd) (6) · [etfs](#etfs) (2) · [etiquette](#etiquette) (1) · [ev-market](#ev-market) (1) · [eval-design](#eval-design) (1) · [evals](#evals) (92) · [evaluation](#evaluation) (15) · [evaluation-metrics](#evaluation-metrics) (1) · [evaluation-rubrics](#evaluation-rubrics) (2) · [event-driven](#event-driven) (15) · [event-loop](#event-loop) (11) · [event-sourcing](#event-sourcing) (6) · [event-streaming](#event-streaming) (2) · [eventual-consistency](#eventual-consistency) (12) · [evolution](#evolution) (2) · [evolutionary-psychology](#evolutionary-psychology) (1) · [exactly-once](#exactly-once) (5) · [excellence](#excellence) (1) · [expand-contract](#expand-contract) (4) · [experiment-tracking](#experiment-tracking) (2) · [experimentation](#experimentation) (4) · [explainability](#explainability) (3) · [explicit-resource-management](#explicit-resource-management) (4) · [exploration-exploitation](#exploration-exploitation) (1) · [explore-expand-extract](#explore-expand-extract) (2) · [exposure-management](#exposure-management) (1) · [express](#express) (24) · [extreme-programming](#extreme-programming) (3) · [failed-projects](#failed-projects) (1) · [failover](#failover) (1) · [failure](#failure) (1) · [failure-detection](#failure-detection) (3) · [fairfax](#fairfax) (1) · [faith](#faith) (1) · [falkordb](#falkordb) (2) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (4) · [family](#family) (2) · [fan-out](#fan-out) (4) · [fanout](#fanout) (1) · [fastify](#fastify) (15) · [fault-injection](#fault-injection) (3) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (9) · [fear](#fear) (2) · [feature-engineering](#feature-engineering) (2) · [feature-flags](#feature-flags) (13) · [feature-importance](#feature-importance) (1) · [feature-store](#feature-store) (4) · [federated-learning](#federated-learning) (1) · [federated-query](#federated-query) (1) · [federation](#federation) (2) · [feed-design](#feed-design) (1) · [feedback](#feedback) (8) · [feedback-loops](#feedback-loops) (6) · [fencing-tokens](#fencing-tokens) (6) · [fetch](#fetch) (8) · [fetch-api](#fetch-api) (4) · [few-shot](#few-shot) (3) · [ffi](#ffi) (3) · [file-integrity-monitoring](#file-integrity-monitoring) (1) · [file-io](#file-io) (2) · [file-system](#file-system) (2) · [file-uploads](#file-uploads) (1) · [filesystems](#filesystems) (1) · [financial-history](#financial-history) (2) · [fine-tuning](#fine-tuning) (49) · [finops](#finops) (3) · [fintech](#fintech) (27) · [firebase](#firebase) (2) · [firecracker](#firecracker) (2) · [firestore](#firestore) (2) · [firewall](#firewall) (1) · [firewalls](#firewalls) (1) · [fitness](#fitness) (1) · [flash-attention](#flash-attention) (3) · [flink](#flink) (1) · [floating-point](#floating-point) (4) · [flourishing](#flourishing) (1) · [flow](#flow) (3) · [flow-control](#flow-control) (2) · [flow-metrics](#flow-metrics) (1) · [focus](#focus) (5) · [force-multiplier](#force-multiplier) (2) · [forecasting](#forecasting) (4) · [formal-methods](#formal-methods) (4) · [formal-verification](#formal-verification) (11) · [forward-deployed-engineer](#forward-deployed-engineer) (3) · [forward-deployed-engineering](#forward-deployed-engineering) (7) · [foundation-models](#foundation-models) (2) · [founder-lessons](#founder-lessons) (1) · [founder-stories](#founder-stories) (1) · [founders](#founders) (22) · [framework](#framework) (1) · [frameworks](#frameworks) (4) · [fraud-detection](#fraud-detection) (1) · [free-cash-flow](#free-cash-flow) (6) · [freelancing](#freelancing) (1) · [friendship](#friendship) (1) · [frontend](#frontend) (12) · [frontend-frameworks](#frontend-frameworks) (5) · [frontend-system-design](#frontend-system-design) (1) · [frontend-tooling](#frontend-tooling) (1) · [frontier-models](#frontier-models) (5) · [frontier-tech](#frontier-tech) (1) · [full-stack-frameworks](#full-stack-frameworks) (1) · [full-text-search](#full-text-search) (2) · [function-approximation](#function-approximation) (1) · [functional-programming](#functional-programming) (4) · [fundamentals](#fundamentals) (3) · [funding](#funding) (3) · [fundraising](#fundraising) (14) · [fusion](#fusion) (1) · [future-of-software-engineering](#future-of-software-engineering) (2) · [future-of-work](#future-of-work) (12) · [fuzz-testing](#fuzz-testing) (1) · [fuzzing](#fuzzing) (2) · [gadgets](#gadgets) (2) · [gambling](#gambling) (1) · [game-development](#game-development) (22) · [gang-of-four](#gang-of-four) (1) · [garbage-collection](#garbage-collection) (8) · [gemini](#gemini) (25) · [gemini-cli](#gemini-cli) (1) · [gemma](#gemma) (3) · [gen-z](#gen-z) (2) · [genai-system-design](#genai-system-design) (2) · [gender-gap](#gender-gap) (2) · [generalist-models](#generalist-models) (1) · [generalists](#generalists) (6) · [generative-ai](#generative-ai) (5) · [generative-media](#generative-media) (1) · [generative-models](#generative-models) (1) · [generative-ui](#generative-ui) (7) · [geopolitics](#geopolitics) (19) · [geothermal](#geothermal) (2) · [gepa](#gepa) (2) · [germany](#germany) (16) · [gguf](#gguf) (3) · [gini-impurity](#gini-impurity) (1) · [git](#git) (27) · [git-hooks](#git-hooks) (4) · [git-worktrees](#git-worktrees) (4) · [github](#github) (3) · [github-actions](#github-actions) (16) · [github-copilot](#github-copilot) (15) · [gitops](#gitops) (2) · [global-expansion](#global-expansion) (1) · [global-markets](#global-markets) (1) · [go](#go) (2) · [go-to-market](#go-to-market) (5) · [goal-setting](#goal-setting) (2) · [godot](#godot) (1) · [golang](#golang) (1) · [golden-set](#golden-set) (1) · [golden-signals](#golden-signals) (1) · [golden-test-set](#golden-test-set) (1) · [goodharts-law](#goodharts-law) (2) · [google](#google) (7) · [google-adk](#google-adk) (4) · [google-cloud](#google-cloud) (11) · [google-io](#google-io) (1) · [google-sheets](#google-sheets) (1) · [google-workspace](#google-workspace) (2) · [gossip](#gossip) (4) · [gossip-protocol](#gossip-protocol) (1) · [governance](#governance) (13) · [gpt](#gpt) (2) · [gpt-5](#gpt-5) (2) · [gpt-5-6](#gpt-5-6) (1) · [gpu](#gpu) (56) · [gpu-memory](#gpu-memory) (6) · [gpus](#gpus) (4) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (2) · [gradient-descent](#gradient-descent) (2) · [graph-data](#graph-data) (2) · [graph-database](#graph-database) (3) · [graph-rag](#graph-rag) (7) · [graphql](#graphql) (28) · [graphql-federation](#graphql-federation) (7) · [graphrag](#graphrag) (11) · [graphs](#graphs) (2) · [greenwashing](#greenwashing) (1) · [grounding](#grounding) (8) · [growth](#growth) (5) · [grpc](#grpc) (14) · [grpo](#grpo) (21) · [gtm](#gtm) (2) · [guardrails](#guardrails) (32) · [guilt](#guilt) (1) · [gvisor](#gvisor) (2) · [habits](#habits) (39) · [hallucination](#hallucination) (7) · [hallucinations](#hallucinations) (8) · [hapi](#hapi) (2) · [happiness](#happiness) (2) · [hardware](#hardware) (12) · [harness-engineering](#harness-engineering) (3) · [hash-maps](#hash-maps) (1) · [hashing](#hashing) (3) · [hasura](#hasura) (1) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (2) · [headless-cms](#headless-cms) (1) · [headless-mode](#headless-mode) (1) · [health](#health) (12) · [health-checks](#health-checks) (4) · [healthcare](#healthcare) (5) · [heaps](#heaps) (1) · [heartbeats](#heartbeats) (6) · [hedge-funds](#hedge-funds) (1) · [hermes-agent](#hermes-agent) (4) · [heroku](#heroku) (2) · [high-agency](#high-agency) (3) · [high-availability](#high-availability) (2) · [hiring](#hiring) (43) · [history](#history) (5) · [hmac](#hmac) (2) · [hnsw](#hnsw) (9) · [holding-companies](#holding-companies) (2) · [hono](#hono) (3) · [hooks](#hooks) (7) · [horizontal-scaling](#horizontal-scaling) (1) · [hot-keys](#hot-keys) (4) · [hot-module-replacement](#hot-module-replacement) (1) · [housing](#housing) (1) · [how-i-ai](#how-i-ai) (1) · [html-slides](#html-slides) (1) · [htmx](#htmx) (2) · [http](#http) (8) · [http-402](#http-402) (1) · [http-caching](#http-caching) (5) · [http-client](#http-client) (2) · [http-clients](#http-clients) (7) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (3) · [http3](#http3) (5) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (25) · [humor](#humor) (1) · [hybrid-search](#hybrid-search) (17) · [hypergamy](#hypergamy) (1) · [hypergrowth](#hypergrowth) (1) · [hypervisors](#hypervisors) (2) · [iam](#iam) (1) · [ic-vs-manager](#ic-vs-manager) (2) · [id-generation](#id-generation) (2) · [idea-generation](#idea-generation) (1) · [idempotency](#idempotency) (67) · [identity](#identity) (6) · [identity-security](#identity-security) (2) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (9) · [image-processing](#image-processing) (5) · [immer](#immer) (1) · [immutability](#immutability) (1) · [implementation-prompts](#implementation-prompts) (1) · [import-assertions](#import-assertions) (3) · [import-attributes](#import-attributes) (1) · [import-maps](#import-maps) (12) · [inbox-pattern](#inbox-pattern) (1) · [incentive-alignment](#incentive-alignment) (1) · [incentives](#incentives) (11) · [incident-management](#incident-management) (2) · [incident-response](#incident-response) (33) · [incidents](#incidents) (10) · [independent-business](#independent-business) (1) · [index-freshness](#index-freshness) (1) · [index-funds](#index-funds) (1) · [indexeddb](#indexeddb) (1) · [indexing](#indexing) (11) · [indie-hacking](#indie-hacking) (2) · [industrial-policy](#industrial-policy) (1) · [industry-trends](#industry-trends) (2) · [inequality](#inequality) (4) · [inference](#inference) (52) · [inference-cost](#inference-cost) (5) · [inference-economics](#inference-economics) (4) · [inference-latency](#inference-latency) (8) · [inference-optimization](#inference-optimization) (7) · [inference-security](#inference-security) (1) · [inference-serving](#inference-serving) (19) · [inference-speed](#inference-speed) (1) · [inference-time-scaling](#inference-time-scaling) (1) · [influence](#influence) (18) · [information-theory](#information-theory) (1) · [infostealers](#infostealers) (1) · [infrastructure](#infrastructure) (5) · [infrastructure-as-code](#infrastructure-as-code) (4) · [ingress](#ingress) (1) · [initialization](#initialization) (1) · [innovation](#innovation) (3) · [innovators-dilemma](#innovators-dilemma) (1) · [instruction-files](#instruction-files) (1) · [instruction-tuning](#instruction-tuning) (2) · [insurance](#insurance) (2) · [insurance-float](#insurance-float) (1) · [integration-testing](#integration-testing) (4) · [integrity](#integrity) (1) · [interactive-queries](#interactive-queries) (4) · [internal-tools](#internal-tools) (4) · [interpretability](#interpretability) (3) · [interracial-dating](#interracial-dating) (2) · [interview](#interview) (4) · [interview-prep](#interview-prep) (128) · [interviewing](#interviewing) (5) · [interviews](#interviews) (24) · [intimacy](#intimacy) (1) · [intl](#intl) (4) · [intrusion-detection](#intrusion-detection) (1) · [invariants](#invariants) (1) · [inventory](#inventory) (1) · [investing](#investing) (1) · [investor-profiles](#investor-profiles) (1) · [investor-psychology](#investor-psychology) (1) · [ipc](#ipc) (3) · [ipo](#ipo) (13) · [ipv6](#ipv6) (4) · [isolation](#isolation) (1) · [isolation-anomalies](#isolation-anomalies) (1) · [isolation-levels](#isolation-levels) (4) · [iterator-helpers](#iterator-helpers) (1) · [iterators](#iterators) (1) · [jailbreaks](#jailbreaks) (1) · [japan](#japan) (1) · [java](#java) (9) · [java-interop](#java-interop) (1) · [javascript](#javascript) (142) · [javascript-ecosystem](#javascript-ecosystem) (8) · [javascript-engines](#javascript-engines) (4) · [javascript-history](#javascript-history) (3) · [javascript-language](#javascript-language) (1) · [javascript-runtimes](#javascript-runtimes) (4) · [javascript-trademark](#javascript-trademark) (2) · [javascript-weekly](#javascript-weekly) (17) · [jest](#jest) (2) · [jevons-paradox](#jevons-paradox) (3) · [jit](#jit) (1) · [jitter](#jitter) (5) · [jmx](#jmx) (1) · [job-market](#job-market) (11) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (12) · [job-scheduler](#job-scheduler) (3) · [job-scheduling](#job-scheduling) (4) · [job-search](#job-search) (9) · [job-security](#job-security) (2) · [jobs](#jobs) (2) · [jobs-to-be-done](#jobs-to-be-done) (1) · [journalism](#journalism) (2) · [jq](#jq) (1) · [jquery](#jquery) (1) · [json](#json) (3) · [json-modules](#json-modules) (1) · [json-rpc](#json-rpc) (5) · [json-schema](#json-schema) (2) · [jsr](#jsr) (1) · [jsx](#jsx) (1) · [junior-developers](#junior-developers) (13) · [junior-engineers](#junior-engineers) (11) · [jvm](#jvm) (4) · [jwt](#jwt) (15) · [kafka](#kafka) (66) · [kafka-connect](#kafka-connect) (6) · [kafka-streams](#kafka-streams) (9) · [kent-beck](#kent-beck) (1) · [kernel-fusion](#kernel-fusion) (1) · [key-exchange](#key-exchange) (1) · [key-management](#key-management) (2) · [key-value](#key-value) (1) · [key-value-store](#key-value-store) (3) · [kl-divergence](#kl-divergence) (2) · [knowledge-base](#knowledge-base) (5) · [knowledge-distillation](#knowledge-distillation) (4) · [knowledge-graph](#knowledge-graph) (5) · [knowledge-graphs](#knowledge-graphs) (31) · [knowledge-management](#knowledge-management) (19) · [knowledge-sharing](#knowledge-sharing) (4) · [koa](#koa) (1) · [kotlin-multiplatform](#kotlin-multiplatform) (1) · [kubernetes](#kubernetes) (49) · [kubernetes-security](#kubernetes-security) (3) · [kv-cache](#kv-cache) (84) · [kyc](#kyc) (1) · [kyc-aml](#kyc-aml) (3) · [lab-automation](#lab-automation) (1) · [labor-market](#labor-market) (11) · [labour-market](#labour-market) (2) · [lakehouse](#lakehouse) (1) · [lambda](#lambda) (1) · [lamport-timestamps](#lamport-timestamps) (1) · [langchain](#langchain) (5) · [langchain4j](#langchain4j) (1) · [langgraph](#langgraph) (14) · [langsmith](#langsmith) (1) · [language-design](#language-design) (2) · [language-fundamentals](#language-fundamentals) (1) · [latency](#latency) (35) · [latent-reasoning](#latent-reasoning) (1) · [latent-space](#latent-space) (1) · [layered-architecture](#layered-architecture) (2) · [layoffs](#layoffs) (25) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (8) · [leaderboards](#leaderboards) (1) · [leadership](#leadership) (75) · [lean](#lean) (3) · [lean-startup](#lean-startup) (1) · [learning](#learning) (33) · [learning-curves](#learning-curves) (3) · [learning-habits](#learning-habits) (1) · [leases](#leases) (6) · [least-privilege](#least-privilege) (10) · [legacy-code](#legacy-code) (4) · [legacy-migration](#legacy-migration) (7) · [legal-ai](#legal-ai) (4) · [lending](#lending) (1) · [lerna](#lerna) (2) · [leveling](#leveling) (3) · [leverage](#leverage) (5) · [linear-regression](#linear-regression) (1) · [linearizability](#linearizability) (1) · [linting](#linting) (8) · [linux](#linux) (15) · [linux-kernel](#linux-kernel) (3) · [listening](#listening) (2) · [livekit](#livekit) (1) · [livestream](#livestream) (1) · [llamaindex](#llamaindex) (1) · [llm](#llm) (19) · [llm-api](#llm-api) (1) · [llm-apis](#llm-apis) (5) · [llm-architecture](#llm-architecture) (7) · [llm-as-judge](#llm-as-judge) (48) · [llm-basics](#llm-basics) (2) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (47) · [llm-costs](#llm-costs) (2) · [llm-distillation](#llm-distillation) (1) · [llm-enrichment](#llm-enrichment) (2) · [llm-evals](#llm-evals) (12) · [llm-evaluation](#llm-evaluation) (6) · [llm-fundamentals](#llm-fundamentals) (15) · [llm-gateway](#llm-gateway) (9) · [llm-inference](#llm-inference) (65) · [llm-latency](#llm-latency) (2) · [llm-limitations](#llm-limitations) (1) · [llm-models](#llm-models) (4) · [llm-news](#llm-news) (3) · [llm-observability](#llm-observability) (7) · [llm-pipelines](#llm-pipelines) (1) · [llm-products](#llm-products) (1) · [llm-routing](#llm-routing) (25) · [llm-security](#llm-security) (7) · [llm-serving](#llm-serving) (15) · [llm-strategy](#llm-strategy) (1) · [llm-testing](#llm-testing) (4) · [llm-tools](#llm-tools) (1) · [llm-training](#llm-training) (27) · [llm-usage](#llm-usage) (1) · [llm-wiki](#llm-wiki) (1) · [llm-workflows](#llm-workflows) (1) · [llmops](#llmops) (5) · [load-balancing](#load-balancing) (27) · [load-shedding](#load-shedding) (7) · [load-testing](#load-testing) (6) · [lobbying](#lobbying) (1) · [local-ai](#local-ai) (2) · [local-dependencies](#local-dependencies) (1) · [local-llm](#local-llm) (19) · [local-llms](#local-llms) (27) · [localstorage](#localstorage) (1) · [locking](#locking) (3) · [lodash](#lodash) (1) · [log-analytics](#log-analytics) (1) · [log-processing](#log-processing) (1) · [logging](#logging) (16) · [logical-replication](#logical-replication) (1) · [logs](#logs) (1) · [long-context](#long-context) (18) · [long-polling](#long-polling) (3) · [long-running-agents](#long-running-agents) (5) · [long-term-investing](#long-term-investing) (5) · [long-term-thinking](#long-term-thinking) (1) · [longevity](#longevity) (4) · [lookahead-bias](#lookahead-bias) (1) · [loop-engineering](#loop-engineering) (4) · [looped-models](#looped-models) (4) · [lora](#lora) (17) · [loss-functions](#loss-functions) (2) · [lost-in-the-middle](#lost-in-the-middle) (1) · [lost-update](#lost-update) (1) · [low-code](#low-code) (2) · [low-latency](#low-latency) (2) · [low-level-design](#low-level-design) (4) · [lsm-tree](#lsm-tree) (5) · [lsm-trees](#lsm-trees) (2) · [lts](#lts) (5) · [lts-releases](#lts-releases) (2) · [lua](#lua) (1) · [m-and-a](#m-and-a) (2) · [machine-identities](#machine-identities) (1) · [machine-learning](#machine-learning) (4) · [machine-unlearning](#machine-unlearning) (1) · [macroeconomics](#macroeconomics) (8) · [maintainability](#maintainability) (1) · [maker-time](#maker-time) (1) · [malware](#malware) (10) · [mamba](#mamba) (1) · [managed-agents](#managed-agents) (2) · [managed-identity](#managed-identity) (1) · [management](#management) (7) · [management-styles](#management-styles) (1) · [managing-up](#managing-up) (3) · [manufacturing](#manufacturing) (2) · [markdown](#markdown) (2) · [market-crashes](#market-crashes) (1) · [market-history](#market-history) (1) · [market-map](#market-map) (1) · [market-review](#market-review) (1) · [marketing](#marketing) (3) · [marketplaces](#marketplaces) (1) · [markets](#markets) (12) · [markov-decision-process](#markov-decision-process) (1) · [masculinity](#masculinity) (1) · [mathematics](#mathematics) (1) · [matryoshka-embeddings](#matryoshka-embeddings) (1) · [mcp](#mcp) (197) · [mcp-apps](#mcp-apps) (4) · [mdn](#mdn) (4) · [meaning](#meaning) (10) · [media](#media) (10) · [meditation](#meditation) (1) · [meetings](#meetings) (3) · [membership](#membership) (1) · [memoization](#memoization) (1) · [memory](#memory) (6) · [memory-allocation](#memory-allocation) (1) · [memory-bandwidth](#memory-bandwidth) (10) · [memory-leaks](#memory-leaks) (8) · [memory-limits](#memory-limits) (1) · [memory-management](#memory-management) (3) · [memory-poisoning](#memory-poisoning) (1) · [memory-safety](#memory-safety) (2) · [mental-health](#mental-health) (3) · [mental-models](#mental-models) (3) · [mentoring](#mentoring) (15) · [message-brokers](#message-brokers) (1) · [message-queues](#message-queues) (14) · [messaging](#messaging) (1) · [messaging-queues](#messaging-queues) (1) · [meta](#meta) (5) · [meta-learners](#meta-learners) (1) · [metrics](#metrics) (15) · [metrics-cardinality](#metrics-cardinality) (1) · [mfa](#mfa) (2) · [micro-frontends](#micro-frontends) (1) · [microcaps](#microcaps) (1) · [micropayments](#micropayments) (1) · [microservices](#microservices) (30) · [microsoft-fabric](#microsoft-fabric) (1) · [microvms](#microvms) (3) · [middle-management](#middle-management) (3) · [migration](#migration) (13) · [migrations](#migrations) (16) · [milvus](#milvus) (1) · [mindfulness](#mindfulness) (1) · [mindset](#mindset) (41) · [minification](#minification) (1) · [mission-driven](#mission-driven) (1) · [mitre-attack](#mitre-attack) (1) · [mixture-of-agents](#mixture-of-agents) (2) · [mixture-of-experts](#mixture-of-experts) (32) · [ml-basics](#ml-basics) (7) · [ml-fundamentals](#ml-fundamentals) (2) · [ml-inference](#ml-inference) (1) · [ml-pipelines](#ml-pipelines) (1) · [ml-platform](#ml-platform) (2) · [ml-system-design](#ml-system-design) (1) · [mlops](#mlops) (9) · [moats](#moats) (8) · [mobile](#mobile) (8) · [mobile-apps](#mobile-apps) (1) · [mock-timers](#mock-timers) (1) · [mode-collapse](#mode-collapse) (1) · [model-architecture](#model-architecture) (12) · [model-collapse](#model-collapse) (1) · [model-comparison](#model-comparison) (15) · [model-compression](#model-compression) (2) · [model-deployment](#model-deployment) (3) · [model-distillation](#model-distillation) (3) · [model-evaluation](#model-evaluation) (11) · [model-merging](#model-merging) (1) · [model-migration](#model-migration) (3) · [model-parallelism](#model-parallelism) (2) · [model-provenance](#model-provenance) (1) · [model-releases](#model-releases) (8) · [model-review](#model-review) (1) · [model-routing](#model-routing) (33) · [model-selection](#model-selection) (27) · [model-serving](#model-serving) (5) · [model-weights](#model-weights) (1) · [models](#models) (1) · [modern-nodejs](#modern-nodejs) (1) · [modular-architecture](#modular-architecture) (1) · [modular-monolith](#modular-monolith) (8) · [modularity](#modularity) (2) · [module-hooks](#module-hooks) (1) · [module-resolution](#module-resolution) (1) · [monetization](#monetization) (1) · [money](#money) (1) · [mongodb](#mongodb) (9) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (8) · [monolith](#monolith) (9) · [monolith-decomposition](#monolith-decomposition) (1) · [monorepo](#monorepo) (8) · [monorepo-tooling](#monorepo-tooling) (1) · [monorepos](#monorepos) (6) · [moores-law](#moores-law) (1) · [motivation](#motivation) (9) · [mtls](#mtls) (1) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (66) · [multi-armed-bandits](#multi-armed-bandits) (1) · [multi-hop-reasoning](#multi-hop-reasoning) (1) · [multi-model](#multi-model) (2) · [multi-party-computation](#multi-party-computation) (1) · [multi-region](#multi-region) (1) · [multi-tenancy](#multi-tenancy) (12) · [multimodal](#multimodal) (22) · [multiplier](#multiplier) (4) · [multiprocessing](#multiprocessing) (1) · [multithreading](#multithreading) (1) · [music](#music) (1) · [music-generation](#music-generation) (2) · [mvcc](#mvcc) (6) · [mysql](#mysql) (9) · [n-plus-one](#n-plus-one) (4) · [n8n](#n8n) (6) · [namespaces](#namespaces) (2) · [nat64](#nat64) (1) · [native-addons](#native-addons) (7) · [native-modules](#native-modules) (1) · [neediness](#neediness) (1) · [negotiation](#negotiation) (3) · [neo-labs](#neo-labs) (1) · [neo4j](#neo4j) (1) · [neobanks](#neobanks) (2) · [neoclouds](#neoclouds) (1) · [nervous-system](#nervous-system) (2) · [nestjs](#nestjs) (7) · [network-security](#network-security) (1) · [networking](#networking) (29) · [neural-networks](#neural-networks) (4) · [neuroscience](#neuroscience) (3) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (4) · [newsletters](#newsletters) (2) · [next-token-prediction](#next-token-prediction) (3) · [nextjs](#nextjs) (11) · [nginx](#nginx) (4) · [no-code](#no-code) (1) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-24](#node-24) (1) · [node-builtins](#node-builtins) (1) · [node-compatibility](#node-compatibility) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-permissions](#node-permissions) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (3) · [node-releases](#node-releases) (6) · [node-security](#node-security) (1) · [node-test](#node-test) (1) · [node-test-runner](#node-test-runner) (3) · [node-weekly](#node-weekly) (295) · [nodebb](#nodebb) (1) · [nodeconf](#nodeconf) (1) · [nodejs](#nodejs) (20) · [nodejs-architecture](#nodejs-architecture) (1) · [nodejs-core](#nodejs-core) (2) · [nodejs-docs](#nodejs-docs) (1) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-internals](#nodejs-internals) (2) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-performance](#nodejs-performance) (2) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (158) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (2) · [notebooklm](#notebooklm) (6) · [notifications](#notifications) (3) · [npm](#npm) (111) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-packages](#npm-packages) (1) · [npm-provenance](#npm-provenance) (3) · [npm-query](#npm-query) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (4) · [npm-security](#npm-security) (25) · [npmx](#npmx) (1) · [ntp](#ntp) (1) · [nub](#nub) (1) · [nuclear](#nuclear) (1) · [nuclear-energy](#nuclear-energy) (1) · [numa](#numa) (3) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [nutrition](#nutrition) (1) · [nvidia](#nvidia) (7) · [nvm](#nvm) (1) · [oauth](#oauth) (13) · [object-detection](#object-detection) (2) · [object-lifetimes](#object-lifetimes) (1) · [object-oriented-design](#object-oriented-design) (2) · [object-storage](#object-storage) (11) · [observability](#observability) (55) · [obsidian](#obsidian) (1) · [ocaml](#ocaml) (1) · [ocean-economy](#ocean-economy) (1) · [oci](#oci) (1) · [ocr](#ocr) (7) · [office-automation](#office-automation) (1) · [offline-first](#offline-first) (3) · [oidc](#oidc) (3) · [oil-prices](#oil-prices) (1) · [okrs](#okrs) (1) · [olap](#olap) (1) · [ollama](#ollama) (5) · [on-call](#on-call) (3) · [on-device](#on-device) (1) · [on-device-ai](#on-device-ai) (10) · [onboarding](#onboarding) (5) · [oncall](#oncall) (1) · [one-on-ones](#one-on-ones) (1) · [online-dating](#online-dating) (2) · [onnx](#onnx) (3) · [oop](#oop) (3) · [open-banking](#open-banking) (1) · [open-mindedness](#open-mindedness) (1) · [open-models](#open-models) (31) · [open-source](#open-source) (54) · [open-source-ai](#open-source-ai) (1) · [open-source-contribution](#open-source-contribution) (1) · [open-source-debugging](#open-source-debugging) (1) · [open-source-funding](#open-source-funding) (2) · [open-source-maintenance](#open-source-maintenance) (2) · [open-source-security](#open-source-security) (1) · [open-source-tools](#open-source-tools) (2) · [open-weight-models](#open-weight-models) (28) · [open-weights](#open-weights) (24) · [openai](#openai) (22) · [openapi](#openapi) (4) · [openclaw](#openclaw) (30) · [opencode](#opencode) (2) · [openjs](#openjs) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (16) · [operational-transformation](#operational-transformation) (1) · [opinion](#opinion) (1) · [optimism](#optimism) (9) · [optimistic-concurrency](#optimistic-concurrency) (1) · [optimization](#optimization) (1) · [optionality](#optionality) (3) · [options-thinking](#options-thinking) (1) · [oracle-cloud](#oracle-cloud) (2) · [orbital-datacenters](#orbital-datacenters) (2) · [orchestration](#orchestration) (2) · [ordering](#ordering) (1) · [org-design](#org-design) (14) · [organisational-design](#organisational-design) (4) · [organizational-design](#organizational-design) (3) · [orm](#orm) (14) · [orms](#orms) (7) · [oss-sustainability](#oss-sustainability) (1) · [outages](#outages) (3) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (11) · [overengineering](#overengineering) (2) · [overfitting](#overfitting) (6) · [overthinking](#overthinking) (3) · [owasp](#owasp) (5) · [ownership](#ownership) (13) · [oxc](#oxc) (1) · [paas](#paas) (1) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (10) · [package-maps](#package-maps) (1) · [package-registries](#package-registries) (1) · [package-scripts](#package-scripts) (1) · [packaging](#packaging) (1) · [paged-attention](#paged-attention) (1) · [pagination](#pagination) (10) · [pair-programming](#pair-programming) (2) · [pandas](#pandas) (1) · [parallel-agents](#parallel-agents) (4) · [parallelism](#parallelism) (3) · [parcel](#parcel) (4) · [parenting](#parenting) (6) · [parlant](#parlant) (2) · [parsers](#parsers) (3) · [partial](#partial) (2) · [partial-results](#partial-results) (1) · [partitioning](#partitioning) (9) · [partnerships](#partnerships) (1) · [passive-investing](#passive-investing) (3) · [passkeys](#passkeys) (2) · [password-hashing](#password-hashing) (1) · [patching](#patching) (8) · [patterns](#patterns) (2) · [paxos](#paxos) (1) · [payments](#payments) (20) · [pdf-parsing](#pdf-parsing) (4) · [peer-to-peer](#peer-to-peer) (1) · [people-pleasing](#people-pleasing) (4) · [perfectionism](#perfectionism) (1) · [performance](#performance) (60) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (2) · [performance-reviews](#performance-reviews) (5) · [permission-model](#permission-model) (4) · [permissions](#permissions) (3) · [persisted-queries](#persisted-queries) (3) · [personal-agents](#personal-agents) (25) · [personal-assistant](#personal-assistant) (1) · [personal-finance](#personal-finance) (10) · [personal-knowledge](#personal-knowledge) (1) · [personal-os](#personal-os) (6) · [personal-software](#personal-software) (1) · [personalization](#personalization) (1) · [pgvector](#pgvector) (8) · [phaser](#phaser) (7) · [philosophy](#philosophy) (4) · [phishing](#phishing) (8) · [php](#php) (5) · [physical-ai](#physical-ai) (13) · [physics](#physics) (3) · [pii](#pii) (4) · [pipelines](#pipelines) (1) · [pivots](#pivots) (1) · [plan-mode](#plan-mode) (4) · [planning](#planning) (1) · [platform-engineering](#platform-engineering) (12) · [platform-strategy](#platform-strategy) (1) · [player-coach](#player-coach) (1) · [playwright](#playwright) (8) · [pnpm](#pnpm) (20) · [podcast](#podcast) (85) · [podcasts](#podcasts) (1) · [podman](#podman) (1) · [pods](#pods) (2) · [point-in-time-joins](#point-in-time-joins) (1) · [policy](#policy) (1) · [policy-as-code](#policy-as-code) (2) · [policy-gradients](#policy-gradients) (1) · [polling](#polling) (4) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (13) · [portfolio-construction](#portfolio-construction) (1) · [positional-encoding](#positional-encoding) (2) · [positioning](#positioning) (1) · [post-quantum](#post-quantum) (7) · [post-quantum-cryptography](#post-quantum-cryptography) (6) · [post-training](#post-training) (7) · [postgres](#postgres) (57) · [postgresql](#postgresql) (16) · [postman](#postman) (1) · [postmortems](#postmortems) (3) · [ppo](#ppo) (1) · [pragmatism](#pragmatism) (2) · [prd](#prd) (6) · [pre-training](#pre-training) (2) · [precision-recall](#precision-recall) (1) · [prediction](#prediction) (1) · [prefill-decode](#prefill-decode) (2) · [prefix-caching](#prefix-caching) (6) · [present-moment](#present-moment) (1) · [pretraining](#pretraining) (2) · [prettier](#prettier) (6) · [preview-environments](#preview-environments) (1) · [pricing](#pricing) (8) · [primary-keys](#primary-keys) (1) · [priorities](#priorities) (2) · [prioritization](#prioritization) (11) · [prisma](#prisma) (7) · [privacy](#privacy) (13) · [private-equity](#private-equity) (3) · [private-fields](#private-fields) (1) · [proactivity](#proactivity) (1) · [probability](#probability) (1) · [problem-solving](#problem-solving) (5) · [process-management](#process-management) (1) · [process-overhead](#process-overhead) (1) · [procrastination](#procrastination) (2) · [producer-tuning](#producer-tuning) (1) · [product-analytics](#product-analytics) (2) · [product-design](#product-design) (17) · [product-development](#product-development) (2) · [product-engineering](#product-engineering) (8) · [product-failures](#product-failures) (1) · [product-growth](#product-growth) (1) · [product-management](#product-management) (63) · [product-market-fit](#product-market-fit) (1) · [product-marketing](#product-marketing) (1) · [product-mindset](#product-mindset) (2) · [product-positioning](#product-positioning) (1) · [product-review](#product-review) (1) · [product-reviews](#product-reviews) (1) · [product-strategy](#product-strategy) (7) · [product-teams](#product-teams) (1) · [product-thinking](#product-thinking) (9) · [production-ai](#production-ai) (1) · [production-monitoring](#production-monitoring) (2) · [production-readiness](#production-readiness) (1) · [productivity](#productivity) (17) · [profiling](#profiling) (6) · [profitability](#profitability) (2) · [programming-languages](#programming-languages) (9) · [progressive-delivery](#progressive-delivery) (4) · [progressive-disclosure](#progressive-disclosure) (2) · [project-management](#project-management) (1) · [prometheus](#prometheus) (5) · [promises](#promises) (11) · [promotion](#promotion) (7) · [promotions](#promotions) (5) · [prompt-caching](#prompt-caching) (44) · [prompt-chaining](#prompt-chaining) (2) · [prompt-compression](#prompt-compression) (1) · [prompt-design](#prompt-design) (7) · [prompt-engineering](#prompt-engineering) (21) · [prompt-injection](#prompt-injection) (51) · [prompt-library](#prompt-library) (1) · [prompt-optimization](#prompt-optimization) (11) · [prompting](#prompting) (64) · [property-based-testing](#property-based-testing) (5) · [protestware](#protestware) (1) · [protobuf](#protobuf) (2) · [protocol-design](#protocol-design) (4) · [protocols](#protocols) (3) · [prototype-pollution](#prototype-pollution) (2) · [prototyping](#prototyping) (10) · [proxy](#proxy) (2) · [pruning](#pruning) (1) · [psychological-safety](#psychological-safety) (2) · [psychology](#psychology) (33) · [pub-sub](#pub-sub) (8) · [public-key-cryptography](#public-key-cryptography) (1) · [public-markets](#public-markets) (1) · [public-policy](#public-policy) (1) · [public-speaking](#public-speaking) (2) · [publishing](#publishing) (1) · [pull-requests](#pull-requests) (4) · [pulsar](#pulsar) (1) · [puppeteer](#puppeteer) (2) · [purchasing-power](#purchasing-power) (1) · [purescript](#purescript) (1) · [purpose](#purpose) (1) · [push-notifications](#push-notifications) (1) · [push-vs-pull](#push-vs-pull) (1) · [pydantic](#pydantic) (3) · [python](#python) (14) · [python-tooling](#python-tooling) (2) · [pytorch](#pytorch) (7) · [q-learning](#q-learning) (2) · [qlora](#qlora) (4) · [quality](#quality) (1) · [quality-gates](#quality-gates) (3) · [quality-investing](#quality-investing) (34) · [quantization](#quantization) (43) · [quantum-computing](#quantum-computing) (3) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (3) · [query-planner](#query-planner) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (2) · [queueing-theory](#queueing-theory) (3) · [queues](#queues) (8) · [quic](#quic) (6) · [quorum](#quorum) (7) · [quotas](#quotas) (2) · [qwen](#qwen) (1) · [rabbitmq](#rabbitmq) (5) · [race-conditions](#race-conditions) (3) · [raci](#raci) (1) · [raft](#raft) (5) · [rag](#rag) (117) · [rag-evaluation](#rag-evaluation) (1) · [raii](#raii) (1) · [ralph-loop](#ralph-loop) (1) · [random-forest](#random-forest) (1) · [random-forests](#random-forests) (1) · [ranking](#ranking) (3) · [ransomware](#ransomware) (16) · [rate-limiting](#rate-limiting) (30) · [rate-limits](#rate-limits) (3) · [rbac](#rbac) (2) · [rdma](#rdma) (1) · [react](#react) (16) · [react-native](#react-native) (4) · [react-pattern](#react-pattern) (2) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (6) · [read-your-writes](#read-your-writes) (3) · [readability](#readability) (1) · [reading](#reading) (1) · [real-time](#real-time) (11) · [realms](#realms) (1) · [realtime-systems](#realtime-systems) (1) · [reasoning](#reasoning) (6) · [reasoning-models](#reasoning-models) (13) · [reasoning-traces](#reasoning-traces) (1) · [rebalancing](#rebalancing) (6) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (12) · [reconciliation](#reconciliation) (6) · [recovery](#recovery) (1) · [recursion](#recursion) (1) · [recursive-self-improvement](#recursive-self-improvement) (3) · [red-teaming](#red-teaming) (3) · [redis](#redis) (28) · [redis-sorted-sets](#redis-sorted-sets) (1) · [redis-streams](#redis-streams) (1) · [redundancy](#redundancy) (1) · [refactoring](#refactoring) (9) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (7) · [regex-security](#regex-security) (1) · [regexp](#regexp) (1) · [region-selection](#region-selection) (1) · [regression](#regression) (1) · [regression-testing](#regression-testing) (4) · [regret](#regret) (1) · [regularization](#regularization) (1) · [regulated-industries](#regulated-industries) (2) · [regulation](#regulation) (13) · [reinforcement-learning](#reinforcement-learning) (65) · [rejection](#rejection) (3) · [relationships](#relationships) (27) · [release-engineering](#release-engineering) (2) · [release-lines](#release-lines) (1) · [release-notes](#release-notes) (9) · [release-process](#release-process) (1) · [release-schedule](#release-schedule) (3) · [releases](#releases) (2) · [relevance](#relevance) (1) · [reliability](#reliability) (20) · [remix](#remix) (2) · [remote-debugging](#remote-debugging) (1) · [remote-work](#remote-work) (5) · [replay-attacks](#replay-attacks) (1) · [replication](#replication) (33) · [replication-lag](#replication-lag) (3) · [replit](#replit) (4) · [representation-learning](#representation-learning) (1) · [reproducibility](#reproducibility) (1) · [reputation](#reputation) (1) · [require-esm](#require-esm) (3) · [requirements](#requirements) (3) · [reranking](#reranking) (9) · [research-culture](#research-culture) (1) · [research-papers](#research-papers) (17) · [research-workflow](#research-workflow) (1) · [reservations](#reservations) (2) · [resilience](#resilience) (32) · [resiliency](#resiliency) (1) · [responsibility](#responsibility) (1) · [rest](#rest) (12) · [resumes](#resumes) (3) · [retention](#retention) (2) · [retirement](#retirement) (1) · [retries](#retries) (30) · [retrieval](#retrieval) (26) · [return-to-office](#return-to-office) (1) · [reverse-engineering](#reverse-engineering) (1) · [reverse-proxy](#reverse-proxy) (5) · [reward-design](#reward-design) (2) · [reward-hacking](#reward-hacking) (9) · [reward-modeling](#reward-modeling) (3) · [reward-models](#reward-models) (5) · [rewrites](#rewrites) (3) · [rfc-7807](#rfc-7807) (1) · [risk](#risk) (1) · [risk-based-review](#risk-based-review) (1) · [rl-environments](#rl-environments) (2) · [rlhf](#rlhf) (19) · [rlvr](#rlvr) (1) · [roadmap](#roadmap) (1) · [robotaxis](#robotaxis) (1) · [robotics](#robotics) (23) · [rocksdb](#rocksdb) (3) · [rollup](#rollup) (2) · [rome](#rome) (4) · [root-cause-analysis](#root-cause-analysis) (2) · [roundup](#roundup) (1) · [routing](#routing) (2) · [row-level-security](#row-level-security) (2) · [rss](#rss) (1) · [rtp](#rtp) (1) · [rumination](#rumination) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (2) · [rust](#rust) (39) · [rust-addons](#rust-addons) (1) · [rust-tooling](#rust-tooling) (1) · [s3](#s3) (4) · [saas](#saas) (37) · [saas-dependency](#saas-dependency) (1) · [saas-valuations](#saas-valuations) (2) · [sabbatical](#sabbatical) (1) · [safety](#safety) (1) · [saga](#saga) (5) · [saga-pattern](#saga-pattern) (2) · [salaries](#salaries) (3) · [sales](#sales) (4) · [saml](#saml) (1) · [sampling](#sampling) (2) · [sanctions](#sanctions) (2) · [sandboxes](#sandboxes) (2) · [sandboxing](#sandboxing) (29) · [sast](#sast) (2) · [satire](#satire) (1) · [scalability](#scalability) (30) · [scaling](#scaling) (2) · [scaling-laws](#scaling-laws) (6) · [scaling-teams](#scaling-teams) (1) · [scatter-gather](#scatter-gather) (2) · [scheduled-agents](#scheduled-agents) (4) · [scheduling](#scheduling) (1) · [schema-evolution](#schema-evolution) (14) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (3) · [schema-validation](#schema-validation) (1) · [science](#science) (3) · [scope](#scope) (1) · [sdk-design](#sdk-design) (3) · [sdlc](#sdlc) (1) · [search](#search) (6) · [seasonality](#seasonality) (1) · [second-brain](#second-brain) (1) · [secret-scanning](#secret-scanning) (1) · [secrets-leakage](#secrets-leakage) (1) · [secrets-management](#secrets-management) (14) · [security](#security) (28) · [security-culture](#security-culture) (1) · [security-leadership](#security-leadership) (1) · [security-news](#security-news) (11) · [security-operations](#security-operations) (13) · [security-releases](#security-releases) (52) · [security-tools](#security-tools) (1) · [self-assessment](#self-assessment) (2) · [self-awareness](#self-awareness) (23) · [self-compassion](#self-compassion) (1) · [self-disclosure](#self-disclosure) (1) · [self-employment](#self-employment) (3) · [self-healing](#self-healing) (1) · [self-hosted](#self-hosted) (1) · [self-hosted-ai](#self-hosted-ai) (1) · [self-hosting](#self-hosting) (9) · [self-image](#self-image) (1) · [self-improvement](#self-improvement) (24) · [self-improving-agents](#self-improving-agents) (9) · [self-play](#self-play) (1) · [self-respect](#self-respect) (2) · [self-supervised-learning](#self-supervised-learning) (2) · [self-trust](#self-trust) (2) · [self-worth](#self-worth) (1) · [semantic-cache](#semantic-cache) (1) · [semantic-caching](#semantic-caching) (4) · [semantic-highlighting](#semantic-highlighting) (1) · [semantic-layer](#semantic-layer) (3) · [semantic-routing](#semantic-routing) (1) · [semantic-versioning](#semantic-versioning) (1) · [semaphores](#semaphores) (1) · [semiconductors](#semiconductors) (8) · [senior-engineer](#senior-engineer) (1) · [senior-engineers](#senior-engineers) (1) · [senior-ic](#senior-ic) (1) · [seniority](#seniority) (2) · [sentry](#sentry) (1) · [seo](#seo) (1) · [serial-acquirers](#serial-acquirers) (3) · [serialization](#serialization) (4) · [server-hardening](#server-hardening) (1) · [server-sent-events](#server-sent-events) (8) · [serverless](#serverless) (29) · [service-discovery](#service-discovery) (7) · [service-mesh](#service-mesh) (2) · [serving](#serving) (1) · [ses](#ses) (1) · [session-management](#session-management) (1) · [session-state](#session-state) (1) · [sessions](#sessions) (3) · [set-methods](#set-methods) (1) · [sglang](#sglang) (3) · [shadow-traffic](#shadow-traffic) (2) · [shadowrealm](#shadowrealm) (2) · [shap](#shap) (1) · [sharding](#sharding) (17) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (6) · [shipping-velocity](#shipping-velocity) (1) · [side-projects](#side-projects) (3) · [sidecar](#sidecar) (1) · [siem](#siem) (2) · [signal-smoothing](#signal-smoothing) (1) · [signaling](#signaling) (1) · [simplicity](#simplicity) (4) · [simplification](#simplification) (2) · [simulation](#simulation) (3) · [single-executable](#single-executable) (2) · [single-executable-apps](#single-executable-apps) (3) · [sink-connector](#sink-connector) (1) · [skill-atrophy](#skill-atrophy) (2) · [skill-design](#skill-design) (1) · [skills-roadmap](#skills-roadmap) (1) · [sla](#sla) (2) · [slash-commands](#slash-commands) (2) · [sli](#sli) (2) · [sliding-window](#sliding-window) (1) · [slo](#slo) (3) · [slopsquatting](#slopsquatting) (1) · [slow-query-log](#slow-query-log) (1) · [small-caps](#small-caps) (2) · [small-language-models](#small-language-models) (6) · [small-models](#small-models) (13) · [small-teams](#small-teams) (4) · [smartphones](#smartphones) (1) · [snapshot-testing](#snapshot-testing) (1) · [snowflake](#snowflake) (1) · [social-energy](#social-energy) (2) · [social-engineering](#social-engineering) (5) · [social-proof](#social-proof) (4) · [sociology](#sociology) (1) · [soft-skills](#soft-skills) (5) · [softmax](#softmax) (3) · [software-craft](#software-craft) (2) · [software-delivery](#software-delivery) (1) · [software-design](#software-design) (5) · [software-factory](#software-factory) (9) · [software-fundamentals](#software-fundamentals) (1) · [software-history](#software-history) (2) · [software-quality](#software-quality) (5) · [solar](#solar) (5) · [solid](#solid) (1) · [solo-business](#solo-business) (1) · [solo-founder](#solo-founder) (5) · [solutions-architect](#solutions-architect) (1) · [sorting](#sorting) (1) · [source-maps](#source-maps) (2) · [space](#space) (7) · [space-tech](#space-tech) (1) · [spacex](#spacex) (2) · [spanner](#spanner) (1) · [sparse-attention](#sparse-attention) (2) · [sparse-matrices](#sparse-matrices) (1) · [spec-driven-development](#spec-driven-development) (26) · [specification-gaming](#specification-gaming) (1) · [specs](#specs) (4) · [speculative-decoding](#speculative-decoding) (28) · [speech-recognition](#speech-recognition) (1) · [speech-to-text](#speech-to-text) (2) · [spidermonkey](#spidermonkey) (2) · [split-brain](#split-brain) (2) · [spot-instances](#spot-instances) (1) · [spreadsheets](#spreadsheets) (3) · [spring-boot](#spring-boot) (6) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (9) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (21) · [sqs](#sqs) (3) · [sre](#sre) (7) · [sse](#sse) (8) · [ssh](#ssh) (3) · [sso](#sso) (2) · [ssrf](#ssrf) (1) · [stablecoins](#stablecoins) (8) · [stack-overflow](#stack-overflow) (1) · [staff-engineer](#staff-engineer) (11) · [staff-plus](#staff-plus) (1) · [staging](#staging) (1) · [stakeholder-communication](#stakeholder-communication) (4) · [stakeholder-management](#stakeholder-management) (1) · [staleness](#staleness) (1) · [star-method](#star-method) (4) · [startup-failure](#startup-failure) (2) · [startup-funding](#startup-funding) (1) · [startups](#startups) (93) · [state-machines](#state-machines) (3) · [state-management](#state-management) (3) · [state-of-js](#state-of-js) (5) · [state-space-models](#state-space-models) (3) · [state-stores](#state-stores) (1) · [stateful-services](#stateful-services) (1) · [stateless](#stateless) (2) · [stateless-services](#stateless-services) (1) · [static-analysis](#static-analysis) (5) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (13) · [status-codes](#status-codes) (1) · [status-pages](#status-pages) (2) · [status-reporting](#status-reporting) (1) · [staying-technical](#staying-technical) (1) · [step-functions](#step-functions) (1) · [sticky-sessions](#sticky-sessions) (2) · [stock-analysis](#stock-analysis) (9) · [stock-picking](#stock-picking) (1) · [stock-picks](#stock-picks) (4) · [stock-pitch](#stock-pitch) (1) · [stock-screening](#stock-screening) (1) · [stocks](#stocks) (7) · [stoicism](#stoicism) (29) · [stomp](#stomp) (1) · [storage](#storage) (5) · [storage-engines](#storage-engines) (3) · [story-bank](#story-bank) (1) · [storytelling](#storytelling) (4) · [strangler-fig](#strangler-fig) (5) · [strategic-foresight](#strategic-foresight) (1) · [strategy](#strategy) (13) · [stream-processing](#stream-processing) (5) · [streaming](#streaming) (6) · [streams](#streams) (10) · [stress](#stress) (8) · [stripe](#stripe) (2) · [structured-concurrency](#structured-concurrency) (1) · [structured-extraction](#structured-extraction) (1) · [structured-logging](#structured-logging) (1) · [structured-output](#structured-output) (19) · [structured-outputs](#structured-outputs) (3) · [structured-reasoning](#structured-reasoning) (1) · [structuredclone](#structuredclone) (2) · [sub-agents](#sub-agents) (4) · [subagents](#subagents) (18) · [supabase](#supabase) (4) · [supervised-learning](#supervised-learning) (1) · [supply-chain](#supply-chain) (24) · [supply-chain-security](#supply-chain-security) (124) · [surveillance](#surveillance) (3) · [survey](#survey) (3) · [sustainability](#sustainability) (1) · [swe-bench](#swe-bench) (3) · [sycophancy](#sycophancy) (7) · [synapse](#synapse) (1) · [sync](#sync) (1) · [synthetic-data](#synthetic-data) (9) · [system-design](#system-design) (11) · [system-design-fundamentals](#system-design-fundamentals) (4) · [system-design-interview](#system-design-interview) (75) · [system-prompts](#system-prompts) (3) · [systems-of-record](#systems-of-record) (1) · [systems-thinking](#systems-thinking) (4) · [systolic-array](#systolic-array) (1) · [tabular-ml](#tabular-ml) (1) · [tail-latency](#tail-latency) (2) · [tailscale](#tailscale) (1) · [talent-density](#talent-density) (1) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tc39](#tc39) (35) · [tc39-proposals](#tc39-proposals) (4) · [tdd](#tdd) (13) · [team-autonomy](#team-autonomy) (1) · [team-building](#team-building) (2) · [team-communication](#team-communication) (1) · [team-composition](#team-composition) (1) · [team-culture](#team-culture) (4) · [team-dynamics](#team-dynamics) (4) · [team-lead](#team-lead) (4) · [team-practices](#team-practices) (3) · [team-size](#team-size) (2) · [team-structure](#team-structure) (16) · [team-topologies](#team-topologies) (1) · [team-workflows](#team-workflows) (2) · [tech-careers](#tech-careers) (3) · [tech-communities](#tech-communities) (1) · [tech-debt](#tech-debt) (5) · [tech-employment](#tech-employment) (1) · [tech-job-market](#tech-job-market) (4) · [tech-lead](#tech-lead) (10) · [technical-debt](#technical-debt) (10) · [technical-leadership](#technical-leadership) (6) · [technical-writing](#technical-writing) (4) · [technology-change](#technology-change) (1) · [technology-culture](#technology-culture) (1) · [tee](#tee) (1) · [telecom](#telecom) (1) · [telegram](#telegram) (5) · [telemetry](#telemetry) (1) · [temperature](#temperature) (1) · [temporal](#temporal) (9) · [temporal-api](#temporal-api) (4) · [temporal-data](#temporal-data) (1) · [terminal-ui](#terminal-ui) (1) · [terms-of-service](#terms-of-service) (1) · [terraform](#terraform) (2) · [test-planning](#test-planning) (1) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (7) · [testcontainers](#testcontainers) (2) · [testing](#testing) (102) · [text-generation](#text-generation) (1) · [text-to-speech](#text-to-speech) (1) · [text-to-sql](#text-to-sql) (3) · [texting](#texting) (2) · [therapy](#therapy) (1) · [thinking-tools](#thinking-tools) (2) · [third-party-risk](#third-party-risk) (1) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-actors](#threat-actors) (3) · [threat-detection](#threat-detection) (2) · [threat-intelligence](#threat-intelligence) (6) · [threat-landscape](#threat-landscape) (18) · [threat-modeling](#threat-modeling) (5) · [three-tier-architecture](#three-tier-architecture) (1) · [throttling](#throttling) (1) · [throughput](#throughput) (5) · [thundering-herd](#thundering-herd) (8) · [tidy-first](#tidy-first) (1) · [time](#time) (2) · [time-management](#time-management) (4) · [time-series](#time-series) (8) · [time-value-of-money](#time-value-of-money) (1) · [timeouts](#timeouts) (11) · [tls](#tls) (18) · [tls-certificates](#tls-certificates) (1) · [tmux](#tmux) (1) · [token-bucket](#token-bucket) (9) · [token-cost](#token-cost) (5) · [token-costs](#token-costs) (10) · [token-optimization](#token-optimization) (4) · [token-usage](#token-usage) (5) · [tokenization](#tokenization) (12) · [tokens](#tokens) (1) · [tool-calling](#tool-calling) (31) · [tool-calls](#tool-calls) (1) · [tool-comparison](#tool-comparison) (1) · [tool-design](#tool-design) (7) · [tool-use](#tool-use) (4) · [tooling](#tooling) (11) · [tooling-releases](#tooling-releases) (1) · [top-k](#top-k) (1) · [top-level-await](#top-level-await) (2) · [tpu](#tpu) (7) · [tracing](#tracing) (6) · [trade](#trade) (1) · [trade-offs](#trade-offs) (14) · [tradeoffs](#tradeoffs) (1) · [training-data](#training-data) (6) · [transactional-outbox](#transactional-outbox) (5) · [transactions](#transactions) (3) · [transformers](#transformers) (33) · [translation](#translation) (1) · [tries](#tries) (1) · [trpc](#trpc) (1) · [trunk-based-development](#trunk-based-development) (1) · [trust](#trust) (12) · [trusted-publishing](#trusted-publishing) (1) · [trusted-types](#trusted-types) (1) · [tsne](#tsne) (1) · [ttl](#ttl) (4) · [tunable-consistency](#tunable-consistency) (1) · [turbopack](#turbopack) (4) · [turnaround](#turnaround) (1) · [twelve-factor](#twelve-factor) (1) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (3) · [two-pointers](#two-pointers) (2) · [type-annotations](#type-annotations) (1) · [type-checking](#type-checking) (2) · [type-stripping](#type-stripping) (8) · [typescript](#typescript) (116) · [typescript-esm](#typescript-esm) (2) · [typescript-go](#typescript-go) (4) · [typescript-tooling](#typescript-tooling) (1) · [ucp](#ucp) (1) · [udp](#udp) (1) · [uncertainty](#uncertainty) (3) · [undefined-behavior](#undefined-behavior) (1) · [undici](#undici) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [unicode](#unicode) (2) · [unicorns](#unicorns) (2) · [unit-economics](#unit-economics) (10) · [unlearning](#unlearning) (1) · [unsloth](#unsloth) (4) · [uplift-modelling](#uplift-modelling) (1) · [url-parsing](#url-parsing) (2) · [url-shortener](#url-shortener) (2) · [urlpattern](#urlpattern) (2) · [usage-limits](#usage-limits) (1) · [user-research](#user-research) (1) · [uuid](#uuid) (2) · [v8](#v8) (42) · [v8-performance](#v8-performance) (1) · [vacuum](#vacuum) (1) · [validation](#validation) (3) · [valuation](#valuation) (30) · [valuations](#valuations) (15) · [value-functions](#value-functions) (2) · [values](#values) (2) · [vector-clocks](#vector-clocks) (7) · [vector-databases](#vector-databases) (5) · [vector-search](#vector-search) (43) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (10) · [venture-capital](#venture-capital) (35) · [vercel](#vercel) (1) · [verification](#verification) (12) · [verifiers](#verifiers) (1) · [version-control](#version-control) (4) · [version-managers](#version-managers) (3) · [versioning](#versioning) (5) · [vertical-ai](#vertical-ai) (2) · [vertical-integration](#vertical-integration) (5) · [vertical-pod-autoscaling](#vertical-pod-autoscaling) (1) · [vertical-slices](#vertical-slices) (2) · [vibe-coding](#vibe-coding) (45) · [video-generation](#video-generation) (10) · [video-streaming](#video-streaming) (5) · [viewstamped-replication](#viewstamped-replication) (1) · [virtual-file-system](#virtual-file-system) (1) · [virtual-threads](#virtual-threads) (1) · [virtualization](#virtualization) (2) · [visibility](#visibility) (4) · [vision-language-models](#vision-language-models) (1) · [vision-transformer](#vision-transformer) (1) · [visual-planning](#visual-planning) (1) · [vite](#vite) (11) · [vllm](#vllm) (28) · [voice](#voice) (1) · [voice-agents](#voice-agents) (7) · [voice-ai](#voice-ai) (12) · [vpc](#vpc) (2) · [vps](#vps) (2) · [vscode](#vscode) (3) · [vscode-extensions](#vscode-extensions) (2) · [vulnerabilities](#vulnerabilities) (5) · [vulnerability](#vulnerability) (3) · [vulnerability-management](#vulnerability-management) (14) · [vulnerability-research](#vulnerability-research) (5) · [wal](#wal) (4) · [warren-buffett](#warren-buffett) (1) · [watch-mode](#watch-mode) (2) · [watchlist](#watchlist) (3) · [watermarking](#watermarking) (1) · [wazuh](#wazuh) (1) · [weak-references](#weak-references) (1) · [wearables](#wearables) (3) · [web-apis](#web-apis) (2) · [web-components](#web-components) (1) · [web-crawler](#web-crawler) (1) · [web-frameworks](#web-frameworks) (11) · [web-monetization](#web-monetization) (1) · [web-performance](#web-performance) (2) · [web-pki](#web-pki) (1) · [web-platform](#web-platform) (4) · [web-scraping](#web-scraping) (10) · [web-search](#web-search) (1) · [web-standards](#web-standards) (1) · [web-streams](#web-streams) (7) · [web-workers](#web-workers) (4) · [webassembly](#webassembly) (31) · [webcontainers](#webcontainers) (2) · [webgl](#webgl) (3) · [webgpu](#webgpu) (13) · [webhooks](#webhooks) (23) · [webmcp](#webmcp) (10) · [webpack](#webpack) (5) · [webrtc](#webrtc) (5) · [websockets](#websockets) (41) · [weekly-digest](#weekly-digest) (20) · [well-being](#well-being) (1) · [wellbeing](#wellbeing) (18) · [wintercg](#wintercg) (2) · [work-life-balance](#work-life-balance) (2) · [worker-threads](#worker-threads) (19) · [workflow](#workflow) (1) · [workflow-automation](#workflow-automation) (3) · [workflow-orchestration](#workflow-orchestration) (4) · [workflows](#workflows) (13) · [workplace](#workplace) (2) · [workplace-culture](#workplace-culture) (1) · [workplace-relationships](#workplace-relationships) (1) · [workspaces](#workspaces) (1) · [world-models](#world-models) (15) · [write-amplification](#write-amplification) (3) · [write-performance](#write-performance) (1) · [write-through](#write-through) (1) · [writing](#writing) (11) · [xss](#xss) (2) · [yagni](#yagni) (1) · [yarn](#yarn) (5) · [year-in-review](#year-in-review) (10) · [zero-downtime](#zero-downtime) (9) · [zero-knowledge-proofs](#zero-knowledge-proofs) (2) · [zero-trust](#zero-trust) (4) · [zig](#zig) (3) · [zip](#zip) (1) · [zookeeper](#zookeeper) (5) · [zx](#zx) (1)
+[a2a](#a2a) (4) · [ab-testing](#ab-testing) (4) · [abac](#abac) (1) · [abortcontroller](#abortcontroller) (7) · [abortsignal](#abortsignal) (1) · [abstraction](#abstraction) (6) · [abstractions](#abstractions) (1) · [abundance](#abundance) (1) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (10) · [accessibility](#accessibility) (3) · [accountability](#accountability) (10) · [acid](#acid) (3) · [acquisitions](#acquisitions) (10) · [activation-steering](#activation-steering) (1) · [active-learning](#active-learning) (1) · [actor-critic](#actor-critic) (1) · [ad-systems](#ad-systems) (1) · [adaptability](#adaptability) (4) · [admin-panels](#admin-panels) (1) · [adonisjs](#adonisjs) (2) · [adr](#adr) (9) · [adversarial-ml](#adversarial-ml) (2) · [advertising](#advertising) (2) · [ag-ui](#ag-ui) (1) · [ageism](#ageism) (2) · [agency](#agency) (1) · [agent-architecture](#agent-architecture) (13) · [agent-costs](#agent-costs) (22) · [agent-deployment](#agent-deployment) (1) · [agent-design](#agent-design) (27) · [agent-economy](#agent-economy) (3) · [agent-evals](#agent-evals) (48) · [agent-evaluation](#agent-evaluation) (1) · [agent-experience](#agent-experience) (1) · [agent-first](#agent-first) (2) · [agent-frameworks](#agent-frameworks) (7) · [agent-gateway](#agent-gateway) (2) · [agent-governance](#agent-governance) (3) · [agent-guardrails](#agent-guardrails) (8) · [agent-harness](#agent-harness) (83) · [agent-identity](#agent-identity) (9) · [agent-infrastructure](#agent-infrastructure) (8) · [agent-instructions](#agent-instructions) (8) · [agent-loop](#agent-loop) (19) · [agent-loops](#agent-loops) (5) · [agent-memory](#agent-memory) (116) · [agent-metrics](#agent-metrics) (2) · [agent-observability](#agent-observability) (13) · [agent-orchestration](#agent-orchestration) (21) · [agent-payments](#agent-payments) (6) · [agent-permissions](#agent-permissions) (17) · [agent-platform](#agent-platform) (7) · [agent-protocols](#agent-protocols) (3) · [agent-reliability](#agent-reliability) (7) · [agent-runtime](#agent-runtime) (2) · [agent-safety](#agent-safety) (10) · [agent-sandboxes](#agent-sandboxes) (5) · [agent-scaffolding](#agent-scaffolding) (1) · [agent-security](#agent-security) (84) · [agent-skills](#agent-skills) (119) · [agent-tools](#agent-tools) (5) · [agent-workflows](#agent-workflows) (8) · [agentcore](#agentcore) (1) · [agentic-commerce](#agentic-commerce) (7) · [agentic-engineering](#agentic-engineering) (8) · [agentic-rag](#agentic-rag) (17) · [agentic-search](#agentic-search) (1) · [agentic-workflows](#agentic-workflows) (3) · [agents](#agents) (78) · [agents-in-production](#agents-in-production) (3) · [agents-md](#agents-md) (13) · [aggregates](#aggregates) (1) · [agi](#agi) (4) · [agile](#agile) (2) · [aging](#aging) (1) · [ai](#ai) (4) · [ai-adoption](#ai-adoption) (127) · [ai-agent-testing](#ai-agent-testing) (1) · [ai-agents](#ai-agents) (214) · [ai-and-jobs](#ai-and-jobs) (15) · [ai-and-society](#ai-and-society) (1) · [ai-and-work](#ai-and-work) (4) · [ai-app-builders](#ai-app-builders) (6) · [ai-applications](#ai-applications) (1) · [ai-assisted-coding](#ai-assisted-coding) (35) · [ai-assisted-development](#ai-assisted-development) (31) · [ai-assisted-engineering](#ai-assisted-engineering) (6) · [ai-attacks](#ai-attacks) (1) · [ai-automation](#ai-automation) (1) · [ai-backlash](#ai-backlash) (2) · [ai-bubble](#ai-bubble) (14) · [ai-capex](#ai-capex) (27) · [ai-chips](#ai-chips) (2) · [ai-code-review](#ai-code-review) (43) · [ai-coding](#ai-coding) (73) · [ai-coding-agents](#ai-coding-agents) (27) · [ai-coding-memory](#ai-coding-memory) (1) · [ai-collaboration](#ai-collaboration) (3) · [ai-compute](#ai-compute) (5) · [ai-cost](#ai-cost) (18) · [ai-costs](#ai-costs) (3) · [ai-culture](#ai-culture) (2) · [ai-design-tools](#ai-design-tools) (4) · [ai-disruption](#ai-disruption) (3) · [ai-economics](#ai-economics) (35) · [ai-engineering](#ai-engineering) (5) · [ai-era](#ai-era) (17) · [ai-ethics](#ai-ethics) (2) · [ai-evals](#ai-evals) (24) · [ai-for-science](#ai-for-science) (6) · [ai-funding](#ai-funding) (20) · [ai-gateway](#ai-gateway) (4) · [ai-generated-code](#ai-generated-code) (18) · [ai-generated-content](#ai-generated-content) (1) · [ai-glossary](#ai-glossary) (2) · [ai-governance](#ai-governance) (9) · [ai-hardware](#ai-hardware) (21) · [ai-history](#ai-history) (2) · [ai-hype](#ai-hype) (1) · [ai-impact](#ai-impact) (36) · [ai-industry](#ai-industry) (167) · [ai-inference](#ai-inference) (1) · [ai-infrastructure](#ai-infrastructure) (40) · [ai-interview](#ai-interview) (6) · [ai-jobs](#ai-jobs) (18) · [ai-labs](#ai-labs) (1) · [ai-llm](#ai-llm) (3) · [ai-market-share](#ai-market-share) (3) · [ai-native](#ai-native) (10) · [ai-native-teams](#ai-native-teams) (28) · [ai-news](#ai-news) (133) · [ai-oversight](#ai-oversight) (1) · [ai-pm](#ai-pm) (45) · [ai-policy](#ai-policy) (11) · [ai-pricing](#ai-pricing) (16) · [ai-product](#ai-product) (29) · [ai-productivity](#ai-productivity) (26) · [ai-prototyping](#ai-prototyping) (27) · [ai-refactoring](#ai-refactoring) (2) · [ai-regulation](#ai-regulation) (7) · [ai-research](#ai-research) (35) · [ai-safety](#ai-safety) (11) · [ai-search](#ai-search) (1) · [ai-security](#ai-security) (43) · [ai-skepticism](#ai-skepticism) (3) · [ai-slop](#ai-slop) (8) · [ai-spend](#ai-spend) (13) · [ai-sre](#ai-sre) (1) · [ai-teams](#ai-teams) (2) · [ai-testing](#ai-testing) (5) · [ai-tools](#ai-tools) (41) · [ai-training](#ai-training) (1) · [ai-training-data](#ai-training-data) (3) · [ai-video](#ai-video) (1) · [ai-wearables](#ai-wearables) (3) · [ai-workflow](#ai-workflow) (23) · [ai-workflows](#ai-workflows) (34) · [ai-writing](#ai-writing) (9) · [alerting](#alerting) (5) · [algorithms](#algorithms) (19) · [alignment](#alignment) (8) · [amaro](#amaro) (1) · [amazon-bedrock](#amazon-bedrock) (4) · [aml](#aml) (2) · [aml-compliance](#aml-compliance) (1) · [analytics](#analytics) (2) · [android](#android) (1) · [anger](#anger) (2) · [angular](#angular) (3) · [ann](#ann) (1) · [ann-search](#ann-search) (3) · [anomaly-detection](#anomaly-detection) (5) · [anthropic](#anthropic) (26) · [anti-slapp](#anti-slapp) (1) · [antigravity](#antigravity) (3) · [anxiety](#anxiety) (5) · [anycast](#anycast) (1) · [api-design](#api-design) (46) · [api-documentation](#api-documentation) (1) · [api-first](#api-first) (1) · [api-gateway](#api-gateway) (24) · [api-keys](#api-keys) (3) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (9) · [api-testing](#api-testing) (5) · [api-versioning](#api-versioning) (3) · [apis](#apis) (2) · [append-only-log](#append-only-log) (1) · [apple](#apple) (4) · [applied-ai](#applied-ai) (1) · [approach-anxiety](#approach-anxiety) (1) · [approval-seeking](#approval-seeking) (1) · [approximate-nearest-neighbor](#approximate-nearest-neighbor) (1) · [appsec](#appsec) (10) · [apt](#apt) (2) · [arbitrary-precision](#arbitrary-precision) (1) · [architecture](#architecture) (4) · [architecture-decisions](#architecture-decisions) (6) · [architecture-digest](#architecture-digest) (1) · [architecture-docs](#architecture-docs) (3) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (4) · [arrays](#arrays) (1) · [asia](#asia) (1) · [aspnet](#aspnet) (1) · [asset-inventory](#asset-inventory) (1) · [ast](#ast) (2) · [async](#async) (3) · [async-await](#async-await) (3) · [async-communication](#async-communication) (1) · [async-context](#async-context) (1) · [async-hooks](#async-hooks) (3) · [async-local-storage](#async-local-storage) (1) · [async-tools](#async-tools) (1) · [asynclocalstorage](#asynclocalstorage) (1) · [at-least-once](#at-least-once) (4) · [at-protocol](#at-protocol) (3) · [atomic-commits](#atomic-commits) (1) · [ats](#ats) (1) · [ats-parsing](#ats-parsing) (1) · [attachment-styles](#attachment-styles) (2) · [attack-surface](#attack-surface) (1) · [attention](#attention) (33) · [attraction](#attraction) (22) · [audio](#audio) (2) · [audit-log](#audit-log) (2) · [audit-logs](#audit-logs) (2) · [authentication](#authentication) (24) · [authenticity](#authenticity) (4) · [authorization](#authorization) (25) · [automation](#automation) (36) · [automation-bias](#automation-bias) (2) · [autonomous-driving](#autonomous-driving) (1) · [autonomous-vehicles](#autonomous-vehicles) (8) · [autonomy](#autonomy) (4) · [autoregressive-models](#autoregressive-models) (1) · [autoresearch](#autoresearch) (2) · [autoscaling](#autoscaling) (5) · [availability](#availability) (4) · [aviation](#aviation) (1) · [avoidance](#avoidance) (1) · [avro](#avro) (4) · [aws](#aws) (24) · [aws-bedrock](#aws-bedrock) (1) · [aws-lambda](#aws-lambda) (28) · [axios](#axios) (1) · [azure](#azure) (6) · [b-tree](#b-tree) (4) · [b-trees](#b-trees) (1) · [b2b](#b2b) (3) · [b2b-saas](#b2b-saas) (2) · [baas](#baas) (1) · [babel](#babel) (18) · [backend](#backend) (1) · [backend-for-frontend](#backend-for-frontend) (1) · [backfill](#backfill) (1) · [background-agents](#background-agents) (8) · [background-jobs](#background-jobs) (10) · [backlog](#backlog) (2) · [backoff](#backoff) (7) · [backpressure](#backpressure) (16) · [backpropagation](#backpropagation) (1) · [backtesting](#backtesting) (1) · [backups](#backups) (5) · [bagging](#bagging) (1) · [bank-charters](#bank-charters) (3) · [banking](#banking) (13) · [banking-as-a-service](#banking-as-a-service) (10) · [bare-metal](#bare-metal) (2) · [base62](#base62) (2) · [baselines](#baselines) (2) · [batching](#batching) (12) · [bayesian-inference](#bayesian-inference) (1) · [bayesian-networks](#bayesian-networks) (1) · [bdd](#bdd) (1) · [behavior-change](#behavior-change) (18) · [behavior-design](#behavior-design) (1) · [behavioral-economics](#behavioral-economics) (1) · [behavioral-finance](#behavioral-finance) (1) · [behavioral-interviews](#behavioral-interviews) (10) · [behaviour-change](#behaviour-change) (1) · [behavioural-economics](#behavioural-economics) (1) · [beliefs](#beliefs) (5) · [bellman-equations](#bellman-equations) (1) · [benchmarking](#benchmarking) (13) · [benchmarks](#benchmarks) (38) · [berkshire-hathaway](#berkshire-hathaway) (3) · [berlin](#berlin) (24) · [best-practices](#best-practices) (6) · [bias](#bias) (1) · [big-ideas](#big-ideas) (56) · [big-tech](#big-tech) (13) · [bigdecimal](#bigdecimal) (1) · [bigint](#bigint) (1) · [billing](#billing) (1) · [binary-formats](#binary-formats) (1) · [binary-search](#binary-search) (1) · [biome](#biome) (1) · [biotech](#biotech) (13) · [bitmasks](#bitmasks) (1) · [bitter-lesson](#bitter-lesson) (7) · [bittorrent](#bittorrent) (1) · [blocking-io](#blocking-io) (1) · [bloom-filters](#bloom-filters) (5) · [blue-green](#blue-green) (5) · [bluetooth](#bluetooth) (1) · [bnpl](#bnpl) (1) · [book-marketing](#book-marketing) (1) · [books](#books) (138) · [bootstrapping](#bootstrapping) (4) · [bot-detection](#bot-detection) (2) · [bottlenecks](#bottlenecks) (1) · [boundaries](#boundaries) (17) · [bounded-contexts](#bounded-contexts) (2) · [bounded-queues](#bounded-queues) (4) · [bpe](#bpe) (1) · [brain-computer-interface](#brain-computer-interface) (1) · [brain-computer-interfaces](#brain-computer-interfaces) (1) · [brain-health](#brain-health) (1) · [brand-strategy](#brand-strategy) (1) · [branding](#branding) (2) · [browser-agents](#browser-agents) (2) · [browser-ai](#browser-ai) (7) · [browser-automation](#browser-automation) (15) · [browser-fingerprinting](#browser-fingerprinting) (1) · [browser-security](#browser-security) (2) · [bug-bounty](#bug-bounty) (1) · [bug-triage](#bug-triage) (5) · [build-caching](#build-caching) (2) · [build-tooling](#build-tooling) (15) · [build-tools](#build-tools) (14) · [build-trap](#build-trap) (1) · [build-vs-buy](#build-vs-buy) (1) · [building-in-public](#building-in-public) (1) · [built-in-apis](#built-in-apis) (1) · [bulkhead](#bulkhead) (2) · [bun](#bun) (35) · [bundlers](#bundlers) (14) · [burnout](#burnout) (30) · [business-continuity](#business-continuity) (2) · [business-models](#business-models) (3) · [business-news](#business-news) (5) · [buybacks](#buybacks) (2) · [bytes](#bytes) (12) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (10) · [cache-stampede](#cache-stampede) (6) · [caching](#caching) (66) · [caddy](#caddy) (2) · [calibration](#calibration) (6) · [callbacks](#callbacks) (1) · [canary-deployment](#canary-deployment) (5) · [cancer-detection](#cancer-detection) (1) · [canvas](#canvas) (2) · [cap-theorem](#cap-theorem) (4) · [capacity-estimation](#capacity-estimation) (8) · [capacity-planning](#capacity-planning) (10) · [capex](#capex) (1) · [capital-allocation](#capital-allocation) (1) · [card-switching](#card-switching) (1) · [cardinality](#cardinality) (1) · [career](#career) (68) · [career-advice](#career-advice) (12) · [career-change](#career-change) (2) · [career-growth](#career-growth) (168) · [career-transition](#career-transition) (5) · [careers](#careers) (4) · [cascades](#cascades) (1) · [cascading](#cascading) (1) · [cascading-failure](#cascading-failure) (4) · [case-study](#case-study) (83) · [cassandra](#cassandra) (9) · [catastrophic-forgetting](#catastrophic-forgetting) (1) · [causal-forests](#causal-forests) (1) · [causal-inference](#causal-inference) (3) · [causal-ordering](#causal-ordering) (2) · [causality](#causality) (1) · [cdc](#cdc) (15) · [cdn](#cdn) (13) · [cell-based-architecture](#cell-based-architecture) (1) · [ceo-succession](#ceo-succession) (2) · [certificate-pinning](#certificate-pinning) (1) · [ces](#ces) (1) · [chain-of-thought](#chain-of-thought) (11) · [change](#change) (1) · [change-data-capture](#change-data-capture) (1) · [change-management](#change-management) (13) · [chaos-engineering](#chaos-engineering) (3) · [chat-templates](#chat-templates) (1) · [chatgpt](#chatgpt) (9) · [checkpointing](#checkpointing) (12) · [child-process](#child-process) (3) · [child-processes](#child-processes) (2) · [childcare](#childcare) (1) · [china](#china) (14) · [chunking](#chunking) (5) · [ci](#ci) (9) · [ci-cd](#ci-cd) (27) · [ci-cd-security](#ci-cd-security) (2) · [ci-security](#ci-security) (3) · [circuit-breaker](#circuit-breaker) (17) · [circuit-breakers](#circuit-breakers) (1) · [circular-financing](#circular-financing) (1) · [citations](#citations) (3) · [classes](#classes) (3) · [classical-ml](#classical-ml) (6) · [classification](#classification) (13) · [claude](#claude) (39) · [claude-agent-sdk](#claude-agent-sdk) (1) · [claude-api](#claude-api) (6) · [claude-code](#claude-code) (206) · [claude-cowork](#claude-cowork) (8) · [claude-md](#claude-md) (23) · [claude-skills](#claude-skills) (3) · [clean-code](#clean-code) (3) · [cli](#cli) (13) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (26) · [climate](#climate) (3) · [climate-tech](#climate-tech) (1) · [clock-skew](#clock-skew) (2) · [clock-synchronization](#clock-synchronization) (1) · [cloud](#cloud) (3) · [cloud-agents](#cloud-agents) (5) · [cloud-cost](#cloud-cost) (3) · [cloud-infrastructure](#cloud-infrastructure) (4) · [cloud-run](#cloud-run) (4) · [cloud-security](#cloud-security) (1) · [cloudflare](#cloudflare) (2) · [cloudflare-workers](#cloudflare-workers) (11) · [clustering](#clustering) (4) · [cms](#cms) (1) · [coaching](#coaching) (4) · [cockroachdb](#cockroachdb) (3) · [code-agents](#code-agents) (1) · [code-completion](#code-completion) (1) · [code-coverage](#code-coverage) (1) · [code-editors](#code-editors) (1) · [code-formatting](#code-formatting) (2) · [code-generation](#code-generation) (4) · [code-health](#code-health) (7) · [code-injection](#code-injection) (4) · [code-models](#code-models) (3) · [code-ownership](#code-ownership) (1) · [code-quality](#code-quality) (21) · [code-review](#code-review) (91) · [code-search](#code-search) (3) · [codemods](#codemods) (4) · [codex](#codex) (46) · [coding-agents](#coding-agents) (293) · [coding-challenge](#coding-challenge) (8) · [coding-challenges](#coding-challenges) (2) · [coding-interview](#coding-interview) (4) · [coding-interviews](#coding-interviews) (15) · [cognitive-science](#cognitive-science) (2) · [cold-start](#cold-start) (9) · [collab-summit](#collab-summit) (1) · [collaboration](#collaboration) (8) · [collaboration-summit](#collaboration-summit) (1) · [collaborative-editing](#collaborative-editing) (2) · [columnar](#columnar) (1) · [command-injection](#command-injection) (1) · [commitment](#commitment) (1) · [commodity-cycles](#commodity-cycles) (1) · [commonjs](#commonjs) (8) · [communication](#communication) (43) · [community-digest](#community-digest) (27) · [compaction](#compaction) (3) · [company-culture](#company-culture) (5) · [compare-and-swap](#compare-and-swap) (2) · [compensation](#compensation) (3) · [competition](#competition) (1) · [compilers](#compilers) (11) · [complexity](#complexity) (1) · [compliance](#compliance) (9) · [component-libraries](#component-libraries) (1) · [composition](#composition) (1) · [compound-engineering](#compound-engineering) (2) · [compounding](#compounding) (8) · [compression](#compression) (3) · [compromise](#compromise) (1) · [compute](#compute) (4) · [compute-costs](#compute-costs) (1) · [computer-architecture](#computer-architecture) (1) · [computer-use](#computer-use) (17) · [computer-use-agents](#computer-use-agents) (3) · [computer-vision](#computer-vision) (6) · [concentration-risk](#concentration-risk) (2) · [concurrency](#concurrency) (27) · [concurrency-control](#concurrency-control) (1) · [conference-talks](#conference-talks) (4) · [confidence](#confidence) (22) · [confidential-ai](#confidential-ai) (2) · [config-changes](#config-changes) (1) · [config-driven](#config-driven) (1) · [configuration](#configuration) (1) · [confirmation-bias](#confirmation-bias) (1) · [conflict](#conflict) (2) · [conflict-resolution](#conflict-resolution) (7) · [connection](#connection) (2) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (8) · [consciousness](#consciousness) (2) · [consensus](#consensus) (10) · [consent](#consent) (1) · [consistency](#consistency) (28) · [consistent-hashing](#consistent-hashing) (10) · [constraints](#constraints) (2) · [consumer](#consumer) (5) · [consumer-ai](#consumer-ai) (4) · [consumer-brands](#consumer-brands) (1) · [consumer-credit](#consumer-credit) (1) · [consumer-finance](#consumer-finance) (1) · [consumer-groups](#consumer-groups) (5) · [consumer-lag](#consumer-lag) (2) · [consumer-protection](#consumer-protection) (2) · [consumer-tech](#consumer-tech) (8) · [containerd](#containerd) (2) · [containers](#containers) (7) · [context-compaction](#context-compaction) (6) · [context-engineering](#context-engineering) (124) · [context-management](#context-management) (8) · [context-switching](#context-switching) (2) · [context-window](#context-window) (22) · [continual-learning](#continual-learning) (1) · [continuous-batching](#continuous-batching) (6) · [continuous-delivery](#continuous-delivery) (2) · [contract-testing](#contract-testing) (2) · [contracting](#contracting) (1) · [contracts](#contracts) (2) · [contrarian-investing](#contrarian-investing) (1) · [contrastive-learning](#contrastive-learning) (1) · [control-loops](#control-loops) (2) · [control-plane](#control-plane) (5) · [conversation](#conversation) (1) · [conversion](#conversion) (1) · [conways-law](#conways-law) (4) · [cookies](#cookies) (1) · [coordination](#coordination) (4) · [corepack](#corepack) (6) · [corporate-governance](#corporate-governance) (2) · [corporate-politics](#corporate-politics) (1) · [cors](#cors) (1) · [cost](#cost) (2) · [cost-optimization](#cost-optimization) (19) · [cost-tracking](#cost-tracking) (2) · [count-min-sketch](#count-min-sketch) (1) · [coupling](#coupling) (1) · [course](#course) (9) · [cpp](#cpp) (4) · [cpu](#cpu) (3) · [cpu-cache](#cpu-cache) (2) · [cqrs](#cqrs) (7) · [craft](#craft) (2) · [craftsmanship](#craftsmanship) (1) · [crash-recovery](#crash-recovery) (2) · [crdt](#crdt) (7) · [creativity](#creativity) (32) · [creator-business](#creator-business) (9) · [creator-economy](#creator-economy) (17) · [credit](#credit) (1) · [credit-cards](#credit-cards) (1) · [crewai](#crewai) (12) · [crisis-management](#crisis-management) (1) · [critical-thinking](#critical-thinking) (9) · [cron](#cron) (4) · [cross-cutting-concerns](#cross-cutting-concerns) (1) · [cross-validation](#cross-validation) (2) · [crud](#crud) (1) · [crypto](#crypto) (8) · [crypto-agility](#crypto-agility) (1) · [cryptography](#cryptography) (10) · [csharp](#csharp) (1) · [csp](#csp) (2) · [csrf](#csrf) (3) · [css](#css) (8) · [cto](#cto) (4) · [cuda](#cuda) (8) · [culture](#culture) (3) · [curiosity](#curiosity) (2) · [cursor](#cursor) (17) · [custom-instructions](#custom-instructions) (1) · [custom-software](#custom-software) (1) · [customer-discovery](#customer-discovery) (1) · [customer-facing-agents](#customer-facing-agents) (2) · [customer-facing-engineering](#customer-facing-engineering) (1) · [customer-feedback](#customer-feedback) (1) · [customer-support](#customer-support) (3) · [cvss](#cvss) (1) · [cybercrime](#cybercrime) (1) · [cybersecurity](#cybersecurity) (2) · [dark-patterns](#dark-patterns) (1) · [data-agents](#data-agents) (1) · [data-analysis](#data-analysis) (3) · [data-breach](#data-breach) (1) · [data-centers](#data-centers) (28) · [data-cleaning](#data-cleaning) (1) · [data-contracts](#data-contracts) (2) · [data-deletion](#data-deletion) (1) · [data-engineering](#data-engineering) (7) · [data-enrichment](#data-enrichment) (1) · [data-exfiltration](#data-exfiltration) (3) · [data-fetching](#data-fetching) (1) · [data-generation](#data-generation) (1) · [data-leakage](#data-leakage) (5) · [data-lifecycle](#data-lifecycle) (1) · [data-locality](#data-locality) (1) · [data-loss](#data-loss) (1) · [data-migration](#data-migration) (1) · [data-modeling](#data-modeling) (11) · [data-modelling](#data-modelling) (2) · [data-pipelines](#data-pipelines) (13) · [data-platform](#data-platform) (1) · [data-privacy](#data-privacy) (11) · [data-processing](#data-processing) (1) · [data-quality](#data-quality) (3) · [data-residency](#data-residency) (2) · [data-retention](#data-retention) (1) · [data-sovereignty](#data-sovereignty) (2) · [data-structures](#data-structures) (15) · [data-teams](#data-teams) (1) · [data-validation](#data-validation) (7) · [data-versioning](#data-versioning) (1) · [data-visualization](#data-visualization) (4) · [database-internals](#database-internals) (2) · [database-selection](#database-selection) (2) · [databases](#databases) (12) · [dataloader](#dataloader) (1) · [date-ideas](#date-ideas) (1) · [dates](#dates) (2) · [dates-and-time](#dates-and-time) (2) · [dating](#dating) (42) · [dating-apps](#dating-apps) (7) · [ddd](#ddd) (2) · [dead-letter-queue](#dead-letter-queue) (2) · [deadlocks](#deadlocks) (1) · [debezium](#debezium) (2) · [debt-financing](#debt-financing) (1) · [debugging](#debugging) (28) · [decision-making](#decision-making) (57) · [decision-models](#decision-models) (13) · [decision-records](#decision-records) (1) · [decision-trees](#decision-trees) (3) · [declarative-configuration](#declarative-configuration) (1) · [decoding](#decoding) (4) · [deduplication](#deduplication) (5) · [deep-learning](#deep-learning) (4) · [deep-research](#deep-research) (3) · [deep-tech](#deep-tech) (10) · [deep-understanding](#deep-understanding) (1) · [deep-work](#deep-work) (1) · [deepeval](#deepeval) (1) · [deepmind](#deepmind) (1) · [deepseek](#deepseek) (11) · [defamation-law](#defamation-law) (1) · [defense-tech](#defense-tech) (3) · [defensibility](#defensibility) (2) · [definition-of-done](#definition-of-done) (1) · [delegation](#delegation) (7) · [deliberate-practice](#deliberate-practice) (11) · [delivery](#delivery) (1) · [delivery-pipeline](#delivery-pipeline) (1) · [delivery-semantics](#delivery-semantics) (3) · [democracy](#democracy) (2) · [demographics](#demographics) (1) · [deno](#deno) (52) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (7) · [dependency-bloat](#dependency-bloat) (2) · [dependency-graphs](#dependency-graphs) (2) · [dependency-management](#dependency-management) (7) · [dependency-upgrades](#dependency-upgrades) (1) · [deployment](#deployment) (3) · [deployment-strategies](#deployment-strategies) (3) · [deployments](#deployments) (9) · [deprecations](#deprecations) (1) · [deserialization](#deserialization) (3) · [design](#design) (11) · [design-docs](#design-docs) (1) · [design-engineering](#design-engineering) (3) · [design-industry](#design-industry) (1) · [design-leadership](#design-leadership) (1) · [design-patterns](#design-patterns) (14) · [design-review](#design-review) (4) · [design-systems](#design-systems) (12) · [design-thinking](#design-thinking) (2) · [deskilling](#deskilling) (4) · [desktop-apps](#desktop-apps) (5) · [detection](#detection) (1) · [detection-engineering](#detection-engineering) (4) · [detection-rules](#detection-rules) (1) · [determinism](#determinism) (5) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [dev-community](#dev-community) (5) · [dev-digest](#dev-digest) (30) · [developer-experience](#developer-experience) (15) · [developer-hardware](#developer-hardware) (1) · [developer-platforms](#developer-platforms) (1) · [developer-productivity](#developer-productivity) (46) · [developer-survey](#developer-survey) (4) · [developer-tools](#developer-tools) (11) · [developer-wellbeing](#developer-wellbeing) (13) · [developer-workflow](#developer-workflow) (7) · [devin](#devin) (1) · [devops](#devops) (3) · [devsecops](#devsecops) (1) · [diagnosis](#diagnosis) (1) · [diagnostics](#diagnostics) (1) · [diagrams](#diagrams) (2) · [dichotomy-of-control](#dichotomy-of-control) (1) · [diffie-hellman](#diffie-hellman) (1) · [diffusion-llm](#diffusion-llm) (6) · [diffusion-models](#diffusion-models) (12) · [digest](#digest) (154) · [digital-habits](#digital-habits) (2) · [dimensionality-reduction](#dimensionality-reduction) (1) · [disaster-recovery](#disaster-recovery) (2) · [discipline](#discipline) (8) · [distillation](#distillation) (25) · [distributed-databases](#distributed-databases) (1) · [distributed-locks](#distributed-locks) (7) · [distributed-sql](#distributed-sql) (1) · [distributed-systems](#distributed-systems) (52) · [distributed-tracing](#distributed-tracing) (2) · [distributed-training](#distributed-training) (2) · [distributed-transactions](#distributed-transactions) (5) · [distribution](#distribution) (6) · [distributions](#distributions) (1) · [diversification](#diversification) (2) · [diversity](#diversity) (1) · [dividends](#dividends) (2) · [dns](#dns) (9) · [dnt](#dnt) (1) · [docker](#docker) (23) · [docker-compose](#docker-compose) (2) · [docker-desktop](#docker-desktop) (1) · [document-extraction](#document-extraction) (2) · [document-parsing](#document-parsing) (8) · [documentation](#documentation) (18) · [dogfooding](#dogfooding) (1) · [dollar-cost-averaging](#dollar-cost-averaging) (2) · [domain-expertise](#domain-expertise) (1) · [domain-modelling](#domain-modelling) (3) · [domain-models](#domain-models) (1) · [domain-specific-ai](#domain-specific-ai) (1) · [dora-metrics](#dora-metrics) (3) · [dotenv](#dotenv) (2) · [dotnet](#dotnet) (8) · [double-descent](#double-descent) (1) · [double-machine-learning](#double-machine-learning) (1) · [downsampling](#downsampling) (1) · [dpo](#dpo) (6) · [dqn](#dqn) (1) · [drift-detection](#drift-detection) (1) · [drones](#drones) (1) · [dropbox](#dropbox) (1) · [dsa](#dsa) (4) · [dspy](#dspy) (6) · [dual-publishing](#dual-publishing) (1) · [dual-write](#dual-write) (3) · [dual-writes](#dual-writes) (2) · [duckdb](#duckdb) (3) · [durability](#durability) (5) · [durable-execution](#durable-execution) (14) · [durable-objects](#durable-objects) (1) · [dynamic-programming](#dynamic-programming) (3) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [early-stopping](#early-stopping) (1) · [ecma](#ecma) (1) · [ecmascript](#ecmascript) (5) · [ecmascript-2021](#ecmascript-2021) (4) · [ecmascript-2022](#ecmascript-2022) (2) · [ecmascript-proposals](#ecmascript-proposals) (8) · [ecmascript-spec](#ecmascript-spec) (1) · [economic-moats](#economic-moats) (1) · [economics](#economics) (8) · [ecs-fargate](#ecs-fargate) (1) · [edge-ai](#edge-ai) (4) · [edge-computing](#edge-computing) (7) · [edtech](#edtech) (2) · [education](#education) (4) · [effort](#effort) (1) · [ego](#ego) (1) · [elasticsearch](#elasticsearch) (2) · [electron](#electron) (17) · [elevenlabs](#elevenlabs) (1) · [embeddings](#embeddings) (43) · [emerging-markets](#emerging-markets) (2) · [emotional-control](#emotional-control) (1) · [emotional-intelligence](#emotional-intelligence) (7) · [emotional-regulation](#emotional-regulation) (1) · [emotional-safety](#emotional-safety) (1) · [emotional-stability](#emotional-stability) (1) · [emotions](#emotions) (5) · [employee-ownership](#employee-ownership) (1) · [encryption](#encryption) (4) · [end-of-life](#end-of-life) (2) · [energy](#energy) (27) · [energy-transition](#energy-transition) (1) · [engine-internals](#engine-internals) (1) · [engineering-culture](#engineering-culture) (42) · [engineering-identity](#engineering-identity) (2) · [engineering-leadership](#engineering-leadership) (64) · [engineering-management](#engineering-management) (77) · [engineering-metrics](#engineering-metrics) (5) · [engineering-practices](#engineering-practices) (5) · [engineering-productivity](#engineering-productivity) (2) · [engineering-teams](#engineering-teams) (2) · [enterprise-ai](#enterprise-ai) (11) · [enterprise-sales](#enterprise-sales) (1) · [entrepreneurship](#entrepreneurship) (4) · [environment-variables](#environment-variables) (2) · [envoy](#envoy) (1) · [envy](#envy) (1) · [eol](#eol) (1) · [eol-cve](#eol-cve) (1) · [epictetus](#epictetus) (1) · [equanimity](#equanimity) (2) · [equity](#equity) (2) · [equity-compensation](#equity-compensation) (1) · [erlang](#erlang) (1) · [error-analysis](#error-analysis) (4) · [error-handling](#error-handling) (17) · [error-tracking](#error-tracking) (1) · [es-modules](#es-modules) (30) · [es2020](#es2020) (2) · [esbuild](#esbuild) (4) · [eslint](#eslint) (22) · [esm](#esm) (26) · [esnext-news](#esnext-news) (143) · [estimation](#estimation) (6) · [etcd](#etcd) (6) · [etfs](#etfs) (2) · [etiquette](#etiquette) (1) · [ev-market](#ev-market) (1) · [eval-design](#eval-design) (1) · [evals](#evals) (92) · [evaluation](#evaluation) (15) · [evaluation-metrics](#evaluation-metrics) (1) · [evaluation-rubrics](#evaluation-rubrics) (2) · [event-driven](#event-driven) (15) · [event-loop](#event-loop) (11) · [event-sourcing](#event-sourcing) (6) · [event-streaming](#event-streaming) (2) · [eventual-consistency](#eventual-consistency) (12) · [evolution](#evolution) (2) · [evolutionary-psychology](#evolutionary-psychology) (1) · [exactly-once](#exactly-once) (5) · [excellence](#excellence) (1) · [expand-contract](#expand-contract) (4) · [experiment-tracking](#experiment-tracking) (2) · [experimentation](#experimentation) (4) · [explainability](#explainability) (3) · [explicit-resource-management](#explicit-resource-management) (4) · [exploration-exploitation](#exploration-exploitation) (1) · [explore-expand-extract](#explore-expand-extract) (2) · [export-controls](#export-controls) (1) · [exposure-management](#exposure-management) (1) · [express](#express) (24) · [extreme-programming](#extreme-programming) (3) · [failed-projects](#failed-projects) (1) · [failover](#failover) (1) · [failure](#failure) (1) · [failure-detection](#failure-detection) (3) · [fairfax](#fairfax) (1) · [faith](#faith) (1) · [falkordb](#falkordb) (2) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (4) · [family](#family) (3) · [fan-out](#fan-out) (4) · [fanout](#fanout) (1) · [fastify](#fastify) (15) · [fault-injection](#fault-injection) (3) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (9) · [fear](#fear) (2) · [feature-engineering](#feature-engineering) (2) · [feature-flags](#feature-flags) (13) · [feature-importance](#feature-importance) (1) · [feature-store](#feature-store) (4) · [federated-learning](#federated-learning) (1) · [federated-query](#federated-query) (1) · [federation](#federation) (2) · [feed-design](#feed-design) (1) · [feedback](#feedback) (8) · [feedback-loops](#feedback-loops) (6) · [fencing-tokens](#fencing-tokens) (6) · [fetch](#fetch) (8) · [fetch-api](#fetch-api) (4) · [few-shot](#few-shot) (3) · [ffi](#ffi) (3) · [file-integrity-monitoring](#file-integrity-monitoring) (1) · [file-io](#file-io) (2) · [file-system](#file-system) (2) · [file-uploads](#file-uploads) (1) · [filesystems](#filesystems) (1) · [financial-history](#financial-history) (2) · [fine-tuning](#fine-tuning) (49) · [finops](#finops) (3) · [fintech](#fintech) (38) · [firebase](#firebase) (2) · [firecracker](#firecracker) (2) · [firestore](#firestore) (2) · [firewall](#firewall) (1) · [firewalls](#firewalls) (1) · [fitness](#fitness) (1) · [flash-attention](#flash-attention) (3) · [flink](#flink) (1) · [floating-point](#floating-point) (4) · [flourishing](#flourishing) (1) · [flow](#flow) (3) · [flow-control](#flow-control) (2) · [flow-metrics](#flow-metrics) (1) · [focus](#focus) (7) · [force-multiplier](#force-multiplier) (2) · [forecasting](#forecasting) (5) · [formal-methods](#formal-methods) (4) · [formal-verification](#formal-verification) (11) · [forward-deployed-engineer](#forward-deployed-engineer) (3) · [forward-deployed-engineering](#forward-deployed-engineering) (7) · [foundation-models](#foundation-models) (2) · [founder-lessons](#founder-lessons) (1) · [founder-stories](#founder-stories) (1) · [founders](#founders) (22) · [framework](#framework) (1) · [frameworks](#frameworks) (4) · [fraud-detection](#fraud-detection) (1) · [free-cash-flow](#free-cash-flow) (6) · [freelancing](#freelancing) (1) · [friendship](#friendship) (2) · [frontend](#frontend) (12) · [frontend-frameworks](#frontend-frameworks) (5) · [frontend-system-design](#frontend-system-design) (1) · [frontend-tooling](#frontend-tooling) (1) · [frontier-models](#frontier-models) (5) · [frontier-tech](#frontier-tech) (1) · [full-stack-frameworks](#full-stack-frameworks) (1) · [full-text-search](#full-text-search) (2) · [function-approximation](#function-approximation) (1) · [functional-programming](#functional-programming) (4) · [fundamentals](#fundamentals) (3) · [funding](#funding) (5) · [fundraising](#fundraising) (14) · [fusion](#fusion) (1) · [future-of-software-engineering](#future-of-software-engineering) (2) · [future-of-work](#future-of-work) (14) · [fuzz-testing](#fuzz-testing) (1) · [fuzzing](#fuzzing) (2) · [gadgets](#gadgets) (2) · [gambling](#gambling) (1) · [game-development](#game-development) (22) · [gang-of-four](#gang-of-four) (1) · [garbage-collection](#garbage-collection) (8) · [gemini](#gemini) (25) · [gemini-cli](#gemini-cli) (1) · [gemma](#gemma) (3) · [gen-z](#gen-z) (2) · [genai-system-design](#genai-system-design) (2) · [gender-gap](#gender-gap) (2) · [gender-roles](#gender-roles) (1) · [generalist-models](#generalist-models) (1) · [generalists](#generalists) (6) · [generative-ai](#generative-ai) (6) · [generative-media](#generative-media) (1) · [generative-models](#generative-models) (1) · [generative-ui](#generative-ui) (7) · [geopolitics](#geopolitics) (20) · [geothermal](#geothermal) (2) · [gepa](#gepa) (2) · [germany](#germany) (20) · [gguf](#gguf) (3) · [gini-impurity](#gini-impurity) (1) · [git](#git) (27) · [git-hooks](#git-hooks) (4) · [git-worktrees](#git-worktrees) (4) · [github](#github) (3) · [github-actions](#github-actions) (16) · [github-copilot](#github-copilot) (15) · [gitops](#gitops) (2) · [global-expansion](#global-expansion) (1) · [global-markets](#global-markets) (1) · [glp-1](#glp-1) (1) · [go](#go) (2) · [go-to-market](#go-to-market) (5) · [goal-setting](#goal-setting) (2) · [godot](#godot) (1) · [golang](#golang) (1) · [golden-set](#golden-set) (1) · [golden-signals](#golden-signals) (1) · [golden-test-set](#golden-test-set) (1) · [goodharts-law](#goodharts-law) (2) · [google](#google) (7) · [google-adk](#google-adk) (4) · [google-cloud](#google-cloud) (11) · [google-io](#google-io) (1) · [google-sheets](#google-sheets) (1) · [google-workspace](#google-workspace) (2) · [gossip](#gossip) (4) · [gossip-protocol](#gossip-protocol) (1) · [governance](#governance) (14) · [gpt](#gpt) (2) · [gpt-5](#gpt-5) (2) · [gpt-5-6](#gpt-5-6) (1) · [gpu](#gpu) (56) · [gpu-memory](#gpu-memory) (6) · [gpus](#gpus) (6) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (2) · [gradient-descent](#gradient-descent) (2) · [graph-data](#graph-data) (2) · [graph-database](#graph-database) (3) · [graph-rag](#graph-rag) (7) · [graphql](#graphql) (28) · [graphql-federation](#graphql-federation) (7) · [graphrag](#graphrag) (11) · [graphs](#graphs) (2) · [greenwashing](#greenwashing) (1) · [grief](#grief) (2) · [grounding](#grounding) (8) · [growth](#growth) (5) · [grpc](#grpc) (14) · [grpo](#grpo) (21) · [gtm](#gtm) (2) · [guardrails](#guardrails) (32) · [guilt](#guilt) (1) · [gut-brain](#gut-brain) (1) · [gvisor](#gvisor) (2) · [habits](#habits) (49) · [hallucination](#hallucination) (7) · [hallucinations](#hallucinations) (8) · [hapi](#hapi) (2) · [happiness](#happiness) (2) · [hardware](#hardware) (13) · [harness-engineering](#harness-engineering) (3) · [hash-maps](#hash-maps) (1) · [hashing](#hashing) (3) · [hasura](#hasura) (1) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (2) · [headless-cms](#headless-cms) (1) · [headless-mode](#headless-mode) (1) · [health](#health) (14) · [health-checks](#health-checks) (4) · [healthcare](#healthcare) (5) · [heaps](#heaps) (1) · [heartbeats](#heartbeats) (6) · [hedge-funds](#hedge-funds) (1) · [hermes-agent](#hermes-agent) (4) · [heroku](#heroku) (2) · [high-agency](#high-agency) (3) · [high-availability](#high-availability) (2) · [hiring](#hiring) (43) · [history](#history) (8) · [hmac](#hmac) (2) · [hnsw](#hnsw) (9) · [holding-companies](#holding-companies) (2) · [hono](#hono) (3) · [hooks](#hooks) (7) · [horizontal-scaling](#horizontal-scaling) (1) · [hot-keys](#hot-keys) (4) · [hot-module-replacement](#hot-module-replacement) (1) · [housing](#housing) (2) · [how-i-ai](#how-i-ai) (1) · [html-slides](#html-slides) (1) · [htmx](#htmx) (2) · [http](#http) (8) · [http-402](#http-402) (1) · [http-caching](#http-caching) (5) · [http-client](#http-client) (2) · [http-clients](#http-clients) (7) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (3) · [http3](#http3) (5) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (25) · [humor](#humor) (1) · [hybrid-search](#hybrid-search) (17) · [hypergamy](#hypergamy) (1) · [hypergrowth](#hypergrowth) (1) · [hypervisors](#hypervisors) (2) · [iam](#iam) (1) · [ic-vs-manager](#ic-vs-manager) (2) · [id-generation](#id-generation) (2) · [idea-generation](#idea-generation) (1) · [idempotency](#idempotency) (67) · [identity](#identity) (9) · [identity-security](#identity-security) (2) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (9) · [image-processing](#image-processing) (5) · [immer](#immer) (1) · [immutability](#immutability) (1) · [implementation-prompts](#implementation-prompts) (1) · [import-assertions](#import-assertions) (3) · [import-attributes](#import-attributes) (1) · [import-maps](#import-maps) (12) · [inbox-pattern](#inbox-pattern) (1) · [incentive-alignment](#incentive-alignment) (1) · [incentives](#incentives) (12) · [incident-management](#incident-management) (2) · [incident-response](#incident-response) (33) · [incidents](#incidents) (10) · [independent-business](#independent-business) (1) · [index-freshness](#index-freshness) (1) · [index-funds](#index-funds) (2) · [indexeddb](#indexeddb) (1) · [indexing](#indexing) (11) · [indie-hacking](#indie-hacking) (2) · [industrial-policy](#industrial-policy) (1) · [industry-trends](#industry-trends) (2) · [inequality](#inequality) (4) · [inference](#inference) (54) · [inference-cost](#inference-cost) (5) · [inference-economics](#inference-economics) (5) · [inference-latency](#inference-latency) (8) · [inference-optimization](#inference-optimization) (7) · [inference-security](#inference-security) (1) · [inference-serving](#inference-serving) (19) · [inference-speed](#inference-speed) (1) · [inference-time-scaling](#inference-time-scaling) (1) · [influence](#influence) (18) · [information-theory](#information-theory) (2) · [infostealers](#infostealers) (1) · [infrastructure](#infrastructure) (5) · [infrastructure-as-code](#infrastructure-as-code) (4) · [ingress](#ingress) (1) · [initialization](#initialization) (1) · [innovation](#innovation) (4) · [innovators-dilemma](#innovators-dilemma) (1) · [instruction-files](#instruction-files) (1) · [instruction-tuning](#instruction-tuning) (2) · [insurance](#insurance) (2) · [insurance-float](#insurance-float) (2) · [integration-testing](#integration-testing) (4) · [integrity](#integrity) (1) · [interactive-queries](#interactive-queries) (4) · [internal-tools](#internal-tools) (4) · [internet-culture](#internet-culture) (1) · [interpretability](#interpretability) (3) · [interracial-dating](#interracial-dating) (2) · [interview](#interview) (4) · [interview-prep](#interview-prep) (128) · [interviewing](#interviewing) (5) · [interviews](#interviews) (24) · [intimacy](#intimacy) (1) · [intl](#intl) (4) · [intrusion-detection](#intrusion-detection) (1) · [invariants](#invariants) (1) · [inventory](#inventory) (1) · [investing](#investing) (7) · [investor-profiles](#investor-profiles) (1) · [investor-psychology](#investor-psychology) (1) · [ipc](#ipc) (3) · [ipo](#ipo) (14) · [ipv6](#ipv6) (4) · [isolation](#isolation) (1) · [isolation-anomalies](#isolation-anomalies) (1) · [isolation-levels](#isolation-levels) (4) · [iterator-helpers](#iterator-helpers) (1) · [iterators](#iterators) (1) · [jailbreaks](#jailbreaks) (1) · [japan](#japan) (1) · [java](#java) (9) · [java-interop](#java-interop) (1) · [javascript](#javascript) (142) · [javascript-ecosystem](#javascript-ecosystem) (8) · [javascript-engines](#javascript-engines) (4) · [javascript-history](#javascript-history) (3) · [javascript-language](#javascript-language) (1) · [javascript-runtimes](#javascript-runtimes) (4) · [javascript-trademark](#javascript-trademark) (2) · [javascript-weekly](#javascript-weekly) (17) · [jest](#jest) (2) · [jevons-paradox](#jevons-paradox) (3) · [jit](#jit) (1) · [jitter](#jitter) (5) · [jmx](#jmx) (1) · [job-market](#job-market) (11) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (12) · [job-scheduler](#job-scheduler) (3) · [job-scheduling](#job-scheduling) (4) · [job-search](#job-search) (11) · [job-security](#job-security) (2) · [jobs](#jobs) (2) · [jobs-to-be-done](#jobs-to-be-done) (1) · [journaling](#journaling) (1) · [journalism](#journalism) (2) · [jq](#jq) (1) · [jquery](#jquery) (1) · [json](#json) (3) · [json-modules](#json-modules) (1) · [json-rpc](#json-rpc) (5) · [json-schema](#json-schema) (2) · [jsr](#jsr) (1) · [jsx](#jsx) (1) · [junior-developers](#junior-developers) (13) · [junior-engineers](#junior-engineers) (11) · [jvm](#jvm) (4) · [jwt](#jwt) (15) · [kafka](#kafka) (66) · [kafka-connect](#kafka-connect) (6) · [kafka-streams](#kafka-streams) (9) · [kent-beck](#kent-beck) (1) · [kernel-fusion](#kernel-fusion) (1) · [key-exchange](#key-exchange) (1) · [key-management](#key-management) (2) · [key-value](#key-value) (1) · [key-value-store](#key-value-store) (3) · [kindness](#kindness) (1) · [kl-divergence](#kl-divergence) (2) · [knowledge-base](#knowledge-base) (5) · [knowledge-distillation](#knowledge-distillation) (4) · [knowledge-graph](#knowledge-graph) (5) · [knowledge-graphs](#knowledge-graphs) (31) · [knowledge-management](#knowledge-management) (19) · [knowledge-sharing](#knowledge-sharing) (4) · [koa](#koa) (1) · [kotlin-multiplatform](#kotlin-multiplatform) (1) · [kubernetes](#kubernetes) (49) · [kubernetes-security](#kubernetes-security) (3) · [kv-cache](#kv-cache) (84) · [kyc](#kyc) (1) · [kyc-aml](#kyc-aml) (3) · [lab-automation](#lab-automation) (1) · [labor-market](#labor-market) (14) · [labour-market](#labour-market) (2) · [lakehouse](#lakehouse) (1) · [lambda](#lambda) (1) · [lamport-timestamps](#lamport-timestamps) (1) · [langchain](#langchain) (5) · [langchain4j](#langchain4j) (1) · [langgraph](#langgraph) (14) · [langsmith](#langsmith) (1) · [language-design](#language-design) (2) · [language-fundamentals](#language-fundamentals) (1) · [latency](#latency) (35) · [latent-reasoning](#latent-reasoning) (1) · [latent-space](#latent-space) (1) · [law](#law) (1) · [layered-architecture](#layered-architecture) (2) · [layoffs](#layoffs) (28) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (8) · [leaderboards](#leaderboards) (1) · [leadership](#leadership) (92) · [lean](#lean) (3) · [lean-startup](#lean-startup) (1) · [learning](#learning) (33) · [learning-curves](#learning-curves) (3) · [learning-habits](#learning-habits) (1) · [leases](#leases) (6) · [least-privilege](#least-privilege) (10) · [legacy-code](#legacy-code) (4) · [legacy-migration](#legacy-migration) (7) · [legal-ai](#legal-ai) (4) · [lending](#lending) (1) · [lerna](#lerna) (2) · [leveling](#leveling) (3) · [leverage](#leverage) (5) · [linear-regression](#linear-regression) (1) · [linearizability](#linearizability) (1) · [linting](#linting) (8) · [linux](#linux) (15) · [linux-kernel](#linux-kernel) (3) · [listening](#listening) (3) · [livekit](#livekit) (1) · [livestream](#livestream) (1) · [llamaindex](#llamaindex) (1) · [llm](#llm) (19) · [llm-api](#llm-api) (1) · [llm-apis](#llm-apis) (5) · [llm-architecture](#llm-architecture) (7) · [llm-as-judge](#llm-as-judge) (48) · [llm-basics](#llm-basics) (2) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (47) · [llm-costs](#llm-costs) (2) · [llm-distillation](#llm-distillation) (1) · [llm-economics](#llm-economics) (1) · [llm-enrichment](#llm-enrichment) (2) · [llm-evals](#llm-evals) (12) · [llm-evaluation](#llm-evaluation) (6) · [llm-fundamentals](#llm-fundamentals) (15) · [llm-gateway](#llm-gateway) (9) · [llm-inference](#llm-inference) (65) · [llm-latency](#llm-latency) (2) · [llm-limitations](#llm-limitations) (1) · [llm-models](#llm-models) (4) · [llm-news](#llm-news) (3) · [llm-observability](#llm-observability) (7) · [llm-pipelines](#llm-pipelines) (1) · [llm-products](#llm-products) (1) · [llm-routing](#llm-routing) (25) · [llm-security](#llm-security) (7) · [llm-serving](#llm-serving) (15) · [llm-strategy](#llm-strategy) (1) · [llm-testing](#llm-testing) (4) · [llm-tools](#llm-tools) (1) · [llm-training](#llm-training) (27) · [llm-usage](#llm-usage) (1) · [llm-wiki](#llm-wiki) (1) · [llm-workflows](#llm-workflows) (1) · [llmops](#llmops) (5) · [load-balancing](#load-balancing) (27) · [load-shedding](#load-shedding) (7) · [load-testing](#load-testing) (6) · [lobbying](#lobbying) (1) · [local-ai](#local-ai) (2) · [local-dependencies](#local-dependencies) (1) · [local-llm](#local-llm) (19) · [local-llms](#local-llms) (27) · [localstorage](#localstorage) (1) · [locking](#locking) (3) · [lodash](#lodash) (1) · [log-analytics](#log-analytics) (1) · [log-processing](#log-processing) (1) · [logging](#logging) (16) · [logical-replication](#logical-replication) (1) · [logs](#logs) (1) · [long-context](#long-context) (18) · [long-polling](#long-polling) (3) · [long-running-agents](#long-running-agents) (5) · [long-term](#long-term) (1) · [long-term-investing](#long-term-investing) (7) · [long-term-relationships](#long-term-relationships) (1) · [long-term-thinking](#long-term-thinking) (1) · [longevity](#longevity) (4) · [lookahead-bias](#lookahead-bias) (1) · [loop-engineering](#loop-engineering) (4) · [looped-models](#looped-models) (4) · [lora](#lora) (17) · [loss-functions](#loss-functions) (2) · [lost-in-the-middle](#lost-in-the-middle) (1) · [lost-update](#lost-update) (1) · [low-code](#low-code) (2) · [low-latency](#low-latency) (2) · [low-level-design](#low-level-design) (4) · [lsm-tree](#lsm-tree) (5) · [lsm-trees](#lsm-trees) (2) · [lts](#lts) (5) · [lts-releases](#lts-releases) (2) · [lua](#lua) (1) · [luxury](#luxury) (1) · [m-and-a](#m-and-a) (3) · [machine-identities](#machine-identities) (1) · [machine-learning](#machine-learning) (4) · [machine-unlearning](#machine-unlearning) (1) · [macroeconomics](#macroeconomics) (8) · [maintainability](#maintainability) (1) · [maker-time](#maker-time) (1) · [malware](#malware) (10) · [mamba](#mamba) (1) · [managed-agents](#managed-agents) (2) · [managed-identity](#managed-identity) (1) · [management](#management) (9) · [management-quality](#management-quality) (1) · [management-styles](#management-styles) (1) · [managing-up](#managing-up) (3) · [manufacturing](#manufacturing) (4) · [markdown](#markdown) (2) · [market-crashes](#market-crashes) (1) · [market-history](#market-history) (1) · [market-map](#market-map) (2) · [market-review](#market-review) (1) · [marketing](#marketing) (3) · [marketplaces](#marketplaces) (1) · [markets](#markets) (13) · [markov-decision-process](#markov-decision-process) (1) · [masculinity](#masculinity) (3) · [mastery](#mastery) (1) · [mathematics](#mathematics) (2) · [matryoshka-embeddings](#matryoshka-embeddings) (1) · [mcp](#mcp) (197) · [mcp-apps](#mcp-apps) (4) · [mdn](#mdn) (4) · [meaning](#meaning) (14) · [media](#media) (17) · [meditation](#meditation) (1) · [meetings](#meetings) (3) · [membership](#membership) (1) · [memoization](#memoization) (1) · [memory](#memory) (7) · [memory-allocation](#memory-allocation) (1) · [memory-bandwidth](#memory-bandwidth) (10) · [memory-leaks](#memory-leaks) (8) · [memory-limits](#memory-limits) (1) · [memory-management](#memory-management) (3) · [memory-poisoning](#memory-poisoning) (1) · [memory-safety](#memory-safety) (2) · [mental-health](#mental-health) (4) · [mental-models](#mental-models) (3) · [mentoring](#mentoring) (15) · [mentorship](#mentorship) (1) · [message-brokers](#message-brokers) (1) · [message-queues](#message-queues) (14) · [messaging](#messaging) (1) · [messaging-queues](#messaging-queues) (1) · [meta](#meta) (5) · [meta-learners](#meta-learners) (1) · [metrics](#metrics) (15) · [metrics-cardinality](#metrics-cardinality) (1) · [mfa](#mfa) (2) · [micro-frontends](#micro-frontends) (1) · [microcaps](#microcaps) (2) · [micropayments](#micropayments) (1) · [microservices](#microservices) (30) · [microsoft](#microsoft) (1) · [microsoft-fabric](#microsoft-fabric) (1) · [microvms](#microvms) (3) · [middle-management](#middle-management) (3) · [migration](#migration) (13) · [migrations](#migrations) (16) · [milvus](#milvus) (1) · [mindfulness](#mindfulness) (3) · [mindset](#mindset) (50) · [minification](#minification) (1) · [mission-driven](#mission-driven) (1) · [mitre-attack](#mitre-attack) (1) · [mixture-of-agents](#mixture-of-agents) (2) · [mixture-of-experts](#mixture-of-experts) (32) · [ml-basics](#ml-basics) (7) · [ml-fundamentals](#ml-fundamentals) (2) · [ml-inference](#ml-inference) (1) · [ml-pipelines](#ml-pipelines) (1) · [ml-platform](#ml-platform) (2) · [ml-system-design](#ml-system-design) (1) · [mlops](#mlops) (9) · [moats](#moats) (10) · [mobile](#mobile) (8) · [mobile-apps](#mobile-apps) (1) · [mock-timers](#mock-timers) (1) · [mode-collapse](#mode-collapse) (1) · [model-architecture](#model-architecture) (12) · [model-collapse](#model-collapse) (1) · [model-comparison](#model-comparison) (15) · [model-compression](#model-compression) (2) · [model-deployment](#model-deployment) (3) · [model-distillation](#model-distillation) (3) · [model-evaluation](#model-evaluation) (11) · [model-merging](#model-merging) (1) · [model-migration](#model-migration) (3) · [model-parallelism](#model-parallelism) (2) · [model-provenance](#model-provenance) (1) · [model-releases](#model-releases) (8) · [model-review](#model-review) (1) · [model-routing](#model-routing) (33) · [model-selection](#model-selection) (27) · [model-serving](#model-serving) (5) · [model-weights](#model-weights) (1) · [models](#models) (1) · [modern-nodejs](#modern-nodejs) (1) · [modular-architecture](#modular-architecture) (1) · [modular-monolith](#modular-monolith) (8) · [modularity](#modularity) (2) · [module-hooks](#module-hooks) (1) · [module-resolution](#module-resolution) (1) · [monetization](#monetization) (1) · [money](#money) (1) · [mongodb](#mongodb) (9) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (8) · [monk-mode](#monk-mode) (1) · [monolith](#monolith) (9) · [monolith-decomposition](#monolith-decomposition) (1) · [monorepo](#monorepo) (8) · [monorepo-tooling](#monorepo-tooling) (1) · [monorepos](#monorepos) (6) · [moores-law](#moores-law) (2) · [motivation](#motivation) (11) · [mtls](#mtls) (1) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (66) · [multi-armed-bandits](#multi-armed-bandits) (1) · [multi-hop-reasoning](#multi-hop-reasoning) (1) · [multi-model](#multi-model) (2) · [multi-party-computation](#multi-party-computation) (1) · [multi-region](#multi-region) (1) · [multi-tenancy](#multi-tenancy) (12) · [multibaggers](#multibaggers) (1) · [multimodal](#multimodal) (22) · [multiplier](#multiplier) (4) · [multiprocessing](#multiprocessing) (1) · [multithreading](#multithreading) (1) · [music](#music) (1) · [music-generation](#music-generation) (2) · [mvcc](#mvcc) (6) · [mysql](#mysql) (9) · [n-plus-one](#n-plus-one) (4) · [n8n](#n8n) (6) · [namespaces](#namespaces) (2) · [nanotechnology](#nanotechnology) (1) · [nat64](#nat64) (1) · [native-addons](#native-addons) (7) · [native-modules](#native-modules) (1) · [nature](#nature) (1) · [neediness](#neediness) (2) · [negotiation](#negotiation) (3) · [neo-labs](#neo-labs) (1) · [neo4j](#neo4j) (1) · [neobanks](#neobanks) (3) · [neoclouds](#neoclouds) (3) · [nervous-system](#nervous-system) (2) · [nestjs](#nestjs) (7) · [netflix](#netflix) (1) · [network-security](#network-security) (1) · [networking](#networking) (30) · [neural-networks](#neural-networks) (4) · [neuroscience](#neuroscience) (3) · [new-media](#new-media) (1) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (4) · [newsletters](#newsletters) (2) · [next-token-prediction](#next-token-prediction) (3) · [nextjs](#nextjs) (11) · [nginx](#nginx) (4) · [no-code](#no-code) (1) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-24](#node-24) (1) · [node-builtins](#node-builtins) (1) · [node-compatibility](#node-compatibility) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-permissions](#node-permissions) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (3) · [node-releases](#node-releases) (6) · [node-security](#node-security) (1) · [node-test](#node-test) (1) · [node-test-runner](#node-test-runner) (3) · [node-weekly](#node-weekly) (295) · [nodebb](#nodebb) (1) · [nodeconf](#nodeconf) (1) · [nodejs](#nodejs) (20) · [nodejs-architecture](#nodejs-architecture) (1) · [nodejs-core](#nodejs-core) (2) · [nodejs-docs](#nodejs-docs) (1) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-internals](#nodejs-internals) (2) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-performance](#nodejs-performance) (2) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (158) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (2) · [notebooklm](#notebooklm) (6) · [notifications](#notifications) (3) · [npm](#npm) (111) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-packages](#npm-packages) (1) · [npm-provenance](#npm-provenance) (3) · [npm-query](#npm-query) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (4) · [npm-security](#npm-security) (25) · [npmx](#npmx) (1) · [ntp](#ntp) (1) · [nub](#nub) (1) · [nuclear](#nuclear) (1) · [nuclear-energy](#nuclear-energy) (2) · [numa](#numa) (3) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [nutrition](#nutrition) (1) · [nvidia](#nvidia) (7) · [nvm](#nvm) (1) · [oauth](#oauth) (13) · [object-detection](#object-detection) (2) · [object-lifetimes](#object-lifetimes) (1) · [object-oriented-design](#object-oriented-design) (2) · [object-storage](#object-storage) (11) · [observability](#observability) (55) · [obsidian](#obsidian) (1) · [ocaml](#ocaml) (1) · [ocean-economy](#ocean-economy) (1) · [oci](#oci) (1) · [ocr](#ocr) (7) · [office-automation](#office-automation) (1) · [offline-first](#offline-first) (3) · [oidc](#oidc) (3) · [oil-prices](#oil-prices) (1) · [okrs](#okrs) (1) · [olap](#olap) (1) · [ollama](#ollama) (5) · [on-call](#on-call) (3) · [on-device](#on-device) (1) · [on-device-ai](#on-device-ai) (10) · [onboarding](#onboarding) (5) · [oncall](#oncall) (1) · [one-on-ones](#one-on-ones) (1) · [online-dating](#online-dating) (2) · [onnx](#onnx) (3) · [oop](#oop) (3) · [open-banking](#open-banking) (1) · [open-mindedness](#open-mindedness) (1) · [open-models](#open-models) (31) · [open-source](#open-source) (54) · [open-source-ai](#open-source-ai) (1) · [open-source-contribution](#open-source-contribution) (1) · [open-source-debugging](#open-source-debugging) (1) · [open-source-funding](#open-source-funding) (2) · [open-source-maintenance](#open-source-maintenance) (2) · [open-source-models](#open-source-models) (1) · [open-source-security](#open-source-security) (1) · [open-source-tools](#open-source-tools) (2) · [open-weight-models](#open-weight-models) (28) · [open-weights](#open-weights) (24) · [openai](#openai) (22) · [openapi](#openapi) (4) · [openclaw](#openclaw) (30) · [opencode](#opencode) (2) · [openjs](#openjs) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (16) · [operational-transformation](#operational-transformation) (1) · [operations](#operations) (1) · [opinion](#opinion) (1) · [optimism](#optimism) (13) · [optimistic-concurrency](#optimistic-concurrency) (1) · [optimization](#optimization) (1) · [optionality](#optionality) (3) · [options-thinking](#options-thinking) (1) · [oracle-cloud](#oracle-cloud) (2) · [orbital-datacenters](#orbital-datacenters) (2) · [orchestration](#orchestration) (2) · [ordering](#ordering) (1) · [org-design](#org-design) (14) · [organisation-design](#organisation-design) (1) · [organisational-design](#organisational-design) (4) · [organizational-behavior](#organizational-behavior) (2) · [organizational-design](#organizational-design) (4) · [orm](#orm) (14) · [orms](#orms) (7) · [oss-sustainability](#oss-sustainability) (1) · [outages](#outages) (3) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (11) · [overengineering](#overengineering) (2) · [overfitting](#overfitting) (6) · [overthinking](#overthinking) (3) · [owasp](#owasp) (5) · [ownership](#ownership) (13) · [oxc](#oxc) (1) · [paas](#paas) (1) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (10) · [package-maps](#package-maps) (1) · [package-registries](#package-registries) (1) · [package-scripts](#package-scripts) (1) · [packaging](#packaging) (1) · [paged-attention](#paged-attention) (1) · [pagination](#pagination) (10) · [pair-programming](#pair-programming) (2) · [pandas](#pandas) (1) · [parallel-agents](#parallel-agents) (4) · [parallelism](#parallelism) (3) · [parcel](#parcel) (4) · [parenting](#parenting) (7) · [parlant](#parlant) (2) · [parsers](#parsers) (3) · [partial](#partial) (2) · [partial-results](#partial-results) (1) · [partitioning](#partitioning) (9) · [partnerships](#partnerships) (1) · [passive-investing](#passive-investing) (3) · [passkeys](#passkeys) (2) · [password-hashing](#password-hashing) (1) · [patching](#patching) (8) · [patterns](#patterns) (2) · [paxos](#paxos) (1) · [payments](#payments) (21) · [pdf-parsing](#pdf-parsing) (4) · [peer-to-peer](#peer-to-peer) (1) · [people-pleasing](#people-pleasing) (4) · [perfectionism](#perfectionism) (1) · [performance](#performance) (60) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (2) · [performance-reviews](#performance-reviews) (5) · [permission-model](#permission-model) (4) · [permissions](#permissions) (3) · [persisted-queries](#persisted-queries) (3) · [persistence](#persistence) (1) · [personal-agents](#personal-agents) (25) · [personal-assistant](#personal-assistant) (1) · [personal-finance](#personal-finance) (11) · [personal-knowledge](#personal-knowledge) (1) · [personal-os](#personal-os) (6) · [personal-software](#personal-software) (1) · [personalization](#personalization) (1) · [pgvector](#pgvector) (8) · [phaser](#phaser) (7) · [philanthropy](#philanthropy) (1) · [philosophy](#philosophy) (10) · [phishing](#phishing) (8) · [php](#php) (5) · [physical-ai](#physical-ai) (13) · [physics](#physics) (3) · [pii](#pii) (4) · [pipelines](#pipelines) (1) · [pivots](#pivots) (1) · [plan-mode](#plan-mode) (4) · [planning](#planning) (1) · [platform-engineering](#platform-engineering) (12) · [platform-policy](#platform-policy) (1) · [platform-risk](#platform-risk) (1) · [platform-strategy](#platform-strategy) (1) · [player-coach](#player-coach) (1) · [playwright](#playwright) (8) · [pnpm](#pnpm) (20) · [podcast](#podcast) (96) · [podcasts](#podcasts) (5) · [podman](#podman) (1) · [pods](#pods) (2) · [point-in-time-joins](#point-in-time-joins) (1) · [policy](#policy) (1) · [policy-as-code](#policy-as-code) (2) · [policy-gradients](#policy-gradients) (1) · [politics](#politics) (1) · [polling](#polling) (4) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (16) · [portfolio-construction](#portfolio-construction) (1) · [portfolio-update](#portfolio-update) (1) · [positional-encoding](#positional-encoding) (2) · [positioning](#positioning) (1) · [post-quantum](#post-quantum) (7) · [post-quantum-cryptography](#post-quantum-cryptography) (6) · [post-training](#post-training) (7) · [postgres](#postgres) (57) · [postgresql](#postgresql) (16) · [postman](#postman) (1) · [postmortems](#postmortems) (3) · [ppo](#ppo) (1) · [pragmatism](#pragmatism) (2) · [prd](#prd) (6) · [pre-training](#pre-training) (2) · [precision-recall](#precision-recall) (1) · [prediction](#prediction) (3) · [prefill-decode](#prefill-decode) (2) · [prefix-caching](#prefix-caching) (6) · [present-moment](#present-moment) (1) · [pretraining](#pretraining) (2) · [prettier](#prettier) (6) · [preview-environments](#preview-environments) (1) · [pricing](#pricing) (10) · [primary-keys](#primary-keys) (1) · [priorities](#priorities) (2) · [prioritization](#prioritization) (11) · [prisma](#prisma) (7) · [privacy](#privacy) (15) · [private-equity](#private-equity) (3) · [private-fields](#private-fields) (1) · [proactivity](#proactivity) (1) · [probability](#probability) (1) · [problem-solving](#problem-solving) (5) · [process-management](#process-management) (1) · [process-overhead](#process-overhead) (1) · [procrastination](#procrastination) (2) · [producer-tuning](#producer-tuning) (1) · [product-analytics](#product-analytics) (2) · [product-design](#product-design) (19) · [product-development](#product-development) (2) · [product-engineering](#product-engineering) (8) · [product-failures](#product-failures) (1) · [product-growth](#product-growth) (1) · [product-management](#product-management) (63) · [product-market-fit](#product-market-fit) (1) · [product-marketing](#product-marketing) (1) · [product-mindset](#product-mindset) (2) · [product-positioning](#product-positioning) (1) · [product-review](#product-review) (1) · [product-reviews](#product-reviews) (1) · [product-strategy](#product-strategy) (7) · [product-teams](#product-teams) (1) · [product-thinking](#product-thinking) (10) · [production-ai](#production-ai) (1) · [production-monitoring](#production-monitoring) (2) · [production-readiness](#production-readiness) (1) · [productivity](#productivity) (21) · [profiling](#profiling) (6) · [profitability](#profitability) (2) · [programming-languages](#programming-languages) (9) · [progressive-delivery](#progressive-delivery) (4) · [progressive-disclosure](#progressive-disclosure) (2) · [project-management](#project-management) (1) · [prometheus](#prometheus) (5) · [promises](#promises) (11) · [promotion](#promotion) (7) · [promotions](#promotions) (5) · [prompt-caching](#prompt-caching) (44) · [prompt-chaining](#prompt-chaining) (2) · [prompt-compression](#prompt-compression) (1) · [prompt-design](#prompt-design) (7) · [prompt-engineering](#prompt-engineering) (21) · [prompt-injection](#prompt-injection) (51) · [prompt-library](#prompt-library) (1) · [prompt-optimization](#prompt-optimization) (11) · [prompting](#prompting) (64) · [property-based-testing](#property-based-testing) (5) · [protestware](#protestware) (1) · [protobuf](#protobuf) (2) · [protocol-design](#protocol-design) (4) · [protocols](#protocols) (3) · [prototype-pollution](#prototype-pollution) (2) · [prototyping](#prototyping) (10) · [proxy](#proxy) (2) · [pruning](#pruning) (1) · [psychological-safety](#psychological-safety) (2) · [psychology](#psychology) (40) · [pub-sub](#pub-sub) (8) · [public-key-cryptography](#public-key-cryptography) (1) · [public-markets](#public-markets) (1) · [public-opinion](#public-opinion) (1) · [public-policy](#public-policy) (2) · [public-speaking](#public-speaking) (2) · [publishing](#publishing) (1) · [pull-requests](#pull-requests) (4) · [pulsar](#pulsar) (1) · [puppeteer](#puppeteer) (2) · [purchasing-power](#purchasing-power) (1) · [purescript](#purescript) (1) · [purpose](#purpose) (1) · [push-notifications](#push-notifications) (1) · [push-vs-pull](#push-vs-pull) (1) · [pydantic](#pydantic) (3) · [python](#python) (14) · [python-tooling](#python-tooling) (2) · [pytorch](#pytorch) (7) · [q-learning](#q-learning) (2) · [qlora](#qlora) (4) · [quality](#quality) (1) · [quality-gates](#quality-gates) (3) · [quality-investing](#quality-investing) (39) · [quantization](#quantization) (43) · [quantum-computing](#quantum-computing) (3) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (3) · [query-planner](#query-planner) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (2) · [queueing-theory](#queueing-theory) (3) · [queues](#queues) (8) · [quic](#quic) (6) · [quorum](#quorum) (7) · [quotas](#quotas) (2) · [qwen](#qwen) (1) · [rabbitmq](#rabbitmq) (5) · [race-conditions](#race-conditions) (3) · [raci](#raci) (1) · [raft](#raft) (5) · [rag](#rag) (117) · [rag-evaluation](#rag-evaluation) (1) · [raii](#raii) (1) · [ralph-loop](#ralph-loop) (1) · [random-forest](#random-forest) (1) · [random-forests](#random-forests) (1) · [ranking](#ranking) (3) · [ransomware](#ransomware) (16) · [rare-earths](#rare-earths) (1) · [rate-limiting](#rate-limiting) (30) · [rate-limits](#rate-limits) (3) · [rbac](#rbac) (2) · [rdma](#rdma) (1) · [reaching-out](#reaching-out) (1) · [react](#react) (16) · [react-native](#react-native) (4) · [react-pattern](#react-pattern) (2) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (6) · [read-your-writes](#read-your-writes) (3) · [readability](#readability) (1) · [reading](#reading) (1) · [real-time](#real-time) (11) · [realms](#realms) (1) · [realtime-systems](#realtime-systems) (1) · [reasoning](#reasoning) (6) · [reasoning-models](#reasoning-models) (13) · [reasoning-traces](#reasoning-traces) (1) · [rebalancing](#rebalancing) (6) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (12) · [reconciliation](#reconciliation) (6) · [recovery](#recovery) (1) · [recursion](#recursion) (1) · [recursive-self-improvement](#recursive-self-improvement) (4) · [red-teaming](#red-teaming) (3) · [redis](#redis) (28) · [redis-sorted-sets](#redis-sorted-sets) (1) · [redis-streams](#redis-streams) (1) · [redundancy](#redundancy) (1) · [refactoring](#refactoring) (9) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (7) · [regex-security](#regex-security) (1) · [regexp](#regexp) (1) · [region-selection](#region-selection) (1) · [regression](#regression) (1) · [regression-testing](#regression-testing) (4) · [regret](#regret) (1) · [regularization](#regularization) (1) · [regulated-industries](#regulated-industries) (2) · [regulation](#regulation) (20) · [reinforcement-learning](#reinforcement-learning) (65) · [rejection](#rejection) (4) · [relationships](#relationships) (33) · [release-engineering](#release-engineering) (2) · [release-lines](#release-lines) (1) · [release-notes](#release-notes) (9) · [release-process](#release-process) (1) · [release-schedule](#release-schedule) (3) · [releases](#releases) (2) · [relevance](#relevance) (1) · [reliability](#reliability) (20) · [remix](#remix) (2) · [remote-debugging](#remote-debugging) (1) · [remote-work](#remote-work) (6) · [replay-attacks](#replay-attacks) (1) · [replication](#replication) (33) · [replication-lag](#replication-lag) (3) · [replit](#replit) (4) · [representation-learning](#representation-learning) (1) · [reproducibility](#reproducibility) (1) · [reputation](#reputation) (1) · [require-esm](#require-esm) (3) · [requirements](#requirements) (3) · [reranking](#reranking) (9) · [research-culture](#research-culture) (1) · [research-papers](#research-papers) (17) · [research-workflow](#research-workflow) (1) · [reservations](#reservations) (2) · [resilience](#resilience) (35) · [resiliency](#resiliency) (1) · [responsibility](#responsibility) (1) · [rest](#rest) (12) · [resumes](#resumes) (3) · [retention](#retention) (3) · [retirement](#retirement) (1) · [retries](#retries) (30) · [retrieval](#retrieval) (26) · [return-to-office](#return-to-office) (1) · [reverse-engineering](#reverse-engineering) (1) · [reverse-proxy](#reverse-proxy) (5) · [reward-design](#reward-design) (2) · [reward-hacking](#reward-hacking) (9) · [reward-modeling](#reward-modeling) (3) · [reward-models](#reward-models) (5) · [rewrites](#rewrites) (3) · [rfc-7807](#rfc-7807) (1) · [risk](#risk) (1) · [risk-based-review](#risk-based-review) (1) · [rl-environments](#rl-environments) (2) · [rlhf](#rlhf) (19) · [rlvr](#rlvr) (1) · [roadmap](#roadmap) (1) · [robotaxis](#robotaxis) (1) · [robotics](#robotics) (25) · [rocksdb](#rocksdb) (3) · [rollup](#rollup) (2) · [rome](#rome) (4) · [root-cause-analysis](#root-cause-analysis) (2) · [roundup](#roundup) (1) · [routing](#routing) (2) · [row-level-security](#row-level-security) (2) · [rss](#rss) (1) · [rtp](#rtp) (1) · [rumination](#rumination) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (2) · [rust](#rust) (39) · [rust-addons](#rust-addons) (1) · [rust-tooling](#rust-tooling) (1) · [s3](#s3) (4) · [saas](#saas) (40) · [saas-dependency](#saas-dependency) (1) · [saas-metrics](#saas-metrics) (1) · [saas-valuations](#saas-valuations) (3) · [sabbatical](#sabbatical) (1) · [safety](#safety) (1) · [saga](#saga) (5) · [saga-pattern](#saga-pattern) (2) · [salaries](#salaries) (3) · [salary-negotiation](#salary-negotiation) (1) · [sales](#sales) (4) · [saml](#saml) (1) · [sampling](#sampling) (2) · [sanctions](#sanctions) (2) · [sandboxes](#sandboxes) (2) · [sandboxing](#sandboxing) (29) · [sast](#sast) (2) · [satire](#satire) (1) · [scalability](#scalability) (30) · [scaling](#scaling) (3) · [scaling-laws](#scaling-laws) (6) · [scaling-teams](#scaling-teams) (1) · [scarcity](#scarcity) (1) · [scatter-gather](#scatter-gather) (2) · [scheduled-agents](#scheduled-agents) (4) · [scheduling](#scheduling) (1) · [schema-evolution](#schema-evolution) (14) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (3) · [schema-validation](#schema-validation) (1) · [science](#science) (3) · [scope](#scope) (1) · [sdk-design](#sdk-design) (3) · [sdlc](#sdlc) (1) · [search](#search) (6) · [seasonality](#seasonality) (1) · [second-brain](#second-brain) (1) · [secret-scanning](#secret-scanning) (1) · [secrets-leakage](#secrets-leakage) (1) · [secrets-management](#secrets-management) (14) · [security](#security) (28) · [security-culture](#security-culture) (1) · [security-leadership](#security-leadership) (1) · [security-news](#security-news) (11) · [security-operations](#security-operations) (13) · [security-releases](#security-releases) (52) · [security-tools](#security-tools) (1) · [self-acceptance](#self-acceptance) (1) · [self-assessment](#self-assessment) (2) · [self-awareness](#self-awareness) (27) · [self-compassion](#self-compassion) (1) · [self-disclosure](#self-disclosure) (1) · [self-employment](#self-employment) (3) · [self-healing](#self-healing) (1) · [self-hosted](#self-hosted) (1) · [self-hosted-ai](#self-hosted-ai) (1) · [self-hosting](#self-hosting) (9) · [self-image](#self-image) (1) · [self-improvement](#self-improvement) (28) · [self-improving-agents](#self-improving-agents) (9) · [self-play](#self-play) (1) · [self-reflection](#self-reflection) (1) · [self-respect](#self-respect) (2) · [self-supervised-learning](#self-supervised-learning) (2) · [self-trust](#self-trust) (2) · [self-worth](#self-worth) (2) · [semantic-cache](#semantic-cache) (1) · [semantic-caching](#semantic-caching) (4) · [semantic-highlighting](#semantic-highlighting) (1) · [semantic-layer](#semantic-layer) (3) · [semantic-routing](#semantic-routing) (1) · [semantic-versioning](#semantic-versioning) (1) · [semaphores](#semaphores) (1) · [semiconductors](#semiconductors) (9) · [seneca](#seneca) (1) · [senior-engineer](#senior-engineer) (1) · [senior-engineers](#senior-engineers) (1) · [senior-ic](#senior-ic) (1) · [seniority](#seniority) (2) · [sentry](#sentry) (1) · [seo](#seo) (1) · [serial-acquirers](#serial-acquirers) (5) · [serialization](#serialization) (4) · [server-hardening](#server-hardening) (1) · [server-sent-events](#server-sent-events) (8) · [serverless](#serverless) (29) · [service-discovery](#service-discovery) (7) · [service-mesh](#service-mesh) (2) · [serving](#serving) (1) · [ses](#ses) (1) · [session-management](#session-management) (1) · [session-state](#session-state) (1) · [sessions](#sessions) (3) · [set-methods](#set-methods) (1) · [sglang](#sglang) (3) · [shadow-traffic](#shadow-traffic) (2) · [shadowrealm](#shadowrealm) (2) · [shap](#shap) (1) · [sharding](#sharding) (17) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (6) · [shipping-velocity](#shipping-velocity) (1) · [side-projects](#side-projects) (3) · [sidecar](#sidecar) (1) · [siem](#siem) (2) · [signal-smoothing](#signal-smoothing) (1) · [signaling](#signaling) (1) · [simplicity](#simplicity) (4) · [simplification](#simplification) (3) · [simulation](#simulation) (3) · [single-executable](#single-executable) (2) · [single-executable-apps](#single-executable-apps) (3) · [sink-connector](#sink-connector) (1) · [skill-atrophy](#skill-atrophy) (2) · [skill-design](#skill-design) (1) · [skills-roadmap](#skills-roadmap) (1) · [sla](#sla) (2) · [slash-commands](#slash-commands) (2) · [sli](#sli) (2) · [sliding-window](#sliding-window) (1) · [slo](#slo) (3) · [slopsquatting](#slopsquatting) (1) · [slow-query-log](#slow-query-log) (1) · [small-caps](#small-caps) (5) · [small-language-models](#small-language-models) (6) · [small-models](#small-models) (13) · [small-teams](#small-teams) (4) · [smartphones](#smartphones) (1) · [snapshot-testing](#snapshot-testing) (1) · [snowflake](#snowflake) (1) · [social-connection](#social-connection) (1) · [social-energy](#social-energy) (2) · [social-engineering](#social-engineering) (5) · [social-impact](#social-impact) (1) · [social-media](#social-media) (2) · [social-proof](#social-proof) (4) · [social-skills](#social-skills) (1) · [sociology](#sociology) (1) · [soft-skills](#soft-skills) (5) · [softmax](#softmax) (3) · [software-craft](#software-craft) (2) · [software-delivery](#software-delivery) (1) · [software-design](#software-design) (5) · [software-factory](#software-factory) (9) · [software-fundamentals](#software-fundamentals) (1) · [software-history](#software-history) (2) · [software-quality](#software-quality) (5) · [solar](#solar) (5) · [solid](#solid) (1) · [solo-business](#solo-business) (1) · [solo-founder](#solo-founder) (5) · [solutions-architect](#solutions-architect) (1) · [sorting](#sorting) (1) · [source-maps](#source-maps) (2) · [space](#space) (9) · [space-energy](#space-energy) (1) · [space-tech](#space-tech) (1) · [spacex](#spacex) (3) · [spanner](#spanner) (1) · [sparse-attention](#sparse-attention) (2) · [sparse-matrices](#sparse-matrices) (1) · [spec-driven-development](#spec-driven-development) (26) · [specification-gaming](#specification-gaming) (1) · [specs](#specs) (4) · [speculative-decoding](#speculative-decoding) (28) · [speech-recognition](#speech-recognition) (1) · [speech-to-text](#speech-to-text) (2) · [speed](#speed) (1) · [spidermonkey](#spidermonkey) (2) · [spirituality](#spirituality) (1) · [split-brain](#split-brain) (2) · [spot-instances](#spot-instances) (1) · [spreadsheets](#spreadsheets) (3) · [spring-boot](#spring-boot) (6) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (9) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (21) · [sqs](#sqs) (3) · [sre](#sre) (7) · [sse](#sse) (8) · [ssh](#ssh) (3) · [sso](#sso) (2) · [ssrf](#ssrf) (1) · [stablecoins](#stablecoins) (12) · [stack-overflow](#stack-overflow) (1) · [staff-engineer](#staff-engineer) (11) · [staff-plus](#staff-plus) (1) · [staging](#staging) (1) · [stakeholder-communication](#stakeholder-communication) (4) · [stakeholder-management](#stakeholder-management) (1) · [staleness](#staleness) (1) · [star-method](#star-method) (4) · [startup-failure](#startup-failure) (2) · [startup-funding](#startup-funding) (2) · [startups](#startups) (105) · [state-machines](#state-machines) (3) · [state-management](#state-management) (3) · [state-of-js](#state-of-js) (5) · [state-space-models](#state-space-models) (3) · [state-stores](#state-stores) (1) · [stateful-services](#stateful-services) (1) · [stateless](#stateless) (2) · [stateless-services](#stateless-services) (1) · [static-analysis](#static-analysis) (5) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (14) · [status](#status) (1) · [status-codes](#status-codes) (1) · [status-pages](#status-pages) (2) · [status-reporting](#status-reporting) (1) · [staying-technical](#staying-technical) (1) · [step-functions](#step-functions) (1) · [sticky-sessions](#sticky-sessions) (2) · [stock-analysis](#stock-analysis) (11) · [stock-picking](#stock-picking) (1) · [stock-picks](#stock-picks) (4) · [stock-pitch](#stock-pitch) (1) · [stock-screening](#stock-screening) (1) · [stocks](#stocks) (8) · [stoicism](#stoicism) (40) · [stomp](#stomp) (1) · [storage](#storage) (5) · [storage-engines](#storage-engines) (3) · [story-bank](#story-bank) (1) · [storytelling](#storytelling) (5) · [strangler-fig](#strangler-fig) (5) · [strategic-foresight](#strategic-foresight) (1) · [strategy](#strategy) (17) · [stream-processing](#stream-processing) (5) · [streaming](#streaming) (7) · [streams](#streams) (10) · [stress](#stress) (9) · [stripe](#stripe) (2) · [structured-concurrency](#structured-concurrency) (1) · [structured-extraction](#structured-extraction) (1) · [structured-logging](#structured-logging) (1) · [structured-output](#structured-output) (19) · [structured-outputs](#structured-outputs) (3) · [structured-reasoning](#structured-reasoning) (1) · [structuredclone](#structuredclone) (2) · [sub-agents](#sub-agents) (4) · [subagents](#subagents) (18) · [subscriptions](#subscriptions) (2) · [succession](#succession) (2) · [supabase](#supabase) (4) · [supervised-learning](#supervised-learning) (1) · [supply-chain](#supply-chain) (26) · [supply-chain-security](#supply-chain-security) (124) · [surveillance](#surveillance) (3) · [survey](#survey) (3) · [sustainability](#sustainability) (1) · [swe-bench](#swe-bench) (3) · [sycophancy](#sycophancy) (7) · [synapse](#synapse) (2) · [sync](#sync) (1) · [synthetic-data](#synthetic-data) (9) · [system-design](#system-design) (11) · [system-design-fundamentals](#system-design-fundamentals) (4) · [system-design-interview](#system-design-interview) (75) · [system-prompts](#system-prompts) (3) · [systems-of-record](#systems-of-record) (1) · [systems-thinking](#systems-thinking) (4) · [systolic-array](#systolic-array) (1) · [tabular-ml](#tabular-ml) (1) · [tail-latency](#tail-latency) (2) · [tailscale](#tailscale) (1) · [talent](#talent) (1) · [talent-density](#talent-density) (1) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tc39](#tc39) (35) · [tc39-proposals](#tc39-proposals) (4) · [tdd](#tdd) (13) · [team-autonomy](#team-autonomy) (1) · [team-building](#team-building) (2) · [team-communication](#team-communication) (1) · [team-composition](#team-composition) (1) · [team-culture](#team-culture) (4) · [team-design](#team-design) (1) · [team-dynamics](#team-dynamics) (4) · [team-lead](#team-lead) (4) · [team-practices](#team-practices) (3) · [team-size](#team-size) (2) · [team-structure](#team-structure) (16) · [team-topologies](#team-topologies) (1) · [team-workflows](#team-workflows) (2) · [teams](#teams) (1) · [tech-careers](#tech-careers) (3) · [tech-communities](#tech-communities) (1) · [tech-debt](#tech-debt) (5) · [tech-employment](#tech-employment) (1) · [tech-job-market](#tech-job-market) (4) · [tech-lead](#tech-lead) (10) · [technical-debt](#technical-debt) (10) · [technical-leadership](#technical-leadership) (6) · [technical-writing](#technical-writing) (4) · [technology-change](#technology-change) (1) · [technology-culture](#technology-culture) (1) · [tee](#tee) (1) · [telecom](#telecom) (1) · [telegram](#telegram) (5) · [telemetry](#telemetry) (1) · [temperature](#temperature) (1) · [temporal](#temporal) (9) · [temporal-api](#temporal-api) (4) · [temporal-data](#temporal-data) (1) · [terminal-ui](#terminal-ui) (1) · [terms-of-service](#terms-of-service) (1) · [terraform](#terraform) (2) · [test-planning](#test-planning) (1) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (7) · [testcontainers](#testcontainers) (2) · [testing](#testing) (102) · [text-generation](#text-generation) (1) · [text-to-speech](#text-to-speech) (1) · [text-to-sql](#text-to-sql) (3) · [texting](#texting) (4) · [therapy](#therapy) (1) · [thinking-tools](#thinking-tools) (2) · [third-party-risk](#third-party-risk) (1) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-actors](#threat-actors) (3) · [threat-detection](#threat-detection) (2) · [threat-intelligence](#threat-intelligence) (6) · [threat-landscape](#threat-landscape) (18) · [threat-modeling](#threat-modeling) (5) · [three-tier-architecture](#three-tier-architecture) (1) · [throttling](#throttling) (1) · [throughput](#throughput) (5) · [thundering-herd](#thundering-herd) (8) · [tidy-first](#tidy-first) (1) · [time](#time) (2) · [time-management](#time-management) (6) · [time-series](#time-series) (8) · [time-value-of-money](#time-value-of-money) (1) · [timeouts](#timeouts) (11) · [tls](#tls) (18) · [tls-certificates](#tls-certificates) (1) · [tmux](#tmux) (1) · [token-bucket](#token-bucket) (9) · [token-cost](#token-cost) (5) · [token-costs](#token-costs) (11) · [token-optimization](#token-optimization) (4) · [token-usage](#token-usage) (5) · [tokenization](#tokenization) (12) · [tokens](#tokens) (1) · [tool-calling](#tool-calling) (31) · [tool-calls](#tool-calls) (1) · [tool-comparison](#tool-comparison) (1) · [tool-design](#tool-design) (7) · [tool-use](#tool-use) (4) · [tooling](#tooling) (11) · [tooling-releases](#tooling-releases) (1) · [tools](#tools) (1) · [top-k](#top-k) (1) · [top-level-await](#top-level-await) (2) · [tpu](#tpu) (7) · [tracing](#tracing) (6) · [trade](#trade) (1) · [trade-offs](#trade-offs) (14) · [tradeoffs](#tradeoffs) (1) · [training-data](#training-data) (6) · [transactional-outbox](#transactional-outbox) (5) · [transactions](#transactions) (3) · [transformers](#transformers) (33) · [translation](#translation) (1) · [tries](#tries) (1) · [trpc](#trpc) (1) · [trunk-based-development](#trunk-based-development) (1) · [trust](#trust) (12) · [trusted-publishing](#trusted-publishing) (1) · [trusted-types](#trusted-types) (1) · [tsne](#tsne) (1) · [ttl](#ttl) (4) · [tunable-consistency](#tunable-consistency) (1) · [turbopack](#turbopack) (4) · [turnaround](#turnaround) (2) · [twelve-factor](#twelve-factor) (1) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (3) · [two-pointers](#two-pointers) (2) · [type-annotations](#type-annotations) (1) · [type-checking](#type-checking) (2) · [type-stripping](#type-stripping) (8) · [typescript](#typescript) (116) · [typescript-esm](#typescript-esm) (2) · [typescript-go](#typescript-go) (4) · [typescript-tooling](#typescript-tooling) (1) · [ucp](#ucp) (1) · [udp](#udp) (1) · [uncertainty](#uncertainty) (6) · [undefined-behavior](#undefined-behavior) (1) · [undici](#undici) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [unicode](#unicode) (2) · [unicorns](#unicorns) (2) · [unit-economics](#unit-economics) (10) · [unlearning](#unlearning) (1) · [unsloth](#unsloth) (4) · [uplift-modelling](#uplift-modelling) (1) · [url-parsing](#url-parsing) (2) · [url-shortener](#url-shortener) (2) · [urlpattern](#urlpattern) (2) · [usage-based-pricing](#usage-based-pricing) (1) · [usage-limits](#usage-limits) (1) · [user-research](#user-research) (1) · [uuid](#uuid) (2) · [v8](#v8) (42) · [v8-performance](#v8-performance) (1) · [vacuum](#vacuum) (1) · [validation](#validation) (3) · [valuation](#valuation) (36) · [valuations](#valuations) (19) · [value-functions](#value-functions) (2) · [values](#values) (3) · [vector-clocks](#vector-clocks) (7) · [vector-databases](#vector-databases) (5) · [vector-search](#vector-search) (43) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (10) · [venture-capital](#venture-capital) (41) · [vercel](#vercel) (1) · [verification](#verification) (12) · [verifiers](#verifiers) (1) · [version-control](#version-control) (4) · [version-managers](#version-managers) (3) · [versioning](#versioning) (5) · [vertical-ai](#vertical-ai) (2) · [vertical-integration](#vertical-integration) (5) · [vertical-pod-autoscaling](#vertical-pod-autoscaling) (1) · [vertical-slices](#vertical-slices) (2) · [vibe-coding](#vibe-coding) (46) · [video-generation](#video-generation) (10) · [video-streaming](#video-streaming) (5) · [viewstamped-replication](#viewstamped-replication) (1) · [virtual-file-system](#virtual-file-system) (1) · [virtual-threads](#virtual-threads) (1) · [virtualization](#virtualization) (2) · [visibility](#visibility) (4) · [vision-language-models](#vision-language-models) (1) · [vision-transformer](#vision-transformer) (1) · [visual-planning](#visual-planning) (1) · [vite](#vite) (11) · [vllm](#vllm) (28) · [voice](#voice) (1) · [voice-agents](#voice-agents) (7) · [voice-ai](#voice-ai) (12) · [vpc](#vpc) (2) · [vps](#vps) (2) · [vscode](#vscode) (3) · [vscode-extensions](#vscode-extensions) (2) · [vulnerabilities](#vulnerabilities) (5) · [vulnerability](#vulnerability) (5) · [vulnerability-management](#vulnerability-management) (14) · [vulnerability-research](#vulnerability-research) (5) · [wal](#wal) (4) · [warren-buffett](#warren-buffett) (1) · [watch-mode](#watch-mode) (2) · [watchlist](#watchlist) (3) · [watermarking](#watermarking) (1) · [wazuh](#wazuh) (1) · [weak-references](#weak-references) (1) · [wearables](#wearables) (3) · [web-apis](#web-apis) (2) · [web-components](#web-components) (1) · [web-crawler](#web-crawler) (1) · [web-frameworks](#web-frameworks) (11) · [web-monetization](#web-monetization) (1) · [web-performance](#web-performance) (2) · [web-pki](#web-pki) (1) · [web-platform](#web-platform) (4) · [web-scraping](#web-scraping) (10) · [web-search](#web-search) (1) · [web-standards](#web-standards) (1) · [web-streams](#web-streams) (7) · [web-workers](#web-workers) (4) · [webassembly](#webassembly) (31) · [webcontainers](#webcontainers) (2) · [webgl](#webgl) (3) · [webgpu](#webgpu) (13) · [webhooks](#webhooks) (23) · [webmcp](#webmcp) (10) · [webpack](#webpack) (5) · [webrtc](#webrtc) (5) · [websockets](#websockets) (41) · [weekly-digest](#weekly-digest) (20) · [well-being](#well-being) (1) · [wellbeing](#wellbeing) (21) · [wintercg](#wintercg) (2) · [work-design](#work-design) (1) · [work-life-balance](#work-life-balance) (2) · [worker-threads](#worker-threads) (19) · [workflow](#workflow) (1) · [workflow-automation](#workflow-automation) (3) · [workflow-orchestration](#workflow-orchestration) (4) · [workflows](#workflows) (13) · [workplace](#workplace) (3) · [workplace-culture](#workplace-culture) (1) · [workplace-relationships](#workplace-relationships) (1) · [workspaces](#workspaces) (1) · [world-models](#world-models) (16) · [write-amplification](#write-amplification) (3) · [write-performance](#write-performance) (1) · [write-through](#write-through) (1) · [writing](#writing) (14) · [xss](#xss) (2) · [yagni](#yagni) (1) · [yarn](#yarn) (5) · [year-in-review](#year-in-review) (10) · [zero-downtime](#zero-downtime) (9) · [zero-knowledge-proofs](#zero-knowledge-proofs) (2) · [zero-trust](#zero-trust) (4) · [zig](#zig) (3) · [zip](#zip) (1) · [zookeeper](#zookeeper) (5) · [zx](#zx) (1)
 
 ## a2a
 
@@ -47,6 +47,10 @@
 
 - 2026-07-06 [Code hygiene, personal identity, and weekly readings!](engineering-career/2026-07-06-refactoring-code-hygiene-personal-identity.md)
 
+## abundance
+
+- 2026-04-30 [Scarce Assets](business-strategy/2026-04-30-notboring-scarce-assets.md)
+
 ## abuse-prevention
 
 - 2026-11-16 [How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS](llm-usage/2026-11-16-lenny-how-i-ai-token-fraud-claude-code.md)
@@ -75,6 +79,8 @@
 - 2026-08-14 [10 Unmistakable Habits of Utterly Authentic People](self-growth/2026-08-14-travisbradberry-10-habits-authentic-people.md)
 - 2026-07-29 [A snake across 576 browser windows, who owns AI code, why we need friction in the learning process, and more!](engineering-career/2026-07-29-devto-newsletter-snake-576-windows-ai-code-ownership.md)
 - 2026-07-22 [How Do You Know That?](engineering-career/2026-07-22-tidyfirst-how-do-you-know-that.md)
+- 2026-05-15 [When AI Gets a Job Title, Accountability Slips](business-strategy/2026-05-15-executiveresilience-ai-job-title-accountability-slips.md)
+- 2026-05-01 [Why Accountability Enforcement Inverts the Results It Seeks](business-strategy/2026-05-01-executiveresilience-accountability-enforcement-inverts-results.md)
 - 2026-03-25 [Don't Point Fingers](self-growth/2026-03-25-stoicwisdoms-dont-point-fingers.md)
 - 2026-03-13 [When AI Writes the Code… Who Takes Responsibility? | DEV Digest](llm-usage/2026-03-13-devto-dev-ai-writes-code-responsibility.md)
 - 2026-03-10 [Your Board Is Destroying Strategic Velocity](business-strategy/2026-03-10-executiveresilience-board-destroying-strategic-velocity.md)
@@ -89,6 +95,7 @@
 
 ## acquisitions
 
+- 2026-05-29 [May Tech Roundup: AI Micro-Dramas, Layoffs & SpaceX](business-strategy/2026-05-29-neweconomies-may-tech-roundup-micro-dramas-layoffs.md)
 - 2026-04-20 [This Week In Technology: The Clipping Economy, Plata's $5B Bank, Sequoia's $7B AI Fund](business-strategy/2026-04-20-neweconomies-weekly-digest-clipping-economy.md)
 - 2026-04-13 [This Week In Technology: OpenAI Buys TBPN, Oracle Cuts Jobs for AI Data Centres](business-strategy/2026-04-13-neweconomies-weekly-digest-mid-april.md)
 - 2026-03-24 [Weekly Tech Digest](business-strategy/2026-03-24-neweconomies-weekly-digest-kalshi-huel.md)
@@ -117,6 +124,7 @@
 
 ## adaptability
 
+- 2026-05-07 [How to Stay Adaptable in a Changing World](self-growth/2026-05-07-stoicwisdoms-stay-adaptable-changing-world.md)
 - 2026-04-06 [The 5 Most Important Skills to Learn in 2026](self-growth/2026-04-06-stoicwisdoms-five-most-important-skills-2026.md)
 - 2026-02-20 [The Future Belongs to the Agile](self-growth/2026-02-20-nextbigideaclub-future-belongs-to-the-agile.md)
 - 2026-02-17 [Agile Is the New Smart](self-growth/2026-02-17-nextbigideaclub-agile-is-the-new-smart.md)
@@ -149,11 +157,17 @@
 
 ## advertising
 
+- 2026-05-17 [Netflix Co-CEO Greg Peters on Why It Walked Away from the Warner Bros. Discovery Deal](business-strategy/2026-05-17-timeleadershipbrief-netflix-greg-peters-warner-deal.md)
 - 2026-01-30 [Why Meta Keeps Outperforming the Financial Analysts](business-strategy/2026-01-30-aimadesimple-why-meta-keeps-outperforming-analysts.md)
 
 ## ag-ui
 
 - 2026-06-06 [Finally, Hermes Agent's Desktop App is Here!](llm-usage/2026-06-06-avichawla-hermes-agent-desktop-app.md)
+
+## ageism
+
+- 2026-05-08 [Why Organizations Filter Out the Intelligence They Need Most](business-strategy/2026-05-08-executiveresilience-organizations-filter-out-intelligence.md)
+- 2026-05-05 [The Workforce Is Aging. Here's Why That's Good News.](self-growth/2026-05-05-nextbigideaclub-workforce-is-aging-good-news.md)
 
 ## agency
 
@@ -1143,6 +1157,9 @@
 
 ## ai
 
+- 2026-05-23 [The Roundup: What AI Can't See](self-growth/2026-05-23-designbetter-roundup-what-ai-cant-see.md)
+- 2026-05-23 [The Future Is Too Important to Leave to the Algorithms](self-growth/2026-05-23-nextbigideaclub-future-too-important-for-algorithms.md)
+- 2026-05-22 [Yeah, But Can AI Do My Dishes?](self-growth/2026-05-22-nextbigideaclub-yeah-but-can-ai-do-my-dishes.md)
 - 2026-02-27 [The Brief: The Art of Noticing.](self-growth/2026-02-27-designbetter-the-brief-art-of-noticing.md)
 
 ## ai-adoption
@@ -1198,13 +1215,20 @@
 - 2026-06-22 [AI-Native Leaders: The Organizational Playbook for Engineering Transformation at Scale](engineering-career/2026-06-22-bytebytego-ai-native-leaders-organizational-playbook.md)
 - 2026-06-22 [AI Transformation Journey: 3 Myths and Learnings](engineering-career/2026-06-22-gregorojstersek-ai-transformation-3-myths-learnings.md)
 - 2026-06-16 [Why is Meta destroying its engineering organization?](engineering-career/2026-06-16-pragmaticengineer-why-meta-destroying-engineering-org.md)
+- 2026-05-31 [Does AI make you dumb? And why our forecasts suck #576](business-strategy/2026-05-31-exponentialview-ai-dumb-forecasts-576.md)
+- 2026-05-29 [The Retention Driver That Outperforms Every Burnout Program](business-strategy/2026-05-29-executiveresilience-retention-driver-burnout-programs.md)
 - 2026-05-29 [The Future of Engineering — with James Stanier](engineering-career/2026-05-29-refactoring-future-of-engineering-james-stanier.md)
+- 2026-05-28 [Why AI isn't showing up on your bottom line](business-strategy/2026-05-28-exponentialview-why-ai-isnt-on-bottom-line.md)
 - 2026-05-28 [AI-Native Engineering Leadership](engineering-career/2026-05-28-gregorojstersek-ai-native-engineering-leadership.md)
+- 2026-05-21 [Your Company Isn't Ready for AI](business-strategy/2026-05-21-nextbigideaclub-your-company-isnt-ready-for-ai.md)
 - 2026-05-20 [10 Job-Search Rules That Just Broke](engineering-career/2026-05-20-lenny-10-job-search-rules-that-broke.md)
 - 2026-05-19 [AI's impact on software engineers in 2026: key trends, Part 2](engineering-career/2026-05-19-pragmaticengineer-ai-impact-software-engineers-part-2.md)
 - 2026-05-17 [⛰️ AI For Normies](business-strategy/2026-05-17-foundingjourney-ai-for-normies.md)
+- 2026-05-17 [Exponential View #574: Inside Anthropic's rocket ship; AI pluralism; love commoditized, context-maxxing & Voltaire](business-strategy/2026-05-17-exponentialview-ev-574-inside-anthropics-rocket-ship.md)
+- 2026-05-15 [When AI Gets a Job Title, Accountability Slips](business-strategy/2026-05-15-executiveresilience-ai-job-title-accountability-slips.md)
 - 2026-05-15 [The State of Product Development — with Doug Peete](engineering-career/2026-05-15-refactoring-state-of-product-development-doug-peete.md)
 - 2026-05-11 [How I AI: Quests, token leaderboards, and the elite AI adoption playbook & Notion's spec-driven development](llm-usage/2026-05-11-lenny-how-i-ai-quests-token-leaderboards-notion-specs.md)
+- 2026-05-08 [Why Organizations Filter Out the Intelligence They Need Most](business-strategy/2026-05-08-executiveresilience-organizations-filter-out-intelligence.md)
 - 2026-05-03 [How to Thrive as an EM in the AI Era](engineering-career/2026-05-03-gregorojstersek-thrive-as-em-ai-era.md)
 - 2026-04-30 [Salary Trends 2026 results are here](business-strategy/2026-04-30-handpickedberlin-salary-trends-2026-results.md)
 - 2026-04-28 [Your Couch-to-5K for AI](llm-usage/2026-04-28-lenny-couch-to-5k-for-ai.md)
@@ -1365,13 +1389,16 @@
 - 2026-06-03 [The Sequence AI of the Week #871: Inside the Loop with Claude Opus 4.8](ai-engineering/2026-06-03-thesequence-aiotw-871-claude-opus-4-8.md)
 - 2026-06-03 [Kubernetes and retiring at the top with Kelsey Hightower](engineering-career/2026-06-03-pragmaticengineer-kelsey-hightower-kubernetes-retiring-top.md)
 - 2026-06-03 [How OpenAI Built Its Data Agent](ai-engineering/2026-06-03-bytebytego-how-openai-built-data-agent.md)
+- 2026-06-01 [Y Combinator Spring 2026 Batch](business-strategy/2026-06-01-neweconomies-yc-spring-2026-batch.md)
 - 2026-05-31 [weirdest i/o ever](ai-engineering/2026-05-31-stayingahead-weirdest-google-io-agents.md)
 - 2026-05-30 [prompts are cooked](llm-usage/2026-05-30-stayingahead-krea-2-style-references.md)
+- 2026-05-28 [Why AI isn't showing up on your bottom line](business-strategy/2026-05-28-exponentialview-why-ai-isnt-on-bottom-line.md)
 - 2026-05-28 [Node Weekly #626: Deno hits 76% Node.js compatibility](nodejs/2026-05-28-node-weekly-626-deno-node-compatibility.md)
 - 2026-05-27 [hermes setup 101](llm-usage/2026-05-27-stayingahead-hermes-setup-101.md)
 - 2026-05-27 [A very literal "debugging" issue, building a container from scratch, a closer look at `npm run dev`, and more!](docker-containers/2026-05-27-devto-dev-newsletter-container-from-scratch-npm-run-dev.md)
 - 2026-05-26 [The No. 1 Deep Researcher Beats Claude and ChatGPT Using a Counterintuitive Trick](ai-engineering/2026-05-26-avichawla-no-1-deep-researcher-counterintuitive-trick.md)
 - 2026-05-26 [Google I/O 2026 Recap: Giving Agents the Keys to Everything](security/2026-05-26-ipenewsletter-google-io-2026-agents-keys-everything.md)
+- 2026-05-25 [Why AI bills rise as costs fall](ai-engineering/2026-05-25-exponentialview-why-ai-bills-rise-as-costs-fall.md)
 - 2026-05-24 [How This 5x Founder Runs His Startup Solo With AI Agents (OpenClaw, Codex, Devin) | Ryan Carson](llm-usage/2026-05-24-peteryang-founder-runs-startup-solo-ai-agents-ryan-carson.md)
 - 2026-05-22 [Karpathy's Prediction About RL is Coming True Now!](ml-fundamentals/2026-05-22-avichawla-karpathy-prediction-rl-coming-true.md)
 - 2026-05-21 [The Sequence Opinion #864: Every AI Agent Needs a Computer](ai-engineering/2026-05-21-thesequence-opinion-864-every-ai-agent-needs-computer.md)
@@ -1382,12 +1409,14 @@
 - 2026-05-16 [This is AI's hottest job.](engineering-career/2026-05-16-thenewstack-weekly-520-forward-deployed-engineer.md)
 - 2026-05-16 [EP215: The Anatomy of an AI Agent](ai-engineering/2026-05-16-bytebytego-ep215-anatomy-of-an-ai-agent.md)
 - 2026-05-15 [Your Personalized Developer News from NVIDIA](ai-engineering/2026-05-15-nvidia-dev-news-vera-rubin-dynamo-bash-decoding.md)
+- 2026-05-15 [Clouded Judgement 5.14.26 - The Real App Store Opportunity](business-strategy/2026-05-15-cloudedjudgement-real-app-store-opportunity.md)
 - 2026-05-12 [GraphQL Weekly - Issue 414](backend-apis/2026-05-12-graphql-weekly-414-hive-router-coprocessors-codegen-v6.md)
 - 2026-05-11 [How Pinterest Built a Production MCP Ecosystem](ai-engineering/2026-05-11-bytebytego-pinterest-production-mcp-ecosystem.md)
 - 2026-05-07 [The Sequence Opinion #856: The Salesforce of agents won't be Salesforce, The Google of agents won't be Google](ai-engineering/2026-05-07-thesequence-opinion-856-salesforce-of-agents.md)
 - 2026-05-07 [The Pulse: AI load breaks GitHub – why not other vendors?](devops-observability/2026-05-07-pragmaticengineer-pulse-ai-load-breaks-github.md)
 - 2026-05-06 [The Sequence AI of the Week #855: Inside Nemotron Omni: NVIDIA's New Multimodal Brain for Agents](ml-fundamentals/2026-05-06-thesequence-opinion-855-nemotron-omni.md)
 - 2026-05-02 [Hermes Agent.](ai-engineering/2026-05-02-aibyaakash-hermes-agent.md)
+- 2026-05-01 [Clouded Judgement 5.1.26 - The Death of Per-Seat Pricing?](investing-finance/2026-05-01-cloudedjudgement-death-of-per-seat-pricing.md)
 - 2026-04-29 [Why OpenClaw Feels Different](ai-engineering/2026-04-29-aisupremacy-why-openclaw-feels-different.md)
 - 2026-04-29 [7 Attributes of AI-Native Startups](business-strategy/2026-04-29-foundingjourney-7-attributes-ai-native-startups.md)
 - 2026-04-28 [ai haggles too?](ai-engineering/2026-04-28-stayingahead-ai-haggles-project-deal.md)
@@ -1494,6 +1523,7 @@
 - 2026-07-13 [OpenAI just lost the AI wearables Race](business-strategy/2026-07-13-aisupremacy-openai-lost-ai-wearables-race.md)
 - 2026-07-12 [How tech workers actually feel about AI in 2026 | Annual AI sentiment survey (Noam Segal)](engineering-career/2026-07-12-lenny-tech-workers-feel-ai-podcast-noam-segal.md)
 - 2026-07-07 [How tech workers are feeling in 2026: a workforce splitting in two](engineering-career/2026-07-07-lenny-how-tech-workers-feeling-2026.md)
+- 2026-05-03 [Exponential View #572: AI's moats, myths and moral loopholes](business-strategy/2026-05-03-exponentialview-ev-572-ai-moats-myths-moral-loopholes.md)
 - 2026-04-16 [#07: is the tech job bust real?](business-strategy/2026-04-16-handpickedberlin-is-tech-job-bust-real.md)
 - 2026-04-09 [#6: why fun tech jobs went extinct?](business-strategy/2026-04-09-handpickedberlin-why-fun-tech-jobs-went-extinct.md)
 - 2026-03-12 [#2: how does AI impact the labour market?](business-strategy/2026-03-12-handpickedberlin-how-ai-impacts-labour-market.md)
@@ -1507,6 +1537,8 @@
 
 ## ai-and-work
 
+- 2026-05-15 [#10: how do you sell an idea?](engineering-career/2026-05-15-handpickedberlin-how-do-you-sell-an-idea.md)
+- 2026-05-13 [Riding the Leopard](self-growth/2026-05-13-notboring-riding-the-leopard.md)
 - 2026-03-22 [Exponential View #566: A solar shield; AI agents; human judgment; China's robots++](business-strategy/2026-03-22-exponentialview-ev-566-solar-shield-human-judgment.md)
 - 2026-03-20 [The Roundup: Specialists Are the Most Exposed to AI. Here's What to Do About It.](self-growth/2026-03-20-designbetter-roundup-specialists-exposed-to-ai.md)
 
@@ -1612,6 +1644,11 @@
 
 - 2026-07-14 [Claude PM Masterclass from Former FAANG AI PM Jyothi Nookula](llm-usage/2026-07-14-aakashgupta-claude-pm-masterclass-jyothi-nookula.md)
 
+## ai-backlash
+
+- 2026-05-24 [Exponential View #575: AI's math breakthrough and its creative limits](business-strategy/2026-05-24-exponentialview-575-ai-math-breakthrough.md)
+- 2026-05-23 [The AI backlash is the only thing growing faster than AI revenues](business-strategy/2026-05-23-exponentialview-ai-backlash-growing-faster.md)
+
 ## ai-bubble
 
 - 2026-08-10 [How AI's Demand for Compute could Disrupt America](business-strategy/2026-08-10-aisupremacy-ai-demand-compute-disrupt-america.md)
@@ -1619,6 +1656,7 @@
 - 2026-07-28 [The Great AI Disappointment](business-strategy/2026-07-28-aisupremacy-great-ai-disappointment.md)
 - 2026-07-23 [Datacenter Capex is Spilling over into a ChatGPT of Robotics Moment set for 2027 and this decade.](business-strategy/2026-07-23-aisupremacy-datacenter-capex-robotics-moment.md)
 - 2026-07-06 [The Token Apocalypse](business-strategy/2026-07-06-aisupremacy-token-apocalypse.md)
+- 2026-06-01 [We checked. Again. Still no bubble.](business-strategy/2026-06-01-exponentialview-checked-again-still-no-bubble.md)
 - 2026-02-22 [Qualcomm CEO Cristiano Amon on the Future of AI](business-strategy/2026-02-22-timeleadershipbrief-qualcomm-amon-future-of-ai.md)
 - 2026-02-12 [Everyone's looking for a bubble. No one sees the stampede.](business-strategy/2026-02-12-exponentialview-bubble-or-stampede.md)
 - 2026-01-24 [OpenAI is about to face Real Competition](business-strategy/2026-01-24-aisupremacy-openai-about-to-face-real-competition.md)
@@ -1641,6 +1679,10 @@
 - 2026-07-13 [OpenAI just lost the AI wearables Race](business-strategy/2026-07-13-aisupremacy-openai-lost-ai-wearables-race.md)
 - 2026-06-30 [Neo Labs and The Limits of AI Math & Science](business-strategy/2026-06-30-aisupremacy-neo-labs-limits-ai-math-science.md)
 - 2026-06-02 [Midwifing the Next Species in a Datacenter](business-strategy/2026-06-02-aisupremacy-midwifing-next-species-datacenter.md)
+- 2026-05-31 [Does AI make you dumb? And why our forecasts suck #576](business-strategy/2026-05-31-exponentialview-ai-dumb-forecasts-576.md)
+- 2026-05-28 [Thank God For Data Centers](business-strategy/2026-05-28-notboring-thank-god-for-data-centers.md)
+- 2026-05-10 [Exponential View #573: Are the AI labs building for an intelligence explosion?](business-strategy/2026-05-10-exponentialview-573-ai-labs-intelligence-explosion.md)
+- 2026-05-10 [ETF Portfolio Update: An S&P 500 Alternative From Omaha](investing-finance/2026-05-10-qualitycompounding-etf-update-sp500-alternative-omaha.md)
 - 2026-05-04 [What AI Infographics say about the future of AI?](business-strategy/2026-05-04-aisupremacy-ai-infographics-future-of-ai.md)
 - 2026-03-30 [Data to start your week: The AI buildout](business-strategy/2026-03-30-exponentialview-data-ai-buildout-data-centers.md)
 - 2026-02-23 [Data to start your week](business-strategy/2026-02-23-exponentialview-data-to-start-your-week.md)
@@ -1879,7 +1921,9 @@
 - 2026-08-20 [We've never seen an Anthropic before](investing-finance/2026-08-20-aisupremacy-never-seen-an-anthropic-before.md)
 - 2026-07-01 [Air Traffic Control](engineering-career/2026-07-01-tidyfirst-air-traffic-control.md)
 - 2026-06-08 [Path to an AI Mythology](business-strategy/2026-06-08-aisupremacy-path-to-an-ai-mythology.md)
+- 2026-05-31 [Does AI make you dumb? And why our forecasts suck #576](business-strategy/2026-05-31-exponentialview-ai-dumb-forecasts-576.md)
 - 2026-05-31 [A rational conversation on where AI is actually going | Benedict Evans](business-strategy/2026-05-31-lenny-benedict-evans-where-ai-is-going.md)
+- 2026-05-28 [Why AI isn't showing up on your bottom line](business-strategy/2026-05-28-exponentialview-why-ai-isnt-on-bottom-line.md)
 - 2026-05-19 [Cerebras: The $56.4 Billion IPO Challenging NVIDIA's Memory Wall](ai-engineering/2026-05-19-aimadesimple-cerebras-ipo-memory-wall.md)
 - 2026-04-21 [Apple's AI bet got a CEO](business-strategy/2026-04-21-exponentialview-apples-ai-bet-got-a-ceo.md)
 - 2026-04-20 [Data to start your week: Inside the AI boom – jobs, jargon & jittery uptime](business-strategy/2026-04-20-exponentialview-inside-the-ai-boom.md)
@@ -1973,6 +2017,7 @@
 ## ai-for-science
 
 - 2026-06-30 [Neo Labs and The Limits of AI Math & Science](business-strategy/2026-06-30-aisupremacy-neo-labs-limits-ai-math-science.md)
+- 2026-05-24 [Exponential View #575: AI's math breakthrough and its creative limits](business-strategy/2026-05-24-exponentialview-575-ai-math-breakthrough.md)
 - 2026-04-10 [Weekly Dose of Optimism #188](business-strategy/2026-04-10-notboring-weekly-dose-of-optimism-188.md)
 - 2026-03-29 [Exponential View #567: The rewiring of work; Development 2.0; Texas storage, AI microdrama, Hollywood++](business-strategy/2026-03-29-exponentialview-567-rewiring-of-work.md)
 - 2026-01-18 [Exponential View #557: Starlink, Iran & abundance; AI's exploration deficit; AGI vibes, aliens, Merge Labs & more](business-strategy/2026-01-18-exponentialview-ev-557-ai-exploration-deficit.md)
@@ -2153,7 +2198,11 @@
 - 2026-06-11 [The Mythos Fable-5 Let Down 2026](business-strategy/2026-06-11-aisupremacy-mythos-fable-5-let-down.md)
 - 2026-06-08 [Path to an AI Mythology](business-strategy/2026-06-08-aisupremacy-path-to-an-ai-mythology.md)
 - 2026-06-07 [The Sequence Radar #873: Last Week in AI: Soccer, S-1s, and Supermodels](ai-engineering/2026-06-07-thesequence-radar-873-soccer-s1s-supermodels.md)
+- 2026-06-03 [Paul Ford: Writer, developer & "fun Cassandra" on why everything is changing (but not how you think)](business-strategy/2026-06-03-designbetter-paul-ford-fun-cassandra.md)
+- 2026-06-02 [The independent writer's advantage in the age of AI](business-strategy/2026-06-02-onsubstack-independent-writers-advantage-ai.md)
 - 2026-06-02 [Midwifing the Next Species in a Datacenter](business-strategy/2026-06-02-aisupremacy-midwifing-next-species-datacenter.md)
+- 2026-06-01 [Y Combinator Spring 2026 Batch](business-strategy/2026-06-01-neweconomies-yc-spring-2026-batch.md)
+- 2026-06-01 [We checked. Again. Still no bubble.](business-strategy/2026-06-01-exponentialview-checked-again-still-no-bubble.md)
 - 2026-06-01 [Token Maxing: The AI Industry is Struggling with Measuring Value](business-strategy/2026-06-01-aimadesimple-token-maxing-measuring-ai-value.md)
 - 2026-05-31 [The Sequence Radar #869: Last Week in AI: The Token Becomes the Unit of Account](ai-engineering/2026-05-31-thesequence-radar-869-token-unit-of-account.md)
 - 2026-05-31 [A rational conversation on where AI is actually going | Benedict Evans](business-strategy/2026-05-31-lenny-benedict-evans-where-ai-is-going.md)
@@ -2161,19 +2210,36 @@
 - 2026-05-26 [The Race to Recursive Self-improving AI and Exponential Tech](business-strategy/2026-05-26-aisupremacy-race-recursive-self-improving-ai.md)
 - 2026-05-24 [The Sequence Radar #865: Last Week in AI: Karpathy, Google, Colossus, and the Coming IPO Wave](ai-engineering/2026-05-24-thesequence-radar-865-karpathy-colossus-ipo-wave.md)
 - 2026-05-24 [The Biggest Opportunity in AI Right Now](business-strategy/2026-05-24-aimadesimple-biggest-opportunity-in-ai.md)
+- 2026-05-24 [Exponential View #575: AI's math breakthrough and its creative limits](business-strategy/2026-05-24-exponentialview-575-ai-math-breakthrough.md)
+- 2026-05-23 [The AI backlash is the only thing growing faster than AI revenues](business-strategy/2026-05-23-exponentialview-ai-backlash-growing-faster.md)
+- 2026-05-22 [Weekly Dose of Optimism #194](business-strategy/2026-05-22-notboring-weekly-dose-of-optimism-194.md)
+- 2026-05-22 [Clouded Judgement 5.22.26 - The Neocloud Boom](business-strategy/2026-05-22-cloudedjudgement-the-neocloud-boom.md)
 - 2026-05-21 [The Pulse: Forward deployed engineering heats up again](engineering-career/2026-05-21-pragmaticengineer-pulse-forward-deployed-engineering.md)
 - 2026-05-19 [Tensions mount over AI Consequences on the Future](business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md)
+- 2026-05-18 [Data to start your week: The cost of tokenmaxxing](business-strategy/2026-05-18-exponentialview-cost-of-tokenmaxxing.md)
+- 2026-05-18 [#198: would you move to Brandenburg?](business-strategy/2026-05-18-handpickedberlin-198-would-you-move-to-brandenburg.md)
 - 2026-05-17 [⛰️ AI For Normies](business-strategy/2026-05-17-foundingjourney-ai-for-normies.md)
 - 2026-05-17 [Why we're at the beginning of the AI hardware boom | Caitlin Kalinowski (ex-OpenAI, Meta, Apple)](business-strategy/2026-05-17-lenny-beginning-ai-hardware-boom-caitlin-kalinowski.md)
 - 2026-05-17 [The Sequence Radar #861: Last Week in AI: IPOs, Interactive Models, and Recursive Dreams](ai-engineering/2026-05-17-thesequence-radar-861-ipos-interactive-models-recursive.md)
+- 2026-05-17 [Exponential View #574: Inside Anthropic's rocket ship; AI pluralism; love commoditized, context-maxxing & Voltaire](business-strategy/2026-05-17-exponentialview-ev-574-inside-anthropics-rocket-ship.md)
+- 2026-05-15 [Clouded Judgement 5.14.26 - The Real App Store Opportunity](business-strategy/2026-05-15-cloudedjudgement-real-app-store-opportunity.md)
 - 2026-05-14 [Thinking Machines Just Announced More Human Like AI](business-strategy/2026-05-14-aisupremacy-thinking-machines-interaction-models.md)
 - 2026-05-14 [The Pulse: Did capacity shortages turn Anthropic hostile to devs?](llm-usage/2026-05-14-pragmaticengineer-pulse-anthropic-capacity-shortages.md)
+- 2026-05-13 [Why Startup Valuations No Longer Make Sense | Eric Hippeau](business-strategy/2026-05-13-neweconomies-eric-hippeau-startup-valuations.md)
+- 2026-05-13 [Inside the Chinese AI labs where America's AI controls created its toughest competition](business-strategy/2026-05-13-exponentialview-inside-chinese-ai-labs.md)
 - 2026-05-12 [OpenAI's Momentum is Spiraling Down](business-strategy/2026-05-12-aisupremacy-openai-momentum-spiraling-down.md)
+- 2026-05-11 [We're at the end of The Creator Economy as we know it](business-strategy/2026-05-11-neweconomies-end-of-creator-economy.md)
 - 2026-05-11 [Claude has teamed up with Elon and no one expected it](business-strategy/2026-05-11-mindstream-claude-teams-up-with-elon.md)
+- 2026-05-10 [Exponential View #573: Are the AI labs building for an intelligence explosion?](business-strategy/2026-05-10-exponentialview-573-ai-labs-intelligence-explosion.md)
 - 2026-05-09 [Anthropic and Elon Musk cornered Sam Altman this week](ai-engineering/2026-05-09-thenewstack-weekly-519-anthropic-musk-cornered-altman.md)
+- 2026-05-08 [Clouded Judgement 5.8.26 - When Machines Out-Eat Humans](business-strategy/2026-05-08-cloudedjudgement-when-machines-out-eat-humans.md)
 - 2026-05-07 [The Sequence Opinion #856: The Salesforce of agents won't be Salesforce, The Google of agents won't be Google](ai-engineering/2026-05-07-thesequence-opinion-856-salesforce-of-agents.md)
+- 2026-05-06 [Will AI Models Ever Compensate Creators?](business-strategy/2026-05-06-neweconomies-will-ai-models-compensate-creators.md)
 - 2026-05-04 [What AI Infographics say about the future of AI?](business-strategy/2026-05-04-aisupremacy-ai-infographics-future-of-ai.md)
+- 2026-05-04 [Data to start your week: AI boom, nowhere near the ceiling](business-strategy/2026-05-04-exponentialview-data-to-start-your-week.md)
+- 2026-05-03 [Exponential View #572: AI's moats, myths and moral loopholes](business-strategy/2026-05-03-exponentialview-ev-572-ai-moats-myths-moral-loopholes.md)
 - 2026-04-30 [The Landowners of AI](business-strategy/2026-04-30-aisupremacy-the-landowners-of-ai.md)
+- 2026-04-30 [Scarce Assets](business-strategy/2026-04-30-notboring-scarce-assets.md)
 - 2026-04-29 [Who Actually Builds AI Image Models (and Who Builds on Top)](ai-engineering/2026-04-29-avichawla-who-builds-ai-image-models.md)
 - 2026-04-28 [The New Media Landscape](business-strategy/2026-04-28-neweconomies-new-media-landscape.md)
 - 2026-04-28 [Summary of the AI Index Report 2026, Part II](business-strategy/2026-04-28-aisupremacy-ai-index-report-2026-part-2.md)
@@ -2283,10 +2349,15 @@
 - 2026-08-30 [The Sequence Radar-Issue #923: Last Week in AI: AI's Industrial Turn](ai-engineering/2026-08-30-thesequence-radar-923-ai-industrial-turn.md)
 - 2026-08-22 [Weekly Dose #15 - AI Is Becoming Controlled Infrastructure](ai-engineering/2026-08-22-mlpills-weekly-dose-15-ai-controlled-infrastructure.md)
 - 2026-06-19 [The Secret Architecture Behind AI Data Centers](cloud-aws/2026-06-19-systemdesignone-secret-architecture-ai-data-centers.md)
+- 2026-05-29 [Clouded Judgement 5.29.26 - The Second Life of a GPU](business-strategy/2026-05-29-cloudedjudgement-second-life-of-a-gpu.md)
 - 2026-05-24 [The Sequence Radar #865: Last Week in AI: Karpathy, Google, Colossus, and the Coming IPO Wave](ai-engineering/2026-05-24-thesequence-radar-865-karpathy-colossus-ipo-wave.md)
 - 2026-05-15 [Your Personalized Developer News from NVIDIA](ai-engineering/2026-05-15-nvidia-dev-news-vera-rubin-dynamo-bash-decoding.md)
+- 2026-05-15 [Weekly Dose of Optimism #193](business-strategy/2026-05-15-notboring-weekly-dose-of-optimism-193.md)
 - 2026-05-14 [The Pulse: Did capacity shortages turn Anthropic hostile to devs?](llm-usage/2026-05-14-pragmaticengineer-pulse-anthropic-capacity-shortages.md)
+- 2026-05-14 [Can Arista Networks win the AI-race?](investing-finance/2026-05-14-qualitycompounding-arista-networks-ai-race.md)
+- 2026-05-11 [The broken bargain of Moore's Law](business-strategy/2026-05-11-exponentialview-broken-bargain-moores-law.md)
 - 2026-05-09 [Anthropic and Elon Musk cornered Sam Altman this week](ai-engineering/2026-05-09-thenewstack-weekly-519-anthropic-musk-cornered-altman.md)
+- 2026-05-04 [Data to start your week: AI boom, nowhere near the ceiling](business-strategy/2026-05-04-exponentialview-data-to-start-your-week.md)
 - 2026-05-03 [The Sequence Radar #853: Last Week in AI: The Great AI Fundraising Wars and a New Frontier Lab](ai-engineering/2026-05-03-thesequence-radar-853-ai-fundraising-wars.md)
 - 2026-04-30 [The Landowners of AI](business-strategy/2026-04-30-aisupremacy-the-landowners-of-ai.md)
 - 2026-04-20 [Data to start your week: Inside the AI boom – jobs, jargon & jittery uptime](business-strategy/2026-04-20-exponentialview-inside-the-ai-boom.md)
@@ -2332,6 +2403,7 @@
 - 2026-05-22 [You'll lose your job in 2027.](engineering-career/2026-05-22-lenny-youll-lose-your-job-in-2027.md)
 - 2026-05-21 [The Pulse: Forward deployed engineering heats up again](engineering-career/2026-05-21-pragmaticengineer-pulse-forward-deployed-engineering.md)
 - 2026-05-19 [Tensions mount over AI Consequences on the Future](business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md)
+- 2026-05-10 [Exponential View #573: Are the AI labs building for an intelligence explosion?](business-strategy/2026-05-10-exponentialview-573-ai-labs-intelligence-explosion.md)
 - 2026-05-04 [What AI Infographics say about the future of AI?](business-strategy/2026-05-04-aisupremacy-ai-infographics-future-of-ai.md)
 - 2026-04-15 [AI Is Coming for Your Tasks, Not Your Job. Here's What to Do About It.](self-growth/2026-04-15-nextbigideaclub-ai-coming-for-your-tasks-not-job.md)
 - 2026-04-02 [#5: which jobs pay surprisingly well?](engineering-career/2026-04-02-handpickedberlin-careers-5-jobs-pay-surprisingly-well.md)
@@ -2725,6 +2797,7 @@
 - 2026-08-25 [AI Companies Are Now Destroying Books to Feed Models](ai-engineering/2026-08-25-ipenewsletter-ai-companies-destroying-books.md)
 - 2026-08-08 [Weekly Dose #13 - When AI Can Invent Attacks, Sandboxes Are Not Enough](ai-engineering/2026-08-08-mlpills-weekly-dose-13-ai-invent-attacks-sandboxes.md)
 - 2026-07-16 [The AI Industry is Going Through a Massive Correction](business-strategy/2026-07-16-aimadesimple-ai-industry-massive-correction.md)
+- 2026-05-26 [#199: should we build on Tempelhof?](business-strategy/2026-05-26-handpickedberlin-199-build-on-tempelhof.md)
 - 2026-03-01 [Exponential View #563: The Citrini craze; human cognition; the most aggressive AI regulation](business-strategy/2026-03-01-exponentialview-563-citrini-craze.md)
 - 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
 
@@ -2858,6 +2931,7 @@
 - 2026-09-10 [The Pulse: tech companies move to open AI models](llm-usage/2026-09-10-pragmaticengineer-pulse-companies-move-open-models.md)
 - 2026-08-01 [Help your team experiment safely with AI](ai-engineering/2026-08-01-thenewstack-weekly-531-temporal-agent-of-change.md)
 - 2026-06-01 [Token Maxing: The AI Industry is Struggling with Measuring Value](business-strategy/2026-06-01-aimadesimple-token-maxing-measuring-ai-value.md)
+- 2026-05-18 [Data to start your week: The cost of tokenmaxxing](business-strategy/2026-05-18-exponentialview-cost-of-tokenmaxxing.md)
 - 2026-04-17 [Clouded Judgement 4.17.26 - Rising Tide, Hidden Risk](business-strategy/2026-04-17-cloudedjudgement-rising-tide-hidden-risk.md)
 - 2026-04-09 [Meta Created an Internal Leaderboard on AI Token Usage](engineering-career/2026-04-09-gregorojstersek-meta-ai-token-usage-leaderboard.md)
 - 2026-03-10 [How Uber uses AI for development: inside look](llm-usage/2026-03-10-pragmaticengineer-how-uber-uses-ai-development.md)
@@ -3012,6 +3086,8 @@
 - 2026-07-21 [The PM's Guide to Governance with Eric Ries, author of The Lean Startup](business-strategy/2026-07-21-aakashgupta-pm-guide-governance-eric-ries.md)
 - 2026-07-20 [How I AI: How the founder of Morning Brew built a Claude content machine that never runs out of ideas](llm-usage/2026-07-20-lenny-how-i-ai-morning-brew-claude-content-machine.md)
 - 2026-06-08 [You’re a Real TypeScript Developer Only If... | DEV Digest](engineering-career/2026-06-08-devto-dev-digest-real-typescript-developer-hard-truths.md)
+- 2026-06-01 [#200: social media ban for kids?](business-strategy/2026-06-01-handpickedberlin-200-social-media-ban-kids.md)
+- 2026-05-28 [#12: who has 1000+ jobs for you?](engineering-career/2026-05-28-handpickedberlin-careers-12-1000-jobs.md)
 - 2026-04-23 [#8: it's not just a subject line, it's...](engineering-career/2026-04-23-handpickedberlin-careers-8-not-just-subject-line.md)
 - 2026-02-23 [announcing Handpicked Careers](business-strategy/2026-02-23-handpickedberlin-announcing-handpicked-careers.md)
 - 2026-02-20 [Entering the trillion-agent economy](llm-usage/2026-02-20-exponentialview-entering-trillion-agent-economy.md)
@@ -3073,6 +3149,10 @@
 - 2026-03-22 [CinCin: Cheers to Money Laundering](investing-finance/2026-03-22-fintechbusinessweekly-cincin-money-laundering.md)
 - 2026-01-25 [How To Launder A Billion Dollars Using Tether](investing-finance/2026-01-25-fintechbusinessweekly-launder-billion-dollars-tether.md)
 
+## aml-compliance
+
+- 2026-05-24 [CFSB Hit With BSA/AML Enforcement Action](investing-finance/2026-05-24-fintechbusinessweekly-cfsb-bsa-aml-enforcement.md)
+
 ## analytics
 
 - 2026-03-26 [What It Actually Takes to Trust AI With Your Data](ai-engineering/2026-03-26-lookingglass-trust-ai-with-your-data.md)
@@ -3084,6 +3164,7 @@
 
 ## anger
 
+- 2026-06-02 [A Wound With No Enemy](self-growth/2026-06-02-stoicwisdoms-wound-with-no-enemy.md)
 - 2026-02-05 [Anger as Identity](self-growth/2026-02-05-stoicwisdoms-anger-as-identity.md)
 
 ## angular
@@ -3119,11 +3200,14 @@
 - 2026-06-08 [Path to an AI Mythology](business-strategy/2026-06-08-aisupremacy-path-to-an-ai-mythology.md)
 - 2026-05-28 [What if there's only One Major AI Winner?](business-strategy/2026-05-28-aisupremacy-only-one-major-ai-winner.md)
 - 2026-05-26 [The Race to Recursive Self-improving AI and Exponential Tech](business-strategy/2026-05-26-aisupremacy-race-recursive-self-improving-ai.md)
+- 2026-05-23 [The AI backlash is the only thing growing faster than AI revenues](business-strategy/2026-05-23-exponentialview-ai-backlash-growing-faster.md)
 - 2026-05-19 [Tensions mount over AI Consequences on the Future](business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md)
 - 2026-05-17 [Inside How Anthropic Is Building the Next Claude | Alex Albert](llm-usage/2026-05-17-peteryang-inside-anthropic-building-next-claude.md)
+- 2026-05-17 [Exponential View #574: Inside Anthropic's rocket ship; AI pluralism; love commoditized, context-maxxing & Voltaire](business-strategy/2026-05-17-exponentialview-ev-574-inside-anthropics-rocket-ship.md)
 - 2026-05-14 [The Pulse: Did capacity shortages turn Anthropic hostile to devs?](llm-usage/2026-05-14-pragmaticengineer-pulse-anthropic-capacity-shortages.md)
 - 2026-05-12 [OpenAI's Momentum is Spiraling Down](business-strategy/2026-05-12-aisupremacy-openai-momentum-spiraling-down.md)
 - 2026-05-11 [Claude has teamed up with Elon and no one expected it](business-strategy/2026-05-11-mindstream-claude-teams-up-with-elon.md)
+- 2026-05-10 [Exponential View #573: Are the AI labs building for an intelligence explosion?](business-strategy/2026-05-10-exponentialview-573-ai-labs-intelligence-explosion.md)
 - 2026-04-18 [Claude Routines and Managed Agents + Opus-4.7 = Magic](llm-usage/2026-04-18-aibyaakash-claude-routines-managed-agents.md)
 - 2026-04-17 [Anthropic's Claude Mythos Launch Is Built on Misinformation](security/2026-04-17-aimadesimple-claude-mythos-launch-misinformation.md)
 - 2026-04-10 [The Biggest AI-as-a-Service Company in History](business-strategy/2026-04-10-aisupremacy-biggest-ai-as-a-service-company.md)
@@ -3148,6 +3232,8 @@
 
 ## anxiety
 
+- 2026-06-01 [You Understood It But Anxiety Came Back Anyway.](self-growth/2026-06-01-pathsofstoicism-understood-it-anxiety-came-back.md)
+- 2026-05-21 [The Habit You Have Been Calling Your Personality](self-growth/2026-05-21-pathsofstoicism-habit-calling-your-personality.md)
 - 2026-04-29 [The Mental Health Tricks That Actually Work (From Someone Who's Tried Everything)](self-growth/2026-04-29-nextbigideaclub-mental-health-tricks-that-work.md)
 - 2026-03-06 [3 Questions That Stop Overthinking Immediately](self-growth/2026-03-06-stoicwisdoms-3-questions-stop-overthinking.md)
 - 2026-02-11 [Most Suffering Is Memory or Imagination](self-growth/2026-02-11-stoicwisdoms-most-suffering-memory-or-imagination.md)
@@ -3280,6 +3366,7 @@
 ## apis
 
 - 2026-11-29 [From APIs to AI Tools: A Practical Guide to MCP](ai-engineering/2026-11-29-designgurus-practical-guide-to-mcp.md)
+- 2026-05-21 [Interview: Knot CEO Rory O'Reilly](investing-finance/2026-05-21-fintechbusinessweekly-interview-knot-ceo-rory-oreilly.md)
 
 ## append-only-log
 
@@ -3287,6 +3374,7 @@
 
 ## apple
 
+- 2026-06-03 [The Apple Way: Creativity, Obsession, and a Little Insanity](self-growth/2026-06-03-nextbigideaclub-apple-way-creativity-obsession.md)
 - 2026-04-24 [Apple in the Post-Tim Cook Era](self-growth/2026-04-24-nextbigideaclub-apple-post-tim-cook-era.md)
 - 2026-04-21 [Apple's AI bet got a CEO](business-strategy/2026-04-21-exponentialview-apples-ai-bet-got-a-ceo.md)
 - 2026-03-19 [Why I changed my mind about Apple](business-strategy/2026-03-19-exponentialview-changed-mind-about-apple.md)
@@ -3294,6 +3382,10 @@
 ## applied-ai
 
 - 2026-02-11 [Why Silicon Valley Got Industrials Wrong [Livestreams]](engineering-career/2026-02-11-aimadesimple-why-silicon-valley-got-industrials-wrong.md)
+
+## approach-anxiety
+
+- 2026-05-22 [Why Men Don't Make Moves Anymore](relationships/2026-05-22-godtierdating-why-men-dont-make-moves.md)
 
 ## approval-seeking
 
@@ -3369,6 +3461,10 @@
 ## arrays
 
 - 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
+
+## asia
+
+- 2026-05-31 [Laurence Lien on his radical approach to philanthropy in Asia](business-strategy/2026-05-31-timeleadershipbrief-laurence-lien-radical-philanthropy-asia.md)
 
 ## aspnet
 
@@ -3448,6 +3544,7 @@
 
 ## attachment-styles
 
+- 2026-05-16 [Why We Sabotage The People We Love](relationships/2026-05-16-godtierdating-why-we-sabotage-people-we-love.md)
 - 2026-03-02 [Your Relationship Habits Are Broken. The Fix Is Counterintuitive.](relationships/2026-03-02-nextbigideaclub-relationship-habits-are-broken.md)
 
 ## attack-surface
@@ -3467,7 +3564,11 @@
 - 2026-06-18 [The Production Harness for AI-Built Apps](ai-engineering/2026-06-18-avichawla-production-harness-ai-built-apps.md)
 - 2026-06-16 [The Sequence Knowledge #878: Beyond Transformer: What We Learned](ml-fundamentals/2026-06-16-thesequence-knowledge-878-beyond-transformer-learned.md)
 - 2026-06-16 [How Open-Weight Models Changed the AI Landscape](ai-engineering/2026-06-16-bytebytego-open-weight-models-changed-ai-landscape.md)
+- 2026-05-29 [On Love](self-growth/2026-05-29-stoicwisdoms-on-love.md)
+- 2026-05-28 [You're Not Just Watching the Screen Anymore. You're Living Inside It.](self-growth/2026-05-28-nextbigideaclub-screen-people-living-inside-screen.md)
+- 2026-05-27 [Nobody Stole Your Time. You Left It Unlocked.](self-growth/2026-05-27-pathsofstoicism-nobody-stole-your-time.md)
 - 2026-05-14 [A deep dive into the Transformer architecture](ml-fundamentals/2026-05-14-algomaster-transformer-architecture-deep-dive.md)
+- 2026-05-05 [The Small Joys of Life](self-growth/2026-05-05-stoicwisdoms-the-small-joys-of-life.md)
 - 2026-04-23 [You Are What You Attend To](self-growth/2026-04-23-stoicwisdoms-you-are-what-you-attend-to.md)
 - 2026-04-22 [Google's Gemma 4 will Change How AI Models are Built](ml-fundamentals/2026-04-22-aimadesimple-gemma-4-edge-vs-server-architecture.md)
 - 2026-04-16 [Google solved an Old RNN Problem](ml-fundamentals/2026-04-16-avichawla-google-solved-old-rnn-problem.md)
@@ -3488,6 +3589,13 @@
 
 ## attraction
 
+- 2026-06-01 [What Spending A Day With A Beautiful Woman Taught Me About Attraction](relationships/2026-06-01-godtierdating-day-with-beautiful-woman-attraction.md)
+- 2026-05-22 [Why Men Don't Make Moves Anymore](relationships/2026-05-22-godtierdating-why-men-dont-make-moves.md)
+- 2026-05-19 [Confidence is overrated](relationships/2026-05-19-limo-confidence-is-overrated.md)
+- 2026-05-14 [It happened slowly then all at once](relationships/2026-05-14-limo-it-happened-slowly-then-all-at-once.md)
+- 2026-05-11 [Modern relationships have become emotionally chaotic](relationships/2026-05-11-godtierdating-modern-relationships-emotionally-chaotic.md)
+- 2026-05-06 [She Was Into You… Then You Did This](relationships/2026-05-06-godtierdating-she-was-into-you-then.md)
+- 2026-05-02 [Why Modern Dating Feels Impossible In 2026](relationships/2026-05-02-godtierdating-why-modern-dating-feels-impossible.md)
 - 2026-04-26 [Why Leonardo DiCaprio Date Women Half His Age](relationships/2026-04-26-godtierdating-why-dicaprio-dates-younger-women.md)
 - 2026-04-25 [The One Thing Men & Women Can Agree On](relationships/2026-04-25-godtierdating-one-thing-men-women-agree-on.md)
 - 2026-04-21 [She chose him and you know why](relationships/2026-04-21-limo-she-chose-him-and-you-know-why.md)
@@ -3548,6 +3656,7 @@
 
 ## authenticity
 
+- 2026-06-01 [What Spending A Day With A Beautiful Woman Taught Me About Attraction](relationships/2026-06-01-godtierdating-day-with-beautiful-woman-attraction.md)
 - 2026-04-02 [THIS Is What Women Want](relationships/2026-04-02-godtierdating-this-is-what-women-want.md)
 - 2026-03-04 [Why Women Love Toxic Men](relationships/2026-03-04-godtierdating-why-women-love-toxic-men.md)
 - 2026-02-04 [the cost of a polite dinner](self-growth/2026-02-04-selfledclub-the-cost-of-a-polite-dinner.md)
@@ -3597,7 +3706,9 @@
 - 2026-06-03 [I walk into standup already knowing my status](llm-usage/2026-06-03-newline-standup-brief-agent-chaining.md)
 - 2026-05-30 [My changelog writes itself overnight](llm-usage/2026-05-30-newline-changelog-writes-itself-overnight.md)
 - 2026-05-23 [My magic moment using GitHub Copilot CLI](llm-usage/2026-05-23-github-branching-out-magic-moment-copilot-cli.md)
+- 2026-05-11 [Why Your Haircut Costs More Every Year (And Your TV Set Costs Less)](investing-finance/2026-05-11-nextbigideaclub-why-haircut-costs-more.md)
 - 2026-05-06 [What JFK can teach us about AI job loss](business-strategy/2026-05-06-aisupremacy-jfk-ai-job-loss.md)
+- 2026-04-30 [The Tesla Playbook: How to Cut, Simplify, and Outgrow Every Competitor](business-strategy/2026-04-30-nextbigideaclub-tesla-playbook-cut-simplify.md)
 - 2026-04-18 [Claude Routines and Managed Agents + Opus-4.7 = Magic](llm-usage/2026-04-18-aibyaakash-claude-routines-managed-agents.md)
 - 2026-04-13 [This week on How I AI: Claude Cowork tutorial for non-engineers + Build your own Slack inbox (for $0)](llm-usage/2026-04-13-lenny-how-i-ai-claude-cowork-slack-inbox.md)
 - 2026-04-06 [How to Use OpenClaw as an Engineering Leader](llm-usage/2026-04-06-gregorojstersek-openclaw-engineering-leader.md)
@@ -3897,12 +4008,17 @@
 
 ## bank-charters
 
+- 2026-05-03 [Partner Banking is: a) Back b) Broken c) Obsolete d) All of the above](investing-finance/2026-05-03-fintechbusinessweekly-partner-banking-back-broken-obsolete.md)
 - 2026-03-15 [Revolut, Upstart Apply For National Bank Charters](investing-finance/2026-03-15-fintechbusinessweekly-revolut-upstart-national-bank-charters.md)
 - 2026-03-01 [What It Means To Be A Bank Is Rapidly Changing](investing-finance/2026-03-01-fintechbusinessweekly-what-it-means-to-be-a-bank.md)
 
 ## banking
 
 - 2026-07-02 [How Big Banks (and their Friends) Fund the Climate Crisis](investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md)
+- 2026-06-03 [Fintech Recap: Everyone Wants To Be Bank](investing-finance/2026-06-03-fintechbusinessweekly-fintech-recap-everyone-wants-to-be-bank.md)
+- 2026-05-31 [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md)
+- 2026-05-27 [Interview: zerohash's Founder & CEO Edward Woodford](investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md)
+- 2026-05-10 [Another Fintech Bankruptcy: SMB Banking & Credit Card Startup Parker Files Chapter 7](investing-finance/2026-05-10-fintechbusinessweekly-parker-files-chapter-7.md)
 - 2026-03-15 [Revolut, Upstart Apply For National Bank Charters](investing-finance/2026-03-15-fintechbusinessweekly-revolut-upstart-national-bank-charters.md)
 - 2026-03-08 [Bilt Users Revolt Over Rocky Transition](investing-finance/2026-03-08-fintechbusinessweekly-bilt-users-revolt-rocky-transition.md)
 - 2026-03-01 [What It Means To Be A Bank Is Rapidly Changing](investing-finance/2026-03-01-fintechbusinessweekly-what-it-means-to-be-a-bank.md)
@@ -3914,6 +4030,9 @@
 
 ## banking-as-a-service
 
+- 2026-05-24 [CFSB Hit With BSA/AML Enforcement Action](investing-finance/2026-05-24-fintechbusinessweekly-cfsb-bsa-aml-enforcement.md)
+- 2026-05-17 [“Synapse Is Gonna F— Everything Up,” Yotta CEO Worried Before Brokerage Migration](investing-finance/2026-05-17-fintechbusinessweekly-synapse-yotta-brokerage-migration.md)
+- 2026-05-03 [Partner Banking is: a) Back b) Broken c) Obsolete d) All of the above](investing-finance/2026-05-03-fintechbusinessweekly-partner-banking-back-broken-obsolete.md)
 - 2026-04-26 [The $100B+ Missing Connectivity Layer](investing-finance/2026-04-26-fintechbusinessweekly-missing-merchant-connectivity-layer.md)
 - 2026-04-05 [Bolt Bloodbath: One-Third of Staff Fired As Company, Once Worth $11Bn, Struggles To Pay Its Bills](investing-finance/2026-04-05-fintechbusinessweekly-bolt-bloodbath-staff-fired.md)
 - 2026-04-01 [Fintech Recap: Bilt's Rocky Transition](investing-finance/2026-04-01-fintechbusinessweekly-fintech-recap-bilt-rocky-transition.md)
@@ -3966,6 +4085,7 @@
 
 ## behavior-change
 
+- 2026-05-14 [Nir Eyal: Beyond Belief and how to change your mind to change your life](self-growth/2026-05-14-designbetter-nir-eyal-beyond-belief.md)
 - 2026-04-26 [therapy did not fix this. neither will the next book.](self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md)
 - 2026-04-13 [What You Allow Will Continue](self-growth/2026-04-13-stoicwisdoms-what-you-allow-will-continue.md)
 - 2026-04-11 [Why the 'Swipe Culture' Is Killing Real Chemistry](relationships/2026-04-11-godtierdating-swipe-culture-killing-chemistry.md)
@@ -3983,6 +4103,14 @@
 - 2026-01-06 [Knowing and Not Acting](self-growth/2026-01-06-stoicwisdoms-knowing-and-not-acting.md)
 - 2026-01-05 [New Year, Same Patterns? Here's Why That's OK](self-growth/2026-01-05-nextbigideaclub-new-year-same-patterns.md)
 - 2026-01-01 [How not to waste the year 2026](self-growth/2026-01-01-improvementletter-how-not-to-waste-2026.md)
+
+## behavior-design
+
+- 2026-05-16 [The Roundup: How beliefs make or break us](self-growth/2026-05-16-designbetter-roundup-how-beliefs-make-or-break.md)
+
+## behavioral-economics
+
+- 2026-05-01 [The Roundup: 6 Principles for Designing Pricing Pages That Convert](business-strategy/2026-05-01-designbetter-roundup-pricing-pages-that-convert.md)
 
 ## behavioral-finance
 
@@ -4011,6 +4139,8 @@
 
 ## beliefs
 
+- 2026-05-16 [The Roundup: How beliefs make or break us](self-growth/2026-05-16-designbetter-roundup-how-beliefs-make-or-break.md)
+- 2026-05-14 [Nir Eyal: Beyond Belief and how to change your mind to change your life](self-growth/2026-05-14-designbetter-nir-eyal-beyond-belief.md)
 - 2026-04-02 [The Science of Overcoming Limits: A Conversation with Nir Eyal](self-growth/2026-04-02-nextbigideaclub-science-of-overcoming-limits-nir-eyal.md)
 - 2026-03-26 [Why Smart People Stay Stuck (And How to Break Free)](self-growth/2026-03-26-nextbigideaclub-why-smart-people-stay-stuck.md)
 - 2026-03-20 [The Stories That Shape Us (And How to Rewrite Them)](self-growth/2026-03-20-nextbigideaclub-stories-that-shape-us.md)
@@ -4078,10 +4208,20 @@
 
 ## berkshire-hathaway
 
+- 2026-05-19 [What I learned from the Berkshire Meeting](investing-finance/2026-05-19-qualitycompounding-learned-from-berkshire-meeting.md)
+- 2026-05-10 [ETF Portfolio Update: An S&P 500 Alternative From Omaha](investing-finance/2026-05-10-qualitycompounding-etf-update-sp500-alternative-omaha.md)
 - 2026-04-30 [Adding To Our Portfolio](investing-finance/2026-04-30-qualitycompounding-adding-to-our-portfolio.md)
 
 ## berlin
 
+- 2026-06-01 [#200: social media ban for kids?](business-strategy/2026-06-01-handpickedberlin-200-social-media-ban-kids.md)
+- 2026-05-28 [#12: who has 1000+ jobs for you?](engineering-career/2026-05-28-handpickedberlin-careers-12-1000-jobs.md)
+- 2026-05-26 [#199: should we build on Tempelhof?](business-strategy/2026-05-26-handpickedberlin-199-build-on-tempelhof.md)
+- 2026-05-21 [#11: do you apologize in your emails?](engineering-career/2026-05-21-handpickedberlin-careers-11-apologize-in-emails.md)
+- 2026-05-18 [#198: would you move to Brandenburg?](business-strategy/2026-05-18-handpickedberlin-198-would-you-move-to-brandenburg.md)
+- 2026-05-11 [#197: what's your pension situation?](business-strategy/2026-05-11-handpickedberlin-197-pension-situation.md)
+- 2026-05-07 [#9: will you leave Germany/Berlin?](engineering-career/2026-05-07-handpickedberlin-careers-9-will-you-leave-germany.md)
+- 2026-05-04 [#196: will you start skipping restaurants?](business-strategy/2026-05-04-handpickedberlin-196-skipping-restaurants.md)
 - 2026-04-30 [Salary Trends 2026 results are here](business-strategy/2026-04-30-handpickedberlin-salary-trends-2026-results.md)
 - 2026-04-23 [#8: it's not just a subject line, it's...](engineering-career/2026-04-23-handpickedberlin-careers-8-not-just-subject-line.md)
 - 2026-04-20 [#195: does Berlin have a trash problem?](business-strategy/2026-04-20-handpickedberlin-does-berlin-have-trash-problem.md)
@@ -4114,7 +4254,14 @@
 
 ## big-ideas
 
+- 2026-05-28 [You're Not Just Watching the Screen Anymore. You're Living Inside It.](self-growth/2026-05-28-nextbigideaclub-screen-people-living-inside-screen.md)
 - 2026-05-28 [Open Tab: Kevin Kelly](self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md)
+- 2026-05-14 [Forget Left vs. Right. Here's What Really Drives the Supreme Court](self-growth/2026-05-14-nextbigideaclub-what-really-drives-supreme-court.md)
+- 2026-05-13 [How to Stay Steady When the World is Crazy](self-growth/2026-05-13-nextbigideaclub-stay-steady-equanimity.md)
+- 2026-05-11 [Why Your Haircut Costs More Every Year (And Your TV Set Costs Less)](investing-finance/2026-05-11-nextbigideaclub-why-haircut-costs-more.md)
+- 2026-05-09 [6 Books That Will Change How You Think About the Planet](self-growth/2026-05-09-nextbigideaclub-6-books-planet.md)
+- 2026-05-08 [Want to be More Creative? Constrain Yourself.](self-growth/2026-05-08-nextbigideaclub-creative-constrain-yourself.md)
+- 2026-05-02 [It's May! Here's the Month's Best Nonfiction](self-growth/2026-05-02-nextbigideaclub-may-best-nonfiction.md)
 - 2026-04-19 [Inspired by Artemis II? Start With These Unforgettable Space Reads](self-growth/2026-04-19-nextbigideaclub-space-reads-after-artemis-ii.md)
 - 2026-04-18 [The 12 Most Anticipated Nonfiction Books of Spring 2026](self-growth/2026-04-18-nextbigideaclub-most-anticipated-nonfiction-spring-2026.md)
 - 2026-04-17 [Patrick Radden Keefe on a Mysterious Death in London](self-growth/2026-04-17-nextbigideaclub-patrick-radden-keefe-london-falling.md)
@@ -4206,6 +4353,10 @@
 
 ## biotech
 
+- 2026-05-29 [Weekly Dose of Optimism #195](business-strategy/2026-05-29-notboring-weekly-dose-of-optimism-195.md)
+- 2026-05-22 [Weekly Dose of Optimism #194](business-strategy/2026-05-22-notboring-weekly-dose-of-optimism-194.md)
+- 2026-05-15 [Weekly Dose of Optimism #193](business-strategy/2026-05-15-notboring-weekly-dose-of-optimism-193.md)
+- 2026-05-01 [Weekly Dose of Optimism #191](business-strategy/2026-05-01-notboring-weekly-dose-of-optimism-191.md)
 - 2026-04-24 [Weekly Dose of Optimism #190](business-strategy/2026-04-24-notboring-weekly-dose-of-optimism-190.md)
 - 2026-03-27 [Weekly Dose of Optimism #186](business-strategy/2026-03-27-notboring-weekly-dose-of-optimism-186.md)
 - 2026-03-20 [Weekly Dose of Optimism #185](business-strategy/2026-03-20-notboring-weekly-dose-of-optimism-185.md)
@@ -4270,7 +4421,38 @@
 
 - 2026-07-21 [Why a sabbatical can change everything](self-growth/2026-07-21-lenny-why-sabbatical-can-change-everything.md)
 - 2026-06-09 [Essential books for product builders—part 2](engineering-career/2026-06-09-lenny-essential-books-product-builders-part-2.md)
+- 2026-06-03 [The Apple Way: Creativity, Obsession, and a Little Insanity](self-growth/2026-06-03-nextbigideaclub-apple-way-creativity-obsession.md)
+- 2026-06-02 [Why Working Harder Is Making You Less Effective](self-growth/2026-06-02-nextbigideaclub-working-harder-less-effective.md)
+- 2026-06-01 [The Relationship That Will Outlast Almost Every Other](self-growth/2026-06-01-nextbigideaclub-relationship-outlast-every-other-siblings.md)
+- 2026-05-30 [The Hidden Flaw in Every Study You've Ever Read](self-growth/2026-05-30-nextbigideaclub-hidden-flaw-in-every-study.md)
+- 2026-05-29 [What Does It Mean to Be American?](self-growth/2026-05-29-nextbigideaclub-what-does-it-mean-to-be-american.md)
+- 2026-05-28 [You're Not Just Watching the Screen Anymore. You're Living Inside It.](self-growth/2026-05-28-nextbigideaclub-screen-people-living-inside-screen.md)
+- 2026-05-27 [The Psychiatrist Who Says You're Approaching Mental Health Backwards](self-growth/2026-05-27-nextbigideaclub-psychiatrist-mental-health-backwards.md)
 - 2026-05-26 [Essential books for product builders—part 1](engineering-career/2026-05-26-lenny-essential-books-product-builders-part-1.md)
+- 2026-05-26 [Anne Lamott's Guide to Writing Like a Human Being](self-growth/2026-05-26-nextbigideaclub-anne-lamott-writing-like-human.md)
+- 2026-05-25 [What Trees Know About Living Well (That We've Completely Forgotten)](self-growth/2026-05-25-nextbigideaclub-what-trees-know-about-living-well.md)
+- 2026-05-23 [The Future Is Too Important to Leave to the Algorithms](self-growth/2026-05-23-nextbigideaclub-future-too-important-for-algorithms.md)
+- 2026-05-22 [Yeah, But Can AI Do My Dishes?](self-growth/2026-05-22-nextbigideaclub-yeah-but-can-ai-do-my-dishes.md)
+- 2026-05-21 [Your Company Isn't Ready for AI](business-strategy/2026-05-21-nextbigideaclub-your-company-isnt-ready-for-ai.md)
+- 2026-05-20 [The Overachiever's Trap: Why Trying Harder Is the Thing Standing Between You and Peace](self-growth/2026-05-20-nextbigideaclub-overachievers-trap.md)
+- 2026-05-20 [Colin Fisher: The lone genius is a myth](business-strategy/2026-05-20-designbetter-colin-fisher-lone-genius-myth.md)
+- 2026-05-19 [Why Grown-Ups Need Playtime Too](self-growth/2026-05-19-nextbigideaclub-why-grown-ups-need-playtime.md)
+- 2026-05-18 [Your Fear of Strangers Is Holding You Back More Than You Know](self-growth/2026-05-18-nextbigideaclub-fear-of-strangers-holding-you-back.md)
+- 2026-05-15 [The Case for Not Having All the Answers](self-growth/2026-05-15-nextbigideaclub-case-for-not-having-all-answers.md)
+- 2026-05-14 [Forget Left vs. Right. Here's What Really Drives the Supreme Court](self-growth/2026-05-14-nextbigideaclub-what-really-drives-supreme-court.md)
+- 2026-05-13 [How to Stay Steady When the World is Crazy](self-growth/2026-05-13-nextbigideaclub-stay-steady-equanimity.md)
+- 2026-05-12 [The Skill Nobody Teaches You: How to Not Know](self-growth/2026-05-12-nextbigideaclub-skill-nobody-teaches-how-to-not-know.md)
+- 2026-05-11 [Why Your Haircut Costs More Every Year (And Your TV Set Costs Less)](investing-finance/2026-05-11-nextbigideaclub-why-haircut-costs-more.md)
+- 2026-05-09 [6 Books That Will Change How You Think About the Planet](self-growth/2026-05-09-nextbigideaclub-6-books-planet.md)
+- 2026-05-08 [Want to be More Creative? Constrain Yourself.](self-growth/2026-05-08-nextbigideaclub-creative-constrain-yourself.md)
+- 2026-05-08 [The Roundup: Living a double life](self-growth/2026-05-08-designbetter-roundup-living-double-life.md)
+- 2026-05-07 [You've Been Pooping All Wrong (And It's Affecting Your Brain)](self-growth/2026-05-07-nextbigideaclub-youve-been-pooping-all-wrong.md)
+- 2026-05-06 [You Have Time to Read War and Peace (Here's the Math)](self-growth/2026-05-06-nextbigideaclub-time-to-read-war-and-peace.md)
+- 2026-05-06 [Mason Currey: Author of Daily Rituals on Making Art and Making a Living](self-growth/2026-05-06-designbetter-mason-currey-making-art-living.md)
+- 2026-05-05 [The Workforce Is Aging. Here's Why That's Good News.](self-growth/2026-05-05-nextbigideaclub-workforce-is-aging-good-news.md)
+- 2026-05-04 [Five Rules for Getting Out of Your Own Way](self-growth/2026-05-04-nextbigideaclub-five-rules-getting-out-of-your-own-way.md)
+- 2026-05-02 [It's May! Here's the Month's Best Nonfiction](self-growth/2026-05-02-nextbigideaclub-may-best-nonfiction.md)
+- 2026-04-30 [The Tesla Playbook: How to Cut, Simplify, and Outgrow Every Competitor](business-strategy/2026-04-30-nextbigideaclub-tesla-playbook-cut-simplify.md)
 - 2026-04-29 [The Mental Health Tricks That Actually Work (From Someone Who's Tried Everything)](self-growth/2026-04-29-nextbigideaclub-mental-health-tricks-that-work.md)
 - 2026-04-28 [How to Get Rich: Take the Long View](investing-finance/2026-04-28-nextbigideaclub-how-to-get-rich-long-view.md)
 - 2026-04-27 [The Science of Tiny Habits: How Little by Little Becomes a Lot](self-growth/2026-04-27-nextbigideaclub-science-of-tiny-habits.md)
@@ -4632,9 +4814,12 @@
 - 2026-07-12 [How tech workers actually feel about AI in 2026 | Annual AI sentiment survey (Noam Segal)](engineering-career/2026-07-12-lenny-tech-workers-feel-ai-podcast-noam-segal.md)
 - 2026-07-09 [Should I quit IT or just live through the burnout? | DEV Digest](engineering-career/2026-07-09-devto-quit-it-or-live-through-burnout.md)
 - 2026-07-07 [How tech workers are feeling in 2026: a workforce splitting in two](engineering-career/2026-07-07-lenny-how-tech-workers-feeling-2026.md)
+- 2026-06-02 [Why Longer Careers Fracture the Leaders Who Lead Them](business-strategy/2026-06-02-executiveresilience-longer-careers-fracture-leaders.md)
+- 2026-05-29 [The Retention Driver That Outperforms Every Burnout Program](business-strategy/2026-05-29-executiveresilience-retention-driver-burnout-programs.md)
 - 2026-05-26 [Every Developer Is Lying About Something, And AI Won't Fix It | DEV Digest](engineering-career/2026-05-26-devto-dev-digest-developer-lying-ai-wont-fix.md)
 - 2026-05-23 [The Next Elon?](business-strategy/2026-05-23-foundingjourney-the-next-elon.md)
 - 2026-05-22 [Join the GitHub Finish-Up-A-Thon Challenge: $3,000 Prize Pool! | DEV Digest](ai-engineering/2026-05-22-devto-dev-digest-ai-agents-toolkit-kubernetes-alternative.md)
+- 2026-05-20 [The Overachiever's Trap: Why Trying Harder Is the Thing Standing Between You and Peace](self-growth/2026-05-20-nextbigideaclub-overachievers-trap.md)
 - 2026-05-14 [My GitHub Graveyard has 27 dead projects. Here is the brutal truth about why. | DEV Digest](engineering-career/2026-05-14-devto-dev-digest-github-graveyard-dead-projects.md)
 - 2026-04-14 [Why Resilience Programs Conceal the Burnout You Designed](business-strategy/2026-04-14-executiveresilience-resilience-programs-conceal-burnout.md)
 - 2026-04-13 [You're Not the Problem. Work Is.](self-growth/2026-04-13-nextbigideaclub-youre-not-the-problem-work-is.md)
@@ -4670,6 +4855,7 @@
 
 ## buybacks
 
+- 2026-05-21 [Fair Isaac: A 114-page Deep Dive](investing-finance/2026-05-21-qualitycompounding-fair-isaac-deep-dive.md)
 - 2026-02-08 [Best Buys February 2026](investing-finance/2026-02-08-qualitycompounding-best-buys-february-2026.md)
 
 ## bytes
@@ -4808,6 +4994,10 @@
 - 2026-10-20 [Load Balancing Algorithms: How They Work, When to Use Each, and What the Choice Actually Changes](system-design/2026-10-20-designgurus-load-balancing-algorithms.md)
 - 2026-04-29 [The Tech Stack Powering Wise](system-design/2026-04-29-bytebytego-tech-stack-powering-wise.md)
 
+## cancer-detection
+
+- 2026-05-01 [Weekly Dose of Optimism #191](business-strategy/2026-05-01-notboring-weekly-dose-of-optimism-191.md)
+
 ## canvas
 
 - 2026-02-14 [Issue #632: Countdown to Gamedev.js Jam 2026, Fluorite Game Engine, and Woodlock](nodejs/2026-02-14-gamedevjs-weekly-632-fluorite-woodlock.md)
@@ -4844,9 +5034,17 @@
 - 2026-09-18 [Where does all the VRAM go during LLM inference?](ai-engineering/2026-09-18-avichawla-where-vram-goes-llm-inference.md)
 - 2026-05-07 [The Pulse: AI load breaks GitHub – why not other vendors?](devops-observability/2026-05-07-pragmaticengineer-pulse-ai-load-breaks-github.md)
 
+## capex
+
+- 2026-06-01 [We checked. Again. Still no bubble.](business-strategy/2026-06-01-exponentialview-checked-again-still-no-bubble.md)
+
 ## capital-allocation
 
 - 2026-04-12 [13 Interesting Holding Companies](investing-finance/2026-04-12-qualitycompounding-13-interesting-holding-companies.md)
+
+## card-switching
+
+- 2026-05-21 [Interview: Knot CEO Rory O'Reilly](investing-finance/2026-05-21-fintechbusinessweekly-interview-knot-ceo-rory-oreilly.md)
 
 ## cardinality
 
@@ -4879,8 +5077,10 @@
 - 2026-05-22 [You'll lose your job in 2027.](engineering-career/2026-05-22-lenny-youll-lose-your-job-in-2027.md)
 - 2026-05-21 [The Pulse: Forward deployed engineering heats up again](engineering-career/2026-05-21-pragmaticengineer-pulse-forward-deployed-engineering.md)
 - 2026-05-18 [Questions to rate your team, business impact on unhealthy code, and weekly readings 💡](engineering-career/2026-05-18-refactoring-rate-your-team-unhealthy-code.md)
+- 2026-05-15 [#10: how do you sell an idea?](engineering-career/2026-05-15-handpickedberlin-how-do-you-sell-an-idea.md)
 - 2026-05-13 [Enough With the "AI Made Us Do It" Layoff Memo](engineering-career/2026-05-13-peteryang-ai-made-us-do-it-layoff-memo.md)
 - 2026-05-07 [Join the Gemma 4 Challenge: $3,000 prize pool for TEN winners! | DEV Digest](engineering-career/2026-05-07-devto-dev-digest-tailwind-lonely-ai-archetypes.md)
+- 2026-05-06 [Mason Currey: Author of Daily Rituals on Making Art and Making a Living](self-growth/2026-05-06-designbetter-mason-currey-making-art-living.md)
 - 2026-05-01 [365 Days Ago I Left Google: 3 Lessons I've Learned in Self-Employment](engineering-career/2026-05-01-kevinnaughton-365-days-left-google.md)
 - 2026-04-30 [Should You Become a Forward Deployed Engineer?](engineering-career/2026-04-30-gregorojstersek-should-you-become-forward-deployed-engineer.md)
 - 2026-04-29 [The product skill you must now master: Reinvention](engineering-career/2026-04-29-lenny-product-skill-reinvention.md)
@@ -4932,11 +5132,13 @@
 - 2026-08-04 [What if you're not supposed to have a long-term plan?](engineering-career/2026-08-04-lenny-not-supposed-long-term-plan-emergence.md)
 - 2026-08-04 [The developer career ladder is being rewritten. Here's how to stand out.](engineering-career/2026-08-04-github-branching-out-career-ladder-rewritten.md)
 - 2026-07-13 [Turing Award Winner: TPUs vs GPUs vs CPUs, Computer Architecture, RISC vs CISC | David Patterson](ml-fundamentals/2026-07-13-ryanlpeterman-patterson-tpu-gpu-cpu-risc-cisc.md)
+- 2026-05-21 [#11: do you apologize in your emails?](engineering-career/2026-05-21-handpickedberlin-careers-11-apologize-in-emails.md)
 - 2026-04-02 [#5: which jobs pay surprisingly well?](engineering-career/2026-04-02-handpickedberlin-careers-5-jobs-pay-surprisingly-well.md)
 - 2026-03-05 [#1: bam, Handpicked Careers is here!](business-strategy/2026-03-05-handpickedberlin-handpicked-careers-is-here.md)
 
 ## career-change
 
+- 2026-05-20 [Maria Sharapova - Tennis Icon | Entrepreneur | Investor | New Media Creator](business-strategy/2026-05-20-neweconomies-maria-sharapova-new-media.md)
 - 2026-04-10 [The Roundup: Creative friction, the value of personal projects, and do it well, or don't do it](self-growth/2026-04-10-designbetter-roundup-creative-friction.md)
 
 ## career-growth
@@ -5031,7 +5233,9 @@
 - 2026-06-05 [3 Ways to Easily Build a Strong Technical Network](engineering-career/2026-06-05-kevinnaughton-build-strong-technical-network.md)
 - 2026-06-04 [An Amazon Bar Raiser's Guide to Cracking Tech Interviews](engineering-career/2026-06-04-algomaster-amazon-bar-raiser-tech-interviews.md)
 - 2026-06-03 [Kubernetes and retiring at the top with Kelsey Hightower](engineering-career/2026-06-03-pragmaticengineer-kelsey-hightower-kubernetes-retiring-top.md)
+- 2026-06-02 [Why Longer Careers Fracture the Leaders Who Lead Them](business-strategy/2026-06-02-executiveresilience-longer-careers-fracture-leaders.md)
 - 2026-05-29 [How to Thrive in the Age of AI](engineering-career/2026-05-29-aimadesimple-how-to-thrive-age-of-ai.md)
+- 2026-05-28 [#12: who has 1000+ jobs for you?](engineering-career/2026-05-28-handpickedberlin-careers-12-1000-jobs.md)
 - 2026-05-25 [3 Top Takeaways From Dropbox's Former Most Senior Engineer | James Cowling](engineering-career/2026-05-25-ryanlpeterman-takeaways-dropbox-james-cowling.md)
 - 2026-05-24 [Min-Max Employment](engineering-career/2026-05-24-kevinnaughton-min-max-employment.md)
 - 2026-05-22 [You'll lose your job in 2027.](engineering-career/2026-05-22-lenny-youll-lose-your-job-in-2027.md)
@@ -5040,6 +5244,7 @@
 - 2026-05-16 [This is AI's hottest job.](engineering-career/2026-05-16-thenewstack-weekly-520-forward-deployed-engineer.md)
 - 2026-05-15 [IC work is the new career flex](engineering-career/2026-05-15-lenny-ic-work-new-career-flex.md)
 - 2026-05-15 [Hey, N00b, We Didn't Hire You to Complete Tasks](engineering-career/2026-05-15-tidyfirst-hey-n00b-didnt-hire-you-complete-tasks.md)
+- 2026-05-07 [#9: will you leave Germany/Berlin?](engineering-career/2026-05-07-handpickedberlin-careers-9-will-you-leave-germany.md)
 - 2026-05-04 [Takeaways from PyTorch Eng Director at MSL](engineering-career/2026-05-04-ryanlpeterman-pytorch-eng-director-msl-takeaways.md)
 - 2026-05-04 [Personal leverage, junior engineers, and weekly reading](engineering-career/2026-05-04-refactoring-personal-leverage-junior-engineers.md)
 - 2026-04-30 [Should You Become a Forward Deployed Engineer?](engineering-career/2026-04-30-gregorojstersek-should-you-become-forward-deployed-engineer.md)
@@ -5117,6 +5322,7 @@
 
 ## careers
 
+- 2026-05-08 [The Roundup: Living a double life](self-growth/2026-05-08-designbetter-roundup-living-double-life.md)
 - 2026-04-20 [Secrets of the Starving Artist](self-growth/2026-04-20-nextbigideaclub-secrets-of-the-starving-artist.md)
 - 2026-04-09 [#6: why fun tech jobs went extinct?](business-strategy/2026-04-09-handpickedberlin-why-fun-tech-jobs-went-extinct.md)
 - 2026-02-28 [Your March Must-Read List](self-growth/2026-02-28-nextbigideaclub-march-2026-must-read-list.md)
@@ -5334,6 +5540,10 @@
 
 - 2026-09-23 [The Best Ideas from LDX3 and ProductLab](engineering-career/2026-09-23-refactoring-best-ideas-ldx3-productlab.md)
 - 2026-06-22 [AI Transformation Journey: 3 Myths and Learnings](engineering-career/2026-06-22-gregorojstersek-ai-transformation-3-myths-learnings.md)
+- 2026-06-02 [Why Longer Careers Fracture the Leaders Who Lead Them](business-strategy/2026-06-02-executiveresilience-longer-careers-fracture-leaders.md)
+- 2026-05-21 [Your Company Isn't Ready for AI](business-strategy/2026-05-21-nextbigideaclub-your-company-isnt-ready-for-ai.md)
+- 2026-05-05 [Why Your Uniform Frameworks Compound the Failures They Target](business-strategy/2026-05-05-executiveresilience-uniform-frameworks-compound-failures.md)
+- 2026-05-01 [Why Accountability Enforcement Inverts the Results It Seeks](business-strategy/2026-05-01-executiveresilience-accountability-enforcement-inverts-results.md)
 - 2026-04-24 [When Better Tools Widen the Gap They Were Built to Close](business-strategy/2026-04-24-executiveresilience-better-tools-widen-the-gap.md)
 - 2026-03-31 [Why 70% of Transformations Fail Before Strategy Gets Tested](business-strategy/2026-03-31-executiveresilience-why-transformations-fail.md)
 - 2026-03-03 [Why Rapid Feedback Implementation Destroys Leadership Credibility](business-strategy/2026-03-03-executiveresilience-rapid-feedback-implementation-credibility.md)
@@ -5401,6 +5611,8 @@
 - 2026-07-21 [The Open Source AI China Problem Just got Worse](business-strategy/2026-07-21-aisupremacy-open-source-ai-china-problem-worse.md)
 - 2026-06-25 [How Google's Waymo is Scaling Robotaxis in 2026](business-strategy/2026-06-25-aisupremacy-waymo-scaling-robotaxis-2026.md)
 - 2026-06-11 [The Mythos Fable-5 Let Down 2026](business-strategy/2026-06-11-aisupremacy-mythos-fable-5-let-down.md)
+- 2026-05-13 [Inside the Chinese AI labs where America's AI controls created its toughest competition](business-strategy/2026-05-13-exponentialview-inside-chinese-ai-labs.md)
+- 2026-05-03 [Exponential View #572: AI's moats, myths and moral loopholes](business-strategy/2026-05-03-exponentialview-ev-572-ai-moats-myths-moral-loopholes.md)
 - 2026-04-19 [Exponential View #570: Inside Jensen Huang's worldview](business-strategy/2026-04-19-exponentialview-inside-jensen-huangs-worldview.md)
 - 2026-04-15 [AI Is Replacing School Teachers](business-strategy/2026-04-15-neweconomies-ai-replacing-school-teachers.md)
 - 2026-04-15 [15 Observations on Work and Life in China](business-strategy/2026-04-15-peteryang-15-observations-work-life-china.md)
@@ -5668,8 +5880,10 @@
 - 2026-06-05 [worst context bug ever?](llm-usage/2026-06-05-stayingahead-context-engineering-research-agent.md)
 - 2026-06-05 [My morning brief is about my stack, not my feed](llm-usage/2026-06-05-newline-morning-brief-about-my-stack.md)
 - 2026-06-04 [I don't manually QA my own site](llm-usage/2026-06-04-newline-dont-manually-qa-my-site.md)
+- 2026-06-03 [Paul Ford: Writer, developer & "fun Cassandra" on why everything is changing (but not how you think)](business-strategy/2026-06-03-designbetter-paul-ford-fun-cassandra.md)
 - 2026-06-03 [Full Tutorial: Build Self-Improving Claude Skills in 20 Min (with Eval + Memory)](llm-usage/2026-06-03-peteryang-claude-skills-self-improving-eval-memory.md)
 - 2026-06-02 [[Hands-on] Build a 3D Weather Globe with Claude Code](llm-usage/2026-06-02-avichawla-3d-weather-globe-claude-code.md)
+- 2026-06-02 [The Brief: Designing your own portfolio is hell, but it doesn't have to be](self-growth/2026-06-02-designbetter-designing-your-own-portfolio.md)
 - 2026-06-02 [I don't read every GitHub issue anymore](llm-usage/2026-06-02-newline-dont-read-every-github-issue.md)
 - 2026-06-02 [I Built You Memory for Claude Code, Hermes, and OpenClaw](llm-usage/2026-06-02-aakashgupta-memory-claude-code-hermes-openclaw.md)
 - 2026-06-02 [AI Hasn't Killed Indie Devs. It Has FINALLY Made Them Viable](llm-usage/2026-06-02-ipenewsletter-ai-made-indie-devs-viable.md)
@@ -5837,6 +6051,7 @@
 ## claude-skills
 
 - 2026-07-14 [Claude PM Masterclass from Former FAANG AI PM Jyothi Nookula](llm-usage/2026-07-14-aakashgupta-claude-pm-masterclass-jyothi-nookula.md)
+- 2026-05-15 [Clouded Judgement 5.14.26 - The Real App Store Opportunity](business-strategy/2026-05-15-cloudedjudgement-real-app-store-opportunity.md)
 - 2026-03-13 [The lantern and the flame](llm-usage/2026-03-13-exponentialview-the-lantern-and-the-flame.md)
 
 ## clean-code
@@ -5900,6 +6115,7 @@
 ## climate
 
 - 2026-07-02 [How Big Banks (and their Friends) Fund the Climate Crisis](investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md)
+- 2026-05-09 [6 Books That Will Change How You Think About the Planet](self-growth/2026-05-09-nextbigideaclub-6-books-planet.md)
 - 2026-02-16 [Data to start your week](business-strategy/2026-02-16-exponentialview-data-to-start-your-week.md)
 
 ## climate-tech
@@ -6446,6 +6662,7 @@
 - 2026-05-20 [Why Rust is different, with Alice Ryhl](backend-apis/2026-05-20-pragmaticengineer-why-rust-is-different-alice-ryhl.md)
 - 2026-05-20 [Microsoft Build's Session Scheduler is live. Plus, .NET 11 Preview 4](backend-apis/2026-05-20-microsoft-source-dotnet-11-preview-4-build.md)
 - 2026-05-20 [JavaScript Weekly #786: Dr. Axel's blog is gone (for now)](nodejs/2026-05-20-javascript-weekly-786-npm-install-scripts-opt-in.md)
+- 2026-05-18 [Data to start your week: The cost of tokenmaxxing](business-strategy/2026-05-18-exponentialview-cost-of-tokenmaxxing.md)
 - 2026-05-16 [This is AI's hottest job.](engineering-career/2026-05-16-thenewstack-weekly-520-forward-deployed-engineer.md)
 - 2026-05-15 [Claude Code's /goal Command](llm-usage/2026-05-15-avichawla-claude-code-goal-command.md)
 - 2026-05-12 [The AI Coding Boom Is Turning Into a Security Disaster](security/2026-05-12-ipenewsletter-ai-coding-boom-security-disaster.md)
@@ -6590,6 +6807,7 @@
 
 ## collaboration
 
+- 2026-06-02 [Why Working Harder Is Making You Less Effective](self-growth/2026-06-02-nextbigideaclub-working-harder-less-effective.md)
 - 2026-04-25 [The Roundup: Creative teams need skeptics, sitting with the note you hate, and knowing when to break the rules](self-growth/2026-04-25-designbetter-roundup-creative-teams-need-skeptics.md)
 - 2026-04-17 [Why Breaking Down Silos Suffocates Innovation](business-strategy/2026-04-17-executiveresilience-breaking-silos-suffocates-innovation.md)
 - 2026-04-03 [The Roundup: How AI Is F*ing Up the Creative Process — and What We Should Do About It](engineering-career/2026-04-03-designbetter-roundup-ai-creative-process.md)
@@ -6615,6 +6833,14 @@
 
 - 2026-10-12 [DEV Community: AI Got Better While I Was Away. Software Didn't. | DEV Digest](security/2026-10-12-devto-dev-digest-ai-better-software-didnt.md)
 
+## commitment
+
+- 2026-05-12 [Men Don't Fear Commitment They Fear THIS](relationships/2026-05-12-godtierdating-men-dont-fear-commitment.md)
+
+## commodity-cycles
+
+- 2026-05-03 [Lynas Rare Earths CEO Amanda Lacaze on Having the Guts to Invest During a Price Slump](business-strategy/2026-05-03-timeleadershipbrief-lynas-lacaze-rare-earths.md)
+
 ## commonjs
 
 - 2026-08-26 [JavaScript Weekly #799: Bun 1.4 is (finally) fresh out of the oven](nodejs/2026-08-26-javascript-weekly-799-bun-1-4-electron-44.md)
@@ -6639,8 +6865,14 @@
 - 2026-07-07 [A Lot of Software Engineering Is Becoming Engineering Leadership](engineering-career/2026-07-07-gregorojstersek-software-engineering-becoming-leadership.md)
 - 2026-06-14 [Community Wisdom: How AI is changing product operating models, tracking work stress with Whoop, and more](engineering-career/2026-06-14-lenny-community-wisdom-ai-product-operating-models.md)
 - 2026-06-08 [You’re a Real TypeScript Developer Only If... | DEV Digest](engineering-career/2026-06-08-devto-dev-digest-real-typescript-developer-hard-truths.md)
+- 2026-06-03 [Why Good Men Struggle On Dating Apps (And How To Fix It)](relationships/2026-06-03-godtierdating-why-good-men-struggle-dating-apps.md)
 - 2026-06-01 [AI leverage, bottom line up front, and great talks](engineering-career/2026-06-01-refactoring-ai-leverage-bottom-line-up-front.md)
+- 2026-05-26 [Anne Lamott's Guide to Writing Like a Human Being](self-growth/2026-05-26-nextbigideaclub-anne-lamott-writing-like-human.md)
 - 2026-05-21 [How to Build Narrative Around Your Work](engineering-career/2026-05-21-gregorojstersek-build-narrative-around-your-work.md)
+- 2026-05-21 [#11: do you apologize in your emails?](engineering-career/2026-05-21-handpickedberlin-careers-11-apologize-in-emails.md)
+- 2026-05-19 [How Elite Roles Convert Credentials Into Career Constraints](self-growth/2026-05-19-executiveresilience-elite-roles-credentials-career-constraints.md)
+- 2026-05-15 [#10: how do you sell an idea?](engineering-career/2026-05-15-handpickedberlin-how-do-you-sell-an-idea.md)
+- 2026-05-11 [Modern relationships have become emotionally chaotic](relationships/2026-05-11-godtierdating-modern-relationships-emotionally-chaotic.md)
 - 2026-04-28 [You text different than you talk](relationships/2026-04-28-limo-you-text-different-than-you-talk.md)
 - 2026-04-19 [the person who makes you stupid](self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md)
 - 2026-04-12 [the conversation ended three days ago. you're still in it.](self-growth/2026-04-12-selfledclub-conversation-ended-still-in-it.md)
@@ -6746,6 +6978,7 @@
 ## compliance
 
 - 2026-08-16 [From Data Brokers to Baby Surveillance](security/2026-08-16-ghostery-privacy-digest-17-data-brokers-baby-surveillance.md)
+- 2026-05-03 [Partner Banking is: a) Back b) Broken c) Obsolete d) All of the above](investing-finance/2026-05-03-fintechbusinessweekly-partner-banking-back-broken-obsolete.md)
 - 2026-03-29 [Did Stripe Subsidiary Bridge Ship 12 Mitsubishi Trucks to Venezuela?](investing-finance/2026-03-29-fintechbusinessweekly-bridge-trucks-venezuela.md)
 - 2026-03-25 [Interview: Tyler Allen, Unit21's Chief Operating Officer](investing-finance/2026-03-25-fintechbusinessweekly-interview-tyler-allen-unit21.md)
 - 2026-02-22 [After Missed Payments, Evolve Creditors Look To Dump Distressed Debt](investing-finance/2026-02-22-fintechbusinessweekly-evolve-creditors-distressed-debt.md)
@@ -6769,6 +7002,8 @@
 
 ## compounding
 
+- 2026-05-26 [Why We Are Partners](investing-finance/2026-05-26-qualitycompounding-why-we-are-partners.md)
+- 2026-05-19 [What I learned from the Berkshire Meeting](investing-finance/2026-05-19-qualitycompounding-learned-from-berkshire-meeting.md)
 - 2026-04-23 [Our Shopping List (Part II)](investing-finance/2026-04-23-qualitycompounding-our-shopping-list-part-2.md)
 - 2026-04-12 [13 Interesting Holding Companies](investing-finance/2026-04-12-qualitycompounding-13-interesting-holding-companies.md)
 - 2026-03-15 [Adding to the Portfolio](investing-finance/2026-03-15-qualitycompounding-adding-to-the-portfolio.md)
@@ -6788,7 +7023,14 @@
 
 ## compute
 
+- 2026-05-22 [Clouded Judgement 5.22.26 - The Neocloud Boom](business-strategy/2026-05-22-cloudedjudgement-the-neocloud-boom.md)
+- 2026-05-13 [Inside the Chinese AI labs where America's AI controls created its toughest competition](business-strategy/2026-05-13-exponentialview-inside-chinese-ai-labs.md)
+- 2026-05-04 [Data to start your week: AI boom, nowhere near the ceiling](business-strategy/2026-05-04-exponentialview-data-to-start-your-week.md)
 - 2026-04-05 [Exponential View #568: The labs are rationing. Did you notice?](business-strategy/2026-04-05-exponentialview-568-labs-are-rationing.md)
+
+## compute-costs
+
+- 2026-05-11 [The broken bargain of Moore's Law](business-strategy/2026-05-11-exponentialview-broken-bargain-moores-law.md)
 
 ## computer-architecture
 
@@ -6877,6 +7119,12 @@
 
 ## confidence
 
+- 2026-06-02 [The Brutal Truth About Leagues, Self-Worth & Why Women Eventually See You The Way You See Yourself](relationships/2026-06-02-godtierdating-leagues-self-worth-self-image.md)
+- 2026-06-01 [What Spending A Day With A Beautiful Woman Taught Me About Attraction](relationships/2026-06-01-godtierdating-day-with-beautiful-woman-attraction.md)
+- 2026-05-26 [Every test has a right answer](relationships/2026-05-26-limo-every-test-has-a-right-answer.md)
+- 2026-05-22 [Why Men Don't Make Moves Anymore](relationships/2026-05-22-godtierdating-why-men-dont-make-moves.md)
+- 2026-05-20 [Why Most Men Are Socially Paralysed Around Women](relationships/2026-05-20-godtierdating-men-socially-paralysed-around-women.md)
+- 2026-05-06 [She Was Into You… Then You Did This](relationships/2026-05-06-godtierdating-she-was-into-you-then.md)
 - 2026-04-23 [Men's Dating Coach Confronts Women With 7 Hard Truths](relationships/2026-04-23-godtierdating-dating-coach-7-hard-truths.md)
 - 2026-04-16 [How I Approach Beautiful Women Anywhere (Without Being Creepy)](relationships/2026-04-16-godtierdating-how-i-approach-women-anywhere.md)
 - 2026-04-15 [Women Don't Want You They Want To Want You](relationships/2026-04-15-godtierdating-women-want-to-want-you.md)
@@ -6996,6 +7244,7 @@
 - 2026-10-02 [Saga Pattern vs Two-Phase Commit (distributed transactions)](architecture/2026-10-02-thecodinggopher-saga-vs-two-phase-commit.md)
 - 2026-09-24 [Beyond Busting Caches: Transactional Outbox Patterns for Invalidation](backend-apis/2026-09-24-thebackenddevelopers-transactional-outbox-cache-invalidation.md)
 - 2026-09-03 [50 shades of system design](system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md)
+- 2026-05-17 [All it takes is 2 weeks](self-growth/2026-05-17-improvementletter-all-it-takes-is-2-weeks.md)
 - 2026-04-18 [Consistency is negotiable. But the bill always lands somewhere.](system-design/2026-04-18-systemdesignclassroom-consistency-is-negotiable.md)
 - 2026-03-28 [Async systems scale your system… and your problems.](kafka-messaging/2026-03-28-systemdesignclassroom-async-systems-ordering-grouping-key.md)
 - 2026-03-07 [CAP questions almost never appear labeled as "CAP theorem."](system-design/2026-03-07-systemdesignclassroom-cap-accuracy-vs-consistency.md)
@@ -7017,6 +7266,7 @@
 
 ## constraints
 
+- 2026-05-04 [Five Rules for Getting Out of Your Own Way](self-growth/2026-05-04-nextbigideaclub-five-rules-getting-out-of-your-own-way.md)
 - 2026-04-20 [Secrets of the Starving Artist](self-growth/2026-04-20-nextbigideaclub-secrets-of-the-starving-artist.md)
 
 ## consumer
@@ -7041,6 +7291,10 @@
 ## consumer-credit
 
 - 2026-04-12 [Revisiting the Explosive Growth of Buy Now, Pay Later](investing-finance/2026-04-12-fintechbusinessweekly-revisiting-bnpl-growth.md)
+
+## consumer-finance
+
+- 2026-05-24 [CFSB Hit With BSA/AML Enforcement Action](investing-finance/2026-05-24-fintechbusinessweekly-cfsb-bsa-aml-enforcement.md)
 
 ## consumer-groups
 
@@ -7320,6 +7574,10 @@
 
 - 2026-04-16 [How I Approach Beautiful Women Anywhere (Without Being Creepy)](relationships/2026-04-16-godtierdating-how-i-approach-women-anywhere.md)
 
+## conversion
+
+- 2026-05-01 [The Roundup: 6 Principles for Designing Pricing Pages That Convert](business-strategy/2026-05-01-designbetter-roundup-pricing-pages-that-convert.md)
+
 ## conways-law
 
 - 2026-09-21 [The Most Important Laws you Need to Know For Leading Engineering Teams](engineering-career/2026-09-21-gregorojstersek-laws-for-leading-engineering-teams.md)
@@ -7442,6 +7700,7 @@
 
 ## craft
 
+- 2026-05-23 [The Roundup: What AI Can't See](self-growth/2026-05-23-designbetter-roundup-what-ai-cant-see.md)
 - 2026-04-14 [How to Spot a World-Class Designer](engineering-career/2026-04-14-lookingglass-how-to-spot-world-class-designer.md)
 
 ## craftsmanship
@@ -7466,6 +7725,17 @@
 ## creativity
 
 - 2026-12-09 [Separate Idea Generation from Evaluation](engineering-career/2026-12-09-tidyfirst-separate-idea-generation-evaluation.md)
+- 2026-06-02 [The Brief: Designing your own portfolio is hell, but it doesn't have to be](self-growth/2026-06-02-designbetter-designing-your-own-portfolio.md)
+- 2026-05-28 [A guided video tour of the Eames Archive](self-growth/2026-05-28-designbetter-guided-video-tour-eames-archive.md)
+- 2026-05-27 [Jessie McGuire: National Design Award-winning studio leader on design as a civic tool](self-growth/2026-05-27-designbetter-jessie-mcguire-design-civic-tool.md)
+- 2026-05-26 [Anne Lamott's Guide to Writing Like a Human Being](self-growth/2026-05-26-nextbigideaclub-anne-lamott-writing-like-human.md)
+- 2026-05-25 [What Trees Know About Living Well (That We've Completely Forgotten)](self-growth/2026-05-25-nextbigideaclub-what-trees-know-about-living-well.md)
+- 2026-05-23 [The Roundup: What AI Can't See](self-growth/2026-05-23-designbetter-roundup-what-ai-cant-see.md)
+- 2026-05-20 [Colin Fisher: The lone genius is a myth](business-strategy/2026-05-20-designbetter-colin-fisher-lone-genius-myth.md)
+- 2026-05-19 [Why Grown-Ups Need Playtime Too](self-growth/2026-05-19-nextbigideaclub-why-grown-ups-need-playtime.md)
+- 2026-05-08 [Want to be More Creative? Constrain Yourself.](self-growth/2026-05-08-nextbigideaclub-creative-constrain-yourself.md)
+- 2026-05-08 [The Roundup: Living a double life](self-growth/2026-05-08-designbetter-roundup-living-double-life.md)
+- 2026-05-06 [Mason Currey: Author of Daily Rituals on Making Art and Making a Living](self-growth/2026-05-06-designbetter-mason-currey-making-art-living.md)
 - 2026-04-25 [The Roundup: Creative teams need skeptics, sitting with the note you hate, and knowing when to break the rules](self-growth/2026-04-25-designbetter-roundup-creative-teams-need-skeptics.md)
 - 2026-04-20 [Secrets of the Starving Artist](self-growth/2026-04-20-nextbigideaclub-secrets-of-the-starving-artist.md)
 - 2026-04-15 [Tessa Forshaw and Rich Braden: "Innovation-ish" and why most innovation doesn't have to be a moonshot](self-growth/2026-04-15-designbetter-innovation-ish-not-a-moonshot.md)
@@ -7492,6 +7762,7 @@
 - 2026-06-18 [Open Tab: Hunter Harris](business-strategy/2026-06-18-onsubstack-open-tab-hunter-harris.md)
 - 2026-06-11 [Open Tab: Lachlan Cartwright](business-strategy/2026-06-11-onsubstack-open-tab-lachlan-cartwright.md)
 - 2026-06-04 [Open Tab: Joanna Coles](business-strategy/2026-06-04-onsubstack-open-tab-joanna-coles.md)
+- 2026-05-27 [My Internet: Kate Lindsay](business-strategy/2026-05-27-onsubstack-my-internet-kate-lindsay.md)
 - 2026-05-21 [Open Tab: Ashlee Vance](business-strategy/2026-05-21-onsubstack-open-tab-ashlee-vance.md)
 - 2026-05-07 [Open Tab: Emily Sundberg](business-strategy/2026-05-07-substack-open-tab-emily-sundberg.md)
 - 2026-04-23 [Inside Lena Dunham's Substack press tour](business-strategy/2026-04-23-onsubstack-lena-dunham-substack-press-tour.md)
@@ -7502,7 +7773,14 @@
 
 - 2026-08-16 [How I Run My 1.5M+ Follower Content Business With Codex | Riley Brown](llm-usage/2026-08-16-peteryang-content-business-codex-riley-brown.md)
 - 2026-06-18 [Open Tab: Hunter Harris](business-strategy/2026-06-18-onsubstack-open-tab-hunter-harris.md)
+- 2026-06-02 [The independent writer's advantage in the age of AI](business-strategy/2026-06-02-onsubstack-independent-writers-advantage-ai.md)
 - 2026-05-28 [Open Tab: Kevin Kelly](self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md)
+- 2026-05-27 [My Internet: Kate Lindsay](business-strategy/2026-05-27-onsubstack-my-internet-kate-lindsay.md)
+- 2026-05-25 [The New Media Tools Landscape](business-strategy/2026-05-25-neweconomies-new-media-tools-landscape.md)
+- 2026-05-20 [Maria Sharapova - Tennis Icon | Entrepreneur | Investor | New Media Creator](business-strategy/2026-05-20-neweconomies-maria-sharapova-new-media.md)
+- 2026-05-19 [Scott Galloway had the audience. Here's what he came for.](business-strategy/2026-05-19-onsubstack-scott-galloway-prof-g-media.md)
+- 2026-05-11 [We're at the end of The Creator Economy as we know it](business-strategy/2026-05-11-neweconomies-end-of-creator-economy.md)
+- 2026-05-06 [Will AI Models Ever Compensate Creators?](business-strategy/2026-05-06-neweconomies-will-ai-models-compensate-creators.md)
 - 2026-04-28 [The New Media Landscape](business-strategy/2026-04-28-neweconomies-new-media-landscape.md)
 - 2026-04-23 [Inside Lena Dunham's Substack press tour](business-strategy/2026-04-23-onsubstack-lena-dunham-substack-press-tour.md)
 - 2026-04-20 [This Week In Technology: The Clipping Economy, Plata's $5B Bank, Sequoia's $7B AI Fund](business-strategy/2026-04-20-neweconomies-weekly-digest-clipping-economy.md)
@@ -7540,6 +7818,9 @@
 
 ## critical-thinking
 
+- 2026-05-31 [Does AI make you dumb? And why our forecasts suck #576](business-strategy/2026-05-31-exponentialview-ai-dumb-forecasts-576.md)
+- 2026-05-30 [The Hidden Flaw in Every Study You've Ever Read](self-growth/2026-05-30-nextbigideaclub-hidden-flaw-in-every-study.md)
+- 2026-05-07 [How to Stay Adaptable in a Changing World](self-growth/2026-05-07-stoicwisdoms-stay-adaptable-changing-world.md)
 - 2026-04-15 [Critical Thinking Is Harder Than You Think](self-growth/2026-04-15-stoicwisdoms-critical-thinking-harder-than-you-think.md)
 - 2026-04-06 [The 5 Most Important Skills to Learn in 2026](self-growth/2026-04-06-stoicwisdoms-five-most-important-skills-2026.md)
 - 2026-04-01 [You Don't Have Opinions You Have Downloads](self-growth/2026-04-01-godtierdating-you-dont-have-opinions-downloads.md)
@@ -7569,6 +7850,9 @@
 
 ## crypto
 
+- 2026-05-31 [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md)
+- 2026-05-27 [Interview: zerohash's Founder & CEO Edward Woodford](investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md)
+- 2026-05-10 [Another Fintech Bankruptcy: SMB Banking & Credit Card Startup Parker Files Chapter 7](investing-finance/2026-05-10-fintechbusinessweekly-parker-files-chapter-7.md)
 - 2026-04-22 [Why A16Z Is Still Betting Big On Crypto](business-strategy/2026-04-22-neweconomies-a16z-still-betting-big-on-crypto.md)
 - 2026-03-22 [CinCin: Cheers to Money Laundering](investing-finance/2026-03-22-fintechbusinessweekly-cincin-money-laundering.md)
 - 2026-03-04 [Fintech Recap: Cash App Plans To Sell Proprietary Credit Scores To Others](investing-finance/2026-03-04-fintechbusinessweekly-fintech-recap-cash-app-credit-scores.md)
@@ -7644,6 +7928,7 @@
 
 ## curiosity
 
+- 2026-06-03 [Why Good Men Struggle On Dating Apps (And How To Fix It)](relationships/2026-06-03-godtierdating-why-good-men-struggle-dating-apps.md)
 - 2026-02-27 [The Brief: The Art of Noticing.](self-growth/2026-02-27-designbetter-the-brief-art-of-noticing.md)
 
 ## cursor
@@ -7741,6 +8026,10 @@
 - 2026-06-19 [The Secret Architecture Behind AI Data Centers](cloud-aws/2026-06-19-systemdesignone-secret-architecture-ai-data-centers.md)
 - 2026-06-11 [The Mythos Fable-5 Let Down 2026](business-strategy/2026-06-11-aisupremacy-mythos-fable-5-let-down.md)
 - 2026-06-02 [Midwifing the Next Species in a Datacenter](business-strategy/2026-06-02-aisupremacy-midwifing-next-species-datacenter.md)
+- 2026-05-28 [Thank God For Data Centers](business-strategy/2026-05-28-notboring-thank-god-for-data-centers.md)
+- 2026-05-23 [The AI backlash is the only thing growing faster than AI revenues](business-strategy/2026-05-23-exponentialview-ai-backlash-growing-faster.md)
+- 2026-05-22 [Clouded Judgement 5.22.26 - The Neocloud Boom](business-strategy/2026-05-22-cloudedjudgement-the-neocloud-boom.md)
+- 2026-05-08 [Clouded Judgement 5.8.26 - When Machines Out-Eat Humans](business-strategy/2026-05-08-cloudedjudgement-when-machines-out-eat-humans.md)
 - 2026-04-30 [The Landowners of AI](business-strategy/2026-04-30-aisupremacy-the-landowners-of-ai.md)
 - 2026-04-14 [How the US-Iran War is Breaking AWS, TSMC, and All Our Infra](cloud-aws/2026-04-14-ipenewsletter-us-iran-war-aws-tsmc-infra.md)
 - 2026-04-14 [AI Isn't a Software Business Anymore](business-strategy/2026-04-14-aimadesimple-ai-isnt-software-business.md)
@@ -7969,6 +8258,10 @@
 
 - 2026-11-24 [Day 86: Add GraphQL Support for Flexible Queries](backend-apis/2026-11-24-sdcourse-graphql-support-flexible-queries.md)
 
+## date-ideas
+
+- 2026-05-06 [She Was Into You… Then You Did This](relationships/2026-05-06-godtierdating-she-was-into-you-then.md)
+
 ## dates
 
 - 2021-02-16 [ES.next News: Volta tool manager; JS date libraries; faster calls in V8; todo app in Deno; interview with B. Eich](nodejs/2021-02-16-esnext-news-volta-date-libraries-v8-calls.md)
@@ -7981,6 +8274,18 @@
 
 ## dating
 
+- 2026-06-03 [Why Good Men Struggle On Dating Apps (And How To Fix It)](relationships/2026-06-03-godtierdating-why-good-men-struggle-dating-apps.md)
+- 2026-06-02 [The Brutal Truth About Leagues, Self-Worth & Why Women Eventually See You The Way You See Yourself](relationships/2026-06-02-godtierdating-leagues-self-worth-self-image.md)
+- 2026-06-02 [She went cold and then this happened](relationships/2026-06-02-limo-she-went-cold-reset-frame.md)
+- 2026-06-01 [What Spending A Day With A Beautiful Woman Taught Me About Attraction](relationships/2026-06-01-godtierdating-day-with-beautiful-woman-attraction.md)
+- 2026-05-26 [Every test has a right answer](relationships/2026-05-26-limo-every-test-has-a-right-answer.md)
+- 2026-05-22 [Why Men Don't Make Moves Anymore](relationships/2026-05-22-godtierdating-why-men-dont-make-moves.md)
+- 2026-05-20 [Why Most Men Are Socially Paralysed Around Women](relationships/2026-05-20-godtierdating-men-socially-paralysed-around-women.md)
+- 2026-05-19 [Confidence is overrated](relationships/2026-05-19-limo-confidence-is-overrated.md)
+- 2026-05-12 [Men Don't Fear Commitment They Fear THIS](relationships/2026-05-12-godtierdating-men-dont-fear-commitment.md)
+- 2026-05-11 [Modern relationships have become emotionally chaotic](relationships/2026-05-11-godtierdating-modern-relationships-emotionally-chaotic.md)
+- 2026-05-06 [She Was Into You… Then You Did This](relationships/2026-05-06-godtierdating-she-was-into-you-then.md)
+- 2026-05-02 [Why Modern Dating Feels Impossible In 2026](relationships/2026-05-02-godtierdating-why-modern-dating-feels-impossible.md)
 - 2026-04-29 [Men Don't Actually Want Sex, Here's What They Really Want](relationships/2026-04-29-godtierdating-men-dont-actually-want-sex.md)
 - 2026-04-28 [You text different than you talk](relationships/2026-04-28-limo-you-text-different-than-you-talk.md)
 - 2026-04-26 [Why Leonardo DiCaprio Date Women Half His Age](relationships/2026-04-26-godtierdating-why-dicaprio-dates-younger-women.md)
@@ -8014,6 +8319,7 @@
 
 ## dating-apps
 
+- 2026-06-03 [Why Good Men Struggle On Dating Apps (And How To Fix It)](relationships/2026-06-03-godtierdating-why-good-men-struggle-dating-apps.md)
 - 2026-04-24 [You're Not Getting Matches, Here's the Real Reason (No One Tells You)](relationships/2026-04-24-godtierdating-youre-not-getting-matches.md)
 - 2026-04-23 [Men's Dating Coach Confronts Women With 7 Hard Truths](relationships/2026-04-23-godtierdating-dating-coach-7-hard-truths.md)
 - 2026-04-11 [Why the 'Swipe Culture' Is Killing Real Chemistry](relationships/2026-04-11-godtierdating-swipe-culture-killing-chemistry.md)
@@ -8090,7 +8396,14 @@
 - 2026-06-22 [Your Default Answer Should Be "No"](engineering-career/2026-06-22-thesweekly-default-answer-should-be-no.md)
 - 2026-06-17 [How to Build an AI Advisor to Help You Achieve Your Life and Career Goals (Full Tutorial)](llm-usage/2026-06-17-peteryang-build-ai-advisor-life-career-goals.md)
 - 2026-06-07 [Father of the iPod and iPhone on building taste, judgment, and creativity in the AI era | Tony Fadell](engineering-career/2026-06-07-lenny-tony-fadell-taste-judgment-ai-era.md)
+- 2026-05-30 [The Hidden Flaw in Every Study You've Ever Read](self-growth/2026-05-30-nextbigideaclub-hidden-flaw-in-every-study.md)
+- 2026-05-29 [The Retention Driver That Outperforms Every Burnout Program](business-strategy/2026-05-29-executiveresilience-retention-driver-burnout-programs.md)
+- 2026-05-26 [The Resilience Gap Hidden Inside Every Efficiency Program](business-strategy/2026-05-26-executiveresilience-resilience-gap-efficiency-program.md)
+- 2026-05-15 [When AI Gets a Job Title, Accountability Slips](business-strategy/2026-05-15-executiveresilience-ai-job-title-accountability-slips.md)
+- 2026-05-12 [Why Organizations Suppress the Friction That Creates Value](business-strategy/2026-05-12-executiveresilience-organizations-suppress-friction.md)
+- 2026-05-12 [The Skill Nobody Teaches You: How to Not Know](self-growth/2026-05-12-nextbigideaclub-skill-nobody-teaches-how-to-not-know.md)
 - 2026-05-11 [Blank pages, decisions, and weekly readings! 💡](engineering-career/2026-05-11-refactoring-blank-pages-decisions-weekly-readings.md)
+- 2026-05-04 [Five Rules for Getting Out of Your Own Way](self-growth/2026-05-04-nextbigideaclub-five-rules-getting-out-of-your-own-way.md)
 - 2026-04-22 [Why Your Doctor Gets It Wrong—and a Simple Shift That Would Fix It](self-growth/2026-04-22-nextbigideaclub-why-your-doctor-gets-it-wrong.md)
 - 2026-04-21 [Why Retreat Options Guarantee Defeat Under Pressure](business-strategy/2026-04-21-executiveresilience-retreat-options-guarantee-defeat.md)
 - 2026-04-10 [The Success Theater Destroying Your Decision Quality](business-strategy/2026-04-10-executiveresilience-success-theater-decision-quality.md)
@@ -8188,6 +8501,8 @@
 
 ## deep-tech
 
+- 2026-05-28 [Thank God For Data Centers](business-strategy/2026-05-28-notboring-thank-god-for-data-centers.md)
+- 2026-05-08 [Weekly Dose of Optimism #192](business-strategy/2026-05-08-notboring-weekly-dose-of-optimism-192.md)
 - 2026-04-17 [Weekly Dose of Optimism #189](business-strategy/2026-04-17-notboring-weekly-dose-of-optimism-189.md)
 - 2026-04-03 [Weekly Dose of Optimism #187](business-strategy/2026-04-03-notboring-weekly-dose-of-optimism-187.md)
 - 2026-03-27 [Weekly Dose of Optimism #186](business-strategy/2026-03-27-notboring-weekly-dose-of-optimism-186.md)
@@ -8250,6 +8565,7 @@
 
 - 2026-09-24 [How to Become a Leader Everyone Wants to Work With](engineering-career/2026-09-24-gregorojstersek-leader-everyone-wants-to-work-with.md)
 - 2026-08-28 [Community updates: taking time off, AI club, and next events](engineering-career/2026-08-28-refactoring-time-off-ai-club-recap.md)
+- 2026-05-19 [How Elite Roles Convert Credentials Into Career Constraints](self-growth/2026-05-19-executiveresilience-elite-roles-credentials-career-constraints.md)
 - 2026-05-14 [How to Manage Your Time as a First-Time Lead](engineering-career/2026-05-14-gregorojstersek-manage-time-first-time-lead.md)
 - 2026-03-10 [Coding still matters. But it's no longer what separates skilled developers.](engineering-career/2026-03-10-github-branching-out-coding-orchestration-differentiator.md)
 - 2026-03-03 [Just Build It](business-strategy/2026-03-03-foundingjourney-just-build-it.md)
@@ -8285,6 +8601,7 @@
 
 ## democracy
 
+- 2026-05-23 [The Future Is Too Important to Leave to the Algorithms](self-growth/2026-05-23-nextbigideaclub-future-too-important-for-algorithms.md)
 - 2026-02-26 [What If We Fired All the Politicians?](self-growth/2026-02-26-nextbigideaclub-what-if-we-fired-politicians.md)
 
 ## demographics
@@ -8421,6 +8738,11 @@
 ## design
 
 - 2026-06-09 [Essential books for product builders—part 2](engineering-career/2026-06-09-lenny-essential-books-product-builders-part-2.md)
+- 2026-06-02 [The Brief: Designing your own portfolio is hell, but it doesn't have to be](self-growth/2026-06-02-designbetter-designing-your-own-portfolio.md)
+- 2026-05-29 [The Roundup: Who funds the future?](business-strategy/2026-05-29-designbetter-who-funds-the-future.md)
+- 2026-05-28 [A guided video tour of the Eames Archive](self-growth/2026-05-28-designbetter-guided-video-tour-eames-archive.md)
+- 2026-05-27 [Jessie McGuire: National Design Award-winning studio leader on design as a civic tool](self-growth/2026-05-27-designbetter-jessie-mcguire-design-civic-tool.md)
+- 2026-05-23 [The Roundup: What AI Can't See](self-growth/2026-05-23-designbetter-roundup-what-ai-cant-see.md)
 - 2026-04-03 [The Roundup: How AI Is F*ing Up the Creative Process — and What We Should Do About It](engineering-career/2026-04-03-designbetter-roundup-ai-creative-process.md)
 - 2026-03-25 [Leonardo Giusti: Archetype AI's co-founder on physical AI and the limits of the chatbot](engineering-career/2026-03-25-designbetter-leonardo-giusti-physical-ai.md)
 - 2026-03-17 [Design Better guest Autumn Durald Arkapaw wins an Oscar!](self-growth/2026-03-17-designbetter-autumn-durald-arkapaw-oscar.md)
@@ -8926,6 +9248,9 @@
 
 ## discipline
 
+- 2026-05-30 [If you want to succeed, you need to suffer](self-growth/2026-05-30-improvementletter-succeed-you-need-to-suffer.md)
+- 2026-05-25 [My brutally honest advice to those who want to change for the better](self-growth/2026-05-25-improvementletter-brutally-honest-advice-to-change.md)
+- 2026-05-17 [All it takes is 2 weeks](self-growth/2026-05-17-improvementletter-all-it-takes-is-2-weeks.md)
 - 2026-03-17 [Conviction Over Willpower](self-growth/2026-03-17-stoicwisdoms-conviction-over-willpower.md)
 - 2026-03-15 [Balls full, stomach empty](self-growth/2026-03-15-improvementletter-balls-full-stomach-empty.md)
 - 2026-03-03 [Your potential has an expiration date](self-growth/2026-03-03-improvementletter-potential-has-expiration-date.md)
@@ -9068,6 +9393,10 @@
 
 - 2026-03-29 [ETF Portfolio Update: Just Buy The haystack](investing-finance/2026-03-29-qualitycompounding-etf-portfolio-just-buy-haystack.md)
 - 2026-03-10 [4 Stocks You Should Look Into](investing-finance/2026-03-10-qualitycompounding-4-stocks-you-should-look-into.md)
+
+## diversity
+
+- 2026-05-19 [How Elite Roles Convert Credentials Into Career Constraints](self-growth/2026-05-19-executiveresilience-elite-roles-credentials-career-constraints.md)
 
 ## dividends
 
@@ -9240,6 +9569,10 @@
 
 - 2026-09-29 [Day 78: Build a Machine Learning Pipeline for Log Classification](devops-observability/2026-09-29-sdcourse-day-78-ml-pipeline-log-classification.md)
 
+## drones
+
+- 2026-05-01 [Weekly Dose of Optimism #191](business-strategy/2026-05-01-notboring-weekly-dose-of-optimism-191.md)
+
 ## dropbox
 
 - 2026-05-25 [3 Top Takeaways From Dropbox's Former Most Senior Engineer | James Cowling](engineering-career/2026-05-25-ryanlpeterman-takeaways-dropbox-james-cowling.md)
@@ -9383,6 +9716,8 @@
 ## economics
 
 - 2026-07-04 [Will AI Destroy Your Jobs [Livestreams]](business-strategy/2026-07-04-aimadesimple-martin-ford-jobs-consolidation.md)
+- 2026-05-11 [Why Your Haircut Costs More Every Year (And Your TV Set Costs Less)](investing-finance/2026-05-11-nextbigideaclub-why-haircut-costs-more.md)
+- 2026-05-02 [It's May! Here's the Month's Best Nonfiction](self-growth/2026-05-02-nextbigideaclub-may-best-nonfiction.md)
 - 2026-04-13 [Data to start your week: The jet fuel inflection point](investing-finance/2026-04-13-exponentialview-jet-fuel-inflection-point.md)
 - 2026-04-05 [Exponential View #568: The labs are rationing. Did you notice?](business-strategy/2026-04-05-exponentialview-568-labs-are-rationing.md)
 - 2026-04-04 [April's Must-Read Nonfiction Books](self-growth/2026-04-04-nextbigideaclub-april-must-read-nonfiction.md)
@@ -9421,6 +9756,10 @@
 - 2026-04-10 [Weekly Dose of Optimism #188](business-strategy/2026-04-10-notboring-weekly-dose-of-optimism-188.md)
 - 2026-02-13 [Weekly Dose of Optimism #180](business-strategy/2026-02-13-notboring-weekly-dose-of-optimism-180.md)
 - 2026-01-22 [We're Teaching American History All Wrong](self-growth/2026-01-22-nextbigideaclub-teaching-american-history-all-wrong.md)
+
+## effort
+
+- 2026-05-14 [It happened slowly then all at once](relationships/2026-05-14-limo-it-happened-slowly-then-all-at-once.md)
 
 ## ego
 
@@ -9524,12 +9863,19 @@
 
 - 2026-02-25 [If you are a young man aged 18-25, here's 7 brutal lessons you need to hear](self-growth/2026-02-25-improvementletter-7-brutal-lessons-young-men.md)
 
+## emotional-safety
+
+- 2026-05-12 [Men Don't Fear Commitment They Fear THIS](relationships/2026-05-12-godtierdating-men-dont-fear-commitment.md)
+
 ## emotional-stability
 
 - 2026-04-02 [THIS Is What Women Want](relationships/2026-04-02-godtierdating-this-is-what-women-want.md)
 
 ## emotions
 
+- 2026-06-02 [A Wound With No Enemy](self-growth/2026-06-02-stoicwisdoms-wound-with-no-enemy.md)
+- 2026-05-19 [On Losing Someone You Love](self-growth/2026-05-19-stoicwisdoms-on-losing-someone-you-love.md)
+- 2026-05-13 [How to Stay Steady When the World is Crazy](self-growth/2026-05-13-nextbigideaclub-stay-steady-equanimity.md)
 - 2026-04-14 [The Emotion You're Most Ashamed of Is the One Worth Listening To](self-growth/2026-04-14-nextbigideaclub-emotion-youre-most-ashamed-of.md)
 - 2026-03-04 [The Hard Work of Loving Well](relationships/2026-03-04-nextbigideaclub-hard-work-of-loving-well.md)
 
@@ -9553,6 +9899,9 @@
 
 - 2026-08-31 [The Prompt That Builds Your Notion Project Manager](business-strategy/2026-08-31-bagelbots-prompt-builds-notion-project-manager.md)
 - 2026-06-02 [Midwifing the Next Species in a Datacenter](business-strategy/2026-06-02-aisupremacy-midwifing-next-species-datacenter.md)
+- 2026-05-28 [Thank God For Data Centers](business-strategy/2026-05-28-notboring-thank-god-for-data-centers.md)
+- 2026-05-09 [6 Books That Will Change How You Think About the Planet](self-growth/2026-05-09-nextbigideaclub-6-books-planet.md)
+- 2026-05-08 [Clouded Judgement 5.8.26 - When Machines Out-Eat Humans](business-strategy/2026-05-08-cloudedjudgement-when-machines-out-eat-humans.md)
 - 2026-04-17 [Weekly Dose of Optimism #189](business-strategy/2026-04-17-notboring-weekly-dose-of-optimism-189.md)
 - 2026-04-14 [AI Isn't a Software Business Anymore](business-strategy/2026-04-14-aimadesimple-ai-isnt-software-business.md)
 - 2026-04-13 [Data to start your week: The jet fuel inflection point](investing-finance/2026-04-13-exponentialview-jet-fuel-inflection-point.md)
@@ -9811,6 +10160,8 @@
 
 - 2026-08-20 [Visions of AI: Automating repetitive grunt Coding tasks](business-strategy/2026-08-20-aisupremacy-visions-of-ai-devin-grunt-coding.md)
 - 2026-06-11 [The Sequence Opinion: Systems of Record vs. Systems of Action](ai-engineering/2026-06-11-thesequence-opinion-systems-of-record-vs-action.md)
+- 2026-05-18 [Data to start your week: The cost of tokenmaxxing](business-strategy/2026-05-18-exponentialview-cost-of-tokenmaxxing.md)
+- 2026-05-17 [Exponential View #574: Inside Anthropic's rocket ship; AI pluralism; love commoditized, context-maxxing & Voltaire](business-strategy/2026-05-17-exponentialview-ev-574-inside-anthropics-rocket-ship.md)
 - 2026-04-12 [We interview an AI CEO! (10 Questions for AI Leaders: Sean Blanchfield)](ai-engineering/2026-04-12-mindstream-10-questions-sean-blanchfield-jentic.md)
 - 2026-02-20 [Anthropic vs. OpenAI, the Pre IPO Days](business-strategy/2026-02-20-aisupremacy-anthropic-vs-openai-pre-ipo.md)
 - 2026-02-12 [Everyone's looking for a bubble. No one sees the stampede.](business-strategy/2026-02-12-exponentialview-bubble-or-stampede.md)
@@ -9850,6 +10201,15 @@
 ## eol-cve
 
 - 2025-03-11 [Node Weekly #569: Another way to look inside your npm packages](nodejs/2025-03-11-node-weekly-569-look-inside-npm-packages.md)
+
+## epictetus
+
+- 2026-06-01 [You Understood It But Anxiety Came Back Anyway.](self-growth/2026-06-01-pathsofstoicism-understood-it-anxiety-came-back.md)
+
+## equanimity
+
+- 2026-05-15 [The Case for Not Having All the Answers](self-growth/2026-05-15-nextbigideaclub-case-for-not-having-all-answers.md)
+- 2026-05-13 [How to Stay Steady When the World is Crazy](self-growth/2026-05-13-nextbigideaclub-stay-steady-equanimity.md)
 
 ## equity
 
@@ -10420,6 +10780,10 @@
 - 2026-07-30 [Canon 3X: Explore/Expand/Extract](engineering-career/2026-07-30-tidyfirst-canon-3x-explore-expand-extract.md)
 - 2026-02-23 [Don't Accomplish Everything](engineering-career/2026-02-23-tidyfirst-dont-accomplish-everything-p50-goals.md)
 
+## export-controls
+
+- 2026-05-13 [Inside the Chinese AI labs where America's AI controls created its toughest competition](business-strategy/2026-05-13-exponentialview-inside-chinese-ai-labs.md)
+
 ## exposure-management
 
 - 2026-05-29 [#246: Exposure Therapy for the Threat Landscape](security/2026-05-29-secpro-246-continuous-exposure-management.md)
@@ -10502,6 +10866,7 @@
 ## family
 
 - 2026-08-19 [My Mom Survived Breast Cancer Three Times. Now We're Fighting It Again With AI's Help](self-growth/2026-08-19-peteryang-mom-breast-cancer-ai-help.md)
+- 2026-06-01 [The Relationship That Will Outlast Almost Every Other](self-growth/2026-06-01-nextbigideaclub-relationship-outlast-every-other-siblings.md)
 - 2026-03-02 [Are Your Parents To Blame?](relationships/2026-03-02-godtierdating-are-your-parents-to-blame.md)
 
 ## fan-out
@@ -10756,6 +11121,17 @@
 ## fintech
 
 - 2026-07-17 [8 Things Developers Confidently Explain After Watching One YouTube Video](engineering-career/2026-07-17-devto-dev-digest-youtube-confidence-ai-skill-atrophy.md)
+- 2026-06-03 [Fintech Recap: Everyone Wants To Be Bank](investing-finance/2026-06-03-fintechbusinessweekly-fintech-recap-everyone-wants-to-be-bank.md)
+- 2026-05-31 [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md)
+- 2026-05-27 [Interview: zerohash's Founder & CEO Edward Woodford](investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md)
+- 2026-05-24 [CFSB Hit With BSA/AML Enforcement Action](investing-finance/2026-05-24-fintechbusinessweekly-cfsb-bsa-aml-enforcement.md)
+- 2026-05-21 [Interview: Knot CEO Rory O'Reilly](investing-finance/2026-05-21-fintechbusinessweekly-interview-knot-ceo-rory-oreilly.md)
+- 2026-05-21 [Fair Isaac: A 114-page Deep Dive](investing-finance/2026-05-21-qualitycompounding-fair-isaac-deep-dive.md)
+- 2026-05-17 [“Synapse Is Gonna F— Everything Up,” Yotta CEO Worried Before Brokerage Migration](investing-finance/2026-05-17-fintechbusinessweekly-synapse-yotta-brokerage-migration.md)
+- 2026-05-10 [Another Fintech Bankruptcy: SMB Banking & Credit Card Startup Parker Files Chapter 7](investing-finance/2026-05-10-fintechbusinessweekly-parker-files-chapter-7.md)
+- 2026-05-06 [Fintech Recap: Is AI the Unlock PFM Has Been Waiting For?](investing-finance/2026-05-06-fintechbusinessweekly-fintech-recap-ai-unlock-pfm.md)
+- 2026-05-04 [#196: will you start skipping restaurants?](business-strategy/2026-05-04-handpickedberlin-196-skipping-restaurants.md)
+- 2026-05-03 [Partner Banking is: a) Back b) Broken c) Obsolete d) All of the above](investing-finance/2026-05-03-fintechbusinessweekly-partner-banking-back-broken-obsolete.md)
 - 2026-04-29 [The Tech Stack Powering Wise](system-design/2026-04-29-bytebytego-tech-stack-powering-wise.md)
 - 2026-04-26 [The $100B+ Missing Connectivity Layer](investing-finance/2026-04-26-fintechbusinessweekly-missing-merchant-connectivity-layer.md)
 - 2026-04-20 [This Week In Technology: The Clipping Economy, Plata's $5B Bank, Sequoia's $7B AI Fund](business-strategy/2026-04-20-neweconomies-weekly-digest-clipping-economy.md)
@@ -10849,6 +11225,8 @@
 ## focus
 
 - 2026-06-22 [Your Default Answer Should Be "No"](engineering-career/2026-06-22-thesweekly-default-answer-should-be-no.md)
+- 2026-05-27 [Nobody Stole Your Time. You Left It Unlocked.](self-growth/2026-05-27-pathsofstoicism-nobody-stole-your-time.md)
+- 2026-05-04 [Five Rules for Getting Out of Your Own Way](self-growth/2026-05-04-nextbigideaclub-five-rules-getting-out-of-your-own-way.md)
 - 2026-04-02 [Your Attention is Worth More Than Money](self-growth/2026-04-02-stoicwisdoms-attention-worth-more-than-money.md)
 - 2026-03-15 [Balls full, stomach empty](self-growth/2026-03-15-improvementletter-balls-full-stomach-empty.md)
 - 2026-02-15 [How to stop wasting your life](self-growth/2026-02-15-improvementletter-how-to-stop-wasting-your-life.md)
@@ -10864,6 +11242,7 @@
 - 2026-12-22 [The SDLC is now a loop](ai-engineering/2026-12-22-tds-sdlc-is-now-a-loop.md)
 - 2026-12-15 [TDS Daily: Same correlations, 32.6 points apart (plus a 5-level layer for company expertise)](ml-fundamentals/2026-12-15-tds-same-correlations-32-points-apart.md)
 - 2026-10-04 [An Animated Guide to Time Series](ml-fundamentals/2026-10-04-mlpills-animated-guide-time-series.md)
+- 2026-05-31 [Does AI make you dumb? And why our forecasts suck #576](business-strategy/2026-05-31-exponentialview-ai-dumb-forecasts-576.md)
 - 2026-01-13 [67% of executive plans fail anyway](business-strategy/2026-01-13-executiveresilience-67-percent-executive-plans-fail.md)
 
 ## formal-methods
@@ -10971,6 +11350,7 @@
 
 ## friendship
 
+- 2026-05-06 [Life after you die](self-growth/2026-05-06-improvementletter-life-after-you-die.md)
 - 2026-03-02 [Your Relationship Habits Are Broken. The Fix Is Counterintuitive.](relationships/2026-03-02-nextbigideaclub-relationship-habits-are-broken.md)
 
 ## frontend
@@ -11044,6 +11424,8 @@
 
 ## funding
 
+- 2026-05-29 [The Roundup: Who funds the future?](business-strategy/2026-05-29-designbetter-who-funds-the-future.md)
+- 2026-05-29 [May Tech Roundup: AI Micro-Dramas, Layoffs & SpaceX](business-strategy/2026-05-29-neweconomies-may-tech-roundup-micro-dramas-layoffs.md)
 - 2026-04-16 [#07: is the tech job bust real?](business-strategy/2026-04-16-handpickedberlin-is-tech-job-bust-real.md)
 - 2026-03-05 [#1: bam, Handpicked Careers is here!](business-strategy/2026-03-05-handpickedberlin-handpicked-careers-is-here.md)
 - 2026-01-30 [Weekly Digest: Software Invades Sports, AI Rounds Explode, and Fresh VC Capital Floods In](business-strategy/2026-01-30-neweconomies-software-invades-sports-ai-rounds.md)
@@ -11077,6 +11459,8 @@
 ## future-of-work
 
 - 2026-07-04 [Will AI Destroy Your Jobs [Livestreams]](business-strategy/2026-07-04-aimadesimple-martin-ford-jobs-consolidation.md)
+- 2026-05-28 [Why AI isn't showing up on your bottom line](business-strategy/2026-05-28-exponentialview-why-ai-isnt-on-bottom-line.md)
+- 2026-05-16 [The Roundup: How beliefs make or break us](self-growth/2026-05-16-designbetter-roundup-how-beliefs-make-or-break.md)
 - 2026-04-26 [Exponential View #571: DeepSeek shows the future, again; drones on a learning curve; solar goes up](business-strategy/2026-04-26-exponentialview-ev-571-deepseek-drones-solar.md)
 - 2026-04-24 [Clouded Judgement 4.24.26 - The AI-Driven Employment Explosion](business-strategy/2026-04-24-cloudedjudgement-ai-driven-employment-explosion.md)
 - 2026-04-20 [Data to start your week: Inside the AI boom – jobs, jargon & jittery uptime](business-strategy/2026-04-20-exponentialview-inside-the-ai-boom.md)
@@ -11200,6 +11584,10 @@
 - 2026-03-09 [#189: why is the Smiley Portal gone?](business-strategy/2026-03-09-handpickedberlin-why-is-smiley-portal-gone.md)
 - 2026-03-08 [Moms First CEO Reshma Saujani on Why Childcare Is an Economic Issue](business-strategy/2026-03-08-timeleadershipbrief-reshma-saujani-childcare-economic-issue.md)
 
+## gender-roles
+
+- 2026-05-02 [Why Modern Dating Feels Impossible In 2026](relationships/2026-05-02-godtierdating-why-modern-dating-feels-impossible.md)
+
 ## generalist-models
 
 - 2026-09-11 [The Sequence Opinion - Issue 931: Robotics Is Waiting for Its ChatGPT Moment](ml-fundamentals/2026-09-11-thesequence-opinion-931-robotics-chatgpt-moment.md)
@@ -11216,6 +11604,7 @@
 ## generative-ai
 
 - 2026-10-10 [How to Choose an AI Model: 4 Approaches and Their Trade-offs](ai-engineering/2026-10-10-designgurus-choose-ai-model-4-approaches.md)
+- 2026-05-17 [Netflix Co-CEO Greg Peters on Why It Walked Away from the Warner Bros. Discovery Deal](business-strategy/2026-05-17-timeleadershipbrief-netflix-greg-peters-warner-deal.md)
 - 2026-05-01 [dj sisinty](ai-engineering/2026-05-01-stayingahead-elevenmusic-dj-sisinty-test.md)
 - 2026-04-14 [video wars winner](ai-engineering/2026-04-14-stayingahead-seedance-vs-kling-video-wars.md)
 - 2026-01-21 [google flow instructions](ai-engineering/2026-01-21-stayingahead-google-flow-instructions.md)
@@ -11244,6 +11633,7 @@
 - 2026-07-30 [AI & Robotics enters Escalating U.S. Protectionism Phase](business-strategy/2026-07-30-aisupremacy-ai-robotics-us-protectionism.md)
 - 2026-07-23 [Datacenter Capex is Spilling over into a ChatGPT of Robotics Moment set for 2027 and this decade.](business-strategy/2026-07-23-aisupremacy-datacenter-capex-robotics-moment.md)
 - 2026-07-21 [The Open Source AI China Problem Just got Worse](business-strategy/2026-07-21-aisupremacy-open-source-ai-china-problem-worse.md)
+- 2026-05-03 [Lynas Rare Earths CEO Amanda Lacaze on Having the Guts to Invest During a Price Slump](business-strategy/2026-05-03-timeleadershipbrief-lynas-lacaze-rare-earths.md)
 - 2026-04-19 [Exponential View #570: Inside Jensen Huang's worldview](business-strategy/2026-04-19-exponentialview-inside-jensen-huangs-worldview.md)
 - 2026-04-15 [The classified frontier](business-strategy/2026-04-15-exponentialview-the-classified-frontier.md)
 - 2026-04-15 [15 Observations on Work and Life in China](business-strategy/2026-04-15-peteryang-15-observations-work-life-china.md)
@@ -11273,6 +11663,10 @@
 
 ## germany
 
+- 2026-05-26 [#199: should we build on Tempelhof?](business-strategy/2026-05-26-handpickedberlin-199-build-on-tempelhof.md)
+- 2026-05-18 [#198: would you move to Brandenburg?](business-strategy/2026-05-18-handpickedberlin-198-would-you-move-to-brandenburg.md)
+- 2026-05-11 [#197: what's your pension situation?](business-strategy/2026-05-11-handpickedberlin-197-pension-situation.md)
+- 2026-05-04 [#196: will you start skipping restaurants?](business-strategy/2026-05-04-handpickedberlin-196-skipping-restaurants.md)
 - 2026-04-20 [#195: does Berlin have a trash problem?](business-strategy/2026-04-20-handpickedberlin-does-berlin-have-trash-problem.md)
 - 2026-04-16 [#07: is the tech job bust real?](business-strategy/2026-04-16-handpickedberlin-is-tech-job-bust-real.md)
 - 2026-04-13 [#194: are you German or autistic?](business-strategy/2026-04-13-handpickedberlin-german-or-autistic.md)
@@ -11400,6 +11794,10 @@
 
 - 2026-03-29 [ETF Portfolio Update: Just Buy The haystack](investing-finance/2026-03-29-qualitycompounding-etf-portfolio-just-buy-haystack.md)
 
+## glp-1
+
+- 2026-05-29 [Weekly Dose of Optimism #195](business-strategy/2026-05-29-notboring-weekly-dose-of-optimism-195.md)
+
 ## go
 
 - 2026-07-01 [How OpenAI Delivers Low-Latency Voice AI for 900M Users](system-design/2026-07-01-bytebytego-openai-low-latency-voice-ai.md)
@@ -11509,6 +11907,7 @@
 - 2026-08-06 [GraphQL Weekly - Issue 420](backend-apis/2026-08-06-graphql-weekly-420-fusion-apollo-hive-alerts.md)
 - 2026-07-21 [The PM's Guide to Governance with Eric Ries, author of The Lean Startup](business-strategy/2026-07-21-aakashgupta-pm-guide-governance-eric-ries.md)
 - 2026-06-11 [How Elon Musk Found is about to Steal from Your 401(k)](investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md)
+- 2026-05-15 [When AI Gets a Job Title, Accountability Slips](business-strategy/2026-05-15-executiveresilience-ai-job-title-accountability-slips.md)
 - 2026-05-10 [How to build a company that withstands any era | Eric Ries, Lean Startup author](business-strategy/2026-05-10-lenny-eric-ries-company-withstands-any-era.md)
 - 2026-03-10 [Your Board Is Destroying Strategic Velocity](business-strategy/2026-03-10-executiveresilience-board-destroying-strategic-velocity.md)
 - 2026-02-17 [The resilience myth costing you your best performers](business-strategy/2026-02-17-executiveresilience-ceo-succession-preservation-reflex.md)
@@ -11599,7 +11998,9 @@
 ## gpus
 
 - 2026-06-19 [The Secret Architecture Behind AI Data Centers](cloud-aws/2026-06-19-systemdesignone-secret-architecture-ai-data-centers.md)
+- 2026-05-29 [Clouded Judgement 5.29.26 - The Second Life of a GPU](business-strategy/2026-05-29-cloudedjudgement-second-life-of-a-gpu.md)
 - 2026-05-19 [Cerebras: The $56.4 Billion IPO Challenging NVIDIA's Memory Wall](ai-engineering/2026-05-19-aimadesimple-cerebras-ipo-memory-wall.md)
+- 2026-05-04 [Data to start your week: AI boom, nowhere near the ceiling](business-strategy/2026-05-04-exponentialview-data-to-start-your-week.md)
 - 2026-01-26 [Data to start your week](business-strategy/2026-01-26-exponentialview-data-to-start-your-week.md)
 - 2026-01-05 [Data to start your week](business-strategy/2026-01-05-exponentialview-data-to-start-your-week.md)
 
@@ -11703,6 +12104,11 @@
 ## greenwashing
 
 - 2026-07-02 [How Big Banks (and their Friends) Fund the Climate Crisis](investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md)
+
+## grief
+
+- 2026-05-19 [On Losing Someone You Love](self-growth/2026-05-19-stoicwisdoms-on-losing-someone-you-love.md)
+- 2026-05-06 [Life after you die](self-growth/2026-05-06-improvementletter-life-after-you-die.md)
 
 ## grounding
 
@@ -11808,6 +12214,10 @@
 
 - 2026-02-10 [Your Guilt Isn't a Personal Failure. It's a System Problem.](self-growth/2026-02-10-nextbigideaclub-guilt-isnt-personal-failure.md)
 
+## gut-brain
+
+- 2026-05-07 [You've Been Pooping All Wrong (And It's Affecting Your Brain)](self-growth/2026-05-07-nextbigideaclub-youve-been-pooping-all-wrong.md)
+
 ## gvisor
 
 - 2026-11-14 [Claude Fable 5.2: cheaper, faster, better at code](ai-engineering/2026-11-14-thenewstack-fable-52-gvisor-weekly.md)
@@ -11816,6 +12226,16 @@
 ## habits
 
 - 2026-08-14 [10 Unmistakable Habits of Utterly Authentic People](self-growth/2026-08-14-travisbradberry-10-habits-authentic-people.md)
+- 2026-06-01 [You Understood It But Anxiety Came Back Anyway.](self-growth/2026-06-01-pathsofstoicism-understood-it-anxiety-came-back.md)
+- 2026-05-30 [If you want to succeed, you need to suffer](self-growth/2026-05-30-improvementletter-succeed-you-need-to-suffer.md)
+- 2026-05-27 [Nobody Stole Your Time. You Left It Unlocked.](self-growth/2026-05-27-pathsofstoicism-nobody-stole-your-time.md)
+- 2026-05-25 [My brutally honest advice to those who want to change for the better](self-growth/2026-05-25-improvementletter-brutally-honest-advice-to-change.md)
+- 2026-05-21 [The Habit You Have Been Calling Your Personality](self-growth/2026-05-21-pathsofstoicism-habit-calling-your-personality.md)
+- 2026-05-18 [You Are Not Starting Over. You Never Really Started.](self-growth/2026-05-18-pathsofstoicism-not-starting-over-never-started.md)
+- 2026-05-17 [All it takes is 2 weeks](self-growth/2026-05-17-improvementletter-all-it-takes-is-2-weeks.md)
+- 2026-05-16 [The Roundup: How beliefs make or break us](self-growth/2026-05-16-designbetter-roundup-how-beliefs-make-or-break.md)
+- 2026-05-12 [I journal everyday and it's the best habit I've had](self-growth/2026-05-12-improvementletter-journal-everyday-best-habit.md)
+- 2026-05-06 [You Have Time to Read War and Peace (Here's the Math)](self-growth/2026-05-06-nextbigideaclub-time-to-read-war-and-peace.md)
 - 2026-04-28 [Your Couch-to-5K for AI](llm-usage/2026-04-28-lenny-couch-to-5k-for-ai.md)
 - 2026-04-27 [The Science of Tiny Habits: How Little by Little Becomes a Lot](self-growth/2026-04-27-nextbigideaclub-science-of-tiny-habits.md)
 - 2026-04-26 [therapy did not fix this. neither will the next book.](self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md)
@@ -11889,6 +12309,7 @@
 ## hardware
 
 - 2026-09-22 [Direct Liquid Cooling (DLC) Constraints](cloud-aws/2026-09-22-systemdesignprimer-direct-liquid-cooling-constraints.md)
+- 2026-06-02 [America Spins on Westmag](business-strategy/2026-06-02-notboring-america-spins-on-westmag.md)
 - 2026-04-29 [The new Razr Ultra costs $200 more. Here's what that gets you](business-strategy/2026-04-29-theshortcut-razr-ultra-2026-hands-on.md)
 - 2026-03-27 [CPU vs GPU vs TPU vs NPU vs LPU](ml-fundamentals/2026-03-27-avichawla-cpu-gpu-tpu-npu-lpu.md)
 - 2026-03-26 [Sonos just made the speaker I've been waiting 15 years for](business-strategy/2026-03-26-theshortcut-sonos-play-review.md)
@@ -11940,6 +12361,8 @@
 
 ## health
 
+- 2026-05-08 [Want to be More Creative? Constrain Yourself.](self-growth/2026-05-08-nextbigideaclub-creative-constrain-yourself.md)
+- 2026-05-07 [You've Been Pooping All Wrong (And It's Affecting Your Brain)](self-growth/2026-05-07-nextbigideaclub-youve-been-pooping-all-wrong.md)
 - 2026-04-16 [Pain Isn't Just Physical. Here's the Neuroscience That Proves It.](self-growth/2026-04-16-nextbigideaclub-pain-isnt-just-physical.md)
 - 2026-04-12 [Exponential View #569: When the future is uncertain, what do you teach?](business-strategy/2026-04-12-exponentialview-569-what-do-you-teach.md)
 - 2026-04-01 [Sweat More, Live Longer? The Case for Heat](self-growth/2026-04-01-nextbigideaclub-sweat-more-live-longer-heat.md)
@@ -12057,6 +12480,9 @@
 ## history
 
 - 2026-07-06 [Turing Award Winner: NSA, Public Key Cryptography, Crypto Wars | Martin Hellman](security/2026-07-06-ryanlpeterman-martin-hellman-public-key-crypto-wars.md)
+- 2026-05-29 [What Does It Mean to Be American?](self-growth/2026-05-29-nextbigideaclub-what-does-it-mean-to-be-american.md)
+- 2026-05-28 [Thank God For Data Centers](business-strategy/2026-05-28-notboring-thank-god-for-data-centers.md)
+- 2026-05-28 [A guided video tour of the Eames Archive](self-growth/2026-05-28-designbetter-guided-video-tour-eames-archive.md)
 - 2026-04-02 [Why It's Dangerous to Be Right Too Soon](self-growth/2026-04-02-nextbigideaclub-dangerous-to-be-right-too-soon.md)
 - 2026-03-28 [The Roundup: Making real things in an unreal world](self-growth/2026-03-28-designbetter-roundup-making-real-things.md)
 - 2026-03-25 [How Energy Built Civilization, and Could Destroy It](self-growth/2026-03-25-nextbigideaclub-how-energy-built-civilization.md)
@@ -12117,6 +12543,7 @@
 
 ## housing
 
+- 2026-05-26 [#199: should we build on Tempelhof?](business-strategy/2026-05-26-handpickedberlin-199-build-on-tempelhof.md)
 - 2026-03-23 [#191: how to bring rents down?](business-strategy/2026-03-23-handpickedberlin-how-to-bring-rents-down.md)
 
 ## how-i-ai
@@ -12358,6 +12785,9 @@
 - 2026-07-17 [#243: The Entrepreneurial Adversary](security/2026-07-17-secpro-243-entrepreneurial-adversary.md)
 - 2026-07-04 [Proof of Human: How to Verify a Person Is Real and Unique](security/2026-07-04-bytebytego-proof-of-human-verify-unique-person.md)
 - 2026-07-03 [Identity Became the New Perimeter](security/2026-07-03-secpro-identity-became-new-perimeter.md)
+- 2026-06-02 [The Brutal Truth About Leagues, Self-Worth & Why Women Eventually See You The Way You See Yourself](relationships/2026-06-02-godtierdating-leagues-self-worth-self-image.md)
+- 2026-05-18 [You Are Not Starting Over. You Never Really Started.](self-growth/2026-05-18-pathsofstoicism-not-starting-over-never-started.md)
+- 2026-05-07 [How to Stay Adaptable in a Changing World](self-growth/2026-05-07-stoicwisdoms-stay-adaptable-changing-world.md)
 - 2026-04-23 [You Are What You Attend To](self-growth/2026-04-23-stoicwisdoms-you-are-what-you-attend-to.md)
 - 2026-03-27 [Why Body Positivity Is BS](relationships/2026-03-27-godtierdating-why-body-positivity-is-bs.md)
 - 2026-01-20 [Life Changes You. The Question Is How.](self-growth/2026-01-20-nextbigideaclub-life-changes-you-question-is-how.md)
@@ -12444,6 +12874,7 @@
 
 - 2026-08-17 [Google is at War with Itself](business-strategy/2026-08-17-aimadesimple-google-at-war-with-itself.md)
 - 2026-07-02 [How Big Banks (and their Friends) Fund the Climate Crisis](investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md)
+- 2026-05-26 [Why We Are Partners](investing-finance/2026-05-26-qualitycompounding-why-we-are-partners.md)
 - 2026-05-25 [3 Top Takeaways From Dropbox's Former Most Senior Engineer | James Cowling](engineering-career/2026-05-25-ryanlpeterman-takeaways-dropbox-james-cowling.md)
 - 2026-05-21 [Scope Is The Steering Wheel](engineering-career/2026-05-21-tidyfirst-scope-is-the-steering-wheel.md)
 - 2026-04-05 [High Performers Understand Incentives](engineering-career/2026-04-05-ryanlpeterman-high-performers-understand-incentives.md)
@@ -12519,6 +12950,7 @@
 ## index-funds
 
 - 2026-06-11 [How Elon Musk Found is about to Steal from Your 401(k)](investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md)
+- 2026-05-10 [ETF Portfolio Update: An S&P 500 Alternative From Omaha](investing-finance/2026-05-10-qualitycompounding-etf-update-sp500-alternative-omaha.md)
 
 ## indexeddb
 
@@ -12594,9 +13026,11 @@
 - 2026-06-15 [A Guide to AI Inference Engineering](ai-engineering/2026-06-15-bytebytego-guide-ai-inference-engineering.md)
 - 2026-05-31 [The Sequence Radar #869: Last Week in AI: The Token Becomes the Unit of Account](ai-engineering/2026-05-31-thesequence-radar-869-token-unit-of-account.md)
 - 2026-05-29 [Your Personalized Developer News from NVIDIA](ai-engineering/2026-05-29-nvidia-dev-news-dynamo-snapshot-cuda-tile-agent-skills.md)
+- 2026-05-25 [Why AI bills rise as costs fall](ai-engineering/2026-05-25-exponentialview-why-ai-bills-rise-as-costs-fall.md)
 - 2026-05-19 [Cerebras: The $56.4 Billion IPO Challenging NVIDIA's Memory Wall](ai-engineering/2026-05-19-aimadesimple-cerebras-ipo-memory-wall.md)
 - 2026-05-15 [Your Personalized Developer News from NVIDIA](ai-engineering/2026-05-15-nvidia-dev-news-vera-rubin-dynamo-bash-decoding.md)
 - 2026-05-12 [The Sequence Knowledge #858: How State Space Models Went from Curiosity to Serious Transformer Competitor](ml-fundamentals/2026-05-12-thesequence-knowledge-858-state-space-models.md)
+- 2026-05-03 [Exponential View #572: AI's moats, myths and moral loopholes](business-strategy/2026-05-03-exponentialview-ev-572-ai-moats-myths-moral-loopholes.md)
 - 2026-04-29 [How the Next Generation of AI Models are Going to Completely Change AI Inference](ai-engineering/2026-04-29-aimadesimple-diffusion-models-change-ai-inference.md)
 - 2026-04-22 [Google's Gemma 4 will Change How AI Models are Built](ml-fundamentals/2026-04-22-aimadesimple-gemma-4-edge-vs-server-architecture.md)
 - 2026-04-17 [“AI psychosis”](llm-usage/2026-04-17-thenewstack-weekly-516-ai-psychosis.md)
@@ -12624,6 +13058,7 @@
 
 ## inference-economics
 
+- 2026-05-18 [Data to start your week: The cost of tokenmaxxing](business-strategy/2026-05-18-exponentialview-cost-of-tokenmaxxing.md)
 - 2026-04-26 [Exponential View #571: DeepSeek shows the future, again; drones on a learning curve; solar goes up](business-strategy/2026-04-26-exponentialview-ev-571-deepseek-drones-solar.md)
 - 2026-03-22 [Altman may have made a big mistake](business-strategy/2026-03-22-mindstream-altman-metered-intelligence-mistake.md)
 - 2026-02-19 [The Real Cost of Running AI](ai-engineering/2026-02-19-aimadesimple-real-cost-of-running-ai.md)
@@ -12707,6 +13142,7 @@
 
 ## information-theory
 
+- 2026-05-13 [Riding the Leopard](self-growth/2026-05-13-notboring-riding-the-leopard.md)
 - 2026-03-10 [Why the Universe Keeps Getting More Interesting](self-growth/2026-03-10-nextbigideaclub-why-universe-keeps-getting-more-interesting.md)
 
 ## infostealers
@@ -12738,6 +13174,7 @@
 
 ## innovation
 
+- 2026-06-03 [The Apple Way: Creativity, Obsession, and a Little Insanity](self-growth/2026-06-03-nextbigideaclub-apple-way-creativity-obsession.md)
 - 2026-04-17 [Why Breaking Down Silos Suffocates Innovation](business-strategy/2026-04-17-executiveresilience-breaking-silos-suffocates-innovation.md)
 - 2026-04-15 [Tessa Forshaw and Rich Braden: "Innovation-ish" and why most innovation doesn't have to be a moonshot](self-growth/2026-04-15-designbetter-innovation-ish-not-a-moonshot.md)
 - 2026-01-30 [70% of innovation projects die during handoffs](business-strategy/2026-01-30-executiveresilience-innovation-projects-die-during-handoffs.md)
@@ -12762,6 +13199,7 @@
 
 ## insurance-float
 
+- 2026-05-19 [What I learned from the Berkshire Meeting](investing-finance/2026-05-19-qualitycompounding-learned-from-berkshire-meeting.md)
 - 2026-01-20 [Warren Buffett retired](investing-finance/2026-01-20-qualitycompounding-warren-buffett-retired.md)
 
 ## integration-testing
@@ -12788,6 +13226,10 @@
 - 2026-10-15 [The Pulse: new trend of building "internal vibe-coding apps" at tech companies](llm-usage/2026-10-15-pragmaticengineer-internal-vibe-coding-apps.md)
 - 2026-08-30 [How Non-Coders Are Vibe Coding $100K+ Businesses With AI | Amol Jain](llm-usage/2026-08-30-peteryang-non-coders-vibe-coding-100k-businesses.md)
 - 2026-04-20 [How an AI-Native Startup From SF Works and Builds Its Product](engineering-career/2026-04-20-gregorojstersek-ai-native-startup-weave.md)
+
+## internet-culture
+
+- 2026-05-22 [Yeah, But Can AI Do My Dishes?](self-growth/2026-05-22-nextbigideaclub-yeah-but-can-ai-do-my-dishes.md)
 
 ## interpretability
 
@@ -12998,6 +13440,12 @@
 
 ## investing
 
+- 2026-06-02 [The Mango Strategy](investing-finance/2026-06-02-qualitycompounding-mango-strategy-microcaps.md)
+- 2026-05-24 [Portfolio Update May 2026](investing-finance/2026-05-24-qualitycompounding-portfolio-update-may-2026.md)
+- 2026-05-21 [Fair Isaac: A 114-page Deep Dive](investing-finance/2026-05-21-qualitycompounding-fair-isaac-deep-dive.md)
+- 2026-05-20 [Two Engines Behind 100-Baggers](investing-finance/2026-05-20-qualitycompounding-two-engines-behind-100-baggers.md)
+- 2026-05-19 [What I learned from the Berkshire Meeting](investing-finance/2026-05-19-qualitycompounding-learned-from-berkshire-meeting.md)
+- 2026-04-30 [Scarce Assets](business-strategy/2026-04-30-notboring-scarce-assets.md)
 - 2026-03-24 [The Psychology of Investing](investing-finance/2026-03-24-qualitycompounding-psychology-of-investing.md)
 
 ## investor-profiles
@@ -13024,6 +13472,7 @@
 - 2026-06-08 [Path to an AI Mythology](business-strategy/2026-06-08-aisupremacy-path-to-an-ai-mythology.md)
 - 2026-05-28 [What if there's only One Major AI Winner?](business-strategy/2026-05-28-aisupremacy-only-one-major-ai-winner.md)
 - 2026-05-19 [Tensions mount over AI Consequences on the Future](business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md)
+- 2026-05-15 [Weekly Dose of Optimism #193](business-strategy/2026-05-15-notboring-weekly-dose-of-optimism-193.md)
 - 2026-05-12 [OpenAI's Momentum is Spiraling Down](business-strategy/2026-05-12-aisupremacy-openai-momentum-spiraling-down.md)
 - 2026-05-10 [How to build a company that withstands any era | Eric Ries, Lean Startup author](business-strategy/2026-05-10-lenny-eric-ries-company-withstands-any-era.md)
 - 2026-04-06 [SpaceX's AI Endgame: Owning the Infrastructure Layer of Intelligence](business-strategy/2026-04-06-aisupremacy-spacex-ai-endgame-infrastructure.md)
@@ -13366,7 +13815,9 @@
 
 - 2026-09-24 [You Will Never Feel Ready. Here's What to Check Instead.](engineering-career/2026-09-24-bigtechcareers-behavioral-story-bank-readiness.md)
 - 2026-08-25 [How to figure out your next career move](engineering-career/2026-08-25-lenny-how-to-figure-out-next-career-move.md)
+- 2026-05-21 [#11: do you apologize in your emails?](engineering-career/2026-05-21-handpickedberlin-careers-11-apologize-in-emails.md)
 - 2026-05-20 [10 Job-Search Rules That Just Broke](engineering-career/2026-05-20-lenny-10-job-search-rules-that-broke.md)
+- 2026-05-07 [#9: will you leave Germany/Berlin?](engineering-career/2026-05-07-handpickedberlin-careers-9-will-you-leave-germany.md)
 - 2026-04-09 [#6: why fun tech jobs went extinct?](business-strategy/2026-04-09-handpickedberlin-why-fun-tech-jobs-went-extinct.md)
 - 2026-03-15 [The tactical playbook for getting 20-40% more comp (without sounding greedy) | Jacob Warwick (Executive Negotiator)](engineering-career/2026-03-15-lenny-tactical-playbook-20-40-more-comp.md)
 - 2026-03-06 [3 Hard Truths I Learned From Being Laid Off](engineering-career/2026-03-06-kevinnaughton-3-hard-truths-laid-off.md)
@@ -13387,6 +13838,10 @@
 ## jobs-to-be-done
 
 - 2026-08-25 [How to figure out your next career move](engineering-career/2026-08-25-lenny-how-to-figure-out-next-career-move.md)
+
+## journaling
+
+- 2026-05-12 [I journal everyday and it's the best habit I've had](self-growth/2026-05-12-improvementletter-journal-everyday-best-habit.md)
 
 ## journalism
 
@@ -13603,6 +14058,10 @@
 - 2026-12-03 [System Design Interview Question: Design a Distributed Key-Value Store](system-design/2026-12-03-systemdesignone-design-distributed-key-value-store.md)
 - 2026-09-26 [Coding Challenge #138 - DMB](databases/2026-09-26-codingchallenges-138-build-your-own-dbm.md)
 - 2026-09-18 [Database Types - A Deep Dive](databases/2026-09-18-systemdesignone-database-types-deep-dive.md)
+
+## kindness
+
+- 2026-05-18 [Your Fear of Strangers Is Holding You Back More Than You Know](self-growth/2026-05-18-nextbigideaclub-fear-of-strangers-holding-you-back.md)
 
 ## kl-divergence
 
@@ -13865,6 +14324,9 @@
 ## labor-market
 
 - 2026-08-10 [How AI's Demand for Compute could Disrupt America](business-strategy/2026-08-10-aisupremacy-ai-demand-compute-disrupt-america.md)
+- 2026-05-28 [#12: who has 1000+ jobs for you?](engineering-career/2026-05-28-handpickedberlin-careers-12-1000-jobs.md)
+- 2026-05-11 [Why Your Haircut Costs More Every Year (And Your TV Set Costs Less)](investing-finance/2026-05-11-nextbigideaclub-why-haircut-costs-more.md)
+- 2026-05-03 [Exponential View #572: AI's moats, myths and moral loopholes](business-strategy/2026-05-03-exponentialview-ev-572-ai-moats-myths-moral-loopholes.md)
 - 2026-04-28 [Summary of the AI Index Report 2026, Part II](business-strategy/2026-04-28-aisupremacy-ai-index-report-2026-part-2.md)
 - 2026-03-23 [The Problem with AI Anxiety in 2026](business-strategy/2026-03-23-aisupremacy-problem-with-ai-anxiety-2026.md)
 - 2026-03-12 [#2: how does AI impact the labour market?](business-strategy/2026-03-12-handpickedberlin-how-ai-impacts-labour-market.md)
@@ -13981,6 +14443,10 @@
 
 - 2026-07-26 [The Cheapest Way to Make Open Weight AI Models Better](ml-fundamentals/2026-07-26-aimadesimple-random-embedding-perturbation-small-models.md)
 
+## law
+
+- 2026-05-14 [Forget Left vs. Right. Here's What Really Drives the Supreme Court](self-growth/2026-05-14-nextbigideaclub-what-really-drives-supreme-court.md)
+
 ## layered-architecture
 
 - 2026-11-16 [Which Architecture Patterns Should You Learn First? A Level-by-Level Guide](architecture/2026-11-16-designgurus-architecture-patterns-by-level.md)
@@ -13992,9 +14458,12 @@
 - 2026-10-09 [Is Your Job Safe? A Honest Framework for Engineers](engineering-career/2026-10-09-dglearning-is-your-job-safe-framework.md)
 - 2026-08-20 [The Pulse: Meta’s self-inflicted resignation-wave](engineering-career/2026-08-20-pragmaticengineer-pulse-meta-self-inflicted-resignation-wave.md)
 - 2026-06-16 [Why is Meta destroying its engineering organization?](engineering-career/2026-06-16-pragmaticengineer-why-meta-destroying-engineering-org.md)
+- 2026-05-29 [May Tech Roundup: AI Micro-Dramas, Layoffs & SpaceX](business-strategy/2026-05-29-neweconomies-may-tech-roundup-micro-dramas-layoffs.md)
 - 2026-05-26 [State of the software engineering job market in 2026](engineering-career/2026-05-26-pragmaticengineer-state-of-job-market-2026.md)
 - 2026-05-24 [Min-Max Employment](engineering-career/2026-05-24-kevinnaughton-min-max-employment.md)
+- 2026-05-18 [#198: would you move to Brandenburg?](business-strategy/2026-05-18-handpickedberlin-198-would-you-move-to-brandenburg.md)
 - 2026-05-13 [Enough With the "AI Made Us Do It" Layoff Memo](engineering-career/2026-05-13-peteryang-ai-made-us-do-it-layoff-memo.md)
+- 2026-05-11 [#197: what's your pension situation?](business-strategy/2026-05-11-handpickedberlin-197-pension-situation.md)
 - 2026-05-07 [Is Generative AI creating more Jobs?](business-strategy/2026-05-07-aisupremacy-is-generative-ai-creating-jobs.md)
 - 2026-04-29 [The product skill you must now master: Reinvention](engineering-career/2026-04-29-lenny-product-skill-reinvention.md)
 - 2026-04-24 [Massive Layoffs, Meta Surveillance, DeepSeek-V4 in AI News](business-strategy/2026-04-24-aisupremacy-layoffs-meta-surveillance-deepseek-v4.md)
@@ -14057,9 +14526,26 @@
 - 2026-07-13 [Anticipating questions, quiet leadership, and weekly readings](engineering-career/2026-07-13-refactoring-anticipating-questions-quiet-leadership.md)
 - 2026-06-09 [Essential books for product builders—part 2](engineering-career/2026-06-09-lenny-essential-books-product-builders-part-2.md)
 - 2026-06-06 [Your AI strategy has a trust problem, not a tooling problem](engineering-career/2026-06-06-lenny-ai-strategy-trust-problem.md)
+- 2026-06-02 [Why Longer Careers Fracture the Leaders Who Lead Them](business-strategy/2026-06-02-executiveresilience-longer-careers-fracture-leaders.md)
+- 2026-05-31 [Laurence Lien on his radical approach to philanthropy in Asia](business-strategy/2026-05-31-timeleadershipbrief-laurence-lien-radical-philanthropy-asia.md)
+- 2026-05-29 [The Retention Driver That Outperforms Every Burnout Program](business-strategy/2026-05-29-executiveresilience-retention-driver-burnout-programs.md)
+- 2026-05-26 [The Resilience Gap Hidden Inside Every Efficiency Program](business-strategy/2026-05-26-executiveresilience-resilience-gap-efficiency-program.md)
 - 2026-05-26 [Essential books for product builders—part 1](engineering-career/2026-05-26-lenny-essential-books-product-builders-part-1.md)
+- 2026-05-22 [Why Leaders Excel at Needs Their Teams Aren't Asking For](business-strategy/2026-05-22-executiveresilience-needs-teams-arent-asking-for.md)
+- 2026-05-20 [Colin Fisher: The lone genius is a myth](business-strategy/2026-05-20-designbetter-colin-fisher-lone-genius-myth.md)
+- 2026-05-19 [How Elite Roles Convert Credentials Into Career Constraints](self-growth/2026-05-19-executiveresilience-elite-roles-credentials-career-constraints.md)
+- 2026-05-17 [Netflix Co-CEO Greg Peters on Why It Walked Away from the Warner Bros. Discovery Deal](business-strategy/2026-05-17-timeleadershipbrief-netflix-greg-peters-warner-deal.md)
+- 2026-05-15 [When AI Gets a Job Title, Accountability Slips](business-strategy/2026-05-15-executiveresilience-ai-job-title-accountability-slips.md)
+- 2026-05-12 [Why Organizations Suppress the Friction That Creates Value](business-strategy/2026-05-12-executiveresilience-organizations-suppress-friction.md)
+- 2026-05-12 [The Skill Nobody Teaches You: How to Not Know](self-growth/2026-05-12-nextbigideaclub-skill-nobody-teaches-how-to-not-know.md)
 - 2026-05-12 [Open Tab: Esther Perel](relationships/2026-05-12-onsubstack-open-tab-esther-perel.md)
 - 2026-05-11 [Blank pages, decisions, and weekly readings! 💡](engineering-career/2026-05-11-refactoring-blank-pages-decisions-weekly-readings.md)
+- 2026-05-08 [Why Organizations Filter Out the Intelligence They Need Most](business-strategy/2026-05-08-executiveresilience-organizations-filter-out-intelligence.md)
+- 2026-05-05 [Why Your Uniform Frameworks Compound the Failures They Target](business-strategy/2026-05-05-executiveresilience-uniform-frameworks-compound-failures.md)
+- 2026-05-05 [The Workforce Is Aging. Here's Why That's Good News.](self-growth/2026-05-05-nextbigideaclub-workforce-is-aging-good-news.md)
+- 2026-05-03 [Lynas Rare Earths CEO Amanda Lacaze on Having the Guts to Invest During a Price Slump](business-strategy/2026-05-03-timeleadershipbrief-lynas-lacaze-rare-earths.md)
+- 2026-05-02 [It's May! Here's the Month's Best Nonfiction](self-growth/2026-05-02-nextbigideaclub-may-best-nonfiction.md)
+- 2026-05-01 [Why Accountability Enforcement Inverts the Results It Seeks](business-strategy/2026-05-01-executiveresilience-accountability-enforcement-inverts-results.md)
 - 2026-04-28 [CEO Activism Polarizes the Demand It Intended to Build](business-strategy/2026-04-28-executiveresilience-ceo-activism-polarizes-demand.md)
 - 2026-04-24 [When Better Tools Widen the Gap They Were Built to Close](business-strategy/2026-04-24-executiveresilience-better-tools-widen-the-gap.md)
 - 2026-04-21 [Why Retreat Options Guarantee Defeat Under Pressure](business-strategy/2026-04-21-executiveresilience-retreat-options-guarantee-defeat.md)
@@ -14281,6 +14767,7 @@
 
 ## listening
 
+- 2026-05-19 [How Elite Roles Convert Credentials Into Career Constraints](self-growth/2026-05-19-executiveresilience-elite-roles-credentials-career-constraints.md)
 - 2026-03-22 [7 ways people are being stupid without realizing it](self-growth/2026-03-22-improvementletter-7-ways-people-being-stupid.md)
 - 2026-02-25 [How to Feel Loved: 5 Research-Based Mindsets That Work](relationships/2026-02-25-nextbigideaclub-how-to-feel-loved-five-mindsets.md)
 
@@ -14458,6 +14945,10 @@
 ## llm-distillation
 
 - 2026-04-27 [How Amazon Uses LLMs to Recommend Products](ai-engineering/2026-04-27-bytebytego-amazon-cosmo-llm-recommendations.md)
+
+## llm-economics
+
+- 2026-05-25 [Why AI bills rise as costs fall](ai-engineering/2026-05-25-exponentialview-why-ai-bills-rise-as-costs-fall.md)
 
 ## llm-enrichment
 
@@ -14945,13 +15436,23 @@
 - 2026-06-01 [How I AI: Codex Goals explained & Claude Opus 4.8 review & Building an iPhone app with zero technical skills](llm-usage/2026-06-01-lenny-how-i-ai-codex-goals-opus-48-review.md)
 - 2026-05-27 [Insights from our first AI Club](llm-usage/2026-05-27-refactoring-insights-first-ai-club.md)
 
+## long-term
+
+- 2026-05-24 [Portfolio Update May 2026](investing-finance/2026-05-24-qualitycompounding-portfolio-update-may-2026.md)
+
 ## long-term-investing
 
+- 2026-05-27 [My biggest investing mistake ever](investing-finance/2026-05-27-qualitycompounding-my-biggest-investing-mistake.md)
+- 2026-05-26 [Why We Are Partners](investing-finance/2026-05-26-qualitycompounding-why-we-are-partners.md)
 - 2026-04-28 [How We're Going Forward](investing-finance/2026-04-28-qualitycompounding-how-were-going-forward.md)
 - 2026-03-17 [Kaplan's Pain Index](investing-finance/2026-03-17-qualitycompounding-kaplans-pain-index.md)
 - 2026-03-15 [Adding to the Portfolio](investing-finance/2026-03-15-qualitycompounding-adding-to-the-portfolio.md)
 - 2026-02-22 [Buying 2 Stocks](investing-finance/2026-02-22-qualitycompounding-buying-2-stocks.md)
 - 2026-02-10 [Who is Peter Lynch?](investing-finance/2026-02-10-qualitycompounding-who-is-peter-lynch.md)
+
+## long-term-relationships
+
+- 2026-05-14 [It happened slowly then all at once](relationships/2026-05-14-limo-it-happened-slowly-then-all-at-once.md)
 
 ## long-term-thinking
 
@@ -15062,8 +15563,13 @@
 
 - 2026-08-03 [Creator of Lua: Scripting, Programming Languages, Predictions | Roberto Ierusalimschy](engineering-career/2026-08-03-ryanlpeterman-creator-of-lua-roberto-ierusalimschy.md)
 
+## luxury
+
+- 2026-05-03 [Best Buys: May 2026](investing-finance/2026-05-03-qualitycompounding-best-buys-may-2026.md)
+
 ## m-and-a
 
+- 2026-05-17 [Netflix Co-CEO Greg Peters on Why It Walked Away from the Warner Bros. Discovery Deal](business-strategy/2026-05-17-timeleadershipbrief-netflix-greg-peters-warner-deal.md)
 - 2026-02-15 [Partner Banking League Tables & Analysis: 2025](investing-finance/2026-02-15-fintechbusinessweekly-partner-banking-league-tables-2025.md)
 - 2026-01-13 [2026 Creator Economy M&A Report](business-strategy/2026-01-13-neweconomies-2026-creator-economy-m-and-a-report.md)
 
@@ -15129,6 +15635,8 @@
 
 ## management
 
+- 2026-05-22 [Why Leaders Excel at Needs Their Teams Aren't Asking For](business-strategy/2026-05-22-executiveresilience-needs-teams-arent-asking-for.md)
+- 2026-05-01 [Why Accountability Enforcement Inverts the Results It Seeks](business-strategy/2026-05-01-executiveresilience-accountability-enforcement-inverts-results.md)
 - 2026-04-14 [Why Resilience Programs Conceal the Burnout You Designed](business-strategy/2026-04-14-executiveresilience-resilience-programs-conceal-burnout.md)
 - 2026-04-03 [Why Organizations Systematically Destroy Their Best Employees](business-strategy/2026-04-03-executiveresilience-organizations-destroy-best-employees.md)
 - 2026-02-27 [Why Executive Listening Protocols Slow Strategic Decisions](business-strategy/2026-02-27-executiveresilience-listening-protocols-slow-decisions.md)
@@ -15136,6 +15644,10 @@
 - 2026-02-10 [Why 73% of Equity Programs Undermine Value Instead of Creating It](business-strategy/2026-02-10-executiveresilience-73-percent-equity-programs-undermine-value.md)
 - 2026-01-23 [KPIs Destroy What They Measure?](business-strategy/2026-01-23-executiveresilience-kpis-destroy-what-they-measure.md)
 - 2026-01-14 [How To Win Big With Small Caps](investing-finance/2026-01-14-qualitycompounding-how-to-win-big-small-caps.md)
+
+## management-quality
+
+- 2026-06-02 [The Mango Strategy](investing-finance/2026-06-02-qualitycompounding-mango-strategy-microcaps.md)
 
 ## management-styles
 
@@ -15149,6 +15661,8 @@
 
 ## manufacturing
 
+- 2026-06-02 [America Spins on Westmag](business-strategy/2026-06-02-notboring-america-spins-on-westmag.md)
+- 2026-05-22 [Weekly Dose of Optimism #194](business-strategy/2026-05-22-notboring-weekly-dose-of-optimism-194.md)
 - 2026-04-24 [How Ukraine solved the hardest problem in defense](business-strategy/2026-04-24-exponentialview-ukraine-seven-day-drone-advantage.md)
 - 2026-03-20 [Weekly Dose of Optimism #185](business-strategy/2026-03-20-notboring-weekly-dose-of-optimism-185.md)
 
@@ -15167,6 +15681,7 @@
 
 ## market-map
 
+- 2026-05-25 [The New Media Tools Landscape](business-strategy/2026-05-25-neweconomies-new-media-tools-landscape.md)
 - 2026-04-01 [Longevity: Can Ageing Be Reversed?](business-strategy/2026-04-01-neweconomies-longevity-can-ageing-be-reversed.md)
 
 ## market-review
@@ -15185,6 +15700,7 @@
 
 ## markets
 
+- 2026-06-01 [We checked. Again. Still no bubble.](business-strategy/2026-06-01-exponentialview-checked-again-still-no-bubble.md)
 - 2026-03-19 [Update Buy-Hold-Sell List: March 2026](investing-finance/2026-03-19-qualitycompounding-buy-hold-sell-list-march.md)
 - 2026-03-08 [Portfolio Update March 2026](investing-finance/2026-03-08-qualitycompounding-portfolio-update-march-2026.md)
 - 2026-03-01 [Exponential View #563: The Citrini craze; human cognition; the most aggressive AI regulation](business-strategy/2026-03-01-exponentialview-563-citrini-craze.md)
@@ -15204,11 +15720,18 @@
 
 ## masculinity
 
+- 2026-05-11 [Modern relationships have become emotionally chaotic](relationships/2026-05-11-godtierdating-modern-relationships-emotionally-chaotic.md)
+- 2026-05-02 [Why Modern Dating Feels Impossible In 2026](relationships/2026-05-02-godtierdating-why-modern-dating-feels-impossible.md)
 - 2026-03-23 [What Nobody Admits About The Manosphere](relationships/2026-03-23-godtierdating-what-nobody-admits-about-manosphere.md)
+
+## mastery
+
+- 2026-05-10 [The Middle Is Designed to Look Like the End](self-growth/2026-05-10-pathsofstoicism-middle-designed-look-like-end.md)
 
 ## mathematics
 
 - 2026-06-30 [Neo Labs and The Limits of AI Math & Science](business-strategy/2026-06-30-aisupremacy-neo-labs-limits-ai-math-science.md)
+- 2026-05-24 [Exponential View #575: AI's math breakthrough and its creative limits](business-strategy/2026-05-24-exponentialview-575-ai-math-breakthrough.md)
 
 ## matryoshka-embeddings
 
@@ -15430,6 +15953,10 @@
 
 ## meaning
 
+- 2026-05-29 [On Love](self-growth/2026-05-29-stoicwisdoms-on-love.md)
+- 2026-05-27 [Jessie McGuire: National Design Award-winning studio leader on design as a civic tool](self-growth/2026-05-27-designbetter-jessie-mcguire-design-civic-tool.md)
+- 2026-05-25 [What Trees Know About Living Well (That We've Completely Forgotten)](self-growth/2026-05-25-nextbigideaclub-what-trees-know-about-living-well.md)
+- 2026-05-13 [Riding the Leopard](self-growth/2026-05-13-notboring-riding-the-leopard.md)
 - 2026-05-12 [Open Tab: Esther Perel](relationships/2026-05-12-onsubstack-open-tab-esther-perel.md)
 - 2026-04-24 [The difference between a full life and a busy one.](self-growth/2026-04-24-pathsofstoicism-full-life-vs-busy-one.md)
 - 2026-04-23 [Why Your Life Feels Empty (And the Neuroscience Fix You Haven't Tried)](self-growth/2026-04-23-nextbigideaclub-why-your-life-feels-empty.md)
@@ -15446,8 +15973,15 @@
 - 2026-06-18 [Open Tab: Hunter Harris](business-strategy/2026-06-18-onsubstack-open-tab-hunter-harris.md)
 - 2026-06-11 [Open Tab: Lachlan Cartwright](business-strategy/2026-06-11-onsubstack-open-tab-lachlan-cartwright.md)
 - 2026-06-04 [Open Tab: Joanna Coles](business-strategy/2026-06-04-onsubstack-open-tab-joanna-coles.md)
+- 2026-06-02 [The independent writer's advantage in the age of AI](business-strategy/2026-06-02-onsubstack-independent-writers-advantage-ai.md)
+- 2026-05-27 [My Internet: Kate Lindsay](business-strategy/2026-05-27-onsubstack-my-internet-kate-lindsay.md)
 - 2026-05-21 [Open Tab: Ashlee Vance](business-strategy/2026-05-21-onsubstack-open-tab-ashlee-vance.md)
+- 2026-05-20 [Maria Sharapova - Tennis Icon | Entrepreneur | Investor | New Media Creator](business-strategy/2026-05-20-neweconomies-maria-sharapova-new-media.md)
+- 2026-05-19 [Scott Galloway had the audience. Here's what he came for.](business-strategy/2026-05-19-onsubstack-scott-galloway-prof-g-media.md)
+- 2026-05-13 [Why Startup Valuations No Longer Make Sense | Eric Hippeau](business-strategy/2026-05-13-neweconomies-eric-hippeau-startup-valuations.md)
+- 2026-05-11 [We're at the end of The Creator Economy as we know it](business-strategy/2026-05-11-neweconomies-end-of-creator-economy.md)
 - 2026-05-07 [Open Tab: Emily Sundberg](business-strategy/2026-05-07-substack-open-tab-emily-sundberg.md)
+- 2026-05-06 [Will AI Models Ever Compensate Creators?](business-strategy/2026-05-06-neweconomies-will-ai-models-compensate-creators.md)
 - 2026-04-28 [The New Media Landscape](business-strategy/2026-04-28-neweconomies-new-media-landscape.md)
 - 2026-04-23 [Inside Lena Dunham's Substack press tour](business-strategy/2026-04-23-onsubstack-lena-dunham-substack-press-tour.md)
 - 2026-04-13 [This Week In Technology: OpenAI Buys TBPN, Oracle Cuts Jobs for AI Data Centres](business-strategy/2026-04-13-neweconomies-weekly-digest-mid-april.md)
@@ -15475,6 +16009,7 @@
 ## memory
 
 - 2026-06-10 [The Sequence AI of the Week #875: Why Your Language Model Needs a Nap](ml-fundamentals/2026-06-10-thesequence-ai-of-the-week-875-language-models-need-sleep.md)
+- 2026-06-01 [The Relationship That Will Outlast Almost Every Other](self-growth/2026-06-01-nextbigideaclub-relationship-outlast-every-other-siblings.md)
 - 2026-04-09 [You're Not Experiencing Time. You're Building It.](self-growth/2026-04-09-nextbigideaclub-youre-building-time.md)
 - 2026-02-25 [JavaScript Weekly #774: Oxfmt beta: 30x faster than Prettier, 100% compatible](nodejs/2026-02-25-javascript-weekly-774-oxfmt-beta.md)
 - 2026-02-20 [Clouded Judgement 2.20.26 - The SSD / Memory Reckoning](business-strategy/2026-02-20-cloudedjudgement-ssd-memory-reckoning.md)
@@ -15530,6 +16065,7 @@
 
 ## mental-health
 
+- 2026-05-06 [Life after you die](self-growth/2026-05-06-improvementletter-life-after-you-die.md)
 - 2026-04-29 [The Mental Health Tricks That Actually Work (From Someone Who's Tried Everything)](self-growth/2026-04-29-nextbigideaclub-mental-health-tricks-that-work.md)
 - 2026-04-24 [Apple in the Post-Tim Cook Era](self-growth/2026-04-24-nextbigideaclub-apple-post-tim-cook-era.md)
 - 2026-02-11 [11 things I immediately do the moment I notice my mental health starting to slip](self-growth/2026-02-11-selfledclub-11-things-mental-health-slip.md)
@@ -15557,6 +16093,10 @@
 - 2026-03-08 [How Engineering Managers Can Turn Team Growth Into Visible Impact](engineering-career/2026-03-08-gregorojstersek-team-growth-visible-impact.md)
 - 2026-02-23 [Meme Monday | DEV Digest](engineering-career/2026-02-23-devto-meme-monday-mentoring-juniors-digest.md)
 - 2026-01-05 [How to Help Engineers Define Their Growth Goals](engineering-career/2026-01-05-gregorojstersek-help-engineers-define-growth-goals.md)
+
+## mentorship
+
+- 2026-05-05 [The Workforce Is Aging. Here's Why That's Good News.](self-growth/2026-05-05-nextbigideaclub-workforce-is-aging-good-news.md)
 
 ## message-brokers
 
@@ -15632,6 +16172,7 @@
 
 ## microcaps
 
+- 2026-06-02 [The Mango Strategy](investing-finance/2026-06-02-qualitycompounding-mango-strategy-microcaps.md)
 - 2026-01-14 [How To Win Big With Small Caps](investing-finance/2026-01-14-qualitycompounding-how-to-win-big-small-caps.md)
 
 ## micropayments
@@ -15670,6 +16211,10 @@
 - 2026-04-01 [Scaling Uber with Thuan Pham (Uber's first CTO)](architecture/2026-04-01-pragmaticengineer-scaling-uber-thuan-pham.md)
 - 2026-02-24 [How Uber Reinvented Access Control for Microservices](security/2026-02-24-bytebytego-uber-abac-access-control-microservices.md)
 - 2026-01-13 [How Lyft Built an ML Platform That Serves Millions of Predictions Per Second](ai-engineering/2026-01-13-bytebytego-lyft-ml-platform-millions-predictions.md)
+
+## microsoft
+
+- 2026-05-17 [Exponential View #574: Inside Anthropic's rocket ship; AI pluralism; love commoditized, context-maxxing & Voltaire](business-strategy/2026-05-17-exponentialview-ev-574-inside-anthropics-rocket-ship.md)
 
 ## microsoft-fabric
 
@@ -15728,11 +16273,22 @@
 
 ## mindfulness
 
+- 2026-05-13 [How to Stay Steady When the World is Crazy](self-growth/2026-05-13-nextbigideaclub-stay-steady-equanimity.md)
+- 2026-05-05 [The Small Joys of Life](self-growth/2026-05-05-stoicwisdoms-the-small-joys-of-life.md)
 - 2026-04-21 [Your Brain Wants You to Be Happy.](self-growth/2026-04-21-nextbigideaclub-your-brain-wants-you-happy.md)
 
 ## mindset
 
 - 2026-07-04 [AI and the Death of Activation Energy](engineering-career/2026-07-04-kevinnaughton-ai-death-of-activation-energy.md)
+- 2026-05-30 [If you want to succeed, you need to suffer](self-growth/2026-05-30-improvementletter-succeed-you-need-to-suffer.md)
+- 2026-05-27 [The Psychiatrist Who Says You're Approaching Mental Health Backwards](self-growth/2026-05-27-nextbigideaclub-psychiatrist-mental-health-backwards.md)
+- 2026-05-25 [My brutally honest advice to those who want to change for the better](self-growth/2026-05-25-improvementletter-brutally-honest-advice-to-change.md)
+- 2026-05-21 [The Habit You Have Been Calling Your Personality](self-growth/2026-05-21-pathsofstoicism-habit-calling-your-personality.md)
+- 2026-05-19 [Confidence is overrated](relationships/2026-05-19-limo-confidence-is-overrated.md)
+- 2026-05-14 [Nir Eyal: Beyond Belief and how to change your mind to change your life](self-growth/2026-05-14-designbetter-nir-eyal-beyond-belief.md)
+- 2026-05-12 [The Skill Nobody Teaches You: How to Not Know](self-growth/2026-05-12-nextbigideaclub-skill-nobody-teaches-how-to-not-know.md)
+- 2026-05-10 [The Middle Is Designed to Look Like the End](self-growth/2026-05-10-pathsofstoicism-middle-designed-look-like-end.md)
+- 2026-05-07 [How to Stay Adaptable in a Changing World](self-growth/2026-05-07-stoicwisdoms-stay-adaptable-changing-world.md)
 - 2026-04-28 [Face the Fear Directly](self-growth/2026-04-28-stoicwisdoms-face-the-fear-directly.md)
 - 2026-04-27 [The Science of Tiny Habits: How Little by Little Becomes a Lot](self-growth/2026-04-27-nextbigideaclub-science-of-tiny-habits.md)
 - 2026-04-26 [How to overcome petty feelings](self-growth/2026-04-26-improvementletter-overcome-petty-feelings.md)
@@ -15872,6 +16428,8 @@
 
 ## moats
 
+- 2026-05-21 [Fair Isaac: A 114-page Deep Dive](investing-finance/2026-05-21-qualitycompounding-fair-isaac-deep-dive.md)
+- 2026-05-03 [Best Buys: May 2026](investing-finance/2026-05-03-qualitycompounding-best-buys-may-2026.md)
 - 2026-04-26 [Snapchat CEO: Why distribution has become the most important moat | Evan Spiegel](business-strategy/2026-04-26-lenny-snapchat-ceo-distribution-moat.md)
 - 2026-03-29 [Why Some Startups Are Easy to Copy While Others Aren’t](business-strategy/2026-03-29-aimadesimple-why-startups-easy-to-copy.md)
 - 2026-03-26 [TransDigm: Mini-Monopolies at 30,000 Feet](investing-finance/2026-03-26-qualitycompounding-transdigm-mini-monopolies.md)
@@ -16156,6 +16714,10 @@
 - 2026-01-05 [Layers of Observability in AI Systems](ai-engineering/2026-01-05-avichawla-layers-observability-ai-systems.md)
 - 2020-10-15 [Node Weekly #360: npm 7.0 released (and a webpack 5 headache)](nodejs/2020-10-15-node-weekly-360-npm-7-webpack-5-headache.md)
 
+## monk-mode
+
+- 2026-05-25 [My brutally honest advice to those who want to change for the better](self-growth/2026-05-25-improvementletter-brutally-honest-advice-to-change.md)
+
 ## monolith
 
 - 2026-12-09 [One Backend, 10 Architectures: From 100 Users to Global Scale](system-design/2026-12-09-designgurus-one-backend-10-architectures.md)
@@ -16199,10 +16761,13 @@
 ## moores-law
 
 - 2026-07-13 [Turing Award Winner: TPUs vs GPUs vs CPUs, Computer Architecture, RISC vs CISC | David Patterson](ml-fundamentals/2026-07-13-ryanlpeterman-patterson-tpu-gpu-cpu-risc-cisc.md)
+- 2026-05-11 [The broken bargain of Moore's Law](business-strategy/2026-05-11-exponentialview-broken-bargain-moores-law.md)
 
 ## motivation
 
 - 2026-09-21 [OpenAI & Meta Distinguished Eng (IC9): The Psychology Behind Tech Career Peaks | Philip Su](engineering-career/2026-09-21-ryanlpeterman-philip-su-career-peaks.md)
+- 2026-05-16 [The Roundup: How beliefs make or break us](self-growth/2026-05-16-designbetter-roundup-how-beliefs-make-or-break.md)
+- 2026-05-14 [Nir Eyal: Beyond Belief and how to change your mind to change your life](self-growth/2026-05-14-designbetter-nir-eyal-beyond-belief.md)
 - 2026-04-02 [The Science of Overcoming Limits: A Conversation with Nir Eyal](self-growth/2026-04-02-nextbigideaclub-science-of-overcoming-limits-nir-eyal.md)
 - 2026-03-26 [Why Smart People Stay Stuck (And How to Break Free)](self-growth/2026-03-26-nextbigideaclub-why-smart-people-stay-stuck.md)
 - 2026-03-14 [Who's Killing It?](self-growth/2026-03-14-foundingjourney-whos-killing-it.md)
@@ -16326,6 +16891,10 @@
 - 2026-05-25 [How CockroachDB Built Vector Indexing at Scale](databases/2026-05-25-bytebytego-cockroachdb-vector-indexing-at-scale.md)
 - 2026-04-03 [Microsoft debuts a clever AI strategy](ai-engineering/2026-04-03-thenewstack-weekly-514-microsoft-clever-ai-strategy.md)
 
+## multibaggers
+
+- 2026-05-20 [Two Engines Behind 100-Baggers](investing-finance/2026-05-20-qualitycompounding-two-engines-behind-100-baggers.md)
+
 ## multimodal
 
 - 2026-12-22 [The Sequence Knowledge - Issue #998: Decision Models: One Input, a Hundred Decisions](ai-engineering/2026-12-22-thesequence-knowledge-998-decision-models-gemini-decision-2.md)
@@ -16417,6 +16986,10 @@
 - 2026-07-11 [EP221: How Docker Works Under the Hood](docker-containers/2026-07-11-bytebytego-ep221-how-docker-works-under-the-hood.md)
 - 2026-06-14 [How Docker Works - A Deep Dive](docker-containers/2026-06-14-systemdesignone-how-docker-works-deep-dive.md)
 
+## nanotechnology
+
+- 2026-05-29 [Weekly Dose of Optimism #195](business-strategy/2026-05-29-notboring-weekly-dose-of-optimism-195.md)
+
 ## nat64
 
 - 2026-11-30 [IPv6-Only Backends: The NAT64 Tollbooth for Modern Services](backend-apis/2026-11-30-thebackenddevelopers-ipv6-only-backends-nat64.md)
@@ -16435,8 +17008,13 @@
 
 - 2025-06-03 [Node Weekly #580: PHP + Node: The odd couple of backend?](nodejs/2025-06-03-node-weekly-580-php-node-odd-couple.md)
 
+## nature
+
+- 2026-05-25 [What Trees Know About Living Well (That We've Completely Forgotten)](self-growth/2026-05-25-nextbigideaclub-what-trees-know-about-living-well.md)
+
 ## neediness
 
+- 2026-06-02 [She went cold and then this happened](relationships/2026-06-02-limo-she-went-cold-reset-frame.md)
 - 2026-04-15 [Women Don't Want You They Want To Want You](relationships/2026-04-15-godtierdating-women-want-to-want-you.md)
 
 ## negotiation
@@ -16455,12 +17033,15 @@
 
 ## neobanks
 
+- 2026-05-17 [“Synapse Is Gonna F— Everything Up,” Yotta CEO Worried Before Brokerage Migration](investing-finance/2026-05-17-fintechbusinessweekly-synapse-yotta-brokerage-migration.md)
 - 2026-02-15 [Partner Banking League Tables & Analysis: 2025](investing-finance/2026-02-15-fintechbusinessweekly-partner-banking-league-tables-2025.md)
 - 2026-02-01 [Fintech’s Dumbest Lawsuit: Mastercard-Backed TomoCredit Flouts Trademark Dispute Settlement](investing-finance/2026-02-01-fintechbusinessweekly-tomocredit-dumbest-lawsuit-seis-tether.md)
 
 ## neoclouds
 
 - 2026-07-06 [The Token Apocalypse](business-strategy/2026-07-06-aisupremacy-token-apocalypse.md)
+- 2026-05-29 [Clouded Judgement 5.29.26 - The Second Life of a GPU](business-strategy/2026-05-29-cloudedjudgement-second-life-of-a-gpu.md)
+- 2026-05-22 [Clouded Judgement 5.22.26 - The Neocloud Boom](business-strategy/2026-05-22-cloudedjudgement-the-neocloud-boom.md)
 
 ## nervous-system
 
@@ -16476,6 +17057,10 @@
 - 2022-07-14 [Node Weekly #446: Node 18.6 and custom ESM loaders](nodejs/2022-07-14-node-weekly-446-node-18-6-esm-loaders.md)
 - 2021-08-05 [Node Weekly #400: NestJS explained in 100 seconds](nodejs/2021-08-05-node-weekly-400-nestjs-explained-100-seconds.md)
 - 2021-07-08 [Node Weekly #396: The npm audit that cried wolf?](nodejs/2021-07-08-node-weekly-396-npm-audit-cried-wolf.md)
+
+## netflix
+
+- 2026-05-17 [Netflix Co-CEO Greg Peters on Why It Walked Away from the Warner Bros. Discovery Deal](business-strategy/2026-05-17-timeleadershipbrief-netflix-greg-peters-warner-deal.md)
 
 ## network-security
 
@@ -16509,6 +17094,7 @@
 - 2026-06-05 [3 Ways to Easily Build a Strong Technical Network](engineering-career/2026-06-05-kevinnaughton-build-strong-technical-network.md)
 - 2026-06-02 [20 Networking Concepts Explained in 15 Minutes](backend-apis/2026-06-02-algomaster-20-networking-concepts-explained.md)
 - 2026-05-16 [⛰️ Turning Relationships Into Revenue](business-strategy/2026-05-16-foundingjourney-turning-relationships-into-revenue.md)
+- 2026-05-14 [Can Arista Networks win the AI-race?](investing-finance/2026-05-14-qualitycompounding-arista-networks-ai-race.md)
 - 2026-02-28 [EP204: 11 Ways To Use AI To Increase Your Productivity](llm-usage/2026-02-28-bytebytego-ep204-11-ways-ai-productivity.md)
 - 2026-02-14 [I struggled with system design until I learned these 114 concepts](system-design/2026-02-14-systemdesignone-114-concepts-part-2.md)
 - 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
@@ -16525,6 +17111,10 @@
 - 2026-04-21 [Your Brain Wants You to Be Happy.](self-growth/2026-04-21-nextbigideaclub-your-brain-wants-you-happy.md)
 - 2026-04-16 [Pain Isn't Just Physical. Here's the Neuroscience That Proves It.](self-growth/2026-04-16-nextbigideaclub-pain-isnt-just-physical.md)
 - 2026-04-09 [You're Not Experiencing Time. You're Building It.](self-growth/2026-04-09-nextbigideaclub-youre-building-time.md)
+
+## new-media
+
+- 2026-05-25 [The New Media Tools Landscape](business-strategy/2026-05-25-neweconomies-new-media-tools-landscape.md)
 
 ## new-tech-stack
 
@@ -17403,6 +17993,7 @@
 
 ## nuclear-energy
 
+- 2026-05-08 [Weekly Dose of Optimism #192](business-strategy/2026-05-08-notboring-weekly-dose-of-optimism-192.md)
 - 2026-01-10 [Weekly Dose of Optimism #175](business-strategy/2026-01-10-notboring-weekly-dose-of-optimism-175.md)
 
 ## numa
@@ -17779,6 +18370,10 @@
 - 2026-10-06 [Why don't more developers 'use the platform'?](nodejs/2026-10-06-javascript-weekly-805-use-the-platform.md)
 - 2026-08-03 [Bugs, feature requests, career stories, and weekly readings](engineering-career/2026-08-03-refactoring-bugs-feature-requests-career-stories.md)
 
+## open-source-models
+
+- 2026-05-13 [Inside the Chinese AI labs where America's AI controls created its toughest competition](business-strategy/2026-05-13-exponentialview-inside-chinese-ai-labs.md)
+
 ## open-source-security
 
 - 2026-07-04 [The New Stack Weekly #527: AWS, Google, and Microsoft walk into a session](cloud-aws/2026-07-04-thenewstack-weekly-527-session-unit-of-compute.md)
@@ -17949,13 +18544,21 @@
 
 - 2026-10-04 [The Hardest Question in the Question Bank](system-design/2026-10-04-systemdr-hardest-question-collaborative-editor.md)
 
+## operations
+
+- 2026-04-30 [The Tesla Playbook: How to Cut, Simplify, and Outgrow Every Competitor](business-strategy/2026-04-30-nextbigideaclub-tesla-playbook-cut-simplify.md)
+
 ## opinion
 
 - 2026-07-06 [The Token Apocalypse](business-strategy/2026-07-06-aisupremacy-token-apocalypse.md)
 
 ## optimism
 
+- 2026-05-29 [Weekly Dose of Optimism #195](business-strategy/2026-05-29-notboring-weekly-dose-of-optimism-195.md)
 - 2026-05-28 [Open Tab: Kevin Kelly](self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md)
+- 2026-05-22 [Weekly Dose of Optimism #194](business-strategy/2026-05-22-notboring-weekly-dose-of-optimism-194.md)
+- 2026-05-15 [Weekly Dose of Optimism #193](business-strategy/2026-05-15-notboring-weekly-dose-of-optimism-193.md)
+- 2026-05-01 [Weekly Dose of Optimism #191](business-strategy/2026-05-01-notboring-weekly-dose-of-optimism-191.md)
 - 2026-04-24 [Weekly Dose of Optimism #190](business-strategy/2026-04-24-notboring-weekly-dose-of-optimism-190.md)
 - 2026-04-17 [Weekly Dose of Optimism #189](business-strategy/2026-04-17-notboring-weekly-dose-of-optimism-189.md)
 - 2026-04-10 [Weekly Dose of Optimism #188](business-strategy/2026-04-10-notboring-weekly-dose-of-optimism-188.md)
@@ -18019,6 +18622,10 @@
 - 2026-03-05 [Inside OpenAI's Engineering Culture: How the Teams Behind ChatGPT Work](engineering-career/2026-03-05-gregorojstersek-inside-openai-engineering-culture.md)
 - 2026-03-03 [How to debug a team that isn't working: the Waterline Model](engineering-career/2026-03-03-lenny-debug-team-waterline-model.md)
 
+## organisation-design
+
+- 2026-05-21 [Your Company Isn't Ready for AI](business-strategy/2026-05-21-nextbigideaclub-your-company-isnt-ready-for-ai.md)
+
 ## organisational-design
 
 - 2026-09-22 [Building a truth-seeking organisation](engineering-career/2026-09-22-theengineeringmanager-truth-seeking-organisation.md)
@@ -18026,8 +18633,14 @@
 - 2026-04-10 [The Success Theater Destroying Your Decision Quality](business-strategy/2026-04-10-executiveresilience-success-theater-decision-quality.md)
 - 2026-01-16 [Why 70% of change efforts fail](business-strategy/2026-01-16-executiveresilience-why-70-percent-change-efforts-fail.md)
 
+## organizational-behavior
+
+- 2026-05-08 [Why Organizations Filter Out the Intelligence They Need Most](business-strategy/2026-05-08-executiveresilience-organizations-filter-out-intelligence.md)
+- 2026-05-05 [Why Your Uniform Frameworks Compound the Failures They Target](business-strategy/2026-05-05-executiveresilience-uniform-frameworks-compound-failures.md)
+
 ## organizational-design
 
+- 2026-05-12 [Why Organizations Suppress the Friction That Creates Value](business-strategy/2026-05-12-executiveresilience-organizations-suppress-friction.md)
 - 2026-04-24 [How Ukraine solved the hardest problem in defense](business-strategy/2026-04-24-exponentialview-ukraine-seven-day-drone-advantage.md)
 - 2026-04-14 [Why Resilience Programs Conceal the Burnout You Designed](business-strategy/2026-04-14-executiveresilience-resilience-programs-conceal-burnout.md)
 - 2026-03-17 [When Six Executives Claim AI Ownership, Nobody Decides](business-strategy/2026-03-17-executiveresilience-six-executives-claim-ai-ownership.md)
@@ -18221,6 +18834,7 @@
 ## parenting
 
 - 2026-08-07 [8 Powerful Ways To Mold Your Children Into Leaders](self-growth/2026-08-07-travisbradberry-mold-children-into-leaders.md)
+- 2026-05-01 [Weekly Dose of Optimism #191](business-strategy/2026-05-01-notboring-weekly-dose-of-optimism-191.md)
 - 2026-04-06 [Parenting in the Age of Infinite Temptation](self-growth/2026-04-06-nextbigideaclub-parenting-age-infinite-temptation.md)
 - 2026-03-27 [Living in the Age of Big Bets](self-growth/2026-03-27-nextbigideaclub-living-in-age-of-big-bets.md)
 - 2026-03-16 [The Myth of the Picky Child](self-growth/2026-03-16-nextbigideaclub-myth-of-the-picky-child.md)
@@ -18313,6 +18927,7 @@
 - 2026-09-09 [Built for Reliability: How American Express Processes Payments at Scale](system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md)
 - 2026-09-03 [How Databases Keep Their Sanity with Concurrency Control](databases/2026-09-03-bytebytego-databases-concurrency-control.md)
 - 2026-06-10 [Designing a Payment Backend with Stripe Integration](system-design/2026-06-10-systemdesignone-payment-backend-stripe-integration.md)
+- 2026-05-21 [Interview: Knot CEO Rory O'Reilly](investing-finance/2026-05-21-fintechbusinessweekly-interview-knot-ceo-rory-oreilly.md)
 - 2026-04-28 [How Stripe Detects Fraudulent Transactions Within 100 ms](system-design/2026-04-28-bytebytego-stripe-radar-fraud-detection-100ms.md)
 - 2026-04-26 [The $100B+ Missing Connectivity Layer](investing-finance/2026-04-26-fintechbusinessweekly-missing-merchant-connectivity-layer.md)
 - 2026-03-10 [How Airbnb Rolled Out 20+ Local Payment Methods in 360 Days](system-design/2026-03-10-bytebytego-airbnb-20-local-payment-methods.md)
@@ -18446,6 +19061,10 @@
 - 2026-08-13 [GraphQL Weekly - Issue 421](backend-apis/2026-08-13-graphql-weekly-421-hive-websocket-multiplexing-scim.md)
 - 2026-04-27 [GraphQL Weekly - Issue 413](backend-apis/2026-04-27-graphql-weekly-413-semantic-introspection-cardinal.md)
 
+## persistence
+
+- 2026-05-10 [The Middle Is Designed to Look Like the End](self-growth/2026-05-10-pathsofstoicism-middle-designed-look-like-end.md)
+
 ## personal-agents
 
 - 2026-09-21 [How I AI: Meta's Muse review + How Warp ships 2,000 PRs a month with AI factories](llm-usage/2026-09-21-lenny-how-i-ai-warp-software-factory-muse.md)
@@ -18480,6 +19099,7 @@
 
 ## personal-finance
 
+- 2026-05-06 [Fintech Recap: Is AI the Unlock PFM Has Been Waiting For?](investing-finance/2026-05-06-fintechbusinessweekly-fintech-recap-ai-unlock-pfm.md)
 - 2026-04-28 [How to Get Rich: Take the Long View](investing-finance/2026-04-28-nextbigideaclub-how-to-get-rich-long-view.md)
 - 2026-04-21 [Extreme Time Value of Money: Late-stage Career Planning](engineering-career/2026-04-21-tidyfirst-extreme-time-value-money-late-career.md)
 - 2026-04-06 [The 5 Most Important Skills to Learn in 2026](self-growth/2026-04-06-stoicwisdoms-five-most-important-skills-2026.md)
@@ -18533,8 +19153,18 @@
 - 2026-03-20 [Issue #637: Hill Climb Racing, RetroZone, and box flow system](nodejs/2026-03-20-gamedevjs-weekly-637-hill-climb-retrozone.md)
 - 2026-03-13 [Issue #636: Tactical RPG, new Flash, and SN@KELIKE](nodejs/2026-03-13-gamedevjs-weekly-636-tactical-rpg-new-flash.md)
 
+## philanthropy
+
+- 2026-05-31 [Laurence Lien on his radical approach to philanthropy in Asia](business-strategy/2026-05-31-timeleadershipbrief-laurence-lien-radical-philanthropy-asia.md)
+
 ## philosophy
 
+- 2026-06-02 [A Wound With No Enemy](self-growth/2026-06-02-stoicwisdoms-wound-with-no-enemy.md)
+- 2026-05-26 [Self-reflection is The Foundation](self-growth/2026-05-26-stoicwisdoms-self-reflection-is-the-foundation.md)
+- 2026-05-25 [What Trees Know About Living Well (That We've Completely Forgotten)](self-growth/2026-05-25-nextbigideaclub-what-trees-know-about-living-well.md)
+- 2026-05-23 [The Future Is Too Important to Leave to the Algorithms](self-growth/2026-05-23-nextbigideaclub-future-too-important-for-algorithms.md)
+- 2026-05-13 [Riding the Leopard](self-growth/2026-05-13-notboring-riding-the-leopard.md)
+- 2026-05-05 [The Small Joys of Life](self-growth/2026-05-05-stoicwisdoms-the-small-joys-of-life.md)
 - 2026-03-05 [After Atheism: One Writer’s Search for Faith](self-growth/2026-03-05-nextbigideaclub-after-atheism-search-for-faith.md)
 - 2026-02-18 [On Loving Fate (Amor Fati)](self-growth/2026-02-18-stoicwisdoms-on-loving-fate-amor-fati.md)
 - 2026-02-11 [Most Suffering Is Memory or Imagination](self-growth/2026-02-11-stoicwisdoms-most-suffering-memory-or-imagination.md)
@@ -18622,6 +19252,14 @@
 - 2026-01-13 [How Lyft Built an ML Platform That Serves Millions of Predictions Per Second](ai-engineering/2026-01-13-bytebytego-lyft-ml-platform-millions-predictions.md)
 - 2026-01-09 [Week in Review: New Year, New Editor, New Stack](devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md)
 
+## platform-policy
+
+- 2026-05-04 [#196: will you start skipping restaurants?](business-strategy/2026-05-04-handpickedberlin-196-skipping-restaurants.md)
+
+## platform-risk
+
+- 2026-05-19 [Scott Galloway had the audience. Here's what he came for.](business-strategy/2026-05-19-onsubstack-scott-galloway-prof-g-media.md)
+
 ## platform-strategy
 
 - 2026-01-30 [Why Meta Keeps Outperforming the Financial Analysts](business-strategy/2026-01-30-aimadesimple-why-meta-keeps-outperforming-analysts.md)
@@ -18699,14 +19337,25 @@
 - 2026-06-08 [How I AI: Gemini Omni: Clone yourself with AI in under 15 minutes & Shopping with Claude](llm-usage/2026-06-08-lenny-how-i-ai-gemini-omni-clone-shopping-claude.md)
 - 2026-06-07 [Father of the iPod and iPhone on building taste, judgment, and creativity in the AI era | Tony Fadell](engineering-career/2026-06-07-lenny-tony-fadell-taste-judgment-ai-era.md)
 - 2026-06-07 [Agentic Engineering, Clearly Explained in 60 Min by an Ex-Meta L8 Engineer | Kun Chen](llm-usage/2026-06-07-peteryang-agentic-engineering-kun-chen-40-prs.md)
+- 2026-06-03 [Paul Ford: Writer, developer & "fun Cassandra" on why everything is changing (but not how you think)](business-strategy/2026-06-03-designbetter-paul-ford-fun-cassandra.md)
+- 2026-06-03 [Fintech Recap: Everyone Wants To Be Bank](investing-finance/2026-06-03-fintechbusinessweekly-fintech-recap-everyone-wants-to-be-bank.md)
 - 2026-06-01 [How I AI: Codex Goals explained & Claude Opus 4.8 review & Building an iPhone app with zero technical skills](llm-usage/2026-06-01-lenny-how-i-ai-codex-goals-opus-48-review.md)
 - 2026-05-31 [The Exact AI Skills This Solo Founder Uses to Build 5 Apps at Once | Josh Pigford](llm-usage/2026-05-31-peteryang-josh-pigford-ai-skills-5-apps.md)
 - 2026-05-31 [A rational conversation on where AI is actually going | Benedict Evans](business-strategy/2026-05-31-lenny-benedict-evans-where-ai-is-going.md)
+- 2026-05-29 [What Does It Mean to Be American?](self-growth/2026-05-29-nextbigideaclub-what-does-it-mean-to-be-american.md)
+- 2026-05-29 [The Roundup: Who funds the future?](business-strategy/2026-05-29-designbetter-who-funds-the-future.md)
 - 2026-05-29 [The Future of Engineering — with James Stanier](engineering-career/2026-05-29-refactoring-future-of-engineering-james-stanier.md)
+- 2026-05-27 [Jessie McGuire: National Design Award-winning studio leader on design as a civic tool](self-growth/2026-05-27-designbetter-jessie-mcguire-design-civic-tool.md)
+- 2026-05-27 [Interview: zerohash's Founder & CEO Edward Woodford](investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md)
 - 2026-05-18 [Takeaways from Bjarne Stroustrup (Creator of C++)](engineering-career/2026-05-18-ryanlpeterman-takeaways-bjarne-stroustrup.md)
 - 2026-05-17 [Why we're at the beginning of the AI hardware boom | Caitlin Kalinowski (ex-OpenAI, Meta, Apple)](business-strategy/2026-05-17-lenny-beginning-ai-hardware-boom-caitlin-kalinowski.md)
 - 2026-05-15 [The State of Product Development — with Doug Peete](engineering-career/2026-05-15-refactoring-state-of-product-development-doug-peete.md)
+- 2026-05-14 [Nir Eyal: Beyond Belief and how to change your mind to change your life](self-growth/2026-05-14-designbetter-nir-eyal-beyond-belief.md)
 - 2026-05-13 [TypeScript, C# and Turbo Pascal with Anders Hejlsberg](nodejs/2026-05-13-pragmaticengineer-typescript-csharp-turbo-pascal-anders-hejlsberg.md)
+- 2026-05-08 [The Roundup: Living a double life](self-growth/2026-05-08-designbetter-roundup-living-double-life.md)
+- 2026-05-06 [Will AI Models Ever Compensate Creators?](business-strategy/2026-05-06-neweconomies-will-ai-models-compensate-creators.md)
+- 2026-05-06 [Mason Currey: Author of Daily Rituals on Making Art and Making a Living](self-growth/2026-05-06-designbetter-mason-currey-making-art-living.md)
+- 2026-05-06 [Fintech Recap: Is AI the Unlock PFM Has Been Waiting For?](investing-finance/2026-05-06-fintechbusinessweekly-fintech-recap-ai-unlock-pfm.md)
 - 2026-04-29 [Etinosa Agbonlahor: Behavioral economist on why pricing belongs in the design process](business-strategy/2026-04-29-designbetter-etinosa-agbonlahor-pricing-in-design.md)
 - 2026-04-29 [Building Pi, and what makes self-modifying software so fascinating](llm-usage/2026-04-29-pragmaticengineer-building-pi-self-modifying-software.md)
 - 2026-04-23 [How Anthropic's product team moves faster than anyone else | Cat Wu (Head of Product, Claude Code)](engineering-career/2026-04-23-lenny-anthropic-product-team-cat-wu.md)
@@ -18754,6 +19403,10 @@
 
 ## podcasts
 
+- 2026-05-22 [Yeah, But Can AI Do My Dishes?](self-growth/2026-05-22-nextbigideaclub-yeah-but-can-ai-do-my-dishes.md)
+- 2026-05-21 [Interview: Knot CEO Rory O'Reilly](investing-finance/2026-05-21-fintechbusinessweekly-interview-knot-ceo-rory-oreilly.md)
+- 2026-05-20 [Maria Sharapova - Tennis Icon | Entrepreneur | Investor | New Media Creator](business-strategy/2026-05-20-neweconomies-maria-sharapova-new-media.md)
+- 2026-05-20 [Colin Fisher: The lone genius is a myth](business-strategy/2026-05-20-designbetter-colin-fisher-lone-genius-myth.md)
 - 2026-04-22 [Why A16Z Is Still Betting Big On Crypto](business-strategy/2026-04-22-neweconomies-a16z-still-betting-big-on-crypto.md)
 
 ## podman
@@ -18782,6 +19435,10 @@
 
 - 2026-06-08 [REINFORCE and Actor-critic Methods in RL](ml-fundamentals/2026-06-08-avichawla-reinforce-actor-critic-methods-rl.md)
 
+## politics
+
+- 2026-05-14 [Forget Left vs. Right. Here's What Really Drives the Supreme Court](self-growth/2026-05-14-nextbigideaclub-what-really-drives-supreme-court.md)
+
 ## polling
 
 - 2026-11-08 [Polling vs WebSockets vs SSE](backend-apis/2026-11-08-systemdesignfromscratch-polling-websockets-sse.md)
@@ -18798,6 +19455,9 @@
 - 2026-12-01 [How To Build Your First AI Eval (Complete Guide With Prompts)](ai-engineering/2026-12-01-abhijayvuyyuru-build-first-ai-eval.md)
 - 2026-11-20 [5 AI Projects That Will Get You Hired [Complete Guide With Resources]](ai-engineering/2026-11-20-abhijayvuyyuru-5-ai-portfolio-projects.md)
 - 2026-08-28 [How to Become an AI PM (without AI PM experience)](engineering-career/2026-08-28-aakashgupta-ai-pm-synthetic-experience.md)
+- 2026-06-02 [The Brief: Designing your own portfolio is hell, but it doesn't have to be](self-growth/2026-06-02-designbetter-designing-your-own-portfolio.md)
+- 2026-05-26 [Why We Are Partners](investing-finance/2026-05-26-qualitycompounding-why-we-are-partners.md)
+- 2026-05-10 [ETF Portfolio Update: An S&P 500 Alternative From Omaha](investing-finance/2026-05-10-qualitycompounding-etf-update-sp500-alternative-omaha.md)
 - 2026-04-30 [Adding To Our Portfolio](investing-finance/2026-04-30-qualitycompounding-adding-to-our-portfolio.md)
 - 2026-04-28 [How We're Going Forward](investing-finance/2026-04-28-qualitycompounding-how-were-going-forward.md)
 - 2026-03-15 [Adding to the Portfolio](investing-finance/2026-03-15-qualitycompounding-adding-to-the-portfolio.md)
@@ -18812,6 +19472,10 @@
 ## portfolio-construction
 
 - 2026-01-14 [How To Win Big With Small Caps](investing-finance/2026-01-14-qualitycompounding-how-to-win-big-small-caps.md)
+
+## portfolio-update
+
+- 2026-05-24 [Portfolio Update May 2026](investing-finance/2026-05-24-qualitycompounding-portfolio-update-may-2026.md)
 
 ## positional-encoding
 
@@ -18969,6 +19633,8 @@
 
 ## prediction
 
+- 2026-05-23 [The Future Is Too Important to Leave to the Algorithms](self-growth/2026-05-23-nextbigideaclub-future-too-important-for-algorithms.md)
+- 2026-05-14 [Forget Left vs. Right. Here's What Really Drives the Supreme Court](self-growth/2026-05-14-nextbigideaclub-what-really-drives-supreme-court.md)
 - 2026-02-19 [When You Were Born Matters More Than You Think](self-growth/2026-02-19-nextbigideaclub-when-you-were-born-matters.md)
 
 ## prefill-decode
@@ -19009,6 +19675,8 @@
 
 ## pricing
 
+- 2026-05-01 [The Roundup: 6 Principles for Designing Pricing Pages That Convert](business-strategy/2026-05-01-designbetter-roundup-pricing-pages-that-convert.md)
+- 2026-05-01 [Clouded Judgement 5.1.26 - The Death of Per-Seat Pricing?](investing-finance/2026-05-01-cloudedjudgement-death-of-per-seat-pricing.md)
 - 2026-04-29 [Etinosa Agbonlahor: Behavioral economist on why pricing belongs in the design process](business-strategy/2026-04-29-designbetter-etinosa-agbonlahor-pricing-in-design.md)
 - 2026-04-26 [How This Solo Founder Bootstrapped 5 AI Products to 1M+ / Month | Tibo Louis-Lucas](business-strategy/2026-04-26-peteryang-solo-founder-5-ai-products-1m-month.md)
 - 2026-04-21 [Hands-on: TCL's 2026 TVs are picking a fight with OLED – and its own RGB TV](business-strategy/2026-04-21-theshortcut-tcl-2026-tvs-fight-oled.md)
@@ -19063,7 +19731,9 @@
 - 2026-08-03 [TypeScript 7 Went Native: What Actually Changes And What Doesn't | DEV Digest](nodejs/2026-08-03-devto-dev-digest-typescript-7-native.md)
 - 2026-07-07 [How FIFA Flunked Web Security 101 During the World Cup](security/2026-07-07-ipenewsletter-fifa-flunked-web-security-101.md)
 - 2026-07-04 [Proof of Human: How to Verify a Person Is Real and Unique](security/2026-07-04-bytebytego-proof-of-human-verify-unique-person.md)
+- 2026-06-01 [#200: social media ban for kids?](business-strategy/2026-06-01-handpickedberlin-200-social-media-ban-kids.md)
 - 2026-05-05 [Designing Data-Intensive Applications: The Cloud & Doing the Right Thing](databases/2026-05-05-pragmaticengineer-ddia-cloud-doing-right-thing.md)
+- 2026-05-04 [#196: will you start skipping restaurants?](business-strategy/2026-05-04-handpickedberlin-196-skipping-restaurants.md)
 - 2026-04-10 [meta ai, finally?](ai-engineering/2026-04-10-stayingahead-meta-ai-muse-spark-tested.md)
 - 2026-03-15 [Our biggest interview yet! (10 Questions for AI leaders: Duncan Lennox)](business-strategy/2026-03-15-mindstream-10-questions-duncan-lennox-hubspot.md)
 
@@ -19120,7 +19790,9 @@
 - 2026-11-02 [DEV Community: Ghost in the Shell: Can a Log File Hijack an AI? | DEV Digest](security/2026-11-02-devto-dev-digest-log-file-hijack-ai.md)
 - 2026-08-16 [OpenAI's Head of Design: This is the best time in history to be a designer | Ian Silber](engineering-career/2026-08-16-lenny-openai-head-of-design-ian-silber.md)
 - 2026-06-07 [Father of the iPod and iPhone on building taste, judgment, and creativity in the AI era | Tony Fadell](engineering-career/2026-06-07-lenny-tony-fadell-taste-judgment-ai-era.md)
+- 2026-06-03 [The Apple Way: Creativity, Obsession, and a Little Insanity](self-growth/2026-06-03-nextbigideaclub-apple-way-creativity-obsession.md)
 - 2026-05-03 [Why cultivating agency matters more than cultivating skills in the AI era | Max Schoening (Head of Product, Notion)](engineering-career/2026-05-03-lenny-max-schoening-agency-over-skills.md)
+- 2026-05-01 [The Roundup: 6 Principles for Designing Pricing Pages That Convert](business-strategy/2026-05-01-designbetter-roundup-pricing-pages-that-convert.md)
 - 2026-04-29 [Etinosa Agbonlahor: Behavioral economist on why pricing belongs in the design process](business-strategy/2026-04-29-designbetter-etinosa-agbonlahor-pricing-in-design.md)
 - 2026-04-26 [Snapchat CEO: Why distribution has become the most important moat | Evan Spiegel](business-strategy/2026-04-26-lenny-snapchat-ceo-distribution-moat.md)
 - 2026-04-19 [How a Head of Design drives an AI company](business-strategy/2026-04-19-mindstream-head-of-design-replit.md)
@@ -19268,6 +19940,7 @@
 
 - 2026-11-09 [Customer work, answers, and readings!](engineering-career/2026-11-09-refactoring-customer-work-answers-readings.md)
 - 2026-08-27 [Product Sense: a skill that helps you survive in the AI wave.](engineering-career/2026-08-27-learnersbucket-product-sense-survive-ai-wave.md)
+- 2026-06-03 [Paul Ford: Writer, developer & "fun Cassandra" on why everything is changing (but not how you think)](business-strategy/2026-06-03-designbetter-paul-ford-fun-cassandra.md)
 - 2026-03-20 [How to Build a $1k MRR SaaS Without Getting Lucky](engineering-career/2026-03-20-kevinnaughton-1k-mrr-saas-without-luck.md)
 - 2026-02-09 [How I Built my SaaS to $600 MRR](engineering-career/2026-02-09-thesweekly-built-saas-600-mrr.md)
 - 2026-02-08 [Getting paid to vibe code: Inside the new AI-era job | Lazar Jovanovic (Professional Vibe Coder)](llm-usage/2026-02-08-lenny-getting-paid-to-vibe-code.md)
@@ -19296,7 +19969,11 @@
 - 2026-08-05 [The Prompt That Reclaims Your Time](business-strategy/2026-08-05-bagelbots-prompt-reclaims-your-time.md)
 - 2026-06-23 [I Wish I Had Started Documenting My Tech Journey Earlier | DEV Digest](engineering-career/2026-06-23-devto-dev-digest-documenting-tech-journey-least-ai.md)
 - 2026-06-22 [Your Default Answer Should Be "No"](engineering-career/2026-06-22-thesweekly-default-answer-should-be-no.md)
+- 2026-06-02 [Why Working Harder Is Making You Less Effective](self-growth/2026-06-02-nextbigideaclub-working-harder-less-effective.md)
+- 2026-05-20 [The Overachiever's Trap: Why Trying Harder Is the Thing Standing Between You and Peace](self-growth/2026-05-20-nextbigideaclub-overachievers-trap.md)
 - 2026-05-14 [How to Manage Your Time as a First-Time Lead](engineering-career/2026-05-14-gregorojstersek-manage-time-first-time-lead.md)
+- 2026-05-06 [You Have Time to Read War and Peace (Here's the Math)](self-growth/2026-05-06-nextbigideaclub-time-to-read-war-and-peace.md)
+- 2026-05-04 [Five Rules for Getting Out of Your Own Way](self-growth/2026-05-04-nextbigideaclub-five-rules-getting-out-of-your-own-way.md)
 - 2026-04-16 [Parkinson's](self-growth/2026-04-16-tidyfirst-parkinsons-time-value-of-time.md)
 - 2026-04-07 [A visual guide to getting out of a creative slump](self-growth/2026-04-07-lenny-visual-guide-creative-slump.md)
 - 2026-03-08 [Exponential View #564: Intelligence as a target; the future of knowledge; AI, productivity & economy; CO2 armor…](business-strategy/2026-03-08-exponentialview-564-intelligence-as-a-target.md)
@@ -19684,6 +20361,13 @@
 
 ## psychology
 
+- 2026-05-27 [The Psychiatrist Who Says You're Approaching Mental Health Backwards](self-growth/2026-05-27-nextbigideaclub-psychiatrist-mental-health-backwards.md)
+- 2026-05-26 [Self-reflection is The Foundation](self-growth/2026-05-26-stoicwisdoms-self-reflection-is-the-foundation.md)
+- 2026-05-26 [Every test has a right answer](relationships/2026-05-26-limo-every-test-has-a-right-answer.md)
+- 2026-05-22 [Why Men Don't Make Moves Anymore](relationships/2026-05-22-godtierdating-why-men-dont-make-moves.md)
+- 2026-05-18 [Your Fear of Strangers Is Holding You Back More Than You Know](self-growth/2026-05-18-nextbigideaclub-fear-of-strangers-holding-you-back.md)
+- 2026-05-16 [Why We Sabotage The People We Love](relationships/2026-05-16-godtierdating-why-we-sabotage-people-we-love.md)
+- 2026-05-12 [Men Don't Fear Commitment They Fear THIS](relationships/2026-05-12-godtierdating-men-dont-fear-commitment.md)
 - 2026-04-29 [Men Don't Actually Want Sex, Here's What They Really Want](relationships/2026-04-29-godtierdating-men-dont-actually-want-sex.md)
 - 2026-04-15 [Tessa Forshaw and Rich Braden: "Innovation-ish" and why most innovation doesn't have to be a moonshot](self-growth/2026-04-15-designbetter-innovation-ish-not-a-moonshot.md)
 - 2026-04-14 [The Emotion You're Most Ashamed of Is the One Worth Listening To](self-growth/2026-04-14-nextbigideaclub-emotion-youre-most-ashamed-of.md)
@@ -19737,8 +20421,13 @@
 
 - 2026-01-30 [Clouded Judgement 1.30.26 - Software is Dead...Again!](investing-finance/2026-01-30-cloudedjudgement-software-is-dead-again.md)
 
+## public-opinion
+
+- 2026-05-23 [The AI backlash is the only thing growing faster than AI revenues](business-strategy/2026-05-23-exponentialview-ai-backlash-growing-faster.md)
+
 ## public-policy
 
+- 2026-05-31 [Laurence Lien on his radical approach to philanthropy in Asia](business-strategy/2026-05-31-timeleadershipbrief-laurence-lien-radical-philanthropy-asia.md)
 - 2026-03-30 [#192: does the Görli fence make sense?](business-strategy/2026-03-30-handpickedberlin-does-gorli-fence-make-sense.md)
 
 ## public-speaking
@@ -19848,6 +20537,11 @@
 
 ## quality-investing
 
+- 2026-05-27 [My biggest investing mistake ever](investing-finance/2026-05-27-qualitycompounding-my-biggest-investing-mistake.md)
+- 2026-05-26 [Why We Are Partners](investing-finance/2026-05-26-qualitycompounding-why-we-are-partners.md)
+- 2026-05-24 [Portfolio Update May 2026](investing-finance/2026-05-24-qualitycompounding-portfolio-update-may-2026.md)
+- 2026-05-14 [Can Arista Networks win the AI-race?](investing-finance/2026-05-14-qualitycompounding-arista-networks-ai-race.md)
+- 2026-05-03 [Best Buys: May 2026](investing-finance/2026-05-03-qualitycompounding-best-buys-may-2026.md)
 - 2026-04-30 [Adding To Our Portfolio](investing-finance/2026-04-30-qualitycompounding-adding-to-our-portfolio.md)
 - 2026-04-28 [How We're Going Forward](investing-finance/2026-04-28-qualitycompounding-how-were-going-forward.md)
 - 2026-04-26 [Our Shopping List: Part 3](investing-finance/2026-04-26-qualitycompounding-our-shopping-list-part-3.md)
@@ -20194,6 +20888,10 @@
 - 2026-01-17 [#229: Speak to Me, Oh Oracle!](security/2026-01-17-secpro-229-speak-to-me-oh-oracle.md)
 - 2026-01-16 [Clip, Clop!](security/2026-01-16-secpro-clip-clop-oracle-ebs.md)
 
+## rare-earths
+
+- 2026-05-03 [Lynas Rare Earths CEO Amanda Lacaze on Having the Guts to Invest During a Price Slump](business-strategy/2026-05-03-timeleadershipbrief-lynas-lacaze-rare-earths.md)
+
 ## rate-limiting
 
 - 2026-12-18 [Rate Limiting: Token Bucket vs. Leaky Bucket vs. Sliding Window](system-design/2026-12-18-thecodinggopher-rate-limiting-token-bucket-leaky-bucket-sliding-window.md)
@@ -20241,6 +20939,10 @@
 ## rdma
 
 - 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
+
+## reaching-out
+
+- 2026-05-06 [Life after you die](self-growth/2026-05-06-improvementletter-life-after-you-die.md)
 
 ## react
 
@@ -20401,6 +21103,7 @@
 - 2026-09-15 [The Sequence Knowledge - Issue 933: When the Factory Starts Building Itself](ai-engineering/2026-09-15-thesequence-knowledge-933-factory-builds-itself.md)
 - 2026-06-08 [Path to an AI Mythology](business-strategy/2026-06-08-aisupremacy-path-to-an-ai-mythology.md)
 - 2026-05-26 [The Race to Recursive Self-improving AI and Exponential Tech](business-strategy/2026-05-26-aisupremacy-race-recursive-self-improving-ai.md)
+- 2026-05-10 [Exponential View #573: Are the AI labs building for an intelligence explosion?](business-strategy/2026-05-10-exponentialview-573-ai-labs-intelligence-explosion.md)
 
 ## red-teaming
 
@@ -20515,6 +21218,13 @@
 
 ## regulation
 
+- 2026-06-03 [Fintech Recap: Everyone Wants To Be Bank](investing-finance/2026-06-03-fintechbusinessweekly-fintech-recap-everyone-wants-to-be-bank.md)
+- 2026-05-31 [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md)
+- 2026-05-27 [Interview: zerohash's Founder & CEO Edward Woodford](investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md)
+- 2026-05-24 [CFSB Hit With BSA/AML Enforcement Action](investing-finance/2026-05-24-fintechbusinessweekly-cfsb-bsa-aml-enforcement.md)
+- 2026-05-17 [“Synapse Is Gonna F— Everything Up,” Yotta CEO Worried Before Brokerage Migration](investing-finance/2026-05-17-fintechbusinessweekly-synapse-yotta-brokerage-migration.md)
+- 2026-05-10 [Another Fintech Bankruptcy: SMB Banking & Credit Card Startup Parker Files Chapter 7](investing-finance/2026-05-10-fintechbusinessweekly-parker-files-chapter-7.md)
+- 2026-05-06 [Fintech Recap: Is AI the Unlock PFM Has Been Waiting For?](investing-finance/2026-05-06-fintechbusinessweekly-fintech-recap-ai-unlock-pfm.md)
 - 2026-04-19 [TomoCredit v. Mikula: Motion to Dismiss](investing-finance/2026-04-19-fintechbusinessweekly-tomocredit-v-mikula-motion-to-dismiss.md)
 - 2026-04-12 [Revisiting the Explosive Growth of Buy Now, Pay Later](investing-finance/2026-04-12-fintechbusinessweekly-revisiting-bnpl-growth.md)
 - 2026-04-01 [Fintech Recap: Bilt's Rocky Transition](investing-finance/2026-04-01-fintechbusinessweekly-fintech-recap-bilt-rocky-transition.md)
@@ -20599,13 +21309,20 @@
 
 ## rejection
 
+- 2026-05-20 [Why Most Men Are Socially Paralysed Around Women](relationships/2026-05-20-godtierdating-men-socially-paralysed-around-women.md)
 - 2026-04-23 [Men's Dating Coach Confronts Women With 7 Hard Truths](relationships/2026-04-23-godtierdating-dating-coach-7-hard-truths.md)
 - 2026-04-13 [What to Do If She Won't Sleep With You](relationships/2026-04-13-godtierdating-what-to-do-if-she-wont-sleep-with-you.md)
 - 2026-03-18 [Women Wonder Why Men Stopped Approaching Them](relationships/2026-03-18-godtierdating-why-men-stopped-approaching-women.md)
 
 ## relationships
 
+- 2026-06-01 [The Relationship That Will Outlast Almost Every Other](self-growth/2026-06-01-nextbigideaclub-relationship-outlast-every-other-siblings.md)
+- 2026-05-29 [On Love](self-growth/2026-05-29-stoicwisdoms-on-love.md)
+- 2026-05-19 [Confidence is overrated](relationships/2026-05-19-limo-confidence-is-overrated.md)
+- 2026-05-16 [Why We Sabotage The People We Love](relationships/2026-05-16-godtierdating-why-we-sabotage-people-we-love.md)
+- 2026-05-14 [It happened slowly then all at once](relationships/2026-05-14-limo-it-happened-slowly-then-all-at-once.md)
 - 2026-05-12 [Open Tab: Esther Perel](relationships/2026-05-12-onsubstack-open-tab-esther-perel.md)
+- 2026-05-11 [Modern relationships have become emotionally chaotic](relationships/2026-05-11-godtierdating-modern-relationships-emotionally-chaotic.md)
 - 2026-04-21 [She chose him and you know why](relationships/2026-04-21-limo-she-chose-him-and-you-know-why.md)
 - 2026-04-16 [How I Approach Beautiful Women Anywhere (Without Being Creepy)](relationships/2026-04-16-godtierdating-how-i-approach-women-anywhere.md)
 - 2026-04-15 [Women Don't Want You They Want To Want You](relationships/2026-04-15-godtierdating-women-want-to-want-you.md)
@@ -20710,6 +21427,7 @@
 - 2026-06-22 [Validation, async vs sync, and weekly readings!](engineering-career/2026-06-22-refactoring-validation-async-vs-sync.md)
 - 2026-05-29 [The Future of Engineering — with James Stanier](engineering-career/2026-05-29-refactoring-future-of-engineering-james-stanier.md)
 - 2026-05-20 [10 Job-Search Rules That Just Broke](engineering-career/2026-05-20-lenny-10-job-search-rules-that-broke.md)
+- 2026-05-07 [#9: will you leave Germany/Berlin?](engineering-career/2026-05-07-handpickedberlin-careers-9-will-you-leave-germany.md)
 - 2026-04-30 [Salary Trends 2026 results are here](business-strategy/2026-04-30-handpickedberlin-salary-trends-2026-results.md)
 - 2026-02-09 [You Can Build a $10B+ Company Fully Remotely](business-strategy/2026-02-09-neweconomies-build-10b-company-fully-remotely.md)
 
@@ -20861,7 +21579,10 @@
 - 2026-09-07 [How to Deal With Errors and Failures in LLM-Powered Applications](ai-engineering/2026-09-07-bytebytego-errors-failures-llm-applications.md)
 - 2026-09-03 [50 shades of system design](system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md)
 - 2026-08-07 [8 Powerful Ways To Mold Your Children Into Leaders](self-growth/2026-08-07-travisbradberry-mold-children-into-leaders.md)
+- 2026-05-30 [If you want to succeed, you need to suffer](self-growth/2026-05-30-improvementletter-succeed-you-need-to-suffer.md)
 - 2026-05-28 [Why does AI forget what you said (and how to fix it) | DEV Digest](llm-usage/2026-05-28-devto-dev-digest-why-ai-forgets-context.md)
+- 2026-05-26 [The Resilience Gap Hidden Inside Every Efficiency Program](business-strategy/2026-05-26-executiveresilience-resilience-gap-efficiency-program.md)
+- 2026-05-19 [Why Grown-Ups Need Playtime Too](self-growth/2026-05-19-nextbigideaclub-why-grown-ups-need-playtime.md)
 - 2026-05-09 [Bad Retries Can Break Good Systems](system-design/2026-05-09-systemdesignclassroom-bad-retries-break-good-systems.md)
 - 2026-03-19 [The Point Where Everyone Quits](self-growth/2026-03-19-stoicwisdoms-point-where-everyone-quits.md)
 - 2026-03-11 [What Pain Can Teach Us](self-growth/2026-03-11-nextbigideaclub-what-pain-can-teach-us.md)
@@ -20901,6 +21622,7 @@
 
 ## retention
 
+- 2026-05-29 [The Retention Driver That Outperforms Every Burnout Program](business-strategy/2026-05-29-executiveresilience-retention-driver-burnout-programs.md)
 - 2026-03-11 [What Excellent Growth Teams See That Others Miss](engineering-career/2026-03-11-lookingglass-what-excellent-growth-teams-see.md)
 - 2026-01-25 [Why your product stopped growing (and the 5-step framework to restart it) | Jason Cohen](business-strategy/2026-01-25-lenny-why-your-product-stopped-growing.md)
 
@@ -21085,7 +21807,9 @@
 - 2026-07-31 [The Sequence Robotics #905: Who Builds the Robot Brain?](ml-fundamentals/2026-07-31-thesequence-robotics-905-who-builds-robot-brain.md)
 - 2026-07-30 [AI & Robotics enters Escalating U.S. Protectionism Phase](business-strategy/2026-07-30-aisupremacy-ai-robotics-us-protectionism.md)
 - 2026-07-23 [Datacenter Capex is Spilling over into a ChatGPT of Robotics Moment set for 2027 and this decade.](business-strategy/2026-07-23-aisupremacy-datacenter-capex-robotics-moment.md)
+- 2026-06-02 [America Spins on Westmag](business-strategy/2026-06-02-notboring-america-spins-on-westmag.md)
 - 2026-05-17 [Why we're at the beginning of the AI hardware boom | Caitlin Kalinowski (ex-OpenAI, Meta, Apple)](business-strategy/2026-05-17-lenny-beginning-ai-hardware-boom-caitlin-kalinowski.md)
+- 2026-05-08 [Weekly Dose of Optimism #192](business-strategy/2026-05-08-notboring-weekly-dose-of-optimism-192.md)
 - 2026-04-14 [The Sequence Knowledge #842: Everything You Need to Know About World Models](ml-fundamentals/2026-04-14-thesequence-knowledge-842-world-models-summary.md)
 - 2026-04-10 [Weekly Dose of Optimism #188](business-strategy/2026-04-10-notboring-weekly-dose-of-optimism-188.md)
 - 2026-03-20 [Weekly Dose of Optimism #185](business-strategy/2026-03-20-notboring-weekly-dose-of-optimism-185.md)
@@ -21224,7 +21948,10 @@
 - 2026-06-30 [My Product Almost Died.](engineering-career/2026-06-30-kevinnaughton-my-product-almost-died.md)
 - 2026-06-18 [The Mom-and-Pop SaaS era has arrived](business-strategy/2026-06-18-lenny-mom-and-pop-saas-era.md)
 - 2026-06-11 [The Sequence Opinion: Systems of Record vs. Systems of Action](ai-engineering/2026-06-11-thesequence-opinion-systems-of-record-vs-action.md)
+- 2026-05-29 [Clouded Judgement 5.29.26 - The Second Life of a GPU](business-strategy/2026-05-29-cloudedjudgement-second-life-of-a-gpu.md)
 - 2026-05-24 [The AI paradox: More automation, more humans, more work | Dan Shipper](llm-usage/2026-05-24-lenny-ai-paradox-dan-shipper.md)
+- 2026-05-15 [Clouded Judgement 5.14.26 - The Real App Store Opportunity](business-strategy/2026-05-15-cloudedjudgement-real-app-store-opportunity.md)
+- 2026-05-01 [Clouded Judgement 5.1.26 - The Death of Per-Seat Pricing?](investing-finance/2026-05-01-cloudedjudgement-death-of-per-seat-pricing.md)
 - 2026-04-17 [Clouded Judgement 4.17.26 - Rising Tide, Hidden Risk](business-strategy/2026-04-17-cloudedjudgement-rising-tide-hidden-risk.md)
 - 2026-04-10 [Clouded Judgement 4.10.26 - Long Live the Harness (Wrapper?) !](business-strategy/2026-04-10-cloudedjudgement-long-live-the-harness.md)
 - 2026-03-27 [Clouded Judgement 3.26.26 - Per Token Pricing](business-strategy/2026-03-27-cloudedjudgement-per-token-pricing.md)
@@ -21259,8 +21986,13 @@
 
 - 2026-11-13 [The Microsoft Out(r)age Bumper Issue](devops-observability/2026-11-13-secpro-microsoft-365-outage-security-response.md)
 
+## saas-metrics
+
+- 2026-05-08 [Clouded Judgement 5.8.26 - When Machines Out-Eat Humans](business-strategy/2026-05-08-cloudedjudgement-when-machines-out-eat-humans.md)
+
 ## saas-valuations
 
+- 2026-05-22 [Clouded Judgement 5.22.26 - The Neocloud Boom](business-strategy/2026-05-22-cloudedjudgement-the-neocloud-boom.md)
 - 2026-04-24 [Clouded Judgement 4.24.26 - The AI-Driven Employment Explosion](business-strategy/2026-04-24-cloudedjudgement-ai-driven-employment-explosion.md)
 - 2026-04-03 [Clouded Judgement 4.3.26 - Zero Knowledge, Maximum Trust](security/2026-04-03-cloudedjudgement-zero-knowledge-maximum-trust.md)
 
@@ -21290,6 +22022,10 @@
 - 2026-04-30 [Salary Trends 2026 results are here](business-strategy/2026-04-30-handpickedberlin-salary-trends-2026-results.md)
 - 2026-04-07 [#193: what's the median salary in Germany?](business-strategy/2026-04-07-handpickedberlin-median-salary-germany.md)
 - 2026-03-02 [how much do you make?](business-strategy/2026-03-02-handpickedberlin-how-much-do-you-make.md)
+
+## salary-negotiation
+
+- 2026-05-15 [#10: how do you sell an idea?](engineering-career/2026-05-15-handpickedberlin-how-do-you-sell-an-idea.md)
 
 ## sales
 
@@ -21394,6 +22130,7 @@
 ## scaling
 
 - 2026-09-29 [30 Diagrams You Should Be Able to Draw in a System Design Interview](system-design/2026-09-29-designgurus-30-diagrams-system-design-interview.md)
+- 2026-05-12 [Why Organizations Suppress the Friction That Creates Value](business-strategy/2026-05-12-executiveresilience-organizations-suppress-friction.md)
 - 2026-01-04 [The high-growth handbook: Molly Graham’s frameworks for leading through chaos, change, and scale](engineering-career/2026-01-04-lenny-high-growth-handbook-molly-graham.md)
 
 ## scaling-laws
@@ -21408,6 +22145,10 @@
 ## scaling-teams
 
 - 2026-01-19 [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md)
+
+## scarcity
+
+- 2026-04-30 [Scarce Assets](business-strategy/2026-04-30-notboring-scarce-assets.md)
 
 ## scatter-gather
 
@@ -21646,6 +22387,10 @@
 
 - 2026-03-27 [#238: Whose Tools? Which Application?](security/2026-03-27-secpro-238-whose-tools-which-application.md)
 
+## self-acceptance
+
+- 2026-05-20 [The Overachiever's Trap: Why Trying Harder Is the Thing Standing Between You and Peace](self-growth/2026-05-20-nextbigideaclub-overachievers-trap.md)
+
 ## self-assessment
 
 - 2026-12-10 [Are You Becoming Better at Your Job, or Just Getting Too Comfortable?](engineering-career/2026-12-10-behavioralosfortechies-better-at-job-or-too-comfortable.md)
@@ -21654,6 +22399,10 @@
 ## self-awareness
 
 - 2026-08-04 [What if you're not supposed to have a long-term plan?](engineering-career/2026-08-04-lenny-not-supposed-long-term-plan-emergence.md)
+- 2026-05-27 [The Psychiatrist Who Says You're Approaching Mental Health Backwards](self-growth/2026-05-27-nextbigideaclub-psychiatrist-mental-health-backwards.md)
+- 2026-05-26 [Self-reflection is The Foundation](self-growth/2026-05-26-stoicwisdoms-self-reflection-is-the-foundation.md)
+- 2026-05-16 [Why We Sabotage The People We Love](relationships/2026-05-16-godtierdating-why-we-sabotage-people-we-love.md)
+- 2026-05-12 [I journal everyday and it's the best habit I've had](self-growth/2026-05-12-improvementletter-journal-everyday-best-habit.md)
 - 2026-04-21 [I am an idiot](self-growth/2026-04-21-lookingglass-i-am-an-idiot.md)
 - 2026-04-20 [You Decide What Matters](self-growth/2026-04-20-stoicwisdoms-you-decide-what-matters.md)
 - 2026-04-14 [The Emotion You're Most Ashamed of Is the One Worth Listening To](self-growth/2026-04-14-nextbigideaclub-emotion-youre-most-ashamed-of.md)
@@ -21725,6 +22474,10 @@
 - 2026-09-29 [The Sequence Knowledge - Issue 941: Learning RSI: The Model Is Frozen. The System Is Not.](ai-engineering/2026-09-29-thesequence-knowledge-941-model-frozen-system-not.md)
 - 2026-09-22 [The Sequence Knowledge - Issue 937: RSI in Post-Training: The Loop That Already Shipped](ml-fundamentals/2026-09-22-thesequence-knowledge-937-rsi-post-training.md)
 - 2026-08-14 [10 Unmistakable Habits of Utterly Authentic People](self-growth/2026-08-14-travisbradberry-10-habits-authentic-people.md)
+- 2026-05-25 [My brutally honest advice to those who want to change for the better](self-growth/2026-05-25-improvementletter-brutally-honest-advice-to-change.md)
+- 2026-05-18 [You Are Not Starting Over. You Never Really Started.](self-growth/2026-05-18-pathsofstoicism-not-starting-over-never-started.md)
+- 2026-05-17 [All it takes is 2 weeks](self-growth/2026-05-17-improvementletter-all-it-takes-is-2-weeks.md)
+- 2026-05-15 [The Case for Not Having All the Answers](self-growth/2026-05-15-nextbigideaclub-case-for-not-having-all-answers.md)
 - 2026-04-26 [How to overcome petty feelings](self-growth/2026-04-26-improvementletter-overcome-petty-feelings.md)
 - 2026-04-11 [How to deal with problematic people](self-growth/2026-04-11-improvementletter-deal-with-problematic-people.md)
 - 2026-04-01 [MiniMax M2.7: The self-refactoring Agent architecture](ai-engineering/2026-04-01-avichawla-minimax-m27-self-refactoring-agent.md)
@@ -21762,6 +22515,10 @@
 
 - 2026-12-08 [AI Agent Engineering Interview #65 - The Proposer Prompt Trap](ai-engineering/2026-12-08-aiinterviewprep-proposer-prompt-trap.md)
 
+## self-reflection
+
+- 2026-05-26 [Self-reflection is The Foundation](self-growth/2026-05-26-stoicwisdoms-self-reflection-is-the-foundation.md)
+
 ## self-respect
 
 - 2026-04-04 [How to earn respect as a man (and why you're not getting any)](self-growth/2026-04-04-improvementletter-how-to-earn-respect.md)
@@ -21779,6 +22536,7 @@
 
 ## self-worth
 
+- 2026-06-02 [The Brutal Truth About Leagues, Self-Worth & Why Women Eventually See You The Way You See Yourself](relationships/2026-06-02-godtierdating-leagues-self-worth-self-image.md)
 - 2026-04-29 [Men Don't Actually Want Sex, Here's What They Really Want](relationships/2026-04-29-godtierdating-men-dont-actually-want-sex.md)
 
 ## semantic-cache
@@ -21817,6 +22575,7 @@
 ## semiconductors
 
 - 2026-07-31 [The Genius of Leopold Aschenbrenner](investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md)
+- 2026-05-11 [The broken bargain of Moore's Law](business-strategy/2026-05-11-exponentialview-broken-bargain-moores-law.md)
 - 2026-04-19 [Exponential View #570: Inside Jensen Huang's worldview](business-strategy/2026-04-19-exponentialview-inside-jensen-huangs-worldview.md)
 - 2026-04-10 [Weekly Dose of Optimism #188](business-strategy/2026-04-10-notboring-weekly-dose-of-optimism-188.md)
 - 2026-03-23 [Data to start your week — Helium special](business-strategy/2026-03-23-exponentialview-data-to-start-week-helium-special.md)
@@ -21824,6 +22583,10 @@
 - 2026-02-09 [Data to start your week](business-strategy/2026-02-09-exponentialview-data-to-start-your-week.md)
 - 2026-02-03 [Japan's National Chip Startup Races to 2nm Mass Production](business-strategy/2026-02-03-aisupremacy-japan-rapidus-races-2nm.md)
 - 2026-01-19 [Data to start your week](business-strategy/2026-01-19-exponentialview-data-to-start-your-week.md)
+
+## seneca
+
+- 2026-05-19 [On Losing Someone You Love](self-growth/2026-05-19-stoicwisdoms-on-losing-someone-you-love.md)
 
 ## senior-engineer
 
@@ -21852,6 +22615,8 @@
 
 ## serial-acquirers
 
+- 2026-05-20 [Two Engines Behind 100-Baggers](investing-finance/2026-05-20-qualitycompounding-two-engines-behind-100-baggers.md)
+- 2026-05-03 [Best Buys: May 2026](investing-finance/2026-05-03-qualitycompounding-best-buys-may-2026.md)
 - 2026-04-26 [Our Shopping List: Part 3](investing-finance/2026-04-26-qualitycompounding-our-shopping-list-part-3.md)
 - 2026-03-26 [TransDigm: Mini-Monopolies at 30,000 Feet](investing-finance/2026-03-26-qualitycompounding-transdigm-mini-monopolies.md)
 - 2026-01-13 [Should you buy Lemaitre Vascular?](investing-finance/2026-01-13-qualitycompounding-should-you-buy-lemaitre-vascular.md)
@@ -22042,6 +22807,7 @@
 
 - 2026-12-04 [Community Wisdom – December 2026](engineering-career/2026-12-04-refactoring-community-wisdom-december.md)
 - 2026-11-02 [Not A Copier](llm-usage/2026-11-02-tidyfirst-not-a-copier.md)
+- 2026-04-30 [The Tesla Playbook: How to Cut, Simplify, and Outgrow Every Competitor](business-strategy/2026-04-30-nextbigideaclub-tesla-playbook-cut-simplify.md)
 
 ## simulation
 
@@ -22112,6 +22878,9 @@
 
 ## small-caps
 
+- 2026-06-02 [The Mango Strategy](investing-finance/2026-06-02-qualitycompounding-mango-strategy-microcaps.md)
+- 2026-05-27 [My biggest investing mistake ever](investing-finance/2026-05-27-qualitycompounding-my-biggest-investing-mistake.md)
+- 2026-05-20 [Two Engines Behind 100-Baggers](investing-finance/2026-05-20-qualitycompounding-two-engines-behind-100-baggers.md)
 - 2026-02-19 [ETF Portfolio Update: February 2026](investing-finance/2026-02-19-qualitycompounding-etf-portfolio-update-february-2026.md)
 - 2026-01-10 [My Tiny Titans Investment Philosophy](investing-finance/2026-01-10-qualitycompounding-tiny-titans-investment-philosophy.md)
 
@@ -22159,6 +22928,10 @@
 
 - 2026-05-12 [How Figma Upgraded Data Pipeline from Multi-Day Latency to Real-Time](kafka-messaging/2026-05-12-bytebytego-figma-data-pipeline-cdc-real-time.md)
 
+## social-connection
+
+- 2026-05-18 [Your Fear of Strangers Is Holding You Back More Than You Know](self-growth/2026-05-18-nextbigideaclub-fear-of-strangers-holding-you-back.md)
+
 ## social-energy
 
 - 2026-02-06 [the social survival guide: 11 things i'm never doing again.](self-growth/2026-02-06-selfledclub-social-survival-guide-11-things.md)
@@ -22172,12 +22945,25 @@
 - 2026-07-17 [#243: The Entrepreneurial Adversary](security/2026-07-17-secpro-243-entrepreneurial-adversary.md)
 - 2026-07-03 [Identity Became the New Perimeter](security/2026-07-03-secpro-identity-became-new-perimeter.md)
 
+## social-impact
+
+- 2026-05-29 [The Roundup: Who funds the future?](business-strategy/2026-05-29-designbetter-who-funds-the-future.md)
+
+## social-media
+
+- 2026-06-01 [#200: social media ban for kids?](business-strategy/2026-06-01-handpickedberlin-200-social-media-ban-kids.md)
+- 2026-05-28 [You're Not Just Watching the Screen Anymore. You're Living Inside It.](self-growth/2026-05-28-nextbigideaclub-screen-people-living-inside-screen.md)
+
 ## social-proof
 
 - 2026-04-25 [The One Thing Men & Women Can Agree On](relationships/2026-04-25-godtierdating-one-thing-men-women-agree-on.md)
 - 2026-04-24 [You're Not Getting Matches, Here's the Real Reason (No One Tells You)](relationships/2026-04-24-godtierdating-youre-not-getting-matches.md)
 - 2026-04-21 [How to Win in Interracial Dating Without Playing Yourself](relationships/2026-04-21-godtierdating-win-interracial-dating.md)
 - 2026-04-20 [How to date outside your race](relationships/2026-04-20-godtierdating-how-to-date-outside-your-race.md)
+
+## social-skills
+
+- 2026-05-20 [Why Most Men Are Socially Paralysed Around Women](relationships/2026-05-20-godtierdating-men-socially-paralysed-around-women.md)
 
 ## sociology
 
@@ -22282,6 +23068,8 @@
 
 ## space
 
+- 2026-05-29 [Weekly Dose of Optimism #195](business-strategy/2026-05-29-notboring-weekly-dose-of-optimism-195.md)
+- 2026-05-15 [Weekly Dose of Optimism #193](business-strategy/2026-05-15-notboring-weekly-dose-of-optimism-193.md)
 - 2026-04-19 [Inspired by Artemis II? Start With These Unforgettable Space Reads](self-growth/2026-04-19-nextbigideaclub-space-reads-after-artemis-ii.md)
 - 2026-04-10 [Weekly Dose of Optimism #188](business-strategy/2026-04-10-notboring-weekly-dose-of-optimism-188.md)
 - 2026-04-03 [Weekly Dose of Optimism #187](business-strategy/2026-04-03-notboring-weekly-dose-of-optimism-187.md)
@@ -22290,6 +23078,10 @@
 - 2026-03-03 [Space Babies and Martian Bones: How Leaving Earth Will Change Our Bodies](self-growth/2026-03-03-nextbigideaclub-space-babies-martian-bones.md)
 - 2026-01-23 [Weekly Dose of Optimism](business-strategy/2026-01-23-notboring-weekly-dose-of-optimism.md)
 
+## space-energy
+
+- 2026-05-01 [Weekly Dose of Optimism #191](business-strategy/2026-05-01-notboring-weekly-dose-of-optimism-191.md)
+
 ## space-tech
 
 - 2026-02-10 [Why Scaling AI is Underestimated ⚡](business-strategy/2026-02-10-aisupremacy-why-scaling-ai-is-underestimated.md)
@@ -22297,6 +23089,7 @@
 ## spacex
 
 - 2026-06-11 [How Elon Musk Found is about to Steal from Your 401(k)](investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md)
+- 2026-05-22 [Weekly Dose of Optimism #194](business-strategy/2026-05-22-notboring-weekly-dose-of-optimism-194.md)
 - 2026-01-30 [Why AI is going to Space](business-strategy/2026-01-30-aisupremacy-why-ai-is-going-to-space.md)
 
 ## spanner
@@ -22392,10 +23185,18 @@
 - 2026-08-13 [[Hands-on] Audio RAG with 200x Cheaper Vector DB Costs](ai-engineering/2026-08-13-avichawla-audio-rag-cheaper-vector-db.md)
 - 2026-02-10 [[GUIDE] elevenlabs scribe v2](ai-engineering/2026-02-10-stayingahead-elevenlabs-scribe-v2-guide.md)
 
+## speed
+
+- 2026-04-30 [The Tesla Playbook: How to Cut, Simplify, and Outgrow Every Competitor](business-strategy/2026-04-30-nextbigideaclub-tesla-playbook-cut-simplify.md)
+
 ## spidermonkey
 
 - 2021-05-11 [ES.next News: Rome Tools, Inc.; esbuild-based tool; import maps; base 10 values; implementing private fields; Node.js shell…](nodejs/2021-05-11-esnext-news-rome-tools-zx-import-maps.md)
 - 2020-11-17 [ES.next News: DivOps; faster SpiderMonkey engine; Resource Timing API](nodejs/2020-11-17-esnext-news-divops-spidermonkey-resource-timing.md)
+
+## spirituality
+
+- 2026-05-13 [Riding the Leopard](self-growth/2026-05-13-notboring-riding-the-leopard.md)
 
 ## split-brain
 
@@ -22514,6 +23315,10 @@
 
 ## stablecoins
 
+- 2026-05-31 [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md)
+- 2026-05-27 [Interview: zerohash's Founder & CEO Edward Woodford](investing-finance/2026-05-27-fintechbusinessweekly-interview-zerohash-edward-woodford.md)
+- 2026-05-10 [Another Fintech Bankruptcy: SMB Banking & Credit Card Startup Parker Files Chapter 7](investing-finance/2026-05-10-fintechbusinessweekly-parker-files-chapter-7.md)
+- 2026-05-03 [Partner Banking is: a) Back b) Broken c) Obsolete d) All of the above](investing-finance/2026-05-03-fintechbusinessweekly-partner-banking-back-broken-obsolete.md)
 - 2026-03-29 [Did Stripe Subsidiary Bridge Ship 12 Mitsubishi Trucks to Venezuela?](investing-finance/2026-03-29-fintechbusinessweekly-bridge-trucks-venezuela.md)
 - 2026-03-01 [What It Means To Be A Bank Is Rapidly Changing](investing-finance/2026-03-01-fintechbusinessweekly-what-it-means-to-be-a-bank.md)
 - 2026-02-27 [Weekly Dose of Optimism #182](business-strategy/2026-02-27-notboring-weekly-dose-of-optimism-182.md)
@@ -22578,6 +23383,7 @@
 
 ## startup-funding
 
+- 2026-05-11 [We're at the end of The Creator Economy as we know it](business-strategy/2026-05-11-neweconomies-end-of-creator-economy.md)
 - 2026-04-28 [The New Media Landscape](business-strategy/2026-04-28-neweconomies-new-media-landscape.md)
 
 ## startups
@@ -22589,15 +23395,27 @@
 - 2026-08-09 [The playbook for building high talent density teams | Adam Ward, Head of Talent at Cursor](engineering-career/2026-08-09-lenny-high-talent-density-teams-adam-ward.md)
 - 2026-07-26 [Founders went bankrupt: Autobahn Rent A Car](business-strategy/2026-07-26-therunway-autobahn-rent-a-car-collapse.md)
 - 2026-07-21 [The PM's Guide to Governance with Eric Ries, author of The Lean Startup](business-strategy/2026-07-21-aakashgupta-pm-guide-governance-eric-ries.md)
+- 2026-06-01 [Y Combinator Spring 2026 Batch](business-strategy/2026-06-01-neweconomies-yc-spring-2026-batch.md)
+- 2026-06-01 [#200: social media ban for kids?](business-strategy/2026-06-01-handpickedberlin-200-social-media-ban-kids.md)
 - 2026-05-29 [The Founder's Tax](business-strategy/2026-05-29-foundingjourney-founders-tax.md)
+- 2026-05-29 [May Tech Roundup: AI Micro-Dramas, Layoffs & SpaceX](business-strategy/2026-05-29-neweconomies-may-tech-roundup-micro-dramas-layoffs.md)
+- 2026-05-28 [#12: who has 1000+ jobs for you?](engineering-career/2026-05-28-handpickedberlin-careers-12-1000-jobs.md)
+- 2026-05-26 [#199: should we build on Tempelhof?](business-strategy/2026-05-26-handpickedberlin-199-build-on-tempelhof.md)
 - 2026-05-24 [The Biggest Opportunity in AI Right Now](business-strategy/2026-05-24-aimadesimple-biggest-opportunity-in-ai.md)
 - 2026-05-23 [The Next Elon?](business-strategy/2026-05-23-foundingjourney-the-next-elon.md)
+- 2026-05-21 [#11: do you apologize in your emails?](engineering-career/2026-05-21-handpickedberlin-careers-11-apologize-in-emails.md)
 - 2026-05-19 [Sell Less](business-strategy/2026-05-19-foundingjourney-sell-less.md)
+- 2026-05-18 [#198: would you move to Brandenburg?](business-strategy/2026-05-18-handpickedberlin-198-would-you-move-to-brandenburg.md)
 - 2026-05-17 [⛰️ AI For Normies](business-strategy/2026-05-17-foundingjourney-ai-for-normies.md)
 - 2026-05-16 [⛰️ Turning Relationships Into Revenue](business-strategy/2026-05-16-foundingjourney-turning-relationships-into-revenue.md)
+- 2026-05-13 [Why Startup Valuations No Longer Make Sense | Eric Hippeau](business-strategy/2026-05-13-neweconomies-eric-hippeau-startup-valuations.md)
+- 2026-05-11 [#197: what's your pension situation?](business-strategy/2026-05-11-handpickedberlin-197-pension-situation.md)
 - 2026-05-10 [How to build a company that withstands any era | Eric Ries, Lean Startup author](business-strategy/2026-05-10-lenny-eric-ries-company-withstands-any-era.md)
 - 2026-05-09 [⛰️ 13 Years Bootstrapped, Then $22M](business-strategy/2026-05-09-foundingjourney-13-years-bootstrapped-then-22m.md)
+- 2026-05-08 [Weekly Dose of Optimism #192](business-strategy/2026-05-08-notboring-weekly-dose-of-optimism-192.md)
 - 2026-05-07 [4 Roles of a Founder](business-strategy/2026-05-07-foundingjourney-4-roles-of-a-founder.md)
+- 2026-05-07 [#9: will you leave Germany/Berlin?](engineering-career/2026-05-07-handpickedberlin-careers-9-will-you-leave-germany.md)
+- 2026-05-04 [#196: will you start skipping restaurants?](business-strategy/2026-05-04-handpickedberlin-196-skipping-restaurants.md)
 - 2026-05-02 [⛰️ How To Be Contrarian And Right](business-strategy/2026-05-02-foundingjourney-how-to-be-contrarian-and-right.md)
 - 2026-04-30 [AI-First Teams](business-strategy/2026-04-30-foundingjourney-ai-first-teams.md)
 - 2026-04-29 [7 Attributes of AI-Native Startups](business-strategy/2026-04-29-foundingjourney-7-attributes-ai-native-startups.md)
@@ -22742,10 +23560,15 @@
 - 2026-10-08 [An Animated Guide to Time Series Decomposition](ml-fundamentals/2026-10-08-mlpills-animated-guide-time-series-decomposition.md)
 - 2026-09-25 [An Animated Guide to Causal Inference](ml-fundamentals/2026-09-25-mlpills-animated-guide-causal-inference.md)
 - 2026-08-12 [Issue #139 - Bayesian Models: How Sure Are You?](ml-fundamentals/2026-08-12-mlpills-139-bayesian-models-how-sure.md)
+- 2026-05-30 [The Hidden Flaw in Every Study You've Ever Read](self-growth/2026-05-30-nextbigideaclub-hidden-flaw-in-every-study.md)
 - 2026-02-19 [How are QQ Plots Created?](ml-fundamentals/2026-02-19-avichawla-how-are-qq-plots-created.md)
 - 2026-01-29 [How “95%” escaped into the world – and why so many believed it](business-strategy/2026-01-29-exponentialview-how-95-percent-escaped-into-the-world.md)
 - 2026-01-27 [Introduction to Quantile regression](ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md)
 - 2026-01-01 [Trace and Monitor Any AI/LLM App](ai-engineering/2026-01-01-avichawla-trace-monitor-ai-llm-app.md)
+
+## status
+
+- 2026-04-30 [Scarce Assets](business-strategy/2026-04-30-notboring-scarce-assets.md)
 
 ## status-codes
 
@@ -22775,6 +23598,8 @@
 
 ## stock-analysis
 
+- 2026-05-21 [Fair Isaac: A 114-page Deep Dive](investing-finance/2026-05-21-qualitycompounding-fair-isaac-deep-dive.md)
+- 2026-05-14 [Can Arista Networks win the AI-race?](investing-finance/2026-05-14-qualitycompounding-arista-networks-ai-race.md)
 - 2026-04-21 [Our Shopping List](investing-finance/2026-04-21-qualitycompounding-our-shopping-list.md)
 - 2026-04-09 [Is L'Oréal an interesting stock?](investing-finance/2026-04-09-qualitycompounding-is-loreal-interesting-stock.md)
 - 2026-03-26 [TransDigm: Mini-Monopolies at 30,000 Feet](investing-finance/2026-03-26-qualitycompounding-transdigm-mini-monopolies.md)
@@ -22806,6 +23631,7 @@
 
 ## stocks
 
+- 2026-05-03 [Best Buys: May 2026](investing-finance/2026-05-03-qualitycompounding-best-buys-may-2026.md)
 - 2026-04-28 [How We're Going Forward](investing-finance/2026-04-28-qualitycompounding-how-were-going-forward.md)
 - 2026-04-09 [Is L'Oréal an interesting stock?](investing-finance/2026-04-09-qualitycompounding-is-loreal-interesting-stock.md)
 - 2026-02-24 [The Power Of Incentives](investing-finance/2026-02-24-qualitycompounding-the-power-of-incentives.md)
@@ -22816,6 +23642,17 @@
 
 ## stoicism
 
+- 2026-06-02 [A Wound With No Enemy](self-growth/2026-06-02-stoicwisdoms-wound-with-no-enemy.md)
+- 2026-06-01 [You Understood It But Anxiety Came Back Anyway.](self-growth/2026-06-01-pathsofstoicism-understood-it-anxiety-came-back.md)
+- 2026-05-29 [On Love](self-growth/2026-05-29-stoicwisdoms-on-love.md)
+- 2026-05-27 [Nobody Stole Your Time. You Left It Unlocked.](self-growth/2026-05-27-pathsofstoicism-nobody-stole-your-time.md)
+- 2026-05-26 [Self-reflection is The Foundation](self-growth/2026-05-26-stoicwisdoms-self-reflection-is-the-foundation.md)
+- 2026-05-21 [The Habit You Have Been Calling Your Personality](self-growth/2026-05-21-pathsofstoicism-habit-calling-your-personality.md)
+- 2026-05-19 [On Losing Someone You Love](self-growth/2026-05-19-stoicwisdoms-on-losing-someone-you-love.md)
+- 2026-05-18 [You Are Not Starting Over. You Never Really Started.](self-growth/2026-05-18-pathsofstoicism-not-starting-over-never-started.md)
+- 2026-05-12 [I journal everyday and it's the best habit I've had](self-growth/2026-05-12-improvementletter-journal-everyday-best-habit.md)
+- 2026-05-10 [The Middle Is Designed to Look Like the End](self-growth/2026-05-10-pathsofstoicism-middle-designed-look-like-end.md)
+- 2026-05-05 [The Small Joys of Life](self-growth/2026-05-05-stoicwisdoms-the-small-joys-of-life.md)
 - 2026-04-28 [Face the Fear Directly](self-growth/2026-04-28-stoicwisdoms-face-the-fear-directly.md)
 - 2026-04-24 [The difference between a full life and a busy one.](self-growth/2026-04-24-pathsofstoicism-full-life-vs-busy-one.md)
 - 2026-04-23 [You Are What You Attend To](self-growth/2026-04-23-stoicwisdoms-you-are-what-you-attend-to.md)
@@ -22871,6 +23708,7 @@
 ## storytelling
 
 - 2026-08-11 [How to make people care about your startup](business-strategy/2026-08-11-lenny-make-people-care-about-your-startup.md)
+- 2026-05-29 [What Does It Mean to Be American?](self-growth/2026-05-29-nextbigideaclub-what-does-it-mean-to-be-american.md)
 - 2026-03-23 [We're Living Through a Storytelling Revolution](self-growth/2026-03-23-nextbigideaclub-living-through-storytelling-revolution.md)
 - 2026-03-20 [The Stories That Shape Us (And How to Rewrite Them)](self-growth/2026-03-20-nextbigideaclub-stories-that-shape-us.md)
 - 2026-01-04 [The Next Big Idea Club's Staff Picks of 2025](self-growth/2026-01-04-nextbigideaclub-staff-picks-2025.md)
@@ -22889,7 +23727,11 @@
 
 ## strategy
 
+- 2026-05-28 [Why AI isn't showing up on your bottom line](business-strategy/2026-05-28-exponentialview-why-ai-isnt-on-bottom-line.md)
+- 2026-05-26 [The Resilience Gap Hidden Inside Every Efficiency Program](business-strategy/2026-05-26-executiveresilience-resilience-gap-efficiency-program.md)
 - 2026-05-26 [Essential books for product builders—part 1](engineering-career/2026-05-26-lenny-essential-books-product-builders-part-1.md)
+- 2026-05-12 [Why Organizations Suppress the Friction That Creates Value](business-strategy/2026-05-12-executiveresilience-organizations-suppress-friction.md)
+- 2026-04-30 [Scarce Assets](business-strategy/2026-04-30-notboring-scarce-assets.md)
 - 2026-04-21 [Why Retreat Options Guarantee Defeat Under Pressure](business-strategy/2026-04-21-executiveresilience-retreat-options-guarantee-defeat.md)
 - 2026-04-17 [Why Breaking Down Silos Suffocates Innovation](business-strategy/2026-04-17-executiveresilience-breaking-silos-suffocates-innovation.md)
 - 2026-04-03 [Starving Genies](business-strategy/2026-04-03-tidyfirst-starving-genies.md)
@@ -22918,6 +23760,7 @@
 - 2026-11-21 [Voice AI Architecture: Latency Challenges in Text-to-Speech (TTS) Systems](ai-engineering/2026-11-21-systemdr-voice-ai-tts-latency.md)
 - 2026-11-03 [How LLM Inference Works](ai-engineering/2026-11-03-systemdesignone-how-llm-inference-works.md)
 - 2026-10-08 [The Complete API Protocol Guide for the AI Era](backend-apis/2026-10-08-designgurus-api-protocol-guide-ai-era.md)
+- 2026-05-17 [Netflix Co-CEO Greg Peters on Why It Walked Away from the Warner Bros. Discovery Deal](business-strategy/2026-05-17-timeleadershipbrief-netflix-greg-peters-warner-deal.md)
 - 2026-02-25 [System Design Interview: Design ChatGPT](system-design/2026-02-25-systemdesignone-design-chatgpt.md)
 
 ## streams
@@ -22935,6 +23778,7 @@
 
 ## stress
 
+- 2026-05-19 [Why Grown-Ups Need Playtime Too](self-growth/2026-05-19-nextbigideaclub-why-grown-ups-need-playtime.md)
 - 2026-04-26 [therapy did not fix this. neither will the next book.](self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md)
 - 2026-04-19 [the person who makes you stupid](self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md)
 - 2026-04-13 [You're Not the Problem. Work Is.](self-growth/2026-04-13-nextbigideaclub-youre-not-the-problem-work-is.md)
@@ -23026,6 +23870,16 @@
 - 2026-01-17 [Recursive Language Models](ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md)
 - 2026-01-09 [Claude Code v2.1 is insane: AI Update #9](llm-usage/2026-01-09-aakashgupta-claude-code-v21-ai-update-9.md)
 
+## subscriptions
+
+- 2026-05-27 [My Internet: Kate Lindsay](business-strategy/2026-05-27-onsubstack-my-internet-kate-lindsay.md)
+- 2026-05-19 [Scott Galloway had the audience. Here's what he came for.](business-strategy/2026-05-19-onsubstack-scott-galloway-prof-g-media.md)
+
+## succession
+
+- 2026-05-22 [Why Leaders Excel at Needs Their Teams Aren't Asking For](business-strategy/2026-05-22-executiveresilience-needs-teams-arent-asking-for.md)
+- 2026-05-01 [Why Accountability Enforcement Inverts the Results It Seeks](business-strategy/2026-05-01-executiveresilience-accountability-enforcement-inverts-results.md)
+
 ## supabase
 
 - 2026-04-21 [How We Cut Our Claude Code Token Usage 2.8x!](llm-usage/2026-04-21-avichawla-cut-claude-code-token-usage.md)
@@ -23052,10 +23906,12 @@
 - 2026-06-30 [JavaScript Weekly #792: Will npm v12 reject your .npmrc?](nodejs/2026-06-30-javascript-weekly-792-npm-v12-npmrc.md)
 - 2026-06-23 [Vercel's Eve Demystified - The Next.js for AI Agents?](ai-engineering/2026-06-23-ipenewsletter-vercel-eve-nextjs-for-agents.md)
 - 2026-06-23 [JavaScript Weekly #791: Babel 8.0, Vite 8.1, and TypeScript 7.0 RC](nodejs/2026-06-23-javascript-weekly-791-babel-8-vite-8-1-typescript-7-rc.md)
+- 2026-06-02 [America Spins on Westmag](business-strategy/2026-06-02-notboring-america-spins-on-westmag.md)
 - 2026-05-20 [JavaScript Weekly #786: Dr. Axel's blog is gone (for now)](nodejs/2026-05-20-javascript-weekly-786-npm-install-scripts-opt-in.md)
 - 2026-05-19 [The Industry Is Normalizing Rushed, Unreviewable Code.](security/2026-05-19-ipenewsletter-normalizing-rushed-unreviewable-code.md)
 - 2026-05-17 [Why we're at the beginning of the AI hardware boom | Caitlin Kalinowski (ex-OpenAI, Meta, Apple)](business-strategy/2026-05-17-lenny-beginning-ai-hardware-boom-caitlin-kalinowski.md)
 - 2026-05-12 [The AI Coding Boom Is Turning Into a Security Disaster](security/2026-05-12-ipenewsletter-ai-coding-boom-security-disaster.md)
+- 2026-05-03 [Lynas Rare Earths CEO Amanda Lacaze on Having the Guts to Invest During a Price Slump](business-strategy/2026-05-03-timeleadershipbrief-lynas-lacaze-rare-earths.md)
 - 2026-04-21 [JavaScript Weekly #782: Create videos with HTML and JavaScript via HyperFrames](nodejs/2026-04-21-javascript-weekly-782-hyperframes-vercel-breach-git-254.md)
 - 2026-04-14 [How the US-Iran War is Breaking AWS, TSMC, and All Our Infra](cloud-aws/2026-04-14-ipenewsletter-us-iran-war-aws-tsmc-infra.md)
 - 2026-04-10 [#239: Learning Lilith](security/2026-04-10-secpro-239-learning-lilith.md)
@@ -23225,6 +24081,7 @@
 
 ## synapse
 
+- 2026-05-17 [“Synapse Is Gonna F— Everything Up,” Yotta CEO Worried Before Brokerage Migration](investing-finance/2026-05-17-fintechbusinessweekly-synapse-yotta-brokerage-migration.md)
 - 2026-04-26 [The $100B+ Missing Connectivity Layer](investing-finance/2026-04-26-fintechbusinessweekly-missing-merchant-connectivity-layer.md)
 
 ## sync
@@ -23376,6 +24233,10 @@
 
 - 2026-03-13 [Set Up a Secure OpenClaw Deployment!](security/2026-03-13-avichawla-secure-openclaw-deployment.md)
 
+## talent
+
+- 2026-05-08 [Why Organizations Filter Out the Intelligence They Need Most](business-strategy/2026-05-08-executiveresilience-organizations-filter-out-intelligence.md)
+
 ## talent-density
 
 - 2026-08-09 [The playbook for building high talent density teams | Adam Ward, Head of Talent at Cursor](engineering-career/2026-08-09-lenny-high-talent-density-teams-adam-ward.md)
@@ -23473,6 +24334,10 @@
 - 2026-02-09 [Productivity placebo, hard work, and strategic quitting](engineering-career/2026-02-09-refactoring-productivity-placebo-hard-work-quitting.md)
 - 2026-02-03 [Five Simple Ways to Build a Flourishing Life](self-growth/2026-02-03-nextbigideaclub-five-ways-flourishing-life.md)
 
+## team-design
+
+- 2026-05-22 [Why Leaders Excel at Needs Their Teams Aren't Asking For](business-strategy/2026-05-22-executiveresilience-needs-teams-arent-asking-for.md)
+
 ## team-dynamics
 
 - 2026-06-02 [Trust Factory](engineering-career/2026-06-02-tidyfirst-trust-factory.md)
@@ -23525,6 +24390,10 @@
 
 - 2026-12-18 [How to Build Production Software With AI Agents](llm-usage/2026-12-18-aimadesimple-build-production-software-ai-agents.md)
 - 2026-12-09 [Your Agents Need a Discord, Not a Terminal](llm-usage/2026-12-09-avichawla-agents-need-discord-not-terminal.md)
+
+## teams
+
+- 2026-05-20 [Colin Fisher: The lone genius is a myth](business-strategy/2026-05-20-designbetter-colin-fisher-lone-genius-myth.md)
 
 ## tech-careers
 
@@ -23812,6 +24681,8 @@
 
 ## texting
 
+- 2026-06-02 [She went cold and then this happened](relationships/2026-06-02-limo-she-went-cold-reset-frame.md)
+- 2026-05-26 [Every test has a right answer](relationships/2026-05-26-limo-every-test-has-a-right-answer.md)
 - 2026-04-28 [You text different than you talk](relationships/2026-04-28-limo-you-text-different-than-you-talk.md)
 - 2026-03-04 [HOW TO START A DOM/SUB RELATIONSHIP](relationships/2026-03-04-godtierdating-how-to-start-dom-sub-relationship.md)
 
@@ -23930,6 +24801,8 @@
 
 - 2026-08-31 [The "Player-Coach" Role is Becoming Increasingly Harder](engineering-career/2026-08-31-gregorojstersek-player-coach-role-harder.md)
 - 2026-06-22 [Your Default Answer Should Be "No"](engineering-career/2026-06-22-thesweekly-default-answer-should-be-no.md)
+- 2026-05-08 [Want to be More Creative? Constrain Yourself.](self-growth/2026-05-08-nextbigideaclub-creative-constrain-yourself.md)
+- 2026-05-06 [You Have Time to Read War and Peace (Here's the Math)](self-growth/2026-05-06-nextbigideaclub-time-to-read-war-and-peace.md)
 - 2026-04-24 [The difference between a full life and a busy one.](self-growth/2026-04-24-pathsofstoicism-full-life-vs-busy-one.md)
 - 2026-04-18 [The 12 Most Anticipated Nonfiction Books of Spring 2026](self-growth/2026-04-18-nextbigideaclub-most-anticipated-nonfiction-spring-2026.md)
 
@@ -24022,6 +24895,7 @@
 - 2026-07-21 [The Open Source AI China Problem Just got Worse](business-strategy/2026-07-21-aisupremacy-open-source-ai-china-problem-worse.md)
 - 2026-07-09 [The Pulse: Interesting AI coding stats from Cursor](llm-usage/2026-07-09-pragmaticengineer-pulse-cursor-ai-coding-stats.md)
 - 2026-06-09 [gpt vs qwen / winner](llm-usage/2026-06-09-stayingahead-gpt-55-vs-qwen-37-max-agent-test.md)
+- 2026-05-25 [Why AI bills rise as costs fall](ai-engineering/2026-05-25-exponentialview-why-ai-bills-rise-as-costs-fall.md)
 - 2026-01-26 [setup your 24/7 ai assistant](llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md)
 
 ## token-optimization
@@ -24134,6 +25008,10 @@
 ## tooling-releases
 
 - 2021-10-12 [ES.next News: ESLint v8.0.0; Immutable.js 4.0.0; nvm 0.39.0; Retool; Microbundle 0.14.0; Rollup tutorial; sorting arrays](nodejs/2021-10-12-esnext-news-eslint-8-immutable-nvm.md)
+
+## tools
+
+- 2026-05-25 [The New Media Tools Landscape](business-strategy/2026-05-25-neweconomies-new-media-tools-landscape.md)
 
 ## top-k
 
@@ -24310,6 +25188,7 @@
 
 ## turnaround
 
+- 2026-05-06 [Will AI Models Ever Compensate Creators?](business-strategy/2026-05-06-neweconomies-will-ai-models-compensate-creators.md)
 - 2026-04-07 [Yahoo! Is Striking Back](business-strategy/2026-04-07-neweconomies-yahoo-is-striking-back.md)
 
 ## twelve-factor
@@ -24497,6 +25376,9 @@
 ## uncertainty
 
 - 2026-08-12 [Issue #139 - Bayesian Models: How Sure Are You?](ml-fundamentals/2026-08-12-mlpills-139-bayesian-models-how-sure.md)
+- 2026-05-23 [The Future Is Too Important to Leave to the Algorithms](self-growth/2026-05-23-nextbigideaclub-future-too-important-for-algorithms.md)
+- 2026-05-15 [The Case for Not Having All the Answers](self-growth/2026-05-15-nextbigideaclub-case-for-not-having-all-answers.md)
+- 2026-05-12 [The Skill Nobody Teaches You: How to Not Know](self-growth/2026-05-12-nextbigideaclub-skill-nobody-teaches-how-to-not-know.md)
 - 2026-02-20 [Why Unlearning Outperforms Upskilling Under Pressure](business-strategy/2026-02-20-executiveresilience-unlearning-outperforms-upskilling.md)
 - 2026-01-01 [Our Readers' 5 Favorite Books of 2025](self-growth/2026-01-01-nextbigideaclub-readers-5-favorite-books-2025.md)
 
@@ -24566,6 +25448,10 @@
 
 - 2025-03-25 [Node Weekly #571: Node gets the URLPattern API](nodejs/2025-03-25-node-weekly-571-node-gets-urlpattern-api.md)
 - 2025-02-25 [Node Weekly #567: Node 23.8 introduces the URL Pattern API](nodejs/2025-02-25-node-weekly-567-node-23-8-url-pattern.md)
+
+## usage-based-pricing
+
+- 2026-05-01 [Clouded Judgement 5.1.26 - The Death of Per-Seat Pricing?](investing-finance/2026-05-01-cloudedjudgement-death-of-per-seat-pricing.md)
 
 ## usage-limits
 
@@ -24641,6 +25527,12 @@
 
 ## valuation
 
+- 2026-05-27 [My biggest investing mistake ever](investing-finance/2026-05-27-qualitycompounding-my-biggest-investing-mistake.md)
+- 2026-05-24 [Portfolio Update May 2026](investing-finance/2026-05-24-qualitycompounding-portfolio-update-may-2026.md)
+- 2026-05-19 [What I learned from the Berkshire Meeting](investing-finance/2026-05-19-qualitycompounding-learned-from-berkshire-meeting.md)
+- 2026-05-19 [Scott Galloway had the audience. Here's what he came for.](business-strategy/2026-05-19-onsubstack-scott-galloway-prof-g-media.md)
+- 2026-05-14 [Can Arista Networks win the AI-race?](investing-finance/2026-05-14-qualitycompounding-arista-networks-ai-race.md)
+- 2026-05-10 [ETF Portfolio Update: An S&P 500 Alternative From Omaha](investing-finance/2026-05-10-qualitycompounding-etf-update-sp500-alternative-omaha.md)
 - 2026-04-26 [Our Shopping List: Part 3](investing-finance/2026-04-26-qualitycompounding-our-shopping-list-part-3.md)
 - 2026-04-23 [Our Shopping List (Part II)](investing-finance/2026-04-23-qualitycompounding-our-shopping-list-part-2.md)
 - 2026-04-21 [Our Shopping List](investing-finance/2026-04-21-qualitycompounding-our-shopping-list.md)
@@ -24675,7 +25567,11 @@
 ## valuations
 
 - 2026-08-10 [How AI's Demand for Compute could Disrupt America](business-strategy/2026-08-10-aisupremacy-ai-demand-compute-disrupt-america.md)
+- 2026-05-29 [Clouded Judgement 5.29.26 - The Second Life of a GPU](business-strategy/2026-05-29-cloudedjudgement-second-life-of-a-gpu.md)
 - 2026-05-19 [Sell Less](business-strategy/2026-05-19-foundingjourney-sell-less.md)
+- 2026-05-15 [Clouded Judgement 5.14.26 - The Real App Store Opportunity](business-strategy/2026-05-15-cloudedjudgement-real-app-store-opportunity.md)
+- 2026-05-13 [Why Startup Valuations No Longer Make Sense | Eric Hippeau](business-strategy/2026-05-13-neweconomies-eric-hippeau-startup-valuations.md)
+- 2026-05-01 [Clouded Judgement 5.1.26 - The Death of Per-Seat Pricing?](investing-finance/2026-05-01-cloudedjudgement-death-of-per-seat-pricing.md)
 - 2026-04-10 [Mythos and the mispricing of everything](business-strategy/2026-04-10-exponentialview-mythos-mispricing-of-everything.md)
 - 2026-04-10 [Clouded Judgement 4.10.26 - Long Live the Harness (Wrapper?) !](business-strategy/2026-04-10-cloudedjudgement-long-live-the-harness.md)
 - 2026-03-06 [Clouded Judgement 3.6.26 - Get in the Token Path](business-strategy/2026-03-06-cloudedjudgement-get-in-the-token-path.md)
@@ -24697,6 +25593,7 @@
 
 ## values
 
+- 2026-05-05 [Why Your Uniform Frameworks Compound the Failures They Target](business-strategy/2026-05-05-executiveresilience-uniform-frameworks-compound-failures.md)
 - 2026-04-20 [You Decide What Matters](self-growth/2026-04-20-stoicwisdoms-you-decide-what-matters.md)
 - 2026-03-02 [On Selling Out](self-growth/2026-03-02-stoicwisdoms-on-selling-out.md)
 
@@ -24784,7 +25681,13 @@
 ## venture-capital
 
 - 2026-07-21 [Pushing software engineering limits with "napkin math"](system-design/2026-07-21-pragmaticengineer-napkin-math-engineering-limits.md)
+- 2026-06-02 [America Spins on Westmag](business-strategy/2026-06-02-notboring-america-spins-on-westmag.md)
+- 2026-06-01 [Y Combinator Spring 2026 Batch](business-strategy/2026-06-01-neweconomies-yc-spring-2026-batch.md)
+- 2026-05-29 [May Tech Roundup: AI Micro-Dramas, Layoffs & SpaceX](business-strategy/2026-05-29-neweconomies-may-tech-roundup-micro-dramas-layoffs.md)
 - 2026-05-19 [Tensions mount over AI Consequences on the Future](business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md)
+- 2026-05-13 [Why Startup Valuations No Longer Make Sense | Eric Hippeau](business-strategy/2026-05-13-neweconomies-eric-hippeau-startup-valuations.md)
+- 2026-05-11 [We're at the end of The Creator Economy as we know it](business-strategy/2026-05-11-neweconomies-end-of-creator-economy.md)
+- 2026-05-11 [#197: what's your pension situation?](business-strategy/2026-05-11-handpickedberlin-197-pension-situation.md)
 - 2026-04-30 [AI-First Teams](business-strategy/2026-04-30-foundingjourney-ai-first-teams.md)
 - 2026-04-28 [The New Media Landscape](business-strategy/2026-04-28-neweconomies-new-media-landscape.md)
 - 2026-04-22 [Why A16Z Is Still Betting Big On Crypto](business-strategy/2026-04-22-neweconomies-a16z-still-betting-big-on-crypto.md)
@@ -24899,6 +25802,7 @@
 - 2026-06-12 [Which Open Source Tools Can Help Us with Vibe Coding in Cybersecurity?](security/2026-06-12-secpro-open-source-tools-vibe-coding-security.md)
 - 2026-06-05 [#247: You Built It with AI - Here's Why It Isn’t Secure Yet](security/2026-06-05-secpro-247-built-with-ai-not-secure.md)
 - 2026-06-01 [How I AI: Codex Goals explained & Claude Opus 4.8 review & Building an iPhone app with zero technical skills](llm-usage/2026-06-01-lenny-how-i-ai-codex-goals-opus-48-review.md)
+- 2026-05-23 [The Roundup: What AI Can't See](self-growth/2026-05-23-designbetter-roundup-what-ai-cant-see.md)
 - 2026-05-16 [I faced off the AI prototyping tools, and added the winner to my bundle](engineering-career/2026-05-16-aakashgupta-ai-prototyping-tools-bakeoff-2026.md)
 - 2026-05-12 [love lov(e)able](llm-usage/2026-05-12-stayingahead-lovable-aesthetics-vs-claude-design-variant.md)
 - 2026-05-03 [Why cultivating agency matters more than cultivating skills in the AI era | Max Schoening (Head of Product, Notion)](engineering-career/2026-05-03-lenny-max-schoening-agency-over-skills.md)
@@ -25096,6 +26000,8 @@
 ## vulnerability
 
 - 2026-12-11 [On NemesIIS](security/2026-12-11-secpro-nemesiis-aspnet-code-injection.md)
+- 2026-05-16 [Why We Sabotage The People We Love](relationships/2026-05-16-godtierdating-why-we-sabotage-people-we-love.md)
+- 2026-05-12 [Men Don't Fear Commitment They Fear THIS](relationships/2026-05-12-godtierdating-men-dont-fear-commitment.md)
 - 2026-04-29 [Men Don't Actually Want Sex, Here's What They Really Want](relationships/2026-04-29-godtierdating-men-dont-actually-want-sex.md)
 - 2026-03-04 [The Hard Work of Loving Well](relationships/2026-03-04-nextbigideaclub-hard-work-of-loving-well.md)
 
@@ -25438,6 +26344,9 @@
 
 ## wellbeing
 
+- 2026-05-27 [The Psychiatrist Who Says You're Approaching Mental Health Backwards](self-growth/2026-05-27-nextbigideaclub-psychiatrist-mental-health-backwards.md)
+- 2026-05-12 [I journal everyday and it's the best habit I've had](self-growth/2026-05-12-improvementletter-journal-everyday-best-habit.md)
+- 2026-05-07 [You've Been Pooping All Wrong (And It's Affecting Your Brain)](self-growth/2026-05-07-nextbigideaclub-youve-been-pooping-all-wrong.md)
 - 2026-04-29 [The Mental Health Tricks That Actually Work (From Someone Who's Tried Everything)](self-growth/2026-04-29-nextbigideaclub-mental-health-tricks-that-work.md)
 - 2026-04-19 [the person who makes you stupid](self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md)
 - 2026-04-16 [Pain Isn't Just Physical. Here's the Neuroscience That Proves It.](self-growth/2026-04-16-nextbigideaclub-pain-isnt-just-physical.md)
@@ -25461,6 +26370,10 @@
 
 - 2022-05-17 [ES.next News: Community Group for non-browser JS platforms; universal JavaScript; JavaScript containers; Jest joins OpenJS Foundation; esbuild](nodejs/2022-05-17-esnext-news-wintercg-universal-js-jest.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
+
+## work-design
+
+- 2026-06-02 [Why Working Harder Is Making You Less Effective](self-growth/2026-06-02-nextbigideaclub-working-harder-less-effective.md)
 
 ## work-life-balance
 
@@ -25524,6 +26437,7 @@
 
 ## workplace
 
+- 2026-05-05 [The Workforce Is Aging. Here's Why That's Good News.](self-growth/2026-05-05-nextbigideaclub-workforce-is-aging-good-news.md)
 - 2026-04-04 [How to earn respect as a man (and why you're not getting any)](self-growth/2026-04-04-improvementletter-how-to-earn-respect.md)
 - 2026-03-26 [#4: what if you date your manager?](engineering-career/2026-03-26-handpickedberlin-careers-4-date-your-manager.md)
 
@@ -25546,6 +26460,7 @@
 - 2026-08-26 [Visions of AI: the advent of world models](business-strategy/2026-08-26-aisupremacy-visions-of-ai-world-models.md)
 - 2026-07-21 [Inside Roblox's Bet on World Models](ai-engineering/2026-07-21-bytebytego-inside-roblox-bet-world-models.md)
 - 2026-06-28 [The Sequence Radar #885: Last Week in AI: Models, Games, and the Future of Evaluation](ai-engineering/2026-06-28-thesequence-radar-885-models-games-evaluation.md)
+- 2026-05-08 [Weekly Dose of Optimism #192](business-strategy/2026-05-08-notboring-weekly-dose-of-optimism-192.md)
 - 2026-04-15 [What if World Models and Quantum Computing complemented LLMs?](ml-fundamentals/2026-04-15-aisupremacy-world-models-quantum-computing-llms.md)
 - 2026-04-14 [The Sequence Knowledge #842: Everything You Need to Know About World Models](ml-fundamentals/2026-04-14-thesequence-knowledge-842-world-models-summary.md)
 - 2026-03-19 [World Models: Computing the Uncomputable](ml-fundamentals/2026-03-19-notboring-world-models-computing-uncomputable.md)
@@ -25577,7 +26492,10 @@
 - 2026-07-25 [Clear Writing Is Becoming a Superpower in the AI Era](engineering-career/2026-07-25-gregorojstersek-clear-writing-superpower-ai-era.md)
 - 2026-07-23 [Inside PM at Stripe: What Comes After "Become a Builder"?](engineering-career/2026-07-23-lenny-inside-pm-stripe-after-become-builder.md)
 - 2026-07-22 [Use My /No-AI-Slop Skill to Remove 20+ Patterns of AI Slop From Your Writing](llm-usage/2026-07-22-peteryang-no-ai-slop-skill-writing.md)
+- 2026-06-02 [The independent writer's advantage in the age of AI](business-strategy/2026-06-02-onsubstack-independent-writers-advantage-ai.md)
 - 2026-05-28 [not x but y](llm-usage/2026-05-28-stayingahead-spot-fix-ai-writing-tells.md)
+- 2026-05-26 [Anne Lamott's Guide to Writing Like a Human Being](self-growth/2026-05-26-nextbigideaclub-anne-lamott-writing-like-human.md)
+- 2026-05-15 [#10: how do you sell an idea?](engineering-career/2026-05-15-handpickedberlin-how-do-you-sell-an-idea.md)
 - 2026-05-11 [Blank pages, decisions, and weekly readings! 💡](engineering-career/2026-05-11-refactoring-blank-pages-decisions-weekly-readings.md)
 - 2026-04-06 ["Why" context, functional teams, and weekly readings](engineering-career/2026-04-06-refactoring-why-context-functional-teams-readings.md)
 - 2026-03-13 [The lantern and the flame](llm-usage/2026-03-13-exponentialview-the-lantern-and-the-flame.md)
