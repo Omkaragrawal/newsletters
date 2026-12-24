@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-487 notes, newest first.
+491 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -384,6 +384,7 @@
 | 2026-03-15 | [Inside Ramp, the $32B Company Where AI Agents Run Everything | Geoff Charles](../llm-usage/2026-03-15-peteryang-inside-ramp-ai-agents-geoff-charles.md) | Peter Yang (Behind the Craft) | `claude-code` `agent-skills` `ai-adoption` `ai-native-teams` `product-management` |
 | 2026-03-13 | [my d2c photshoot](../llm-usage/2026-03-13-stayingahead-flora-ai-brand-video-workflow.md) | Staying Ahead | `ai-tools` `image-generation` `ai-workflow` `prompting` |
 | 2026-03-13 | [When AI Writes the Code… Who Takes Responsibility? | DEV Digest](../llm-usage/2026-03-13-devto-dev-ai-writes-code-responsibility.md) | DEV Community | `digest` `ai-assisted-coding` `claude-code` `structured-output` `accountability` |
+| 2026-03-13 | [The lantern and the flame](../llm-usage/2026-03-13-exponentialview-the-lantern-and-the-flame.md) | Exponential View | `ai-workflow` `critical-thinking` `writing` `claude-skills` |
 | 2026-03-13 | [OpenCode, Amazon's vibe-coding woes, and Nvidia's Nemoclaw](../llm-usage/2026-03-13-thenewstack-weekly-511-opencode-amazon-nemoclaw.md) | The New Stack | `digest` `coding-agents` `ai-code-review` `agent-skills` `mcp` `vibe-coding` |
 | 2026-03-13 | [Nano Banana 2: Ultimate Guide](../llm-usage/2026-03-13-aibyaakash-nano-banana-2-ultimate-guide.md) | AI by Aakash | `image-generation` `prompting` `ai-news` `ai-pm` `gemini` |
 | 2026-03-12 | [This CPO Uses Claude Code to Run his Entire Work Life | Dave Killeen, Field CPO @ Pendo](../llm-usage/2026-03-12-aakashgupta-cpo-claude-code-work-life-os.md) | Product Growth (Aakash Gupta) | `claude-code` `mcp` `agent-skills` `hooks` `personal-os` `claude-md` |
@@ -411,6 +412,7 @@
 | 2026-02-27 | [Happening Now: DEV Weekend Challenge!! Submissions due March 2 at 7:59am UTC. | DEV Digest](../llm-usage/2026-02-27-devto-dev-digest-modern-js-ai-dependent-coders.md) | DEV Community Digest | `dev-digest` `ai-assisted-coding` `deskilling` `javascript` `developer-wellbeing` |
 | 2026-02-26 | [[PDF] Vibe Code a Video](../llm-usage/2026-02-26-stayingahead-vibe-code-a-video-replit-animation.md) | Staying Ahead | `ai-tools` `prompting` `video-generation` `replit` `code-generation` |
 | 2026-02-26 | [Cut OpenClaw Bill by 50%](../llm-usage/2026-02-26-avichawla-cut-openclaw-bill-50.md) | Daily Dose of Data Science | `llm-routing` `ai-cost` `agent-gateway` `cost-optimization` `openclaw` |
+| 2026-02-25 | [Where the human ends and AI begins](../llm-usage/2026-02-25-exponentialview-where-human-ends-ai-begins.md) | Exponential View | `ai-adoption` `deskilling` `prompting` `ai-agents` |
 | 2026-02-25 | [My AI Coding Workflow](../llm-usage/2026-02-25-refactoring-my-ai-coding-workflow.md) | Refactoring | `ai-coding-agents` `claude-code` `code-quality` `code-health` `agent-orchestration` `ai-cost` |
 | 2026-02-25 | [Mitchell Hashimoto's new way of writing code](../llm-usage/2026-02-25-pragmaticengineer-mitchell-hashimoto-new-way-writing-code.md) | The Pragmatic Engineer | `ai-coding-agents` `open-source` `career-growth` `hiring` `git` `devops` |
 | 2026-02-24 | [[PROMPT] gemini vs sonnet](../llm-usage/2026-02-24-stayingahead-gemini-vs-sonnet-prompts.md) | Staying Ahead | `model-selection` `gemini` `claude` `prompting` `ai-tools` |
@@ -419,6 +421,7 @@
 | 2026-02-23 | [stop paying for opus](../llm-usage/2026-02-23-stayingahead-stop-paying-for-opus.md) | Staying Ahead | `model-selection` `claude` `benchmarks` `ai-coding` `cost` |
 | 2026-02-23 | [How Notion's design team uses Claude Code to design](../llm-usage/2026-02-23-lenny-how-i-ai-notion-design-claude-code.md) | Lenny's Newsletter (How I AI) | `claude-code` `ai-prototyping` `agent-skills` `slash-commands` `design-engineering` |
 | 2026-02-22 | [Full Tutorial: Use OpenClaw to Build a Business That Runs Itself | Nat Eliason](../llm-usage/2026-02-22-peteryang-openclaw-business-runs-itself.md) | Behind the Craft (Peter Yang) | `openclaw` `agent-memory` `ai-agents` `prompt-injection` `automation` |
+| 2026-02-21 | [You already have an AI agent.](../llm-usage/2026-02-21-exponentialview-you-already-have-an-ai-agent.md) | Exponential View | `personal-agents` `openclaw` `agent-memory` `automation` `ai-workflows` |
 | 2026-02-20 | [Why AI coding agents failed (at first)](../llm-usage/2026-02-20-thenewstack-508-why-ai-coding-agents-failed.md) | The New Stack | `coding-agents` `context-engineering` `knowledge-management` `vibe-coding` `developer-tools` |
 | 2026-02-20 | [Entering the trillion-agent economy](../llm-usage/2026-02-20-exponentialview-entering-trillion-agent-economy.md) | Exponential View | `personal-agents` `openclaw` `agent-economy` `ai-writing` `prompt-injection` |
 | 2026-02-19 | [Head of Claude Code: What happens after coding is solved | Boris Cherny](../llm-usage/2026-02-19-lenny-head-of-claude-code-boris-cherny.md) | Lenny's Newsletter | `claude-code` `coding-agents` `ai-prototyping` `career` |
@@ -430,6 +433,7 @@
 | 2026-02-16 | [This week on How I AI: Opus vs. Codex showdown, and AI for accessibility](../llm-usage/2026-02-16-lenny-how-i-ai-opus-vs-codex-accessibility.md) | Lenny's Newsletter (How I AI) | `coding-agents` `claude-code` `codex` `code-review` `accessibility` |
 | 2026-02-15 | [How I Use AI to Code](../llm-usage/2026-02-15-thesweekly-how-i-use-ai-to-code.md) | The Software Engineer Weekly | `ai-coding` `claude-code` `testing` `code-review` `developer-workflow` |
 | 2026-02-15 | [Full Tutorial: The Most Underrated AI Agent for Coding and Product Work | Eno Reyes (Factory)](../llm-usage/2026-02-15-peteryang-factory-droid-eno-reyes.md) | Peter Yang (Behind the Craft) | `coding-agents` `agent-skills` `prd` `spec-driven-development` `mcp` |
+| 2026-02-14 | [Magnitudes of intelligence](../llm-usage/2026-02-14-exponentialview-magnitudes-of-intelligence.md) | Exponential View | `ai-workflows` `ai-productivity` `ai-agents` `claude-code` |
 | 2026-02-14 | [Cut OpenClaw Costs by 95%](../llm-usage/2026-02-14-avichawla-cut-openclaw-costs-95.md) | Daily Dose of Data Science | `agent-costs` `open-weights` `context-engineering` `telegram` `llm-cost` |
 | 2026-02-13 | [Engineering Is No Longer a Craft](../llm-usage/2026-02-13-thenewstack-weekly-507-engineering-no-longer-craft.md) | The New Stack | `digest` `coding-agents` `spec-driven-development` `developer-tools` `kubernetes` |
 | 2026-02-12 | [Run Language Models on Your Computer with LM-Studio](../llm-usage/2026-02-12-aisupremacy-run-language-models-lm-studio.md) | AI Supremacy | `local-llms` `quantization` `gguf` `reasoning-models` `open-weight-models` |

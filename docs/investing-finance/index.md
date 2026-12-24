@@ -1,6 +1,6 @@
 # Investing, markets & fintech
 
-37 notes, newest first.
+51 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -8,14 +8,28 @@
 | 2026-07-31 | [The Genius of Leopold Aschenbrenner](../investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md) | AI Supremacy | `hedge-funds` `leverage` `ai-bubble` `semiconductors` `concentration-risk` |
 | 2026-07-02 | [How Big Banks (and their Friends) Fund the Climate Crisis](../investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md) | Artificial Intelligence Made Simple | `climate` `banking` `lobbying` `greenwashing` `incentives` |
 | 2026-06-11 | [How Elon Musk Found is about to Steal from Your 401(k)](../investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md) | Artificial Intelligence Made Simple | `ipo` `index-funds` `passive-investing` `governance` `spacex` |
+| 2026-03-15 | [Adding to the Portfolio](../investing-finance/2026-03-15-qualitycompounding-adding-to-the-portfolio.md) | Compounding Quality | `quality-investing` `compounding` `long-term-investing` `free-cash-flow` `portfolio` |
 | 2026-03-12 | [Challenging Times](../investing-finance/2026-03-12-qualitycompounding-challenging-times.md) | Compounding Quality | `quality-investing` `compounding` `valuation` `free-cash-flow` `portfolio` |
+| 2026-03-10 | [4 Stocks You Should Look Into](../investing-finance/2026-03-10-qualitycompounding-4-stocks-you-should-look-into.md) | Compounding Quality | `quality-investing` `economic-moats` `stock-pitch` `diversification` |
 | 2026-03-08 | [Portfolio Update March 2026](../investing-finance/2026-03-08-qualitycompounding-portfolio-update-march-2026.md) | Compounding Quality | `portfolio` `quality-investing` `valuation` `markets` |
 | 2026-03-08 | [Bilt Users Revolt Over Rocky Transition](../investing-finance/2026-03-08-fintechbusinessweekly-bilt-users-revolt-rocky-transition.md) | Fintech Business Weekly | `fintech` `banking` `credit-cards` `banking-as-a-service` `regulation` |
+| 2026-03-05 | [8 Stocks Quality Investors Are Buying](../investing-finance/2026-03-05-qualitycompounding-8-stocks-quality-investors-buying.md) | Compounding Quality | `quality-investing` `stock-picks` `moats` `stock-analysis` |
 | 2026-03-04 | [Fintech Recap: Cash App Plans To Sell Proprietary Credit Scores To Others](../investing-finance/2026-03-04-fintechbusinessweekly-fintech-recap-cash-app-credit-scores.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `credit` `crypto` `regulation` `podcast` |
 | 2026-03-03 | [Citadel's 2026 Global Intelligence Crisis Response to Citrini Research](../investing-finance/2026-03-03-aisupremacy-citadel-2026-global-intelligence-crisis.md) | AI Supremacy | `macroeconomics` `ai-impact` `labor-market` `ai-adoption` |
+| 2026-03-01 | [What It Means To Be A Bank Is Rapidly Changing](../investing-finance/2026-03-01-fintechbusinessweekly-what-it-means-to-be-a-bank.md) | Fintech Business Weekly | `banking` `fintech` `bank-charters` `stablecoins` `regulation` |
+| 2026-03-01 | [Best Buys March 2026](../investing-finance/2026-03-01-qualitycompounding-best-buys-march-2026.md) | Compounding Quality | `stock-picks` `quality-investing` `moats` `valuation` `payments` |
+| 2026-02-26 | [Should you invest in Tesla today?](../investing-finance/2026-02-26-qualitycompounding-should-you-invest-in-tesla.md) | Compounding Quality | `quality-investing` `stock-analysis` `valuation` `ev-market` |
 | 2026-02-24 | [The Power Of Incentives](../investing-finance/2026-02-24-qualitycompounding-the-power-of-incentives.md) | Compounding Quality | `quality-investing` `incentives` `management` `stocks` |
+| 2026-02-22 | [Buying 2 Stocks](../investing-finance/2026-02-22-qualitycompounding-buying-2-stocks.md) | Compounding Quality | `personal-finance` `dollar-cost-averaging` `long-term-investing` `free-cash-flow` |
+| 2026-02-22 | [After Missed Payments, Evolve Creditors Look To Dump Distressed Debt](../investing-finance/2026-02-22-fintechbusinessweekly-evolve-creditors-distressed-debt.md) | Fintech Business Weekly | `fintech` `banking-as-a-service` `banking` `stablecoins` `compliance` |
 | 2026-02-20 | [Wolters Kluwer: Oversold?](../investing-finance/2026-02-20-qualitycompounding-wolters-kluwer-oversold.md) | Compounding Quality | `stock-analysis` `dividends` `moats` `valuation` |
+| 2026-02-19 | [ETF Portfolio Update: February 2026](../investing-finance/2026-02-19-qualitycompounding-etf-portfolio-update-february-2026.md) | Compounding Quality | `etfs` `small-caps` `quality-investing` `free-cash-flow` |
+| 2026-02-17 | [Why you should invest in boring companies](../investing-finance/2026-02-17-qualitycompounding-why-invest-in-boring-companies.md) | Compounding Quality | `quality-investing` `stock-picks` `books` `compounding` |
+| 2026-02-15 | [Portfolio Update: Buying more?](../investing-finance/2026-02-15-qualitycompounding-portfolio-update-buying-more.md) | Compounding Quality | `quality-investing` `portfolio` `valuations` `ai-disruption` `saas` |
+| 2026-02-15 | [Partner Banking League Tables & Analysis: 2025](../investing-finance/2026-02-15-fintechbusinessweekly-partner-banking-league-tables-2025.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `banking-as-a-service` `stablecoins` `neobanks` `m-and-a` `regulation` |
+| 2026-02-13 | [Clouded Judgement 2.13.26 - Build vs Buy](../investing-finance/2026-02-13-cloudedjudgement-build-vs-buy.md) | Clouded Judgement | `saas` `ai-disruption` `ai-economics` `unit-economics` |
 | 2026-02-12 | [The 30-Year Buying Opportunity](../investing-finance/2026-02-12-qualitycompounding-30-year-buying-opportunity.md) | Compounding Quality | `quality-investing` `valuations` `markets` `personal-finance` |
+| 2026-02-10 | [Who is Peter Lynch?](../investing-finance/2026-02-10-qualitycompounding-who-is-peter-lynch.md) | Compounding Quality | `investor-profiles` `quality-investing` `valuation` `long-term-investing` |
 | 2026-02-08 | [The IMF’s Kristalina Georgieva on the AI ‘Tsunami’ Hitting Jobs](../investing-finance/2026-02-08-timeleadershipbrief-imf-georgieva-ai-tsunami-jobs.md) | TIME Leadership Brief | `macroeconomics` `ai-jobs` `labor-market` `geopolitics` `china` |
 | 2026-02-08 | [Best Buys February 2026](../investing-finance/2026-02-08-qualitycompounding-best-buys-february-2026.md) | Compounding Quality | `quality-investing` `saas` `valuations` `buybacks` `markets` |
 | 2026-02-08 | ["No KYC" Crypto Cards Tap Corporate Issuing Loopholes](../investing-finance/2026-02-08-fintechbusinessweekly-no-kyc-crypto-cards-corporate-loopholes.md) | Fintech Business Weekly | `fintech` `kyc-aml` `compliance` `crypto` `banking` |

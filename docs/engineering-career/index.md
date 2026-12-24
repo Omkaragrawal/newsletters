@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-456 notes, newest first.
+460 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -361,6 +361,7 @@
 | 2026-03-15 | [Be Selective About Opinions](../engineering-career/2026-03-15-kevinnaughton-be-selective-about-opinions.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `career` `career-growth` `decision-making` |
 | 2026-03-14 | [There's a New PM Skill. It's Called Taste at Speed](../engineering-career/2026-03-14-aakashgupta-taste-at-speed-pm-skill.md) | Product Growth (Aakash Gupta) | `ai-prototyping` `ai-pm` `claude-code` `ai-native-teams` `code-review` |
 | 2026-03-12 | [Inside OpenAI: How They Hire, Onboard, Promote, and Build Elite Engineering Teams](../engineering-career/2026-03-12-gregorojstersek-inside-openai-hire-onboard-promote.md) | Engineering Leadership | `hiring` `interviews` `performance-reviews` `promotions` `engineering-culture` |
+| 2026-03-11 | [What Excellent Growth Teams See That Others Miss](../engineering-career/2026-03-11-lookingglass-what-excellent-growth-teams-see.md) | The Looking Glass (Julie Zhuo) | `product-growth` `experimentation` `retention` `product-management` `hiring` |
 | 2026-03-11 | [The State of Product Development 2026](../engineering-career/2026-03-11-refactoring-state-of-product-development-2026.md) | Refactoring | `developer-survey` `requirements` `context-engineering` `ai-adoption` `knowledge-sharing` |
 | 2026-03-10 | [Top 7 posts, feature updates, community wins, and more!](../engineering-career/2026-03-10-devto-dev-newsletter-agent-sessions-top-7.md) | DEV Community | `community-digest` `ai-coding-agents` `debugging` `open-source` `career` |
 | 2026-03-10 | [How to Build Product Strategy in the Age of AI: Step-by-Step with Claude Code](../engineering-career/2026-03-10-aakashgupta-ai-product-strategy-claude-code.md) | Product Growth (Aakash Gupta) | `product-strategy` `ai-pm` `claude-code` `ai-prototyping` |
@@ -377,6 +378,7 @@
 | 2026-03-04 | [Three Job Searches, Three AI Roles: What Actually Worked](../engineering-career/2026-03-04-lenny-three-job-searches-three-ai-roles.md) | Lenny's Newsletter (The Skip with Nikhyl Singhal) | `job-search` `interviews` `career-growth` `high-agency` `ai-product` |
 | 2026-03-04 | [The Hardest Part of Being a Developer Isn't Coding. It's Disappearing Quietly. | DEV Digest](../engineering-career/2026-03-04-devto-dev-digest-disappearing-quietly.md) | DEV Community Digest | `dev-digest` `career-growth` `developer-wellbeing` `ai-cost` `devops` |
 | 2026-03-03 | [How to debug a team that isn't working: the Waterline Model](../engineering-career/2026-03-03-lenny-debug-team-waterline-model.md) | Lenny's Newsletter | `engineering-management` `leadership` `team-culture` `org-design` `decision-making` |
+| 2026-03-02 | [Why Hand-Typing Code Will End Your Career in 2026](../engineering-career/2026-03-02-neweconomies-dan-shipper-hand-typing-code.md) | New Economies | `vibe-coding` `ai-native` `small-teams` `distribution` `podcast` |
 | 2026-03-02 | [Stability is a Trap](../engineering-career/2026-03-02-kevinnaughton-stability-is-a-trap.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `career` `career-growth` `entrepreneurship` `big-tech` |
 | 2026-03-02 | [Sharing your culture, finding your allies, and reliable code quality](../engineering-career/2026-03-02-refactoring-sharing-culture-allies-code-quality.md) | Refactoring | `engineering-culture` `tech-debt` `code-quality` `hiring` `influence` |
 | 2026-03-01 | [The Evolution of Software Engineering Productivity](../engineering-career/2026-03-01-gregorojstersek-evolution-software-engineering-productivity.md) | Engineering Leadership | `developer-productivity` `ai-coding` `career-growth` `code-review` `engineering-leadership` |
@@ -399,9 +401,11 @@
 | 2026-02-19 | [How to Build AI-Native Engineering Teams](../engineering-career/2026-02-19-gregorojstersek-how-to-build-ai-native-engineering-teams.md) | Engineering Leadership (Gregor Ojstersek) | `ai-native-teams` `engineering-leadership` `team-structure` `codex` `ownership` |
 | 2026-02-18 | [The Era of the Software Factory](../engineering-career/2026-02-18-refactoring-era-of-the-software-factory.md) | Refactoring | `ci-cd` `ai-adoption` `developer-productivity` `feedback-loops` `engineering-leadership` |
 | 2026-02-18 | [Earn *And* Learn](../engineering-career/2026-02-18-tidyfirst-earn-and-learn.md) | Software Design: Tidy First? (Kent Beck) | `spec-driven-development` `tidy-first` `ai-assisted-coding` `software-design` `technical-debt` |
+| 2026-02-17 | [The Data Job isn't Dying Because the Trust Problem is Exploding](../engineering-career/2026-02-17-lookingglass-data-job-isnt-dying-trust-problem.md) | The Looking Glass (Julie Zhuo) | `data-teams` `ai-and-jobs` `analytics` `decision-making` |
 | 2026-02-16 | [One Month at a Startup: What Stayed With Me After I Left | DEV Digest](../engineering-career/2026-02-16-devto-dev-digest-one-month-at-startup.md) | DEV Community Digest | `dev-digest` `career-growth` `git` `developer-survey` `learning` |
 | 2026-02-16 | [Learning Tracks: Become an Engineering Multiplier](../engineering-career/2026-02-16-gregorojstersek-become-engineering-multiplier.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `career-growth` `force-multiplier` `communication` `ai-era` |
 | 2026-02-16 | [AI teams, adoption, and public reading](../engineering-career/2026-02-16-refactoring-ai-teams-adoption-public-reading.md) | Refactoring | `ai-adoption` `engineering-leadership` `ai-teams` `learning-habits` `team-structure` |
+| 2026-02-14 | [How to build product-led growth in 2026 (the complete 7-layer playbook)](../engineering-career/2026-02-14-aakashgupta-product-led-growth-2026-playbook.md) | Product Growth (Aakash Gupta) | `growth` `product-management` `go-to-market` `product-strategy` `saas` |
 | 2026-02-13 | [How to Do AI-Powered Discovery (Step-by-Step with Live Demo) | Caitlin Sullivan](../engineering-career/2026-02-13-aakashgupta-ai-powered-discovery-caitlin-sullivan.md) | Product Growth (Aakash Gupta) | `product-management` `ai-pm` `prompt-engineering` `claude-code` `ai-workflows` |
 | 2026-02-12 | [The Tension Between Technical and Less-Technical People Because of AI](../engineering-career/2026-02-12-gregorojstersek-tension-technical-less-technical-ai.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `ai-adoption` `estimation` `communication` `product-management` |
 | 2026-02-12 | [Nate Koechley and Matthew Darby: YouTube's UX Director and Director of PM on redesigning one of the world's most-used apps](../engineering-career/2026-02-12-designbetter-youtube-redesign-koechley-darby.md) | Design Better | `product-management` `design` `metrics` `recommendation-systems` |

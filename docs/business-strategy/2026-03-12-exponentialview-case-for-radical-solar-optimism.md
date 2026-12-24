@@ -21,6 +21,11 @@ Azeem Azhar argues that energy now sits on two opposite curves: oil follows a de
 - Solar is about 9.5% of global electricity, up from 1% a decade ago; Chinese manufacturing capacity (1,045 GW) is almost double 2024 production (587 GW), which keeps prices falling.
 - The useful mental model for any manufactured technology on a learning curve: ask which new use becomes viable at the next price point, not how big today's market is.
 
+## Links
+
+- [Data to start your week (9 March 2026)](https://www.exponentialview.co/p/data-to-start-your-week-26-03-09) — Exponential View's data round-up, where the Hormuz closure is sized at about 20 million barrels a day, roughly the next five largest oil shocks combined.
+- [Why technological laws still rule](https://www.exponentialview.co/p/why-technological-laws-still-rule) — Argues that Moore's Law, Wright's Law and similar "laws" are empirical patterns, not physics, yet hold for decades because they come from the economics of learning, scale and competition.
+
 ## Worth exploring next
 
 - Wright's Law versus Moore's Law, and how to fit a learning-rate curve to cost data.
