@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-38 notes, newest first.
+43 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -42,3 +42,8 @@
 | 2026-09-24 | [Spotify Doubled Its Engineering Output. The Bottleneck Just Moved.](../devops-observability/2026-09-24-bytesizeddesign-spotify-doubled-output-bottleneck-moved.md) | Byte-Sized Design | `ai-coding` `delivery-pipeline` `incidents` `capacity-planning` `queues` |
 | 2026-09-23 | [Week 9: Observability & Monitoring (Days 41–45)](../devops-observability/2026-09-23-javatsc-week-9-observable-task-scheduler.md) | Hands-on System Design with Java Spring Boot | `observability` `metrics-cardinality` `prometheus` `structured-logging` `job-scheduling` |
 | 2026-09-23 | [20 Essential Git Commands for Software Engineers: From Rookie to Pro](../devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md) | Pragmatic Engineers | `git` `version-control` `developer-tools` |
+| 2026-01-16 | [Week in Review: BASH, Sigment, and 2026 AI Trends](../devops-observability/2026-01-16-thenewstack-weekly-503-bash-sigment-ai-trends.md) | The New Stack | `ai-agents` `kubernetes` `api-design` `code-review` `weekly-digest` |
+| 2026-01-15 | [How Git Works Internally](../devops-observability/2026-01-15-algomaster-how-git-works-internally.md) | AlgoMaster (Ashish Pratap Singh) | `git` `version-control` `data-structures` `compression` |
+| 2026-01-13 | [The software practices teams didn't abandon in 2025 (and why they still matter)](../devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md) | GitHub (Branching Out, LinkedIn) | `mcp` `github-copilot` `open-source` `documentation` `developer-workflow` |
+| 2026-01-09 | [Week in Review: New Year, New Editor, New Stack](../devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md) | The New Stack | `digest` `platform-engineering` `incident-management` `postgres` `webassembly` `agent-observability` |
+| 2026-01-06 | [Top 10 DevSecOps Tools Dominating 2026: Secure Your Pipeline Like a Pro | DEV Digest](../devops-observability/2026-01-06-devto-dev-digest-top-10-devsecops-tools.md) | DEV Community | `devsecops` `ci-cd-security` `containers` `podman` `web-frameworks` `digest` |

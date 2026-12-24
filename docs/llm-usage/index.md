@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-124 notes, newest first.
+134 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,3 +128,13 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-01-16 | [meta manus details](../llm-usage/2026-01-16-stayingahead-meta-manus-details.md) | Staying Ahead (Vaibhav Sisinty) | `ai-agents` `computer-use` `ai-news` `ai-workflow` |
+| 2026-01-16 | [Your Guide to Claude Cowork: AI Update #10](../llm-usage/2026-01-16-aakashgupta-guide-claude-cowork-ai-update-10.md) | Product Growth (Aakash Gupta) | `claude-code` `ai-agents` `computer-use` `ai-news` `ai-workflow` |
+| 2026-01-14 | [Claude Skills, Clearly Explained in 15 Minutes](../llm-usage/2026-01-14-peteryang-claude-skills-clearly-explained.md) | Peter Yang (Behind the Craft) | `agent-skills` `claude-code` `prompting` `technical-writing` |
+| 2026-01-13 | [8 months of Claude Code Lessons in 80 minutes, with Carl Vellotti](../llm-usage/2026-01-13-aakashgupta-claude-code-lessons-carl-vellotti.md) | Product Growth (Aakash Gupta) | `claude-code` `mcp` `agent-skills` `workflows` `agents` |
+| 2026-01-12 | [This week on How I AI: The power user's guide to Codex](../llm-usage/2026-01-12-lenny-how-i-ai-power-users-guide-codex.md) | Lenny's Newsletter (How I AI) | `codex` `coding-agents` `git-worktrees` `ai-code-review` `context-engineering` |
+| 2026-01-09 | [Claude Code v2.1 is insane: AI Update #9](../llm-usage/2026-01-09-aakashgupta-claude-code-v21-ai-update-9.md) | Product Growth (Aakash Gupta) | `claude-code` `agent-skills` `subagents` `browser-automation` `ai-news` |
+| 2026-01-08 | [Vibe coding a mobile app with Claude Opus 4.5](../llm-usage/2026-01-08-aisupremacy-vibe-coding-mobile-app-opus-45.md) | AI Supremacy | `vibe-coding` `claude-code` `react-native` `plan-mode` `coding-agents` |
+| 2026-01-06 | [CODE Magazine: Connections newsletter - Real World AI Dev Early Bird Price Ends Jan 15](../llm-usage/2026-01-06-codemag-connections-agentic-rag-mcp-tokens.md) | CODE Magazine | `mcp` `context-engineering` `prompt-engineering` `coding-agents` `instruction-files` |
+| 2026-01-05 | [This week on How I AI: Zapier's CEO shares his personal AI stack](../llm-usage/2026-01-05-lenny-how-i-ai-zapier-ceo-ai-stack.md) | Lenny's Newsletter (How I AI) | `ai-adoption` `ai-agents` `hiring` `engineering-leadership` `ai-workflows` |
+| 2026-01-02 | [[GUIDE] ai research tools](../llm-usage/2026-01-02-stayingahead-guide-ai-research-tools.md) | Staying Ahead | `citations` `hallucination` `retrieval` `ai-research` `productivity` |

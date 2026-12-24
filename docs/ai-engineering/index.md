@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-315 notes, newest first.
+346 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,3 +319,34 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-01-18 | [The Sequence Radar #791: The Eastern Surge & The Silicon Valley Shuffle](../ai-engineering/2026-01-18-thesequence-radar-791-eastern-surge-engram.md) | TheSequence | `ai-news` `deepseek` `mixture-of-experts` `research-papers` `model-releases` `embeddings` |
+| 2026-01-17 | [lead enrichment 101](../ai-engineering/2026-01-17-stayingahead-lead-enrichment-n8n-ai-routing.md) | Staying Ahead | `n8n` `automation` `llm-enrichment` `human-in-the-loop` `error-handling` `webhooks` |
+| 2026-01-17 | [EP198: Best Resources to Learn AI in 2026](../ai-engineering/2026-01-17-bytebytego-ep198-resources-learn-ai-storage.md) | ByteByteGo | `learning` `prompt-engineering` `storage` `object-storage` `cloud` |
+| 2026-01-17 | [Cowork, Personal Intelligence, Ads in ChatGPT and the Great Beyond](../ai-engineering/2026-01-17-aisupremacy-cowork-personal-intelligence-claude-code.md) | AI Supremacy | `ai-news` `claude-code` `coding-agents` `personal-agents` `ai-product` |
+| 2026-01-16 | [Why I picked Legal AI, How to Build AI Features with Differentiation, and More](../ai-engineering/2026-01-16-aimadesimple-legal-ai-build-ai-features-differentiation.md) | Artificial Intelligence Made Simple | `ai-product` `llm-cost` `decision-making` `learning` |
+| 2026-01-15 | [How to Do AI Evals Step-by-Step with Real Production Data | Tutorial by Hamel Husain and Shreya Shankar](../ai-engineering/2026-01-15-aakashgupta-ai-evals-step-by-step-production-data.md) | Product Growth (Aakash Gupta) | `ai-evals` `error-analysis` `llm-as-judge` `observability` `ai-product` |
+| 2026-01-15 | [AI Trends: 2025 Lookback and 2026 Outlook](../ai-engineering/2026-01-15-aisupremacy-ai-trends-2025-lookback-2026-outlook.md) | AI Supremacy | `ai-adoption` `ai-agents` `ai-infrastructure` `data-centers` `benchmarks` |
+| 2026-01-15 | [6 Components of Context Engineering](../ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md) | Daily Dose of Data Science | `context-engineering` `rag` `agent-memory` `mcp` `prompting` `retrieval` |
+| 2026-01-14 | [a16z Founder on How to unlock extra capacity for hardware development](../ai-engineering/2026-01-14-aimadesimple-hardware-knowledge-dependency-graph.md) | Artificial Intelligence Made Simple | `knowledge-management` `dependency-graphs` `hardware` `ai-product` `ai-adoption` |
+| 2026-01-13 | [How Lyft Built an ML Platform That Serves Millions of Predictions Per Second](../ai-engineering/2026-01-13-bytebytego-lyft-ml-platform-millions-predictions.md) | ByteByteGo | `ml-platform` `model-serving` `microservices` `platform-engineering` `case-study` |
+| 2026-01-13 | [Comparing the Top Open-source OCR Solutions](../ai-engineering/2026-01-13-avichawla-comparing-open-source-ocr.md) | Daily Dose of Data Science | `ocr` `document-parsing` `open-source` `benchmarks` |
+| 2026-01-12 | [A Guide to LLM Evals](../ai-engineering/2026-01-12-bytebytego-guide-to-llm-evals.md) | ByteByteGo | `evals` `llm-as-judge` `ai-testing` `benchmarks` |
+| 2026-01-11 | [What OpenAI and Google engineers learned deploying 50+ AI products in production](../ai-engineering/2026-01-11-lenny-why-ai-products-fail-50-deployments.md) | Lenny's Newsletter | `ai-product` `evals` `agents` `human-in-the-loop` `ai-adoption` |
+| 2026-01-11 | [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](../ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md) | TheSequence | `ai-news` `gpu` `long-context` `agent-evals` `reinforcement-learning` `ai-research` |
+| 2026-01-10 | [Build Unified API Endpoints for Agents](../ai-engineering/2026-01-10-avichawla-unified-api-endpoints-agents.md) | Daily Dose of Data Science | `agents` `agent-infrastructure` `api-design` `sse` `langgraph` `crewai` |
+| 2026-01-09 | [Join the Algolia Agent Studio Challenge: $3,000 in Prizes! | DEV Digest](../ai-engineering/2026-01-09-devto-dev-digest-optimizing-json-agent-frameworks.md) | DEV Community | `digest` `token-optimization` `json` `crewai` `langgraph` `python` |
+| 2026-01-09 | [Context Engineering for MCP Servers](../ai-engineering/2026-01-09-avichawla-context-engineering-mcp-servers.md) | Daily Dose of Data Science | `mcp` `context-engineering` `token-optimization` `tool-calling` `web-scraping` |
+| 2026-01-08 | [The Sequence Opinion #786: The Great Absorption: When System Code Becomes Model Weights](../ai-engineering/2026-01-08-thesequence-opinion-786-great-absorption.md) | TheSequence | `agent-harness` `agent-design` `bitter-lesson` `frontier-models` |
+| 2026-01-07 | [Define Criticality Levels for Agents' Instructions](../ai-engineering/2026-01-07-avichawla-criticality-levels-agent-instructions.md) | Daily Dose of Data Science | `agent-instructions` `agent-guardrails` `structured-reasoning` `parlant` `customer-facing-agents` |
+| 2026-01-06 | [[AWARD] Video Gen 2025](../ai-engineering/2026-01-06-stayingahead-award-video-gen-2025.md) | Staying Ahead | `video-generation` `generative-ai` `model-comparison` `ai-industry` |
+| 2026-01-06 | [The Agent Protocol Handbook](../ai-engineering/2026-01-06-aisupremacy-agent-protocol-handbook.md) | AI Supremacy | `mcp` `agent-protocols` `a2a` `agent-payments` `ai-agents` `ai-security` |
+| 2026-01-06 | [Most Important AI Updates of the week](../ai-engineering/2026-01-06-aimadesimple-ai-updates-groq-manus-mhc.md) | Artificial Intelligence Made Simple | `ai-hardware` `inference` `ai-agents` `ai-safety` `model-architecture` `long-context` |
+| 2026-01-06 | [How AI Transformed Database Debugging at Databricks](../ai-engineering/2026-01-06-bytebytego-ai-database-debugging-databricks.md) | ByteByteGo | `agent-platform` `databases` `debugging` `agent-evals` `dspy` `case-study` |
+| 2026-01-05 | [[AWARD] Hardware X AI 2025](../ai-engineering/2026-01-05-stayingahead-award-hardware-x-ai-2025.md) | Staying Ahead | `ai-hardware` `ai-wearables` `product-strategy` `ai-industry` |
+| 2026-01-05 | [What Makes an AI Agent Different From ChatGPT?](../ai-engineering/2026-01-05-systemdesignone-ai-agents-explained-instructions-action.md) | The System Design Newsletter | `ai-agents` `react-pattern` `tool-calling` `context-engineering` `guardrails` `rag` |
+| 2026-01-05 | [Layers of Observability in AI Systems](../ai-engineering/2026-01-05-avichawla-layers-observability-ai-systems.md) | Daily Dose of Data Science | `llm-observability` `tracing` `rag` `cost-tracking` `monitoring` |
+| 2026-01-05 | [How Google's Tensor Processing Unit (TPU) Works?](../ai-engineering/2026-01-05-bytebytego-how-google-tpu-works.md) | ByteByteGo | `tpu` `ai-hardware` `systolic-array` `quantization` `inference` |
+| 2026-01-04 | [The Sequence Radar #783: Softbank, DeepSeek, MiniMax and The Sequence 2026](../ai-engineering/2026-01-04-thesequence-radar-783-softbank-deepseek-minimax.md) | TheSequence | `ai-news` `deepseek` `world-models` `reasoning` `reinforcement-learning` |
+| 2026-01-04 | [MCP vs Traditional API Architecture](../ai-engineering/2026-01-04-avichawla-mcp-vs-traditional-api-architecture.md) | Daily Dose of Data Science | `mcp` `api-gateway` `tool-calling` `agents` `api-design` |
+| 2026-01-03 | [Reasoning Models Are a Dead End [Breakdowns]](../ai-engineering/2026-01-03-aimadesimple-reasoning-models-dead-end.md) | Artificial Intelligence Made Simple | `reasoning-models` `agent-design` `verification` `llm-as-judge` `reinforcement-learning` |
+| 2026-01-01 | [Trace and Monitor Any AI/LLM App](../ai-engineering/2026-01-01-avichawla-trace-monitor-ai-llm-app.md) | Daily Dose of Data Science | `llm-observability` `tracing` `llm-evals` `explainability` `statistics` |

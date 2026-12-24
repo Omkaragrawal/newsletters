@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-476 notes, newest first.
+482 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -84,8 +84,14 @@
 | 2026-02-05 | [Node Weekly #610: Hono tops developer satisfaction, but Express still leads](../nodejs/2026-02-05-node-weekly-610-hono-satisfaction-express-leads.md) | Node Weekly | `node-weekly` `web-frameworks` `state-of-js` `nodejs-releases` `explicit-resource-management` `security` |
 | 2026-01-29 | [Node Weekly #609: A smoother way to ship Node apps](../nodejs/2026-01-29-node-weekly-609-smoother-way-ship-node-apps.md) | Node Weekly | `node-weekly` `single-executable-apps` `nodejs-releases` `benchmarks` `redis` `security` |
 | 2026-01-22 | [Node Weekly #608: require(esm) now stable in Node 25](../nodejs/2026-01-22-node-weekly-608-require-esm-stable-node-25.md) | Node Weekly | `node-weekly` `esm` `nodejs-releases` `ai-agents` `electron` `postgres` |
+| 2026-01-15 | [Websockets with Socket.IO | DEV Digest](../nodejs/2026-01-15-devto-dev-digest-websockets-socketio.md) | DEV Community | `websockets` `git` `junior-developers` `dev-digest` |
 | 2026-01-15 | [Node Weekly #607: A new guide to configuring Node packages](../nodejs/2026-01-15-node-weekly-607-guide-configuring-node-packages.md) | Node Weekly | `node-weekly` `security-releases` `asynclocalstorage` `esm` `job-queues` `sqlite` |
+| 2026-01-15 | [Bytes: Practice safe npx with Deno](../nodejs/2026-01-15-bytes-454-safe-npx-with-deno.md) | Bytes | `deno` `supply-chain-security` `npm` `ai-coding` `garbage-collection` `zig` |
+| 2026-01-13 | [Tailwind, Claude, and NPM at a Crossroads in the New AI Era](../nodejs/2026-01-13-ipenewsletter-tailwind-claude-npm-crossroads.md) | Last Week in Plain English | `open-source` `npm` `supply-chain` `claude-code` `ai-impact` `digest` |
+| 2026-01-13 | [JavaScript Weekly #768: Can we ever fix the web dependency mess?](../nodejs/2026-01-13-javascript-weekly-768-web-dependency-mess.md) | JavaScript Weekly | `javascript` `dependencies` `temporal` `node-security` `npm` `iterators` |
 | 2026-01-08 | [Node Weekly #606: The story of how require(esm) became stable](../nodejs/2026-01-08-node-weekly-606-story-require-esm-stable.md) | Node Weekly | `node-weekly` `esm` `npm-security` `v8` `express` `aws-lambda` |
+| 2026-01-07 | [JavaScript Weekly #767: A new JavaScript engine from Fabrice Bellard](../nodejs/2026-01-07-javascript-weekly-767-microquickjs-bellard.md) | JavaScript Weekly | `javascript-engines` `pnpm` `supply-chain-security` `typescript` `year-in-review` `weekly-digest` |
+| 2026-01-07 | [Bytes #452: The fate of React](../nodejs/2026-01-07-bytes-452-fate-of-react.md) | Bytes | `react` `trpc` `data-fetching` `typescript` `coding-agents` `weekly-digest` |
 | 2025-12-16 | [Node Weekly #605: 'Twas the Node before Christmas...](../nodejs/2025-12-16-node-weekly-605-node-before-christmas.md) | Node Weekly | `node-weekly` `year-in-review` `type-stripping` `supply-chain-security` `nodejs-releases` |
 | 2025-12-09 | [Node Weekly #604: How the Seattle Times is using pnpm](../nodejs/2025-12-09-node-weekly-604-seattle-times-pnpm.md) | Node Weekly | `node-weekly` `supply-chain-security` `pnpm` `security-releases` `typescript` `kafka` |
 | 2025-12-02 | [Node Weekly #603: Comparing performance across Node versions and ARM vs x86](../nodejs/2025-12-02-node-weekly-603-node-versions-arm-x86.md) | Node Weekly | `node-weekly` `aws-lambda` `performance` `benchmarking` `express` `kubernetes` |

@@ -1,6 +1,6 @@
 # System design
 
-136 notes, newest first.
+142 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,3 +140,9 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-01-15 | [System Design Interview: Design Airbnb](../system-design/2026-01-15-systemdesignone-design-airbnb-hotel-booking.md) | System Design One | `system-design-interview` `concurrency` `idempotency` `acid` `capacity-estimation` |
+| 2026-01-14 | [How Uber Serves over 150 Million Reads per Second from Integrated Cache](../system-design/2026-01-14-bytebytego-uber-cachefront-150m-reads.md) | ByteByteGo | `caching` `cache-invalidation` `cdc` `read-your-writes` `redis` `mysql` |
+| 2026-01-14 | [10 Cache Concepts for Software Engineers](../system-design/2026-01-14-systemdesignone-10-cache-concepts.md) | System Design One | `caching` `cache-invalidation` `cdn` `ttl` `write-through` |
+| 2026-01-10 | [EP197: 12 Architectural Concepts Developers Should Know](../system-design/2026-01-10-bytebytego-ep197-12-architectural-concepts.md) | ByteByteGo | `rate-limiting` `leader-election` `load-balancing` `consistent-hashing` `video-streaming` `interview-prep` |
+| 2026-01-10 | [80% Of The Times, Scaling Is Not a Rewrite Problem](../system-design/2026-01-10-systemdesignclassroom-scaling-not-rewrite-problem.md) | System Design Classroom | `scalability` `monolith` `modular-monolith` `caching` `load-testing` `interview-prep` |
+| 2026-01-08 | [How Load Balancers Actually Work](../system-design/2026-01-08-algomaster-how-load-balancers-actually-work.md) | AlgoMaster (Ashish Pratap Singh) | `load-balancing` `health-checks` `sticky-sessions` `tls` `high-availability` |

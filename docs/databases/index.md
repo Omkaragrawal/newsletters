@@ -1,6 +1,6 @@
 # Databases
 
-51 notes, newest first.
+55 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -55,3 +55,7 @@
 | 2026-09-18 | [Database Types - A Deep Dive](../databases/2026-09-18-systemdesignone-database-types-deep-dive.md) | System Design One (Neo Kim) | `databases` `nosql` `data-modeling` `key-value-store` `time-series` |
 | 2026-09-17 | [Migrations at Scale: Changing the Application Engine at 30,000 Feet](../databases/2026-09-17-bytebytego-migrations-at-scale.md) | ByteByteGo | `migrations` `zero-downtime` `legacy-migration` `data-migration` |
 | 2026-09-03 | [How Databases Keep Their Sanity with Concurrency Control](../databases/2026-09-03-bytebytego-databases-concurrency-control.md) | ByteByteGo | `concurrency` `mvcc` `isolation-anomalies` `transactions` `payments` |
+| 2026-01-14 | [Community wins, Top 7 posts from last week, GitLab Transcend, and more!](../databases/2026-01-14-devto-dev-newsletter-top-7-redis-to-postgres.md) | DEV Community | `postgres` `redis` `caching` `job-queues` `frontend-frameworks` `community-digest` |
+| 2026-01-08 | [Graph DBs vs. FalkorDB](../databases/2026-01-08-avichawla-graph-dbs-vs-falkordb.md) | Daily Dose of Data Science | `graph-database` `falkordb` `knowledge-graphs` `sparse-matrices` `graphrag` |
+| 2026-01-06 | [The Hidden Cost of Database Indexes](../databases/2026-01-06-algomaster-hidden-cost-database-indexes.md) | AlgoMaster | `indexing` `postgresql` `query-planner` `replication` `write-performance` |
+| 2026-01-03 | [Big moment for Postgres!](../databases/2026-01-03-avichawla-big-moment-postgres-pg-aiguide.md) | Daily Dose of Data Science | `postgres` `mcp` `ai-coding-agents` `indexing` `deepseek` `transformers` |

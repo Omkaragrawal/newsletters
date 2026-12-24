@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-128 notes, newest first.
+146 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,3 +132,21 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-01-16 | [Bridges](../engineering-career/2026-01-16-tidyfirst-bridges-connection-collaboration.md) | Software Design: Tidy First? | `collaboration` `communication` `soft-skills` `design-review` |
+| 2026-01-15 | [Why AI Agents are Quietly Turning Senior Developers into Managers](../engineering-career/2026-01-15-newline-ai-agents-seniors-into-managers.md) | newline | `ai-assisted-engineering` `coding-agents` `evals` `junior-engineers` `hiring` |
+| 2026-01-15 | [Avoid the New Leader Syndrome as an Engineer](../engineering-career/2026-01-15-gregorojstersek-avoid-new-leader-syndrome.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `team-lead` `tech-lead` `delegation` `burnout` |
+| 2026-01-14 | [My Fitbit Buzzed and I Understood Enshittification](../engineering-career/2026-01-14-tidyfirst-fitbit-enshittification-metrics.md) | Software Design: Tidy First? | `metrics` `product-thinking` `incentives` `product-management` |
+| 2026-01-14 | [Finding yourself in the AI era](../engineering-career/2026-01-14-refactoring-finding-yourself-in-ai-era.md) | Refactoring | `engineering-identity` `ai-impact` `career-growth` `engineering-leadership` `ai-adoption` |
+| 2026-01-13 | [LA Times reporting on entry-level collapse: Why even Stanford grads are getting ghosted](../engineering-career/2026-01-13-newline-entry-level-collapse-stanford-grads.md) | newline | `career` `ai-impact` `rag` `evals` `hiring` |
+| 2026-01-12 | [Why I'm Telling Junior Developers to Stop Learning Frameworks in 2026 | DEV Digest](../engineering-career/2026-01-12-devto-dev-digest-stop-learning-frameworks-2026.md) | DEV Community | `career-growth` `ai-coding` `clean-code` `linux` `dev-digest` |
+| 2026-01-12 | [How OpenAI Builds Amazing Products [Guest]](../engineering-career/2026-01-12-aimadesimple-how-openai-builds-ai-products.md) | Artificial Intelligence Made Simple | `ai-product` `llm-cost` `product-management` `guardrails` `evals` |
+| 2026-01-12 | [Differences Between Lead Roles and How to Find Your Right Path](../engineering-career/2026-01-12-gregorojstersek-differences-between-lead-roles.md) | Engineering Leadership | `career-growth` `tech-lead` `engineering-management` `staff-engineer` `leadership` |
+| 2026-01-12 | [AI skeptics, generalists, and precision vs accuracy](../engineering-career/2026-01-12-refactoring-ai-skeptics-generalists-precision.md) | Refactoring | `engineering-culture` `ai-adoption` `engineering-practices` `career-growth` `engineering-management` |
+| 2026-01-11 | [This is what a Google AI PM's Tool Stack Looks Like - Live Demo from Marily Nika](../engineering-career/2026-01-11-aakashgupta-google-ai-pm-tool-stack.md) | Product Growth (Aakash Gupta) | `prototyping` `product-management` `ai-adoption` `ai-productivity` `career-growth` |
+| 2026-01-08 | [Become a Great Engineering Leader in 2026](../engineering-career/2026-01-08-gregorojstersek-great-engineering-leader-2026.md) | Engineering Leadership | `engineering-leadership` `tech-lead` `career-growth` `product-thinking` `leadership` |
+| 2026-01-07 | [25 Things I Believe In to Build Great Products](../engineering-career/2026-01-07-peteryang-25-things-build-great-products.md) | Peter Yang (Behind the Craft) | `product-thinking` `prioritization` `small-teams` `decision-making` `prototyping` `hiring` |
+| 2026-01-06 | [When AI writes almost all code, what happens to software engineering?](../engineering-career/2026-01-06-pragmaticengineer-when-ai-writes-almost-all-code.md) | The Pragmatic Engineer | `ai-coding` `future-of-software-engineering` `career-growth` `product-thinking` `testing` `technical-debt` |
+| 2026-01-06 | [How Google, Meta, and FOSS Are Learning to Work Differently](../engineering-career/2026-01-06-ipenewsletter-google-meta-foss-work-differently.md) | Last Week in Plain English | `tech-careers` `ai-agents` `open-source` `release-notes` `performance` |
+| 2026-01-05 | [Leaps of faith, fragmentation, and hands-on managers](../engineering-career/2026-01-05-refactoring-leaps-faith-fragmentation-managers.md) | Refactoring | `engineering-management` `ai-adoption` `mobile` `testing` `team-structure` |
+| 2026-01-05 | [How to Help Engineers Define Their Growth Goals](../engineering-career/2026-01-05-gregorojstersek-help-engineers-define-growth-goals.md) | Engineering Leadership | `career-growth` `leadership` `engineering-management` `mentoring` `team-lead` |
+| 2026-01-04 | [The high-growth handbook: Molly Graham’s frameworks for leading through chaos, change, and scale](../engineering-career/2026-01-04-lenny-high-growth-handbook-molly-graham.md) | Lenny's Newsletter | `leadership` `scaling` `career-growth` `engineering-management` `team-structure` |

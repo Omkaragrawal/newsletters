@@ -1,6 +1,6 @@
 # Security
 
-54 notes, newest first.
+57 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,3 +58,6 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-01-17 | [#229: Speak to Me, Oh Oracle!](../security/2026-01-17-secpro-229-speak-to-me-oh-oracle.md) | SecPro | `ransomware` `malware` `security-news` `threat-landscape` `research-papers` |
+| 2026-01-16 | [Clip, Clop!](../security/2026-01-16-secpro-clip-clop-oracle-ebs.md) | SecPro | `ransomware` `vulnerabilities` `patching` `supply-chain-security` `threat-landscape` |
+| 2026-01-12 | [21 Cybersecurity Basics You Need for Modern Software Roles](../security/2026-01-12-systemdesignone-21-cybersecurity-basics.md) | The System Design Newsletter | `authorization` `owasp` `secrets-management` `least-privilege` `threat-modeling` `csrf` |

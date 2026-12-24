@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-69 notes, newest first.
+71 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,3 +73,5 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-01-06 | [The strength of boring stacks, a 30-minute security audit, 3D rollercoasters & more!](../backend-apis/2026-01-06-devto-dev-newsletter-boring-stacks-security-audit.md) | DEV Community | `simplicity` `monolith` `static-analysis` `eslint` `ai-governance` `community-digest` |
+| 2026-01-03 | [If I had to start with API Design in 2026, I'd learn these 20 concepts](../backend-apis/2026-01-03-systemdesignone-20-api-design-concepts.md) | System Design One | `api-design` `rest` `rate-limiting` `idempotency` `pagination` `webhooks` |

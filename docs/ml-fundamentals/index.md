@@ -1,6 +1,6 @@
 # ML fundamentals
 
-85 notes, newest first.
+90 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,3 +89,8 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-01-17 | [Recursive Language Models](../ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md) | Daily Dose of Data Science | `long-context` `context-engineering` `research-papers` `mcp` `subagents` |
+| 2026-01-17 | [AI is Hitting a Measurement Wall](../ml-fundamentals/2026-01-17-aimadesimple-ai-hitting-measurement-wall.md) | Artificial Intelligence Made Simple | `evaluation` `benchmarks` `quantization` `hardware` `research-papers` `agent-memory` |
+| 2026-01-16 | [Feature Discretization in Machine Learning](../ml-fundamentals/2026-01-16-avichawla-feature-discretization-machine-learning.md) | Daily Dose of Data Science | `classical-ml` `overfitting` `data-modeling` |
+| 2026-01-14 | [SNE vs. tSNE Algorithm](../ml-fundamentals/2026-01-14-avichawla-sne-vs-tsne-algorithm.md) | Daily Dose of Data Science | `tsne` `dimensionality-reduction` `clustering` `embeddings` |
+| 2026-01-01 | [A Simple Implementation of Boosting Algorithm](../ml-fundamentals/2026-01-01-avichawla-simple-implementation-boosting-algorithm.md) | Daily Dose of Data Science | `machine-learning` `decision-trees` `ml-basics` `classical-ml` |
