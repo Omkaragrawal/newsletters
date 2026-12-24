@@ -1,6 +1,6 @@
 # System design
 
-142 notes, newest first.
+149 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,13 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-01-29 | [System Design Interview: Design YouTube](../system-design/2026-01-29-systemdesignone-design-youtube-interview.md) | The System Design Newsletter | `system-design-interview` `video-streaming` `object-storage` `pagination` `cdn` |
+| 2026-01-29 | [How I'd Scale a System from 0 to 10 million+ Users](../system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md) | AlgoMaster (Ashish Pratap Singh) | `scalability` `caching` `read-replicas` `sharding` `autoscaling` `connection-pooling` |
+| 2026-01-27 | [How Google Manages Trillions of Authorizations with Zanzibar](../system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md) | ByteByteGo | `authorization` `access-control` `consistency` `caching` `distributed-systems` `case-study` |
+| 2026-01-24 | [The Entire Computer Science Stack, Explained In 51 Images](../system-design/2026-01-24-systemdesignone-computer-science-stack-51-images.md) | System Design One | `fundamentals` `cpu` `compilers` `data-structures` |
+| 2026-01-21 | [How Netflix Built a Real-Time Distributed Graph for Internet Scale](../system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md) | ByteByteGo | `case-study` `kafka` `flink` `cassandra` `graph-data` `stream-processing` |
+| 2026-01-20 | [How Uber Payment System Handles 30 Million Transactions Per Day](../system-design/2026-01-20-systemdesignone-uber-payment-system-30m-transactions.md) | System Design One | `payments` `tokenization` `security` `reliability` `case-study` |
+| 2026-01-20 | [How Pinterest Built An Async Compute Platform for Billions of Task Executions](../system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md) | ByteByteGo | `background-jobs` `job-queues` `sharding` `zookeeper` `bulkhead` `case-study` |
 | 2026-01-15 | [System Design Interview: Design Airbnb](../system-design/2026-01-15-systemdesignone-design-airbnb-hotel-booking.md) | System Design One | `system-design-interview` `concurrency` `idempotency` `acid` `capacity-estimation` |
 | 2026-01-14 | [How Uber Serves over 150 Million Reads per Second from Integrated Cache](../system-design/2026-01-14-bytebytego-uber-cachefront-150m-reads.md) | ByteByteGo | `caching` `cache-invalidation` `cdc` `read-your-writes` `redis` `mysql` |
 | 2026-01-14 | [10 Cache Concepts for Software Engineers](../system-design/2026-01-14-systemdesignone-10-cache-concepts.md) | System Design One | `caching` `cache-invalidation` `cdn` `ttl` `write-through` |

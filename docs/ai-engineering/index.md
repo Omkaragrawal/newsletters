@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-346 notes, newest first.
+368 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,28 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-02-01 | [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](../ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md) | TheSequence | `ai-news` `multi-agent` `world-models` `reasoning-models` `reinforcement-learning` `ai-research` |
+| 2026-01-30 | [Why Similarity Isn't Enough for Memory](../ai-engineering/2026-01-30-avichawla-why-similarity-isnt-enough-memory.md) | Daily Dose of Data Science | `agent-memory` `vector-databases` `knowledge-graphs` `embeddings` |
+| 2026-01-29 | [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](../ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md) | TheSequence | `reasoning` `agent-loop` `multi-agent` `self-improving-agents` `research-papers` |
+| 2026-01-29 | [Build Agents That Can Learn Like Humans](../ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md) | Daily Dose of Data Science (Avi Chawla) | `reinforcement-learning` `grpo` `llm-as-judge` `fine-tuning` `vllm` `unsloth` |
+| 2026-01-29 | [AI Adoption tells Two separate Stories](../ai-engineering/2026-01-29-aisupremacy-ai-adoption-two-separate-stories.md) | AI Supremacy | `ai-adoption` `ai-industry` `ai-productivity` `ai-infrastructure` |
+| 2026-01-28 | [[New] Generative UI for Agents](../ai-engineering/2026-01-28-avichawla-generative-ui-for-agents.md) | Daily Dose of Data Science | `generative-ui` `ai-agents` `mcp-apps` `agent-design` `react` |
+| 2026-01-28 | [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](../ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md) | Artificial Intelligence Made Simple (Devansh) | `gpu` `cuda` `inference` `vllm` `profiling` `reward-hacking` |
+| 2026-01-28 | [How ChatGPT's New Marketplace Actually Works](../ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md) | System Design One (Neo Kim) | `mcp` `mcp-apps` `openai` `sandboxing` `oauth` `idempotency` |
+| 2026-01-27 | [AI Still Can't Prove Value. Companies Are Firing 30k Anyway.](../ai-engineering/2026-01-27-ipenewsletter-ai-cant-prove-value-amazon-layoffs.md) | Last Week in Plain English | `ai-news` `ai-adoption` `nodejs-releases` `supply-chain-security` `security-news` |
+| 2026-01-26 | [How Cursor Shipped its Coding Agent to Production](../ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md) | ByteByteGo | `coding-agents` `agent-harness` `sandboxing` `speculative-decoding` `mixture-of-experts` `context-compaction` |
+| 2026-01-26 | [An honest review of ChatGPT Health [Guest]](../ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md) | Artificial Intelligence Made Simple | `ai-product` `data-privacy` `context-window` `long-context` `llm-apis` `case-study` |
+| 2026-01-25 | [The Sequence Radar #795: The New Inference Kids](../ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md) | TheSequence | `ai-news` `inference-serving` `kv-cache` `vllm` `sglang` `ai-research` |
+| 2026-01-23 | [Your RAG System Has a Hidden UX Problem](../ai-engineering/2026-01-23-avichawla-rag-hidden-ux-problem-semantic-highlighting.md) | Daily Dose of Data Science | `rag` `retrieval` `semantic-highlighting` `distillation` `vector-search` |
+| 2026-01-23 | [Fine-tuning and Deploying LLM with Unsloth, SGLang and Runpod](../ai-engineering/2026-01-23-avichawla-fine-tune-deploy-llm-unsloth-sglang-runpod.md) | Daily Dose of Data Science | `fine-tuning` `lora` `inference-serving` `gpu` `open-weights` |
+| 2026-01-22 | [building automations 101](../ai-engineering/2026-01-22-stayingahead-building-automations-101.md) | Staying Ahead | `automation` `n8n` `no-code` `workflow-automation` `ai-app-builders` |
+| 2026-01-21 | [google flow instructions](../ai-engineering/2026-01-21-stayingahead-google-flow-instructions.md) | Staying Ahead | `video-generation` `generative-ai` `prompt-engineering` `ai-news` |
+| 2026-01-21 | [Understanding AI Agents and Agentic AI; Unlocking the Power of Agentic RAG](../ai-engineering/2026-01-21-codemag-understanding-ai-agents-smolagents.md) | CODE Magazine | `ai-agents` `code-agents` `tool-calling` `agentic-rag` `python` |
+| 2026-01-21 | [Test Agents Using Agents](../ai-engineering/2026-01-21-avichawla-test-agents-using-agents.md) | Daily Dose of Data Science | `agent-evals` `llm-as-judge` `agent-memory` `data-quality` `crewai` |
+| 2026-01-21 | [Making AI agents work in the real world](../ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md) | Refactoring | `ai-agents` `agent-design` `agent-observability` `human-in-the-loop` `browser-automation` `reliability` |
+| 2026-01-20 | [How One Startup is Breaking Nvidia's Memory Bottleneck](../ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md) | Artificial Intelligence Made Simple | `kv-cache` `inference` `ai-infrastructure` `storage` `rdma` `gpu` |
+| 2026-01-20 | [ChatGPT apps are about to be the next big distribution channel: Here's how to build one](../ai-engineering/2026-01-20-lenny-chatgpt-apps-next-distribution-channel.md) | Lenny's Newsletter | `mcp` `mcp-apps` `ai-product` `tool-calling` `distribution` |
+| 2026-01-19 | [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](../ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md) | newline | `context-engineering` `code-search` `rag` `ai-evals` `ai-engineering` `career` |
 | 2026-01-18 | [The Sequence Radar #791: The Eastern Surge & The Silicon Valley Shuffle](../ai-engineering/2026-01-18-thesequence-radar-791-eastern-surge-engram.md) | TheSequence | `ai-news` `deepseek` `mixture-of-experts` `research-papers` `model-releases` `embeddings` |
 | 2026-01-17 | [lead enrichment 101](../ai-engineering/2026-01-17-stayingahead-lead-enrichment-n8n-ai-routing.md) | Staying Ahead | `n8n` `automation` `llm-enrichment` `human-in-the-loop` `error-handling` `webhooks` |
 | 2026-01-17 | [EP198: Best Resources to Learn AI in 2026](../ai-engineering/2026-01-17-bytebytego-ep198-resources-learn-ai-storage.md) | ByteByteGo | `learning` `prompt-engineering` `storage` `object-storage` `cloud` |

@@ -1,6 +1,6 @@
 # Security
 
-57 notes, newest first.
+63 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,12 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-01-30 | [Batten Down the Hatches: Cl0p](../security/2026-01-30-secpro-batten-down-hatches-cl0p.md) | SecPro | `ransomware` `incident-response` `backups` `threat-landscape` |
+| 2026-01-30 | [#231: Practical Advice for Dealing with Cl0p](../security/2026-01-30-secpro-231-practical-advice-cl0p.md) | SecPro | `ransomware` `supply-chain-security` `vscode-extensions` `ai-security` `threat-landscape` |
+| 2026-01-23 | [Week in Review: AI Slop in Bug Bounties](../security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md) | The New Stack | `open-source` `ai-coding` `agent-skills` `platform-engineering` `ai-regulation` `weekly-digest` |
+| 2026-01-23 | [Cl0p's IoCs](../security/2026-01-23-secpro-cl0p-iocs.md) | SecPro | `ransomware` `incident-response` `threat-landscape` `data-exfiltration` `detection` |
+| 2026-01-23 | [#230: Cl0pped Out](../security/2026-01-23-secpro-230-cl0pped-out.md) | SecPro | `ransomware` `security-news` `threat-landscape` `phishing` `ai-security` `research-papers` |
+| 2026-01-19 | [[PTLAB] When Code Is Cheap, What Happens to AppSec?](../security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md) | PentesterLab | `appsec` `ai-coding-agents` `jwt` `saml` `code-review` `vulnerability-research` |
 | 2026-01-17 | [#229: Speak to Me, Oh Oracle!](../security/2026-01-17-secpro-229-speak-to-me-oh-oracle.md) | SecPro | `ransomware` `malware` `security-news` `threat-landscape` `research-papers` |
 | 2026-01-16 | [Clip, Clop!](../security/2026-01-16-secpro-clip-clop-oracle-ebs.md) | SecPro | `ransomware` `vulnerabilities` `patching` `supply-chain-security` `threat-landscape` |
 | 2026-01-12 | [21 Cybersecurity Basics You Need for Modern Software Roles](../security/2026-01-12-systemdesignone-21-cybersecurity-basics.md) | The System Design Newsletter | `authorization` `owasp` `secrets-management` `least-privilege` `threat-modeling` `csrf` |

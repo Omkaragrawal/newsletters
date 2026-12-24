@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-482 notes, newest first.
+486 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -83,7 +83,11 @@
 | 2026-02-12 | [Node Weekly #611: An experimental Node environment in the browser](../nodejs/2026-02-12-node-weekly-611-experimental-node-in-browser.md) | Node Weekly | `node-weekly` `typescript` `explicit-resource-management` `eslint` `http-clients` `ai-llm` |
 | 2026-02-05 | [Node Weekly #610: Hono tops developer satisfaction, but Express still leads](../nodejs/2026-02-05-node-weekly-610-hono-satisfaction-express-leads.md) | Node Weekly | `node-weekly` `web-frameworks` `state-of-js` `nodejs-releases` `explicit-resource-management` `security` |
 | 2026-01-29 | [Node Weekly #609: A smoother way to ship Node apps](../nodejs/2026-01-29-node-weekly-609-smoother-way-ship-node-apps.md) | Node Weekly | `node-weekly` `single-executable-apps` `nodejs-releases` `benchmarks` `redis` `security` |
+| 2026-01-28 | [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](../nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md) | JavaScript Weekly | `javascript` `nodejs-releases` `bun` `bundlers` `typescript` `claude-code` |
+| 2026-01-23 | [Bytes: Nothing can kill jQuery](../nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md) | Bytes | `javascript` `jquery` `trusted-types` `esm` `unicode` `bytes` |
 | 2026-01-22 | [Node Weekly #608: require(esm) now stable in Node 25](../nodejs/2026-01-22-node-weekly-608-require-esm-stable-node-25.md) | Node Weekly | `node-weekly` `esm` `nodejs-releases` `ai-agents` `electron` `postgres` |
+| 2026-01-21 | [A big week for jQuery](../nodejs/2026-01-21-javascript-weekly-769-big-week-for-jquery.md) | JavaScript Weekly | `javascript` `release-notes` `esm` `digest` `security` |
+| 2026-01-20 | [Astro, Python, and Langfuse Hit the FOSS Monetization Wall](../nodejs/2026-01-20-ipenewsletter-astro-python-langfuse-foss-monetization.md) | Last Week in Plain English | `open-source` `oss-sustainability` `supply-chain-security` `release-notes` `llm-observability` |
 | 2026-01-15 | [Websockets with Socket.IO | DEV Digest](../nodejs/2026-01-15-devto-dev-digest-websockets-socketio.md) | DEV Community | `websockets` `git` `junior-developers` `dev-digest` |
 | 2026-01-15 | [Node Weekly #607: A new guide to configuring Node packages](../nodejs/2026-01-15-node-weekly-607-guide-configuring-node-packages.md) | Node Weekly | `node-weekly` `security-releases` `asynclocalstorage` `esm` `job-queues` `sqlite` |
 | 2026-01-15 | [Bytes: Practice safe npx with Deno](../nodejs/2026-01-15-bytes-454-safe-npx-with-deno.md) | Bytes | `deno` `supply-chain-security` `npm` `ai-coding` `garbage-collection` `zig` |

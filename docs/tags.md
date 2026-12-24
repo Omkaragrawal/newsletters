@@ -1,6 +1,6 @@
 # Tags
 
-[a2a](#a2a) (2) · [ab-testing](#ab-testing) (3) · [abortcontroller](#abortcontroller) (6) · [abortsignal](#abortsignal) (1) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (8) · [acid](#acid) (3) · [ad-systems](#ad-systems) (1) · [admin-panels](#admin-panels) (1) · [adonisjs](#adonisjs) (2) · [adr](#adr) (2) · [agent-costs](#agent-costs) (7) · [agent-design](#agent-design) (14) · [agent-evals](#agent-evals) (27) · [agent-gateway](#agent-gateway) (1) · [agent-guardrails](#agent-guardrails) (2) · [agent-harness](#agent-harness) (38) · [agent-identity](#agent-identity) (1) · [agent-infrastructure](#agent-infrastructure) (3) · [agent-instructions](#agent-instructions) (2) · [agent-loop](#agent-loop) (1) · [agent-memory](#agent-memory) (37) · [agent-metrics](#agent-metrics) (1) · [agent-observability](#agent-observability) (3) · [agent-orchestration](#agent-orchestration) (2) · [agent-payments](#agent-payments) (2) · [agent-permissions](#agent-permissions) (4) · [agent-platform](#agent-platform) (2) · [agent-protocols](#agent-protocols) (1) · [agent-safety](#agent-safety) (2) · [agent-scaffolding](#agent-scaffolding) (1) · [agent-security](#agent-security) (32) · [agent-skills](#agent-skills) (21) · [agentcore](#agentcore) (1) · [agentic-rag](#agentic-rag) (5) · [agents](#agents) (60) · [agents-md](#agents-md) (4) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (40) · [ai-agents](#ai-agents) (76) · [ai-assisted-coding](#ai-assisted-coding) (16) · [ai-assisted-development](#ai-assisted-development) (18) · [ai-assisted-engineering](#ai-assisted-engineering) (4) · [ai-code-review](#ai-code-review) (14) · [ai-coding](#ai-coding) (29) · [ai-coding-agents](#ai-coding-agents) (2) · [ai-collaboration](#ai-collaboration) (3) · [ai-cost](#ai-cost) (8) · [ai-engineering](#ai-engineering) (3) · [ai-evals](#ai-evals) (2) · [ai-glossary](#ai-glossary) (1) · [ai-governance](#ai-governance) (2) · [ai-hardware](#ai-hardware) (3) · [ai-impact](#ai-impact) (5) · [ai-industry](#ai-industry) (2) · [ai-infrastructure](#ai-infrastructure) (4) · [ai-interview](#ai-interview) (2) · [ai-llm](#ai-llm) (3) · [ai-news](#ai-news) (32) · [ai-policy](#ai-policy) (2) · [ai-product](#ai-product) (10) · [ai-productivity](#ai-productivity) (5) · [ai-refactoring](#ai-refactoring) (1) · [ai-regulation](#ai-regulation) (1) · [ai-research](#ai-research) (12) · [ai-safety](#ai-safety) (2) · [ai-security](#ai-security) (7) · [ai-spend](#ai-spend) (7) · [ai-testing](#ai-testing) (3) · [ai-training](#ai-training) (1) · [ai-wearables](#ai-wearables) (1) · [ai-workflow](#ai-workflow) (4) · [ai-workflows](#ai-workflows) (1) · [alerting](#alerting) (4) · [algorithms](#algorithms) (13) · [alignment](#alignment) (3) · [amaro](#amaro) (1) · [amazon-bedrock](#amazon-bedrock) (2) · [android](#android) (1) · [ann](#ann) (1) · [ann-search](#ann-search) (1) · [anomaly-detection](#anomaly-detection) (5) · [anycast](#anycast) (1) · [api-design](#api-design) (28) · [api-documentation](#api-documentation) (1) · [api-gateway](#api-gateway) (12) · [api-keys](#api-keys) (1) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (3) · [api-testing](#api-testing) (2) · [apis](#apis) (1) · [append-only-log](#append-only-log) (1) · [approximate-nearest-neighbor](#approximate-nearest-neighbor) (1) · [arbitrary-precision](#arbitrary-precision) (1) · [architecture](#architecture) (3) · [architecture-decisions](#architecture-decisions) (5) · [architecture-digest](#architecture-digest) (1) · [architecture-docs](#architecture-docs) (3) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (4) · [arrays](#arrays) (1) · [aspnet](#aspnet) (1) · [asset-inventory](#asset-inventory) (1) · [ast](#ast) (2) · [async](#async) (1) · [async-await](#async-await) (2) · [async-context](#async-context) (1) · [async-hooks](#async-hooks) (3) · [async-local-storage](#async-local-storage) (1) · [async-tools](#async-tools) (1) · [asynclocalstorage](#asynclocalstorage) (1) · [at-least-once](#at-least-once) (3) · [at-protocol](#at-protocol) (1) · [ats-parsing](#ats-parsing) (1) · [attention](#attention) (1) · [audio](#audio) (2) · [audit-log](#audit-log) (2) · [audit-logs](#audit-logs) (1) · [authentication](#authentication) (18) · [authorization](#authorization) (16) · [automation](#automation) (6) · [autoscaling](#autoscaling) (2) · [availability](#availability) (2) · [avro](#avro) (4) · [aws](#aws) (21) · [aws-bedrock](#aws-bedrock) (1) · [aws-lambda](#aws-lambda) (28) · [azure](#azure) (4) · [b-tree](#b-tree) (4) · [b-trees](#b-trees) (1) · [babel](#babel) (16) · [backend](#backend) (1) · [background-jobs](#background-jobs) (8) · [backlog](#backlog) (1) · [backoff](#backoff) (6) · [backpressure](#backpressure) (14) · [backtesting](#backtesting) (1) · [backups](#backups) (3) · [bare-metal](#bare-metal) (1) · [base62](#base62) (2) · [baselines](#baselines) (1) · [batching](#batching) (10) · [behavioral-interviews](#behavioral-interviews) (3) · [benchmarking](#benchmarking) (10) · [benchmarks](#benchmarks) (19) · [best-practices](#best-practices) (6) · [big-tech](#big-tech) (1) · [bigdecimal](#bigdecimal) (1) · [bigint](#bigint) (1) · [billing](#billing) (1) · [binary-formats](#binary-formats) (1) · [binary-search](#binary-search) (1) · [biome](#biome) (1) · [bitmasks](#bitmasks) (1) · [bitter-lesson](#bitter-lesson) (1) · [bittorrent](#bittorrent) (1) · [blocking-io](#blocking-io) (1) · [bloom-filters](#bloom-filters) (4) · [blue-green](#blue-green) (5) · [bluetooth](#bluetooth) (1) · [boundaries](#boundaries) (1) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (4) · [bpe](#bpe) (1) · [browser-ai](#browser-ai) (1) · [browser-automation](#browser-automation) (7) · [browser-security](#browser-security) (1) · [build-caching](#build-caching) (2) · [build-tooling](#build-tooling) (11) · [build-tools](#build-tools) (11) · [build-trap](#build-trap) (1) · [built-in-apis](#built-in-apis) (1) · [bulkhead](#bulkhead) (1) · [bun](#bun) (20) · [bundlers](#bundlers) (11) · [burnout](#burnout) (5) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (9) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (8) · [cache-stampede](#cache-stampede) (4) · [caching](#caching) (48) · [caddy](#caddy) (1) · [calibration](#calibration) (6) · [callbacks](#callbacks) (1) · [canary-deployment](#canary-deployment) (4) · [canvas](#canvas) (1) · [cap-theorem](#cap-theorem) (1) · [capacity-estimation](#capacity-estimation) (6) · [capacity-planning](#capacity-planning) (9) · [career](#career) (11) · [career-growth](#career-growth) (61) · [cascades](#cascades) (1) · [cascading](#cascading) (1) · [cascading-failure](#cascading-failure) (4) · [case-study](#case-study) (32) · [cassandra](#cassandra) (6) · [causal-inference](#causal-inference) (2) · [causal-ordering](#causal-ordering) (1) · [cdc](#cdc) (12) · [cdn](#cdn) (9) · [cell-based-architecture](#cell-based-architecture) (1) · [certificate-pinning](#certificate-pinning) (1) · [chain-of-thought](#chain-of-thought) (2) · [change-management](#change-management) (1) · [chaos-engineering](#chaos-engineering) (3) · [chat-templates](#chat-templates) (1) · [checkpointing](#checkpointing) (2) · [child-process](#child-process) (3) · [child-processes](#child-processes) (2) · [chunking](#chunking) (3) · [ci](#ci) (6) · [ci-cd](#ci-cd) (16) · [ci-cd-security](#ci-cd-security) (2) · [ci-security](#ci-security) (1) · [circuit-breaker](#circuit-breaker) (13) · [circuit-breakers](#circuit-breakers) (1) · [citations](#citations) (3) · [classes](#classes) (3) · [classical-ml](#classical-ml) (3) · [classification](#classification) (13) · [claude-api](#claude-api) (2) · [claude-code](#claude-code) (37) · [claude-md](#claude-md) (1) · [clean-code](#clean-code) (2) · [cli](#cli) (9) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (19) · [clock-skew](#clock-skew) (1) · [clock-synchronization](#clock-synchronization) (1) · [cloud](#cloud) (2) · [cloud-agents](#cloud-agents) (1) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [cloudflare-workers](#cloudflare-workers) (7) · [clustering](#clustering) (4) · [cms](#cms) (1) · [coaching](#coaching) (1) · [cockroachdb](#cockroachdb) (2) · [code-completion](#code-completion) (1) · [code-coverage](#code-coverage) (1) · [code-formatting](#code-formatting) (1) · [code-generation](#code-generation) (2) · [code-health](#code-health) (1) · [code-injection](#code-injection) (4) · [code-models](#code-models) (2) · [code-quality](#code-quality) (7) · [code-review](#code-review) (40) · [code-search](#code-search) (1) · [codemods](#codemods) (3) · [codex](#codex) (2) · [coding-agents](#coding-agents) (149) · [coding-challenge](#coding-challenge) (8) · [coding-challenges](#coding-challenges) (2) · [coding-interview](#coding-interview) (3) · [coding-interviews](#coding-interviews) (11) · [cold-start](#cold-start) (3) · [collab-summit](#collab-summit) (1) · [collaboration](#collaboration) (1) · [collaboration-summit](#collaboration-summit) (1) · [collaborative-editing](#collaborative-editing) (2) · [columnar](#columnar) (1) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (7) · [communication](#communication) (6) · [community-digest](#community-digest) (4) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [compilers](#compilers) (5) · [component-libraries](#component-libraries) (1) · [compression](#compression) (2) · [computer-use](#computer-use) (6) · [computer-use-agents](#computer-use-agents) (2) · [concurrency](#concurrency) (21) · [concurrency-control](#concurrency-control) (1) · [conference-talks](#conference-talks) (2) · [confidential-ai](#confidential-ai) (1) · [config-changes](#config-changes) (1) · [configuration](#configuration) (1) · [conflict-resolution](#conflict-resolution) (6) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (5) · [consensus](#consensus) (10) · [consistency](#consistency) (22) · [consistent-hashing](#consistent-hashing) (9) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [consumer-lag](#consumer-lag) (2) · [containers](#containers) (4) · [context-compaction](#context-compaction) (1) · [context-engineering](#context-engineering) (39) · [context-management](#context-management) (2) · [context-switching](#context-switching) (1) · [context-window](#context-window) (5) · [continuous-batching](#continuous-batching) (4) · [contract-testing](#contract-testing) (2) · [contracting](#contracting) (1) · [contracts](#contracts) (1) · [control-loops](#control-loops) (1) · [control-plane](#control-plane) (4) · [conways-law](#conways-law) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (3) · [corepack](#corepack) (6) · [corporate-politics](#corporate-politics) (1) · [cost](#cost) (1) · [cost-optimization](#cost-optimization) (16) · [cost-tracking](#cost-tracking) (1) · [count-min-sketch](#count-min-sketch) (1) · [coupling](#coupling) (1) · [cpp](#cpp) (3) · [cpu](#cpu) (1) · [cpu-cache](#cpu-cache) (1) · [cqrs](#cqrs) (5) · [crash-recovery](#crash-recovery) (1) · [crdt](#crdt) (6) · [creativity](#creativity) (1) · [crewai](#crewai) (4) · [cron](#cron) (2) · [cross-cutting-concerns](#cross-cutting-concerns) (1) · [cross-validation](#cross-validation) (1) · [crud](#crud) (1) · [crypto](#crypto) (1) · [crypto-agility](#crypto-agility) (1) · [cryptography](#cryptography) (9) · [csp](#csp) (1) · [csrf](#csrf) (3) · [css](#css) (1) · [cuda](#cuda) (3) · [customer-facing-agents](#customer-facing-agents) (1) · [cvss](#cvss) (1) · [dark-patterns](#dark-patterns) (1) · [data-analysis](#data-analysis) (1) · [data-centers](#data-centers) (2) · [data-contracts](#data-contracts) (1) · [data-deletion](#data-deletion) (1) · [data-engineering](#data-engineering) (3) · [data-fetching](#data-fetching) (1) · [data-leakage](#data-leakage) (2) · [data-lifecycle](#data-lifecycle) (1) · [data-locality](#data-locality) (1) · [data-loss](#data-loss) (1) · [data-migration](#data-migration) (1) · [data-modeling](#data-modeling) (9) · [data-modelling](#data-modelling) (2) · [data-pipelines](#data-pipelines) (9) · [data-privacy](#data-privacy) (4) · [data-processing](#data-processing) (1) · [data-residency](#data-residency) (2) · [data-retention](#data-retention) (1) · [data-structures](#data-structures) (10) · [data-validation](#data-validation) (7) · [database-internals](#database-internals) (1) · [database-selection](#database-selection) (1) · [databases](#databases) (10) · [dataloader](#dataloader) (1) · [dates](#dates) (2) · [dates-and-time](#dates-and-time) (2) · [ddd](#ddd) (1) · [dead-letter-queue](#dead-letter-queue) (2) · [deadlocks](#deadlocks) (1) · [debezium](#debezium) (1) · [debugging](#debugging) (21) · [decision-making](#decision-making) (10) · [decision-models](#decision-models) (13) · [decision-records](#decision-records) (1) · [decision-trees](#decision-trees) (2) · [decoding](#decoding) (4) · [deduplication](#deduplication) (3) · [deepseek](#deepseek) (7) · [definition-of-done](#definition-of-done) (1) · [delegation](#delegation) (2) · [deliberate-practice](#deliberate-practice) (9) · [delivery-pipeline](#delivery-pipeline) (1) · [delivery-semantics](#delivery-semantics) (1) · [deno](#deno) (47) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (7) · [dependency-bloat](#dependency-bloat) (1) · [dependency-graphs](#dependency-graphs) (2) · [dependency-management](#dependency-management) (4) · [deployment](#deployment) (1) · [deployments](#deployments) (9) · [deprecations](#deprecations) (1) · [deserialization](#deserialization) (3) · [design-docs](#design-docs) (1) · [design-engineering](#design-engineering) (1) · [design-patterns](#design-patterns) (7) · [design-review](#design-review) (4) · [design-systems](#design-systems) (1) · [desktop-apps](#desktop-apps) (3) · [detection-engineering](#detection-engineering) (1) · [detection-rules](#detection-rules) (1) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [dev-digest](#dev-digest) (4) · [developer-experience](#developer-experience) (5) · [developer-hardware](#developer-hardware) (1) · [developer-productivity](#developer-productivity) (21) · [developer-tools](#developer-tools) (3) · [developer-wellbeing](#developer-wellbeing) (2) · [developer-workflow](#developer-workflow) (2) · [devsecops](#devsecops) (1) · [diagnostics](#diagnostics) (1) · [diagrams](#diagrams) (1) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (2) · [digest](#digest) (77) · [dimensionality-reduction](#dimensionality-reduction) (1) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (13) · [distributed-databases](#distributed-databases) (1) · [distributed-locks](#distributed-locks) (5) · [distributed-systems](#distributed-systems) (44) · [distributed-transactions](#distributed-transactions) (5) · [dns](#dns) (8) · [dnt](#dnt) (1) · [docker](#docker) (19) · [docker-compose](#docker-compose) (2) · [docker-desktop](#docker-desktop) (1) · [document-extraction](#document-extraction) (1) · [document-parsing](#document-parsing) (4) · [documentation](#documentation) (9) · [domain-modelling](#domain-modelling) (3) · [dotenv](#dotenv) (2) · [downsampling](#downsampling) (1) · [dpo](#dpo) (2) · [drift-detection](#drift-detection) (1) · [dsa](#dsa) (2) · [dspy](#dspy) (4) · [dual-publishing](#dual-publishing) (1) · [dual-write](#dual-write) (3) · [dual-writes](#dual-writes) (1) · [duckdb](#duckdb) (2) · [durability](#durability) (3) · [durable-execution](#durable-execution) (11) · [dynamic-programming](#dynamic-programming) (1) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [early-stopping](#early-stopping) (1) · [ecma](#ecma) (1) · [ecmascript](#ecmascript) (3) · [ecmascript-2021](#ecmascript-2021) (4) · [ecmascript-2022](#ecmascript-2022) (2) · [ecmascript-proposals](#ecmascript-proposals) (8) · [ecmascript-spec](#ecmascript-spec) (1) · [ecs-fargate](#ecs-fargate) (1) · [edge-computing](#edge-computing) (6) · [electron](#electron) (17) · [embeddings](#embeddings) (19) · [encryption](#encryption) (1) · [end-of-life](#end-of-life) (2) · [engine-internals](#engine-internals) (1) · [engineering-culture](#engineering-culture) (18) · [engineering-identity](#engineering-identity) (2) · [engineering-leadership](#engineering-leadership) (26) · [engineering-management](#engineering-management) (31) · [engineering-practices](#engineering-practices) (5) · [engineering-productivity](#engineering-productivity) (1) · [engineering-teams](#engineering-teams) (2) · [environment-variables](#environment-variables) (2) · [envoy](#envoy) (1) · [eol](#eol) (1) · [eol-cve](#eol-cve) (1) · [error-analysis](#error-analysis) (3) · [error-handling](#error-handling) (16) · [es-modules](#es-modules) (30) · [es2020](#es2020) (2) · [esbuild](#esbuild) (4) · [eslint](#eslint) (21) · [esm](#esm) (22) · [esnext-news](#esnext-news) (143) · [estimation](#estimation) (2) · [etcd](#etcd) (4) · [evals](#evals) (70) · [evaluation](#evaluation) (15) · [evaluation-metrics](#evaluation-metrics) (1) · [event-driven](#event-driven) (12) · [event-loop](#event-loop) (11) · [event-sourcing](#event-sourcing) (3) · [event-streaming](#event-streaming) (1) · [eventual-consistency](#eventual-consistency) (10) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [experimentation](#experimentation) (1) · [explainability](#explainability) (2) · [explicit-resource-management](#explicit-resource-management) (2) · [express](#express) (24) · [failover](#failover) (1) · [failure-detection](#failure-detection) (3) · [falkordb](#falkordb) (2) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (3) · [fanout](#fanout) (1) · [fastify](#fastify) (15) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (9) · [feature-flags](#feature-flags) (8) · [feature-importance](#feature-importance) (1) · [feature-store](#feature-store) (1) · [federated-learning](#federated-learning) (1) · [feed-design](#feed-design) (1) · [fencing-tokens](#fencing-tokens) (5) · [fetch](#fetch) (7) · [fetch-api](#fetch-api) (4) · [few-shot](#few-shot) (1) · [ffi](#ffi) (3) · [file-io](#file-io) (2) · [file-system](#file-system) (2) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (30) · [finops](#finops) (2) · [firebase](#firebase) (1) · [firecracker](#firecracker) (1) · [flash-attention](#flash-attention) (3) · [floating-point](#floating-point) (4) · [flow](#flow) (2) · [flow-control](#flow-control) (2) · [forecasting](#forecasting) (3) · [formal-methods](#formal-methods) (2) · [formal-verification](#formal-verification) (9) · [framework](#framework) (1) · [frameworks](#frameworks) (4) · [frontend](#frontend) (3) · [frontend-frameworks](#frontend-frameworks) (3) · [frontend-tooling](#frontend-tooling) (1) · [frontier-models](#frontier-models) (1) · [full-stack-frameworks](#full-stack-frameworks) (1) · [full-text-search](#full-text-search) (2) · [functional-programming](#functional-programming) (2) · [fundamentals](#fundamentals) (2) · [future-of-software-engineering](#future-of-software-engineering) (1) · [fuzz-testing](#fuzz-testing) (1) · [fuzzing](#fuzzing) (1) · [garbage-collection](#garbage-collection) (6) · [gemini](#gemini) (1) · [generalist-models](#generalist-models) (1) · [generative-ai](#generative-ai) (2) · [generative-models](#generative-models) (1) · [generative-ui](#generative-ui) (1) · [gguf](#gguf) (1) · [gini-impurity](#gini-impurity) (1) · [git](#git) (8) · [git-hooks](#git-hooks) (2) · [git-worktrees](#git-worktrees) (1) · [github-actions](#github-actions) (7) · [github-copilot](#github-copilot) (1) · [golden-signals](#golden-signals) (1) · [golden-test-set](#golden-test-set) (1) · [google-cloud](#google-cloud) (4) · [google-sheets](#google-sheets) (1) · [gossip](#gossip) (4) · [gossip-protocol](#gossip-protocol) (1) · [governance](#governance) (5) · [gpu](#gpu) (31) · [gpu-memory](#gpu-memory) (2) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (2) · [gradient-descent](#gradient-descent) (1) · [graph-database](#graph-database) (2) · [graph-rag](#graph-rag) (2) · [graphql](#graphql) (10) · [graphrag](#graphrag) (8) · [grounding](#grounding) (3) · [grpc](#grpc) (11) · [grpo](#grpo) (9) · [guardrails](#guardrails) (25) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (6) · [hapi](#hapi) (2) · [hardware](#hardware) (3) · [hash-maps](#hash-maps) (1) · [hashing](#hashing) (3) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (1) · [headless-cms](#headless-cms) (1) · [headless-mode](#headless-mode) (1) · [health-checks](#health-checks) (4) · [heaps](#heaps) (1) · [heartbeats](#heartbeats) (6) · [heroku](#heroku) (1) · [high-agency](#high-agency) (1) · [high-availability](#high-availability) (2) · [hiring](#hiring) (7) · [hmac](#hmac) (2) · [hnsw](#hnsw) (5) · [hono](#hono) (2) · [hooks](#hooks) (2) · [hot-keys](#hot-keys) (3) · [hot-module-replacement](#hot-module-replacement) (1) · [http](#http) (7) · [http-402](#http-402) (1) · [http-caching](#http-caching) (4) · [http-client](#http-client) (2) · [http-clients](#http-clients) (7) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (2) · [http3](#http3) (4) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (15) · [hybrid-search](#hybrid-search) (9) · [hypervisors](#hypervisors) (1) · [id-generation](#id-generation) (2) · [idempotency](#idempotency) (51) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [image-processing](#image-processing) (5) · [immer](#immer) (1) · [immutability](#immutability) (1) · [import-assertions](#import-assertions) (3) · [import-attributes](#import-attributes) (1) · [import-maps](#import-maps) (11) · [inbox-pattern](#inbox-pattern) (1) · [incentives](#incentives) (1) · [incident-management](#incident-management) (2) · [incident-response](#incident-response) (21) · [incidents](#incidents) (4) · [index-freshness](#index-freshness) (1) · [indexeddb](#indexeddb) (1) · [indexing](#indexing) (10) · [industry-trends](#industry-trends) (2) · [inference](#inference) (24) · [inference-cost](#inference-cost) (2) · [inference-latency](#inference-latency) (5) · [inference-security](#inference-security) (1) · [inference-serving](#inference-serving) (5) · [influence](#influence) (10) · [infrastructure](#infrastructure) (1) · [infrastructure-as-code](#infrastructure-as-code) (3) · [initialization](#initialization) (1) · [instruction-files](#instruction-files) (1) · [instruction-tuning](#instruction-tuning) (2) · [integration-testing](#integration-testing) (2) · [interactive-queries](#interactive-queries) (4) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (112) · [interviews](#interviews) (5) · [intl](#intl) (4) · [invariants](#invariants) (1) · [inventory](#inventory) (1) · [ipc](#ipc) (2) · [ipv6](#ipv6) (4) · [isolation-anomalies](#isolation-anomalies) (1) · [isolation-levels](#isolation-levels) (4) · [iterator-helpers](#iterator-helpers) (1) · [iterators](#iterators) (1) · [java](#java) (5) · [java-interop](#java-interop) (1) · [javascript](#javascript) (94) · [javascript-ecosystem](#javascript-ecosystem) (7) · [javascript-engines](#javascript-engines) (4) · [javascript-history](#javascript-history) (3) · [javascript-language](#javascript-language) (1) · [javascript-runtimes](#javascript-runtimes) (3) · [javascript-trademark](#javascript-trademark) (2) · [javascript-weekly](#javascript-weekly) (8) · [jest](#jest) (2) · [jitter](#jitter) (4) · [jmx](#jmx) (1) · [job-market](#job-market) (2) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (11) · [job-scheduler](#job-scheduler) (3) · [job-scheduling](#job-scheduling) (4) · [job-search](#job-search) (1) · [job-security](#job-security) (1) · [jq](#jq) (1) · [json](#json) (3) · [json-modules](#json-modules) (1) · [json-rpc](#json-rpc) (3) · [json-schema](#json-schema) (2) · [jsr](#jsr) (1) · [junior-developers](#junior-developers) (3) · [junior-engineers](#junior-engineers) (3) · [jvm](#jvm) (3) · [jwt](#jwt) (10) · [kafka](#kafka) (55) · [kafka-connect](#kafka-connect) (6) · [kafka-streams](#kafka-streams) (9) · [kernel-fusion](#kernel-fusion) (1) · [key-exchange](#key-exchange) (1) · [key-management](#key-management) (2) · [key-value](#key-value) (1) · [key-value-store](#key-value-store) (3) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (10) · [knowledge-management](#knowledge-management) (2) · [koa](#koa) (1) · [kotlin-multiplatform](#kotlin-multiplatform) (1) · [kubernetes](#kubernetes) (28) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (41) · [lakehouse](#lakehouse) (1) · [lambda](#lambda) (1) · [lamport-timestamps](#lamport-timestamps) (1) · [langchain](#langchain) (4) · [langchain4j](#langchain4j) (1) · [langgraph](#langgraph) (11) · [language-fundamentals](#language-fundamentals) (1) · [latency](#latency) (28) · [layered-architecture](#layered-architecture) (2) · [layoffs](#layoffs) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (8) · [leaderboards](#leaderboards) (1) · [leadership](#leadership) (18) · [lean](#lean) (2) · [learning](#learning) (16) · [leases](#leases) (6) · [least-privilege](#least-privilege) (5) · [legacy-code](#legacy-code) (3) · [legacy-migration](#legacy-migration) (6) · [lerna](#lerna) (2) · [leveling](#leveling) (2) · [linear-regression](#linear-regression) (1) · [linearizability](#linearizability) (1) · [linting](#linting) (8) · [linux](#linux) (8) · [linux-kernel](#linux-kernel) (1) · [livekit](#livekit) (1) · [llamaindex](#llamaindex) (1) · [llm](#llm) (17) · [llm-apis](#llm-apis) (3) · [llm-architecture](#llm-architecture) (2) · [llm-as-judge](#llm-as-judge) (25) · [llm-basics](#llm-basics) (1) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (23) · [llm-enrichment](#llm-enrichment) (2) · [llm-evals](#llm-evals) (6) · [llm-evaluation](#llm-evaluation) (5) · [llm-fundamentals](#llm-fundamentals) (9) · [llm-gateway](#llm-gateway) (4) · [llm-inference](#llm-inference) (44) · [llm-models](#llm-models) (2) · [llm-news](#llm-news) (3) · [llm-observability](#llm-observability) (5) · [llm-routing](#llm-routing) (16) · [llm-security](#llm-security) (2) · [llm-serving](#llm-serving) (11) · [llm-testing](#llm-testing) (3) · [llm-training](#llm-training) (15) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (22) · [load-shedding](#load-shedding) (5) · [load-testing](#load-testing) (5) · [local-ai](#local-ai) (2) · [local-dependencies](#local-dependencies) (1) · [local-llm](#local-llm) (9) · [local-llms](#local-llms) (13) · [localstorage](#localstorage) (1) · [locking](#locking) (2) · [log-analytics](#log-analytics) (1) · [log-processing](#log-processing) (1) · [logging](#logging) (15) · [logical-replication](#logical-replication) (1) · [logs](#logs) (1) · [long-context](#long-context) (6) · [long-polling](#long-polling) (2) · [long-running-agents](#long-running-agents) (2) · [lookahead-bias](#lookahead-bias) (1) · [looped-models](#looped-models) (4) · [lora](#lora) (10) · [lost-in-the-middle](#lost-in-the-middle) (1) · [lost-update](#lost-update) (1) · [low-code](#low-code) (1) · [low-level-design](#low-level-design) (1) · [lsm-tree](#lsm-tree) (5) · [lsm-trees](#lsm-trees) (2) · [lts](#lts) (5) · [lts-releases](#lts-releases) (2) · [machine-learning](#machine-learning) (3) · [machine-unlearning](#machine-unlearning) (1) · [maintainability](#maintainability) (1) · [malware](#malware) (2) · [managed-identity](#managed-identity) (1) · [management-styles](#management-styles) (1) · [managing-up](#managing-up) (1) · [mcp](#mcp) (69) · [mcp-apps](#mcp-apps) (1) · [mdn](#mdn) (4) · [membership](#membership) (1) · [memoization](#memoization) (1) · [memory](#memory) (2) · [memory-bandwidth](#memory-bandwidth) (5) · [memory-leaks](#memory-leaks) (8) · [memory-limits](#memory-limits) (1) · [memory-management](#memory-management) (3) · [mentoring](#mentoring) (10) · [message-queues](#message-queues) (11) · [messaging-queues](#messaging-queues) (1) · [metrics](#metrics) (7) · [metrics-cardinality](#metrics-cardinality) (1) · [micro-frontends](#micro-frontends) (1) · [micropayments](#micropayments) (1) · [microservices](#microservices) (22) · [migration](#migration) (10) · [migrations](#migrations) (10) · [minification](#minification) (1) · [mixture-of-experts](#mixture-of-experts) (18) · [ml-basics](#ml-basics) (4) · [ml-inference](#ml-inference) (1) · [ml-platform](#ml-platform) (1) · [mlops](#mlops) (3) · [mobile](#mobile) (3) · [mock-timers](#mock-timers) (1) · [model-architecture](#model-architecture) (5) · [model-comparison](#model-comparison) (1) · [model-distillation](#model-distillation) (2) · [model-evaluation](#model-evaluation) (9) · [model-merging](#model-merging) (1) · [model-migration](#model-migration) (2) · [model-parallelism](#model-parallelism) (2) · [model-provenance](#model-provenance) (1) · [model-releases](#model-releases) (3) · [model-routing](#model-routing) (12) · [model-selection](#model-selection) (15) · [model-serving](#model-serving) (3) · [models](#models) (1) · [modern-nodejs](#modern-nodejs) (1) · [modular-monolith](#modular-monolith) (7) · [modularity](#modularity) (1) · [module-hooks](#module-hooks) (1) · [module-resolution](#module-resolution) (1) · [mongodb](#mongodb) (7) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (8) · [monolith](#monolith) (6) · [monorepo](#monorepo) (7) · [monorepo-tooling](#monorepo-tooling) (1) · [monorepos](#monorepos) (6) · [motivation](#motivation) (1) · [mtls](#mtls) (1) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (24) · [multi-tenancy](#multi-tenancy) (7) · [multimodal](#multimodal) (4) · [multiplier](#multiplier) (4) · [mvcc](#mvcc) (6) · [mysql](#mysql) (7) · [n-plus-one](#n-plus-one) (4) · [n8n](#n8n) (2) · [nat64](#nat64) (1) · [native-addons](#native-addons) (7) · [native-modules](#native-modules) (1) · [negotiation](#negotiation) (1) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (6) · [networking](#networking) (18) · [neural-networks](#neural-networks) (1) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [next-token-prediction](#next-token-prediction) (1) · [nextjs](#nextjs) (2) · [nginx](#nginx) (4) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-24](#node-24) (1) · [node-builtins](#node-builtins) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (3) · [node-releases](#node-releases) (3) · [node-security](#node-security) (1) · [node-test](#node-test) (1) · [node-test-runner](#node-test-runner) (3) · [node-weekly](#node-weekly) (295) · [nodebb](#nodebb) (1) · [nodeconf](#nodeconf) (1) · [nodejs](#nodejs) (20) · [nodejs-architecture](#nodejs-architecture) (1) · [nodejs-core](#nodejs-core) (2) · [nodejs-docs](#nodejs-docs) (1) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-internals](#nodejs-internals) (1) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-performance](#nodejs-performance) (1) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (149) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (2) · [notifications](#notifications) (3) · [npm](#npm) (92) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-packages](#npm-packages) (1) · [npm-provenance](#npm-provenance) (3) · [npm-query](#npm-query) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (4) · [npm-security](#npm-security) (24) · [ntp](#ntp) (1) · [nub](#nub) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [nvm](#nvm) (1) · [oauth](#oauth) (9) · [object-lifetimes](#object-lifetimes) (1) · [object-oriented-design](#object-oriented-design) (2) · [object-storage](#object-storage) (5) · [observability](#observability) (39) · [ocr](#ocr) (1) · [oidc](#oidc) (3) · [olap](#olap) (1) · [on-call](#on-call) (2) · [on-device](#on-device) (1) · [oncall](#oncall) (1) · [onnx](#onnx) (1) · [open-models](#open-models) (16) · [open-source](#open-source) (16) · [open-source-contribution](#open-source-contribution) (1) · [open-source-debugging](#open-source-debugging) (1) · [open-source-funding](#open-source-funding) (2) · [open-source-maintenance](#open-source-maintenance) (1) · [open-weight-models](#open-weight-models) (3) · [openai](#openai) (3) · [openapi](#openapi) (2) · [openjs](#openjs) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (11) · [operational-transformation](#operational-transformation) (1) · [optimistic-concurrency](#optimistic-concurrency) (1) · [optimization](#optimization) (1) · [optionality](#optionality) (1) · [oracle-cloud](#oracle-cloud) (2) · [orchestration](#orchestration) (1) · [org-design](#org-design) (1) · [organisational-design](#organisational-design) (1) · [orm](#orm) (14) · [orms](#orms) (7) · [outages](#outages) (3) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (7) · [overengineering](#overengineering) (2) · [overfitting](#overfitting) (6) · [overthinking](#overthinking) (1) · [owasp](#owasp) (3) · [ownership](#ownership) (6) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (10) · [package-maps](#package-maps) (1) · [package-registries](#package-registries) (1) · [package-scripts](#package-scripts) (1) · [packaging](#packaging) (1) · [pagination](#pagination) (7) · [pair-programming](#pair-programming) (1) · [pandas](#pandas) (1) · [parallelism](#parallelism) (2) · [parcel](#parcel) (4) · [parlant](#parlant) (1) · [parsers](#parsers) (2) · [partial-results](#partial-results) (1) · [partitioning](#partitioning) (7) · [password-hashing](#password-hashing) (1) · [patching](#patching) (8) · [patterns](#patterns) (2) · [paxos](#paxos) (1) · [payments](#payments) (12) · [pdf-parsing](#pdf-parsing) (2) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (48) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (2) · [permission-model](#permission-model) (4) · [permissions](#permissions) (1) · [personal-agents](#personal-agents) (2) · [pgvector](#pgvector) (4) · [phishing](#phishing) (1) · [php](#php) (5) · [pii](#pii) (2) · [plan-mode](#plan-mode) (1) · [platform-engineering](#platform-engineering) (3) · [player-coach](#player-coach) (1) · [playwright](#playwright) (5) · [pnpm](#pnpm) (17) · [podcast](#podcast) (3) · [podman](#podman) (1) · [pods](#pods) (2) · [point-in-time-joins](#point-in-time-joins) (1) · [polling](#polling) (1) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (2) · [positional-encoding](#positional-encoding) (1) · [post-quantum](#post-quantum) (5) · [post-quantum-cryptography](#post-quantum-cryptography) (3) · [post-training](#post-training) (1) · [postgres](#postgres) (48) · [postgresql](#postgresql) (8) · [postmortems](#postmortems) (1) · [pragmatism](#pragmatism) (1) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (6) · [pretraining](#pretraining) (1) · [prettier](#prettier) (6) · [preview-environments](#preview-environments) (1) · [primary-keys](#primary-keys) (1) · [prioritization](#prioritization) (2) · [prisma](#prisma) (7) · [privacy](#privacy) (4) · [private-fields](#private-fields) (1) · [proactivity](#proactivity) (1) · [probability](#probability) (1) · [problem-solving](#problem-solving) (2) · [process-management](#process-management) (1) · [producer-tuning](#producer-tuning) (1) · [product-design](#product-design) (1) · [product-management](#product-management) (5) · [product-strategy](#product-strategy) (1) · [product-thinking](#product-thinking) (5) · [production-ai](#production-ai) (1) · [production-readiness](#production-readiness) (1) · [productivity](#productivity) (3) · [profiling](#profiling) (3) · [programming-languages](#programming-languages) (1) · [progressive-delivery](#progressive-delivery) (2) · [progressive-disclosure](#progressive-disclosure) (1) · [prometheus](#prometheus) (4) · [promises](#promises) (9) · [promotion](#promotion) (6) · [promotions](#promotions) (1) · [prompt-caching](#prompt-caching) (22) · [prompt-design](#prompt-design) (6) · [prompt-engineering](#prompt-engineering) (8) · [prompt-injection](#prompt-injection) (19) · [prompt-optimization](#prompt-optimization) (8) · [prompting](#prompting) (17) · [property-based-testing](#property-based-testing) (3) · [protestware](#protestware) (1) · [protobuf](#protobuf) (2) · [protocol-design](#protocol-design) (2) · [protocols](#protocols) (3) · [prototype-pollution](#prototype-pollution) (1) · [prototyping](#prototyping) (3) · [proxy](#proxy) (1) · [pruning](#pruning) (1) · [pub-sub](#pub-sub) (7) · [public-speaking](#public-speaking) (1) · [publishing](#publishing) (1) · [pull-requests](#pull-requests) (1) · [puppeteer](#puppeteer) (2) · [push-vs-pull](#push-vs-pull) (1) · [python](#python) (8) · [python-tooling](#python-tooling) (1) · [pytorch](#pytorch) (2) · [q-learning](#q-learning) (1) · [qlora](#qlora) (4) · [quality](#quality) (1) · [quantization](#quantization) (26) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (2) · [query-planner](#query-planner) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (2) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (5) · [quic](#quic) (5) · [quorum](#quorum) (6) · [quotas](#quotas) (2) · [rabbitmq](#rabbitmq) (3) · [race-conditions](#race-conditions) (2) · [raft](#raft) (5) · [rag](#rag) (69) · [raii](#raii) (1) · [random-forests](#random-forests) (1) · [ranking](#ranking) (1) · [ransomware](#ransomware) (6) · [rate-limiting](#rate-limiting) (25) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (2) · [react](#react) (5) · [react-native](#react-native) (4) · [react-pattern](#react-pattern) (2) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (1) · [read-your-writes](#read-your-writes) (2) · [readability](#readability) (1) · [real-time](#real-time) (8) · [realms](#realms) (1) · [realtime-systems](#realtime-systems) (1) · [reasoning](#reasoning) (3) · [reasoning-models](#reasoning-models) (4) · [rebalancing](#rebalancing) (6) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (4) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [recursion](#recursion) (1) · [recursive-self-improvement](#recursive-self-improvement) (1) · [red-teaming](#red-teaming) (1) · [redis](#redis) (24) · [redis-sorted-sets](#redis-sorted-sets) (1) · [redis-streams](#redis-streams) (1) · [redundancy](#redundancy) (1) · [refactoring](#refactoring) (9) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (7) · [regex-security](#regex-security) (1) · [regexp](#regexp) (1) · [region-selection](#region-selection) (1) · [regularization](#regularization) (1) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (21) · [release-engineering](#release-engineering) (1) · [release-lines](#release-lines) (1) · [release-notes](#release-notes) (1) · [release-process](#release-process) (1) · [release-schedule](#release-schedule) (3) · [relevance](#relevance) (1) · [reliability](#reliability) (13) · [remix](#remix) (1) · [replication](#replication) (30) · [replication-lag](#replication-lag) (1) · [require-esm](#require-esm) (3) · [reranking](#reranking) (8) · [research-papers](#research-papers) (6) · [reservations](#reservations) (2) · [resilience](#resilience) (23) · [resiliency](#resiliency) (1) · [rest](#rest) (9) · [resumes](#resumes) (2) · [retries](#retries) (24) · [retrieval](#retrieval) (13) · [reverse-engineering](#reverse-engineering) (1) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (5) · [rewrites](#rewrites) (1) · [rfc-7807](#rfc-7807) (1) · [risk-based-review](#risk-based-review) (1) · [rl-environments](#rl-environments) (1) · [rlhf](#rlhf) (10) · [robotics](#robotics) (1) · [rocksdb](#rocksdb) (3) · [rollup](#rollup) (2) · [rome](#rome) (4) · [root-cause-analysis](#root-cause-analysis) (1) · [roundup](#roundup) (1) · [routing](#routing) (2) · [row-level-security](#row-level-security) (2) · [rss](#rss) (1) · [rtp](#rtp) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (2) · [rust](#rust) (32) · [rust-addons](#rust-addons) (1) · [rust-tooling](#rust-tooling) (1) · [s3](#s3) (1) · [saas](#saas) (1) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (5) · [saga-pattern](#saga-pattern) (2) · [sampling](#sampling) (1) · [sandboxes](#sandboxes) (1) · [sandboxing](#sandboxing) (13) · [sast](#sast) (1) · [scalability](#scalability) (22) · [scaling](#scaling) (2) · [scaling-laws](#scaling-laws) (3) · [scatter-gather](#scatter-gather) (2) · [scheduled-agents](#scheduled-agents) (1) · [schema-evolution](#schema-evolution) (8) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [schema-validation](#schema-validation) (1) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [seasonality](#seasonality) (1) · [secrets-management](#secrets-management) (11) · [security](#security) (25) · [security-news](#security-news) (4) · [security-operations](#security-operations) (5) · [security-releases](#security-releases) (50) · [self-assessment](#self-assessment) (2) · [self-healing](#self-healing) (1) · [self-improvement](#self-improvement) (3) · [self-improving-agents](#self-improving-agents) (4) · [self-play](#self-play) (1) · [semantic-cache](#semantic-cache) (1) · [semantic-caching](#semantic-caching) (3) · [semantic-layer](#semantic-layer) (2) · [semantic-routing](#semantic-routing) (1) · [semaphores](#semaphores) (1) · [senior-engineer](#senior-engineer) (1) · [seniority](#seniority) (1) · [serialization](#serialization) (4) · [server-sent-events](#server-sent-events) (5) · [serverless](#serverless) (26) · [service-discovery](#service-discovery) (5) · [service-mesh](#service-mesh) (2) · [serving](#serving) (1) · [ses](#ses) (1) · [session-management](#session-management) (1) · [session-state](#session-state) (1) · [sessions](#sessions) (3) · [set-methods](#set-methods) (1) · [sglang](#sglang) (1) · [shadow-traffic](#shadow-traffic) (2) · [shadowrealm](#shadowrealm) (2) · [shap](#shap) (1) · [sharding](#sharding) (12) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (6) · [sidecar](#sidecar) (1) · [signal-smoothing](#signal-smoothing) (1) · [simplicity](#simplicity) (2) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [single-executable](#single-executable) (2) · [single-executable-apps](#single-executable-apps) (3) · [sink-connector](#sink-connector) (1) · [skills-roadmap](#skills-roadmap) (1) · [sla](#sla) (1) · [sli](#sli) (1) · [sliding-window](#sliding-window) (1) · [slo](#slo) (1) · [slopsquatting](#slopsquatting) (1) · [slow-query-log](#slow-query-log) (1) · [small-language-models](#small-language-models) (1) · [small-models](#small-models) (4) · [small-teams](#small-teams) (1) · [snapshot-testing](#snapshot-testing) (1) · [soft-skills](#soft-skills) (2) · [softmax](#softmax) (2) · [software-design](#software-design) (1) · [software-factory](#software-factory) (9) · [software-fundamentals](#software-fundamentals) (1) · [software-history](#software-history) (1) · [software-quality](#software-quality) (2) · [solutions-architect](#solutions-architect) (1) · [source-maps](#source-maps) (1) · [sparse-matrices](#sparse-matrices) (1) · [spec-driven-development](#spec-driven-development) (6) · [speculative-decoding](#speculative-decoding) (13) · [spidermonkey](#spidermonkey) (2) · [split-brain](#split-brain) (2) · [spot-instances](#spot-instances) (1) · [spring-boot](#spring-boot) (6) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (7) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (19) · [sqs](#sqs) (1) · [sre](#sre) (5) · [sse](#sse) (6) · [ssh](#ssh) (2) · [sso](#sso) (1) · [staff-engineer](#staff-engineer) (7) · [staff-plus](#staff-plus) (1) · [staging](#staging) (1) · [stakeholder-communication](#stakeholder-communication) (1) · [staleness](#staleness) (1) · [star-method](#star-method) (2) · [state-machines](#state-machines) (1) · [state-management](#state-management) (2) · [state-of-js](#state-of-js) (4) · [state-stores](#state-stores) (1) · [stateful-services](#stateful-services) (1) · [stateless](#stateless) (2) · [stateless-services](#stateless-services) (1) · [static-analysis](#static-analysis) (2) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (9) · [status-codes](#status-codes) (1) · [status-pages](#status-pages) (1) · [status-reporting](#status-reporting) (1) · [step-functions](#step-functions) (1) · [sticky-sessions](#sticky-sessions) (2) · [stomp](#stomp) (1) · [storage](#storage) (2) · [storage-engines](#storage-engines) (3) · [story-bank](#story-bank) (1) · [strangler-fig](#strangler-fig) (3) · [stream-processing](#stream-processing) (4) · [streaming](#streaming) (5) · [streams](#streams) (10) · [structured-concurrency](#structured-concurrency) (1) · [structured-extraction](#structured-extraction) (1) · [structured-logging](#structured-logging) (1) · [structured-output](#structured-output) (13) · [structured-outputs](#structured-outputs) (2) · [structured-reasoning](#structured-reasoning) (1) · [structuredclone](#structuredclone) (2) · [subagents](#subagents) (4) · [supervised-learning](#supervised-learning) (1) · [supply-chain](#supply-chain) (9) · [supply-chain-security](#supply-chain-security) (87) · [swe-bench](#swe-bench) (2) · [sycophancy](#sycophancy) (3) · [synthetic-data](#synthetic-data) (2) · [system-design](#system-design) (10) · [system-design-interview](#system-design-interview) (64) · [system-prompts](#system-prompts) (1) · [systems-thinking](#systems-thinking) (1) · [systolic-array](#systolic-array) (1) · [tabular-ml](#tabular-ml) (1) · [tail-latency](#tail-latency) (1) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tc39](#tc39) (32) · [tc39-proposals](#tc39-proposals) (4) · [tdd](#tdd) (5) · [team-lead](#team-lead) (3) · [team-practices](#team-practices) (3) · [team-structure](#team-structure) (3) · [team-workflows](#team-workflows) (2) · [tech-careers](#tech-careers) (1) · [tech-lead](#tech-lead) (8) · [technical-debt](#technical-debt) (4) · [technical-leadership](#technical-leadership) (4) · [technical-writing](#technical-writing) (4) · [telegram](#telegram) (1) · [telemetry](#telemetry) (1) · [temporal](#temporal) (7) · [temporal-api](#temporal-api) (3) · [terminal-ui](#terminal-ui) (1) · [terraform](#terraform) (2) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (5) · [testcontainers](#testcontainers) (2) · [testing](#testing) (86) · [text-generation](#text-generation) (1) · [thinking-tools](#thinking-tools) (1) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-landscape](#threat-landscape) (3) · [threat-modeling](#threat-modeling) (2) · [three-tier-architecture](#three-tier-architecture) (1) · [throttling](#throttling) (1) · [throughput](#throughput) (4) · [thundering-herd](#thundering-herd) (6) · [time](#time) (2) · [time-series](#time-series) (5) · [timeouts](#timeouts) (10) · [tls](#tls) (16) · [tls-certificates](#tls-certificates) (1) · [token-bucket](#token-bucket) (8) · [token-cost](#token-cost) (3) · [token-costs](#token-costs) (3) · [token-optimization](#token-optimization) (3) · [tokenization](#tokenization) (7) · [tool-calling](#tool-calling) (21) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (6) · [tool-use](#tool-use) (3) · [tooling](#tooling) (10) · [tooling-releases](#tooling-releases) (1) · [top-k](#top-k) (1) · [top-level-await](#top-level-await) (2) · [tpu](#tpu) (1) · [tracing](#tracing) (6) · [trade-offs](#trade-offs) (11) · [tradeoffs](#tradeoffs) (1) · [training-data](#training-data) (1) · [transactional-outbox](#transactional-outbox) (5) · [transactions](#transactions) (3) · [transformers](#transformers) (18) · [trpc](#trpc) (1) · [trusted-publishing](#trusted-publishing) (1) · [tsne](#tsne) (1) · [ttl](#ttl) (4) · [tunable-consistency](#tunable-consistency) (1) · [turbopack](#turbopack) (3) · [twelve-factor](#twelve-factor) (1) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (3) · [two-pointers](#two-pointers) (2) · [type-annotations](#type-annotations) (1) · [type-checking](#type-checking) (2) · [type-stripping](#type-stripping) (8) · [typescript](#typescript) (79) · [typescript-esm](#typescript-esm) (2) · [typescript-go](#typescript-go) (1) · [typescript-tooling](#typescript-tooling) (1) · [undefined-behavior](#undefined-behavior) (1) · [undici](#undici) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [unicode](#unicode) (1) · [unsloth](#unsloth) (1) · [url-parsing](#url-parsing) (1) · [url-shortener](#url-shortener) (2) · [urlpattern](#urlpattern) (2) · [uuid](#uuid) (2) · [v8](#v8) (42) · [v8-performance](#v8-performance) (1) · [vacuum](#vacuum) (1) · [validation](#validation) (2) · [vector-clocks](#vector-clocks) (6) · [vector-databases](#vector-databases) (3) · [vector-search](#vector-search) (22) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (2) · [verification](#verification) (7) · [version-control](#version-control) (2) · [version-managers](#version-managers) (3) · [versioning](#versioning) (4) · [vibe-coding](#vibe-coding) (3) · [video-generation](#video-generation) (1) · [video-streaming](#video-streaming) (3) · [viewstamped-replication](#viewstamped-replication) (1) · [virtual-file-system](#virtual-file-system) (1) · [virtual-threads](#virtual-threads) (1) · [virtualization](#virtualization) (1) · [visibility](#visibility) (1) · [vision-language-models](#vision-language-models) (1) · [vision-transformer](#vision-transformer) (1) · [vite](#vite) (7) · [vllm](#vllm) (14) · [voice](#voice) (1) · [voice-agents](#voice-agents) (4) · [voice-ai](#voice-ai) (4) · [vpc](#vpc) (2) · [vscode](#vscode) (1) · [vscode-extensions](#vscode-extensions) (1) · [vulnerabilities](#vulnerabilities) (5) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (11) · [wal](#wal) (4) · [watch-mode](#watch-mode) (2) · [weak-references](#weak-references) (1) · [web-apis](#web-apis) (1) · [web-frameworks](#web-frameworks) (11) · [web-performance](#web-performance) (1) · [web-pki](#web-pki) (1) · [web-scraping](#web-scraping) (6) · [web-standards](#web-standards) (1) · [web-streams](#web-streams) (6) · [web-workers](#web-workers) (4) · [webassembly](#webassembly) (25) · [webcontainers](#webcontainers) (1) · [webgpu](#webgpu) (3) · [webhooks](#webhooks) (16) · [webpack](#webpack) (5) · [webrtc](#webrtc) (3) · [websockets](#websockets) (28) · [weekly-digest](#weekly-digest) (4) · [wintercg](#wintercg) (2) · [worker-threads](#worker-threads) (19) · [workflow](#workflow) (1) · [workflow-orchestration](#workflow-orchestration) (1) · [workflows](#workflows) (8) · [workspaces](#workspaces) (1) · [world-models](#world-models) (3) · [write-amplification](#write-amplification) (3) · [write-performance](#write-performance) (1) · [write-through](#write-through) (1) · [yarn](#yarn) (5) · [year-in-review](#year-in-review) (10) · [zero-downtime](#zero-downtime) (6) · [zig](#zig) (2) · [zip](#zip) (1) · [zookeeper](#zookeeper) (3) · [zx](#zx) (1)
+[a2a](#a2a) (2) · [ab-testing](#ab-testing) (3) · [abortcontroller](#abortcontroller) (6) · [abortsignal](#abortsignal) (1) · [abstraction](#abstraction) (4) · [abuse-prevention](#abuse-prevention) (1) · [access-control](#access-control) (9) · [acid](#acid) (3) · [ad-systems](#ad-systems) (1) · [admin-panels](#admin-panels) (1) · [adonisjs](#adonisjs) (2) · [adr](#adr) (3) · [agent-costs](#agent-costs) (7) · [agent-design](#agent-design) (16) · [agent-evals](#agent-evals) (28) · [agent-gateway](#agent-gateway) (1) · [agent-guardrails](#agent-guardrails) (2) · [agent-harness](#agent-harness) (39) · [agent-identity](#agent-identity) (1) · [agent-infrastructure](#agent-infrastructure) (3) · [agent-instructions](#agent-instructions) (2) · [agent-loop](#agent-loop) (3) · [agent-memory](#agent-memory) (39) · [agent-metrics](#agent-metrics) (1) · [agent-observability](#agent-observability) (4) · [agent-orchestration](#agent-orchestration) (2) · [agent-payments](#agent-payments) (2) · [agent-permissions](#agent-permissions) (7) · [agent-platform](#agent-platform) (2) · [agent-protocols](#agent-protocols) (1) · [agent-safety](#agent-safety) (2) · [agent-scaffolding](#agent-scaffolding) (1) · [agent-security](#agent-security) (36) · [agent-skills](#agent-skills) (25) · [agentcore](#agentcore) (1) · [agentic-rag](#agentic-rag) (6) · [agents](#agents) (60) · [agents-md](#agents-md) (4) · [aggregates](#aggregates) (1) · [ai-adoption](#ai-adoption) (43) · [ai-agents](#ai-agents) (82) · [ai-app-builders](#ai-app-builders) (1) · [ai-assisted-coding](#ai-assisted-coding) (18) · [ai-assisted-development](#ai-assisted-development) (18) · [ai-assisted-engineering](#ai-assisted-engineering) (4) · [ai-code-review](#ai-code-review) (15) · [ai-coding](#ai-coding) (35) · [ai-coding-agents](#ai-coding-agents) (5) · [ai-collaboration](#ai-collaboration) (3) · [ai-cost](#ai-cost) (8) · [ai-engineering](#ai-engineering) (4) · [ai-evals](#ai-evals) (4) · [ai-glossary](#ai-glossary) (1) · [ai-governance](#ai-governance) (2) · [ai-hardware](#ai-hardware) (4) · [ai-impact](#ai-impact) (9) · [ai-industry](#ai-industry) (4) · [ai-infrastructure](#ai-infrastructure) (6) · [ai-interview](#ai-interview) (2) · [ai-llm](#ai-llm) (3) · [ai-news](#ai-news) (40) · [ai-pm](#ai-pm) (1) · [ai-policy](#ai-policy) (2) · [ai-product](#ai-product) (13) · [ai-productivity](#ai-productivity) (7) · [ai-refactoring](#ai-refactoring) (1) · [ai-regulation](#ai-regulation) (2) · [ai-research](#ai-research) (14) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (9) · [ai-spend](#ai-spend) (7) · [ai-testing](#ai-testing) (3) · [ai-training](#ai-training) (1) · [ai-wearables](#ai-wearables) (1) · [ai-workflow](#ai-workflow) (6) · [ai-workflows](#ai-workflows) (4) · [alerting](#alerting) (4) · [algorithms](#algorithms) (14) · [alignment](#alignment) (3) · [amaro](#amaro) (1) · [amazon-bedrock](#amazon-bedrock) (2) · [android](#android) (1) · [ann](#ann) (1) · [ann-search](#ann-search) (1) · [anomaly-detection](#anomaly-detection) (5) · [anycast](#anycast) (1) · [api-design](#api-design) (32) · [api-documentation](#api-documentation) (1) · [api-gateway](#api-gateway) (12) · [api-keys](#api-keys) (1) · [api-mocking](#api-mocking) (2) · [api-security](#api-security) (4) · [api-testing](#api-testing) (2) · [api-versioning](#api-versioning) (1) · [apis](#apis) (1) · [append-only-log](#append-only-log) (1) · [approximate-nearest-neighbor](#approximate-nearest-neighbor) (1) · [appsec](#appsec) (1) · [arbitrary-precision](#arbitrary-precision) (1) · [architecture](#architecture) (3) · [architecture-decisions](#architecture-decisions) (5) · [architecture-digest](#architecture-digest) (1) · [architecture-docs](#architecture-docs) (3) · [architecture-drift](#architecture-drift) (1) · [architecture-evolution](#architecture-evolution) (1) · [architecture-patterns](#architecture-patterns) (4) · [arrays](#arrays) (1) · [aspnet](#aspnet) (1) · [asset-inventory](#asset-inventory) (1) · [ast](#ast) (2) · [async](#async) (1) · [async-await](#async-await) (2) · [async-context](#async-context) (1) · [async-hooks](#async-hooks) (3) · [async-local-storage](#async-local-storage) (1) · [async-tools](#async-tools) (1) · [asynclocalstorage](#asynclocalstorage) (1) · [at-least-once](#at-least-once) (3) · [at-protocol](#at-protocol) (1) · [ats-parsing](#ats-parsing) (1) · [attention](#attention) (1) · [audio](#audio) (2) · [audit-log](#audit-log) (2) · [audit-logs](#audit-logs) (1) · [authentication](#authentication) (18) · [authorization](#authorization) (17) · [automation](#automation) (7) · [autoscaling](#autoscaling) (3) · [availability](#availability) (2) · [avro](#avro) (4) · [aws](#aws) (22) · [aws-bedrock](#aws-bedrock) (1) · [aws-lambda](#aws-lambda) (28) · [azure](#azure) (4) · [b-tree](#b-tree) (4) · [b-trees](#b-trees) (1) · [babel](#babel) (16) · [backend](#backend) (1) · [background-jobs](#background-jobs) (9) · [backlog](#backlog) (1) · [backoff](#backoff) (6) · [backpressure](#backpressure) (14) · [backtesting](#backtesting) (1) · [backups](#backups) (4) · [bare-metal](#bare-metal) (1) · [base62](#base62) (2) · [baselines](#baselines) (2) · [batching](#batching) (10) · [behavioral-interviews](#behavioral-interviews) (4) · [benchmarking](#benchmarking) (10) · [benchmarks](#benchmarks) (19) · [best-practices](#best-practices) (6) · [big-tech](#big-tech) (1) · [bigdecimal](#bigdecimal) (1) · [bigint](#bigint) (1) · [billing](#billing) (1) · [binary-formats](#binary-formats) (1) · [binary-search](#binary-search) (1) · [biome](#biome) (1) · [bitmasks](#bitmasks) (1) · [bitter-lesson](#bitter-lesson) (2) · [bittorrent](#bittorrent) (1) · [blocking-io](#blocking-io) (1) · [bloom-filters](#bloom-filters) (4) · [blue-green](#blue-green) (5) · [bluetooth](#bluetooth) (1) · [boundaries](#boundaries) (1) · [bounded-contexts](#bounded-contexts) (1) · [bounded-queues](#bounded-queues) (4) · [bpe](#bpe) (1) · [browser-ai](#browser-ai) (2) · [browser-automation](#browser-automation) (10) · [browser-security](#browser-security) (1) · [build-caching](#build-caching) (2) · [build-tooling](#build-tooling) (11) · [build-tools](#build-tools) (11) · [build-trap](#build-trap) (1) · [built-in-apis](#built-in-apis) (1) · [bulkhead](#bulkhead) (2) · [bun](#bun) (21) · [bundlers](#bundlers) (12) · [burnout](#burnout) (6) · [business-continuity](#business-continuity) (1) · [bytes](#bytes) (10) · [c-compilation](#c-compilation) (1) · [cache-invalidation](#cache-invalidation) (8) · [cache-stampede](#cache-stampede) (4) · [caching](#caching) (51) · [caddy](#caddy) (1) · [calibration](#calibration) (6) · [callbacks](#callbacks) (1) · [canary-deployment](#canary-deployment) (4) · [canvas](#canvas) (1) · [cap-theorem](#cap-theorem) (1) · [capacity-estimation](#capacity-estimation) (6) · [capacity-planning](#capacity-planning) (9) · [career](#career) (16) · [career-growth](#career-growth) (66) · [cascades](#cascades) (1) · [cascading](#cascading) (1) · [cascading-failure](#cascading-failure) (4) · [case-study](#case-study) (38) · [cassandra](#cassandra) (7) · [causal-inference](#causal-inference) (2) · [causal-ordering](#causal-ordering) (1) · [cdc](#cdc) (12) · [cdn](#cdn) (10) · [cell-based-architecture](#cell-based-architecture) (1) · [certificate-pinning](#certificate-pinning) (1) · [chain-of-thought](#chain-of-thought) (2) · [change-management](#change-management) (1) · [chaos-engineering](#chaos-engineering) (3) · [chat-templates](#chat-templates) (1) · [checkpointing](#checkpointing) (2) · [child-process](#child-process) (3) · [child-processes](#child-processes) (2) · [chunking](#chunking) (3) · [ci](#ci) (6) · [ci-cd](#ci-cd) (16) · [ci-cd-security](#ci-cd-security) (2) · [ci-security](#ci-security) (1) · [circuit-breaker](#circuit-breaker) (13) · [circuit-breakers](#circuit-breakers) (1) · [citations](#citations) (3) · [classes](#classes) (3) · [classical-ml](#classical-ml) (5) · [classification](#classification) (13) · [claude-api](#claude-api) (3) · [claude-code](#claude-code) (47) · [claude-md](#claude-md) (2) · [clean-code](#clean-code) (2) · [cli](#cli) (10) · [cli-apps](#cli-apps) (4) · [cli-tools](#cli-tools) (19) · [clock-skew](#clock-skew) (1) · [clock-synchronization](#clock-synchronization) (1) · [cloud](#cloud) (2) · [cloud-agents](#cloud-agents) (1) · [cloud-infrastructure](#cloud-infrastructure) (2) · [cloud-run](#cloud-run) (1) · [cloudflare-workers](#cloudflare-workers) (7) · [clustering](#clustering) (4) · [cms](#cms) (1) · [coaching](#coaching) (1) · [cockroachdb](#cockroachdb) (2) · [code-agents](#code-agents) (1) · [code-completion](#code-completion) (1) · [code-coverage](#code-coverage) (1) · [code-formatting](#code-formatting) (1) · [code-generation](#code-generation) (2) · [code-health](#code-health) (1) · [code-injection](#code-injection) (4) · [code-models](#code-models) (2) · [code-quality](#code-quality) (7) · [code-review](#code-review) (43) · [code-search](#code-search) (2) · [codemods](#codemods) (3) · [codex](#codex) (4) · [coding-agents](#coding-agents) (154) · [coding-challenge](#coding-challenge) (8) · [coding-challenges](#coding-challenges) (2) · [coding-interview](#coding-interview) (3) · [coding-interviews](#coding-interviews) (12) · [cold-start](#cold-start) (3) · [collab-summit](#collab-summit) (1) · [collaboration](#collaboration) (1) · [collaboration-summit](#collaboration-summit) (1) · [collaborative-editing](#collaborative-editing) (2) · [columnar](#columnar) (1) · [command-injection](#command-injection) (1) · [commonjs](#commonjs) (7) · [communication](#communication) (8) · [community-digest](#community-digest) (5) · [compaction](#compaction) (1) · [compare-and-swap](#compare-and-swap) (2) · [compilers](#compilers) (6) · [component-libraries](#component-libraries) (1) · [compression](#compression) (2) · [computer-use](#computer-use) (6) · [computer-use-agents](#computer-use-agents) (2) · [concurrency](#concurrency) (21) · [concurrency-control](#concurrency-control) (1) · [conference-talks](#conference-talks) (2) · [confidential-ai](#confidential-ai) (1) · [config-changes](#config-changes) (1) · [configuration](#configuration) (1) · [conflict-resolution](#conflict-resolution) (6) · [connection-management](#connection-management) (1) · [connection-pooling](#connection-pooling) (6) · [consensus](#consensus) (10) · [consistency](#consistency) (24) · [consistent-hashing](#consistent-hashing) (9) · [consumer](#consumer) (3) · [consumer-groups](#consumer-groups) (5) · [consumer-lag](#consumer-lag) (2) · [containers](#containers) (4) · [context-compaction](#context-compaction) (2) · [context-engineering](#context-engineering) (45) · [context-management](#context-management) (2) · [context-switching](#context-switching) (1) · [context-window](#context-window) (7) · [continuous-batching](#continuous-batching) (4) · [continuous-delivery](#continuous-delivery) (1) · [contract-testing](#contract-testing) (2) · [contracting](#contracting) (1) · [contracts](#contracts) (1) · [control-loops](#control-loops) (1) · [control-plane](#control-plane) (4) · [conways-law](#conways-law) (2) · [cookies](#cookies) (1) · [coordination](#coordination) (3) · [corepack](#corepack) (6) · [corporate-politics](#corporate-politics) (1) · [cost](#cost) (1) · [cost-optimization](#cost-optimization) (17) · [cost-tracking](#cost-tracking) (1) · [count-min-sketch](#count-min-sketch) (1) · [coupling](#coupling) (1) · [cpp](#cpp) (3) · [cpu](#cpu) (2) · [cpu-cache](#cpu-cache) (2) · [cqrs](#cqrs) (5) · [crash-recovery](#crash-recovery) (1) · [crdt](#crdt) (6) · [creativity](#creativity) (1) · [crewai](#crewai) (5) · [cron](#cron) (2) · [cross-cutting-concerns](#cross-cutting-concerns) (1) · [cross-validation](#cross-validation) (1) · [crud](#crud) (1) · [crypto](#crypto) (1) · [crypto-agility](#crypto-agility) (1) · [cryptography](#cryptography) (9) · [csp](#csp) (1) · [csrf](#csrf) (3) · [css](#css) (2) · [cuda](#cuda) (4) · [cursor](#cursor) (1) · [customer-facing-agents](#customer-facing-agents) (1) · [cvss](#cvss) (1) · [dark-patterns](#dark-patterns) (1) · [data-analysis](#data-analysis) (2) · [data-centers](#data-centers) (2) · [data-contracts](#data-contracts) (1) · [data-deletion](#data-deletion) (1) · [data-engineering](#data-engineering) (3) · [data-exfiltration](#data-exfiltration) (1) · [data-fetching](#data-fetching) (1) · [data-generation](#data-generation) (1) · [data-leakage](#data-leakage) (2) · [data-lifecycle](#data-lifecycle) (1) · [data-locality](#data-locality) (1) · [data-loss](#data-loss) (1) · [data-migration](#data-migration) (1) · [data-modeling](#data-modeling) (9) · [data-modelling](#data-modelling) (2) · [data-pipelines](#data-pipelines) (9) · [data-privacy](#data-privacy) (6) · [data-processing](#data-processing) (1) · [data-quality](#data-quality) (1) · [data-residency](#data-residency) (2) · [data-retention](#data-retention) (1) · [data-structures](#data-structures) (13) · [data-validation](#data-validation) (7) · [database-internals](#database-internals) (1) · [database-selection](#database-selection) (1) · [databases](#databases) (10) · [dataloader](#dataloader) (1) · [dates](#dates) (2) · [dates-and-time](#dates-and-time) (2) · [ddd](#ddd) (1) · [dead-letter-queue](#dead-letter-queue) (2) · [deadlocks](#deadlocks) (1) · [debezium](#debezium) (1) · [debugging](#debugging) (21) · [decision-making](#decision-making) (10) · [decision-models](#decision-models) (13) · [decision-records](#decision-records) (1) · [decision-trees](#decision-trees) (2) · [decoding](#decoding) (4) · [deduplication](#deduplication) (3) · [deepseek](#deepseek) (7) · [definition-of-done](#definition-of-done) (1) · [delegation](#delegation) (2) · [deliberate-practice](#deliberate-practice) (9) · [delivery-pipeline](#delivery-pipeline) (1) · [delivery-semantics](#delivery-semantics) (1) · [deno](#deno) (47) · [dependabot](#dependabot) (1) · [dependencies](#dependencies) (7) · [dependency-bloat](#dependency-bloat) (1) · [dependency-graphs](#dependency-graphs) (2) · [dependency-management](#dependency-management) (4) · [deployment](#deployment) (2) · [deployments](#deployments) (9) · [deprecations](#deprecations) (1) · [deserialization](#deserialization) (3) · [design-docs](#design-docs) (1) · [design-engineering](#design-engineering) (1) · [design-patterns](#design-patterns) (8) · [design-review](#design-review) (4) · [design-systems](#design-systems) (1) · [deskilling](#deskilling) (1) · [desktop-apps](#desktop-apps) (3) · [detection](#detection) (1) · [detection-engineering](#detection-engineering) (1) · [detection-rules](#detection-rules) (1) · [determinism](#determinism) (1) · [deterministic-simulation-testing](#deterministic-simulation-testing) (1) · [dev-digest](#dev-digest) (6) · [developer-experience](#developer-experience) (6) · [developer-hardware](#developer-hardware) (1) · [developer-productivity](#developer-productivity) (23) · [developer-tools](#developer-tools) (3) · [developer-wellbeing](#developer-wellbeing) (2) · [developer-workflow](#developer-workflow) (3) · [devops](#devops) (1) · [devsecops](#devsecops) (1) · [diagnostics](#diagnostics) (1) · [diagrams](#diagrams) (1) · [diffusion-llm](#diffusion-llm) (2) · [diffusion-models](#diffusion-models) (2) · [digest](#digest) (81) · [dimensionality-reduction](#dimensionality-reduction) (1) · [disaster-recovery](#disaster-recovery) (1) · [distillation](#distillation) (14) · [distributed-databases](#distributed-databases) (1) · [distributed-locks](#distributed-locks) (5) · [distributed-systems](#distributed-systems) (46) · [distributed-transactions](#distributed-transactions) (5) · [distribution](#distribution) (1) · [dns](#dns) (8) · [dnt](#dnt) (1) · [docker](#docker) (19) · [docker-compose](#docker-compose) (2) · [docker-desktop](#docker-desktop) (1) · [document-extraction](#document-extraction) (1) · [document-parsing](#document-parsing) (4) · [documentation](#documentation) (12) · [domain-modelling](#domain-modelling) (3) · [dotenv](#dotenv) (2) · [downsampling](#downsampling) (1) · [dpo](#dpo) (2) · [drift-detection](#drift-detection) (1) · [dsa](#dsa) (3) · [dspy](#dspy) (4) · [dual-publishing](#dual-publishing) (1) · [dual-write](#dual-write) (3) · [dual-writes](#dual-writes) (1) · [duckdb](#duckdb) (2) · [durability](#durability) (4) · [durable-execution](#durable-execution) (11) · [dynamic-programming](#dynamic-programming) (2) · [dynamo](#dynamo) (4) · [dynamodb](#dynamodb) (3) · [e2e-testing](#e2e-testing) (1) · [early-stopping](#early-stopping) (1) · [ecma](#ecma) (1) · [ecmascript](#ecmascript) (3) · [ecmascript-2021](#ecmascript-2021) (4) · [ecmascript-2022](#ecmascript-2022) (2) · [ecmascript-proposals](#ecmascript-proposals) (8) · [ecmascript-spec](#ecmascript-spec) (1) · [ecs-fargate](#ecs-fargate) (1) · [edge-computing](#edge-computing) (6) · [electron](#electron) (17) · [embeddings](#embeddings) (20) · [encryption](#encryption) (2) · [end-of-life](#end-of-life) (2) · [engine-internals](#engine-internals) (1) · [engineering-culture](#engineering-culture) (19) · [engineering-identity](#engineering-identity) (2) · [engineering-leadership](#engineering-leadership) (26) · [engineering-management](#engineering-management) (34) · [engineering-practices](#engineering-practices) (5) · [engineering-productivity](#engineering-productivity) (1) · [engineering-teams](#engineering-teams) (2) · [environment-variables](#environment-variables) (2) · [envoy](#envoy) (1) · [eol](#eol) (1) · [eol-cve](#eol-cve) (1) · [error-analysis](#error-analysis) (3) · [error-handling](#error-handling) (17) · [es-modules](#es-modules) (30) · [es2020](#es2020) (2) · [esbuild](#esbuild) (4) · [eslint](#eslint) (21) · [esm](#esm) (24) · [esnext-news](#esnext-news) (143) · [estimation](#estimation) (2) · [etcd](#etcd) (4) · [evals](#evals) (70) · [evaluation](#evaluation) (15) · [evaluation-metrics](#evaluation-metrics) (1) · [event-driven](#event-driven) (12) · [event-loop](#event-loop) (11) · [event-sourcing](#event-sourcing) (3) · [event-streaming](#event-streaming) (1) · [eventual-consistency](#eventual-consistency) (10) · [exactly-once](#exactly-once) (4) · [expand-contract](#expand-contract) (1) · [experimentation](#experimentation) (1) · [explainability](#explainability) (2) · [explicit-resource-management](#explicit-resource-management) (2) · [express](#express) (24) · [failover](#failover) (1) · [failure-detection](#failure-detection) (3) · [falkordb](#falkordb) (2) · [fallacies](#fallacies) (1) · [fallbacks](#fallbacks) (2) · [fan-out](#fan-out) (3) · [fanout](#fanout) (1) · [fastify](#fastify) (15) · [fault-injection](#fault-injection) (2) · [fault-isolation](#fault-isolation) (1) · [fault-tolerance](#fault-tolerance) (9) · [feature-flags](#feature-flags) (8) · [feature-importance](#feature-importance) (1) · [feature-store](#feature-store) (1) · [federated-learning](#federated-learning) (1) · [federation](#federation) (1) · [feed-design](#feed-design) (1) · [feedback](#feedback) (1) · [fencing-tokens](#fencing-tokens) (5) · [fetch](#fetch) (7) · [fetch-api](#fetch-api) (4) · [few-shot](#few-shot) (1) · [ffi](#ffi) (3) · [file-io](#file-io) (2) · [file-system](#file-system) (2) · [filesystems](#filesystems) (1) · [fine-tuning](#fine-tuning) (32) · [finops](#finops) (2) · [firebase](#firebase) (1) · [firecracker](#firecracker) (1) · [flash-attention](#flash-attention) (3) · [flink](#flink) (1) · [floating-point](#floating-point) (4) · [flow](#flow) (2) · [flow-control](#flow-control) (2) · [forecasting](#forecasting) (3) · [formal-methods](#formal-methods) (3) · [formal-verification](#formal-verification) (9) · [framework](#framework) (1) · [frameworks](#frameworks) (4) · [frontend](#frontend) (5) · [frontend-frameworks](#frontend-frameworks) (3) · [frontend-tooling](#frontend-tooling) (1) · [frontier-models](#frontier-models) (1) · [full-stack-frameworks](#full-stack-frameworks) (1) · [full-text-search](#full-text-search) (2) · [functional-programming](#functional-programming) (2) · [fundamentals](#fundamentals) (3) · [future-of-software-engineering](#future-of-software-engineering) (1) · [fuzz-testing](#fuzz-testing) (1) · [fuzzing](#fuzzing) (1) · [garbage-collection](#garbage-collection) (6) · [gemini](#gemini) (2) · [generalist-models](#generalist-models) (1) · [generative-ai](#generative-ai) (3) · [generative-models](#generative-models) (1) · [generative-ui](#generative-ui) (3) · [gguf](#gguf) (1) · [gini-impurity](#gini-impurity) (1) · [git](#git) (11) · [git-hooks](#git-hooks) (2) · [git-worktrees](#git-worktrees) (1) · [github-actions](#github-actions) (7) · [github-copilot](#github-copilot) (2) · [golden-signals](#golden-signals) (1) · [golden-test-set](#golden-test-set) (1) · [google-cloud](#google-cloud) (4) · [google-sheets](#google-sheets) (1) · [gossip](#gossip) (4) · [gossip-protocol](#gossip-protocol) (1) · [governance](#governance) (5) · [gpu](#gpu) (35) · [gpu-memory](#gpu-memory) (2) · [graceful-degradation](#graceful-degradation) (3) · [graceful-shutdown](#graceful-shutdown) (2) · [gradient-descent](#gradient-descent) (1) · [graph-data](#graph-data) (1) · [graph-database](#graph-database) (2) · [graph-rag](#graph-rag) (2) · [graphql](#graphql) (12) · [graphrag](#graphrag) (8) · [grounding](#grounding) (3) · [grpc](#grpc) (11) · [grpo](#grpo) (10) · [guardrails](#guardrails) (25) · [gvisor](#gvisor) (2) · [hallucination](#hallucination) (6) · [hapi](#hapi) (2) · [hardware](#hardware) (3) · [hash-maps](#hash-maps) (1) · [hashing](#hashing) (3) · [haystack](#haystack) (1) · [head-of-line-blocking](#head-of-line-blocking) (2) · [headless-cms](#headless-cms) (1) · [headless-mode](#headless-mode) (1) · [health-checks](#health-checks) (4) · [heaps](#heaps) (1) · [heartbeats](#heartbeats) (6) · [heroku](#heroku) (1) · [high-agency](#high-agency) (1) · [high-availability](#high-availability) (2) · [hiring](#hiring) (9) · [hmac](#hmac) (2) · [hnsw](#hnsw) (5) · [hono](#hono) (2) · [hooks](#hooks) (3) · [horizontal-scaling](#horizontal-scaling) (1) · [hot-keys](#hot-keys) (3) · [hot-module-replacement](#hot-module-replacement) (1) · [http](#http) (7) · [http-402](#http-402) (1) · [http-caching](#http-caching) (4) · [http-client](#http-client) (2) · [http-clients](#http-clients) (7) · [http-parser](#http-parser) (1) · [http-performance](#http-performance) (1) · [http-security](#http-security) (1) · [http2](#http2) (3) · [http3](#http3) (5) · [https](#https) (1) · [human-in-the-loop](#human-in-the-loop) (16) · [hybrid-search](#hybrid-search) (9) · [hypervisors](#hypervisors) (1) · [id-generation](#id-generation) (2) · [idempotency](#idempotency) (53) · [idor](#idor) (1) · [iis](#iis) (1) · [image-generation](#image-generation) (1) · [image-processing](#image-processing) (5) · [immer](#immer) (1) · [immutability](#immutability) (1) · [import-assertions](#import-assertions) (3) · [import-attributes](#import-attributes) (1) · [import-maps](#import-maps) (11) · [inbox-pattern](#inbox-pattern) (1) · [incentives](#incentives) (1) · [incident-management](#incident-management) (2) · [incident-response](#incident-response) (23) · [incidents](#incidents) (4) · [index-freshness](#index-freshness) (1) · [indexeddb](#indexeddb) (1) · [indexing](#indexing) (10) · [industry-trends](#industry-trends) (2) · [inference](#inference) (28) · [inference-cost](#inference-cost) (2) · [inference-latency](#inference-latency) (5) · [inference-security](#inference-security) (1) · [inference-serving](#inference-serving) (7) · [influence](#influence) (11) · [infrastructure](#infrastructure) (1) · [infrastructure-as-code](#infrastructure-as-code) (3) · [initialization](#initialization) (1) · [instruction-files](#instruction-files) (1) · [instruction-tuning](#instruction-tuning) (2) · [integration-testing](#integration-testing) (2) · [interactive-queries](#interactive-queries) (4) · [internal-tools](#internal-tools) (2) · [interview-prep](#interview-prep) (114) · [interviewing](#interviewing) (1) · [interviews](#interviews) (5) · [intl](#intl) (4) · [invariants](#invariants) (1) · [inventory](#inventory) (1) · [ipc](#ipc) (2) · [ipv6](#ipv6) (4) · [isolation-anomalies](#isolation-anomalies) (1) · [isolation-levels](#isolation-levels) (4) · [iterator-helpers](#iterator-helpers) (1) · [iterators](#iterators) (1) · [java](#java) (5) · [java-interop](#java-interop) (1) · [javascript](#javascript) (97) · [javascript-ecosystem](#javascript-ecosystem) (7) · [javascript-engines](#javascript-engines) (4) · [javascript-history](#javascript-history) (3) · [javascript-language](#javascript-language) (1) · [javascript-runtimes](#javascript-runtimes) (3) · [javascript-trademark](#javascript-trademark) (2) · [javascript-weekly](#javascript-weekly) (8) · [jest](#jest) (2) · [jitter](#jitter) (4) · [jmx](#jmx) (1) · [job-market](#job-market) (2) · [job-offers](#job-offers) (1) · [job-queues](#job-queues) (12) · [job-scheduler](#job-scheduler) (3) · [job-scheduling](#job-scheduling) (4) · [job-search](#job-search) (1) · [job-security](#job-security) (1) · [jq](#jq) (1) · [jquery](#jquery) (1) · [json](#json) (3) · [json-modules](#json-modules) (1) · [json-rpc](#json-rpc) (3) · [json-schema](#json-schema) (2) · [jsr](#jsr) (1) · [junior-developers](#junior-developers) (3) · [junior-engineers](#junior-engineers) (4) · [jvm](#jvm) (3) · [jwt](#jwt) (11) · [kafka](#kafka) (56) · [kafka-connect](#kafka-connect) (6) · [kafka-streams](#kafka-streams) (9) · [kernel-fusion](#kernel-fusion) (1) · [key-exchange](#key-exchange) (1) · [key-management](#key-management) (2) · [key-value](#key-value) (1) · [key-value-store](#key-value-store) (3) · [knowledge-base](#knowledge-base) (2) · [knowledge-distillation](#knowledge-distillation) (1) · [knowledge-graphs](#knowledge-graphs) (11) · [knowledge-management](#knowledge-management) (2) · [koa](#koa) (1) · [kotlin-multiplatform](#kotlin-multiplatform) (1) · [kubernetes](#kubernetes) (28) · [kubernetes-security](#kubernetes-security) (1) · [kv-cache](#kv-cache) (44) · [lakehouse](#lakehouse) (1) · [lambda](#lambda) (1) · [lamport-timestamps](#lamport-timestamps) (1) · [langchain](#langchain) (4) · [langchain4j](#langchain4j) (1) · [langgraph](#langgraph) (11) · [language-fundamentals](#language-fundamentals) (1) · [latency](#latency) (29) · [layered-architecture](#layered-architecture) (2) · [layoffs](#layoffs) (2) · [lazy-expiry](#lazy-expiry) (1) · [leader-election](#leader-election) (8) · [leaderboards](#leaderboards) (1) · [leadership](#leadership) (19) · [lean](#lean) (2) · [learning](#learning) (19) · [leases](#leases) (6) · [least-privilege](#least-privilege) (5) · [legacy-code](#legacy-code) (3) · [legacy-migration](#legacy-migration) (6) · [lerna](#lerna) (2) · [leveling](#leveling) (2) · [linear-regression](#linear-regression) (1) · [linearizability](#linearizability) (1) · [linting](#linting) (8) · [linux](#linux) (8) · [linux-kernel](#linux-kernel) (1) · [livekit](#livekit) (1) · [llamaindex](#llamaindex) (1) · [llm](#llm) (18) · [llm-apis](#llm-apis) (4) · [llm-architecture](#llm-architecture) (2) · [llm-as-judge](#llm-as-judge) (27) · [llm-basics](#llm-basics) (1) · [llm-code-quality](#llm-code-quality) (1) · [llm-cost](#llm-cost) (23) · [llm-enrichment](#llm-enrichment) (2) · [llm-evals](#llm-evals) (6) · [llm-evaluation](#llm-evaluation) (5) · [llm-fundamentals](#llm-fundamentals) (9) · [llm-gateway](#llm-gateway) (4) · [llm-inference](#llm-inference) (44) · [llm-models](#llm-models) (2) · [llm-news](#llm-news) (3) · [llm-observability](#llm-observability) (6) · [llm-routing](#llm-routing) (16) · [llm-security](#llm-security) (2) · [llm-serving](#llm-serving) (11) · [llm-testing](#llm-testing) (3) · [llm-training](#llm-training) (16) · [llmops](#llmops) (1) · [load-balancing](#load-balancing) (22) · [load-shedding](#load-shedding) (5) · [load-testing](#load-testing) (5) · [local-ai](#local-ai) (2) · [local-dependencies](#local-dependencies) (1) · [local-llm](#local-llm) (9) · [local-llms](#local-llms) (13) · [localstorage](#localstorage) (1) · [locking](#locking) (2) · [log-analytics](#log-analytics) (1) · [log-processing](#log-processing) (1) · [logging](#logging) (15) · [logical-replication](#logical-replication) (1) · [logs](#logs) (1) · [long-context](#long-context) (7) · [long-polling](#long-polling) (2) · [long-running-agents](#long-running-agents) (2) · [lookahead-bias](#lookahead-bias) (1) · [looped-models](#looped-models) (4) · [lora](#lora) (11) · [loss-functions](#loss-functions) (1) · [lost-in-the-middle](#lost-in-the-middle) (1) · [lost-update](#lost-update) (1) · [low-code](#low-code) (1) · [low-level-design](#low-level-design) (1) · [lsm-tree](#lsm-tree) (5) · [lsm-trees](#lsm-trees) (2) · [lts](#lts) (5) · [lts-releases](#lts-releases) (2) · [machine-learning](#machine-learning) (3) · [machine-unlearning](#machine-unlearning) (1) · [maintainability](#maintainability) (1) · [malware](#malware) (2) · [managed-identity](#managed-identity) (1) · [management-styles](#management-styles) (1) · [managing-up](#managing-up) (2) · [mcp](#mcp) (74) · [mcp-apps](#mcp-apps) (4) · [mdn](#mdn) (4) · [membership](#membership) (1) · [memoization](#memoization) (1) · [memory](#memory) (2) · [memory-allocation](#memory-allocation) (1) · [memory-bandwidth](#memory-bandwidth) (6) · [memory-leaks](#memory-leaks) (8) · [memory-limits](#memory-limits) (1) · [memory-management](#memory-management) (3) · [mentoring](#mentoring) (10) · [message-queues](#message-queues) (12) · [messaging-queues](#messaging-queues) (1) · [metrics](#metrics) (8) · [metrics-cardinality](#metrics-cardinality) (1) · [micro-frontends](#micro-frontends) (1) · [micropayments](#micropayments) (1) · [microservices](#microservices) (22) · [migration](#migration) (10) · [migrations](#migrations) (10) · [minification](#minification) (1) · [mixture-of-experts](#mixture-of-experts) (19) · [ml-basics](#ml-basics) (5) · [ml-inference](#ml-inference) (1) · [ml-platform](#ml-platform) (1) · [mlops](#mlops) (5) · [mobile](#mobile) (3) · [mock-timers](#mock-timers) (1) · [model-architecture](#model-architecture) (5) · [model-comparison](#model-comparison) (1) · [model-deployment](#model-deployment) (1) · [model-distillation](#model-distillation) (2) · [model-evaluation](#model-evaluation) (9) · [model-merging](#model-merging) (1) · [model-migration](#model-migration) (2) · [model-parallelism](#model-parallelism) (2) · [model-provenance](#model-provenance) (1) · [model-releases](#model-releases) (3) · [model-routing](#model-routing) (12) · [model-selection](#model-selection) (16) · [model-serving](#model-serving) (3) · [models](#models) (1) · [modern-nodejs](#modern-nodejs) (1) · [modular-monolith](#modular-monolith) (7) · [modularity](#modularity) (1) · [module-hooks](#module-hooks) (1) · [module-resolution](#module-resolution) (1) · [mongodb](#mongodb) (7) · [mongoose](#mongoose) (2) · [monitoring](#monitoring) (8) · [monolith](#monolith) (6) · [monorepo](#monorepo) (7) · [monorepo-tooling](#monorepo-tooling) (1) · [monorepos](#monorepos) (6) · [motivation](#motivation) (1) · [mtls](#mtls) (1) · [mtu](#mtu) (2) · [multi-agent](#multi-agent) (26) · [multi-model](#multi-model) (1) · [multi-tenancy](#multi-tenancy) (7) · [multimodal](#multimodal) (5) · [multiplier](#multiplier) (4) · [mvcc](#mvcc) (6) · [mysql](#mysql) (7) · [n-plus-one](#n-plus-one) (4) · [n8n](#n8n) (3) · [nat64](#nat64) (1) · [native-addons](#native-addons) (7) · [native-modules](#native-modules) (1) · [negotiation](#negotiation) (1) · [neo4j](#neo4j) (1) · [nestjs](#nestjs) (6) · [networking](#networking) (19) · [neural-networks](#neural-networks) (1) · [new-tech-stack](#new-tech-stack) (1) · [news-feed](#news-feed) (3) · [next-token-prediction](#next-token-prediction) (1) · [nextjs](#nextjs) (2) · [nginx](#nginx) (4) · [no-code](#no-code) (1) · [node-16-eol](#node-16-eol) (2) · [node-18](#node-18) (2) · [node-22](#node-22) (1) · [node-24](#node-24) (1) · [node-builtins](#node-builtins) (1) · [node-fetch](#node-fetch) (1) · [node-modules](#node-modules) (1) · [node-protocol-imports](#node-protocol-imports) (1) · [node-red](#node-red) (3) · [node-releases](#node-releases) (3) · [node-security](#node-security) (1) · [node-test](#node-test) (1) · [node-test-runner](#node-test-runner) (3) · [node-weekly](#node-weekly) (295) · [nodebb](#nodebb) (1) · [nodeconf](#nodeconf) (1) · [nodejs](#nodejs) (20) · [nodejs-architecture](#nodejs-architecture) (1) · [nodejs-core](#nodejs-core) (2) · [nodejs-docs](#nodejs-docs) (1) · [nodejs-features](#nodejs-features) (1) · [nodejs-frameworks](#nodejs-frameworks) (1) · [nodejs-internals](#nodejs-internals) (1) · [nodejs-lts](#nodejs-lts) (1) · [nodejs-performance](#nodejs-performance) (1) · [nodejs-project](#nodejs-project) (1) · [nodejs-releases](#nodejs-releases) (151) · [nodejs-website](#nodejs-website) (1) · [nosql](#nosql) (2) · [notebooklm](#notebooklm) (1) · [notifications](#notifications) (3) · [npm](#npm) (92) · [npm-audit](#npm-audit) (2) · [npm-install-scripts](#npm-install-scripts) (1) · [npm-malware](#npm-malware) (1) · [npm-overrides](#npm-overrides) (1) · [npm-packages](#npm-packages) (1) · [npm-provenance](#npm-provenance) (3) · [npm-query](#npm-query) (1) · [npm-registries](#npm-registries) (1) · [npm-registry](#npm-registry) (1) · [npm-scripts](#npm-scripts) (4) · [npm-security](#npm-security) (24) · [ntp](#ntp) (1) · [nub](#nub) (1) · [numa](#numa) (2) · [numerical-stability](#numerical-stability) (2) · [numerical-testing](#numerical-testing) (1) · [nvm](#nvm) (1) · [oauth](#oauth) (10) · [object-lifetimes](#object-lifetimes) (1) · [object-oriented-design](#object-oriented-design) (2) · [object-storage](#object-storage) (6) · [observability](#observability) (39) · [ocr](#ocr) (1) · [oidc](#oidc) (3) · [olap](#olap) (1) · [ollama](#ollama) (1) · [on-call](#on-call) (2) · [on-device](#on-device) (1) · [onboarding](#onboarding) (1) · [oncall](#oncall) (1) · [onnx](#onnx) (2) · [open-models](#open-models) (17) · [open-source](#open-source) (19) · [open-source-contribution](#open-source-contribution) (1) · [open-source-debugging](#open-source-debugging) (1) · [open-source-funding](#open-source-funding) (2) · [open-source-maintenance](#open-source-maintenance) (1) · [open-weight-models](#open-weight-models) (3) · [open-weights](#open-weights) (1) · [openai](#openai) (4) · [openapi](#openapi) (2) · [openjs](#openjs) (1) · [openssl](#openssl) (3) · [opentelemetry](#opentelemetry) (11) · [operational-transformation](#operational-transformation) (1) · [optimistic-concurrency](#optimistic-concurrency) (1) · [optimization](#optimization) (1) · [optionality](#optionality) (1) · [oracle-cloud](#oracle-cloud) (2) · [orchestration](#orchestration) (1) · [org-design](#org-design) (1) · [organisational-design](#organisational-design) (1) · [orm](#orm) (14) · [orms](#orms) (7) · [oss-sustainability](#oss-sustainability) (1) · [outages](#outages) (3) · [outbox](#outbox) (1) · [outbox-pattern](#outbox-pattern) (7) · [overengineering](#overengineering) (2) · [overfitting](#overfitting) (6) · [overthinking](#overthinking) (1) · [owasp](#owasp) (3) · [ownership](#ownership) (6) · [package-discovery](#package-discovery) (1) · [package-managers](#package-managers) (10) · [package-maps](#package-maps) (1) · [package-registries](#package-registries) (1) · [package-scripts](#package-scripts) (1) · [packaging](#packaging) (1) · [pagination](#pagination) (9) · [pair-programming](#pair-programming) (1) · [pandas](#pandas) (1) · [parallelism](#parallelism) (2) · [parcel](#parcel) (4) · [parlant](#parlant) (1) · [parsers](#parsers) (2) · [partial-results](#partial-results) (1) · [partitioning](#partitioning) (7) · [password-hashing](#password-hashing) (1) · [patching](#patching) (8) · [patterns](#patterns) (2) · [paxos](#paxos) (1) · [payments](#payments) (13) · [pdf-parsing](#pdf-parsing) (2) · [peer-to-peer](#peer-to-peer) (1) · [performance](#performance) (49) · [performance-diagnostics](#performance-diagnostics) (1) · [performance-hooks](#performance-hooks) (1) · [performance-profiling](#performance-profiling) (2) · [permission-model](#permission-model) (4) · [permissions](#permissions) (1) · [personal-agents](#personal-agents) (7) · [pgvector](#pgvector) (4) · [phishing](#phishing) (2) · [php](#php) (5) · [pii](#pii) (2) · [plan-mode](#plan-mode) (1) · [platform-engineering](#platform-engineering) (5) · [player-coach](#player-coach) (1) · [playwright](#playwright) (5) · [pnpm](#pnpm) (17) · [podcast](#podcast) (4) · [podman](#podman) (1) · [pods](#pods) (2) · [point-in-time-joins](#point-in-time-joins) (1) · [polling](#polling) (1) · [polyfills](#polyfills) (1) · [portfolio](#portfolio) (2) · [positional-encoding](#positional-encoding) (1) · [post-quantum](#post-quantum) (5) · [post-quantum-cryptography](#post-quantum-cryptography) (3) · [post-training](#post-training) (1) · [postgres](#postgres) (49) · [postgresql](#postgresql) (8) · [postmortems](#postmortems) (1) · [pragmatism](#pragmatism) (1) · [pre-training](#pre-training) (1) · [prefill-decode](#prefill-decode) (1) · [prefix-caching](#prefix-caching) (6) · [pretraining](#pretraining) (1) · [prettier](#prettier) (6) · [preview-environments](#preview-environments) (1) · [primary-keys](#primary-keys) (1) · [prioritization](#prioritization) (2) · [prisma](#prisma) (7) · [privacy](#privacy) (4) · [private-fields](#private-fields) (1) · [proactivity](#proactivity) (1) · [probability](#probability) (1) · [problem-solving](#problem-solving) (2) · [process-management](#process-management) (1) · [producer-tuning](#producer-tuning) (1) · [product-design](#product-design) (2) · [product-engineering](#product-engineering) (1) · [product-management](#product-management) (10) · [product-strategy](#product-strategy) (1) · [product-thinking](#product-thinking) (5) · [production-ai](#production-ai) (1) · [production-readiness](#production-readiness) (1) · [productivity](#productivity) (3) · [profiling](#profiling) (5) · [programming-languages](#programming-languages) (1) · [progressive-delivery](#progressive-delivery) (2) · [progressive-disclosure](#progressive-disclosure) (1) · [prometheus](#prometheus) (4) · [promises](#promises) (9) · [promotion](#promotion) (6) · [promotions](#promotions) (1) · [prompt-caching](#prompt-caching) (22) · [prompt-design](#prompt-design) (6) · [prompt-engineering](#prompt-engineering) (9) · [prompt-injection](#prompt-injection) (22) · [prompt-optimization](#prompt-optimization) (8) · [prompting](#prompting) (21) · [property-based-testing](#property-based-testing) (3) · [protestware](#protestware) (1) · [protobuf](#protobuf) (2) · [protocol-design](#protocol-design) (2) · [protocols](#protocols) (3) · [prototype-pollution](#prototype-pollution) (1) · [prototyping](#prototyping) (5) · [proxy](#proxy) (1) · [pruning](#pruning) (1) · [pub-sub](#pub-sub) (7) · [public-speaking](#public-speaking) (1) · [publishing](#publishing) (1) · [pull-requests](#pull-requests) (2) · [puppeteer](#puppeteer) (2) · [push-vs-pull](#push-vs-pull) (1) · [python](#python) (9) · [python-tooling](#python-tooling) (1) · [pytorch](#pytorch) (2) · [q-learning](#q-learning) (1) · [qlora](#qlora) (4) · [quality](#quality) (1) · [quantization](#quantization) (26) · [query-engines](#query-engines) (1) · [query-performance](#query-performance) (2) · [query-planner](#query-planner) (1) · [query-understanding](#query-understanding) (1) · [queueing](#queueing) (2) · [queueing-theory](#queueing-theory) (2) · [queues](#queues) (6) · [quic](#quic) (6) · [quorum](#quorum) (6) · [quotas](#quotas) (2) · [rabbitmq](#rabbitmq) (3) · [race-conditions](#race-conditions) (2) · [raft](#raft) (5) · [rag](#rag) (71) · [raii](#raii) (1) · [random-forests](#random-forests) (1) · [ranking](#ranking) (1) · [ransomware](#ransomware) (10) · [rate-limiting](#rate-limiting) (26) · [rate-limits](#rate-limits) (2) · [rbac](#rbac) (2) · [rdma](#rdma) (1) · [react](#react) (6) · [react-native](#react-native) (4) · [react-pattern](#react-pattern) (2) · [read-heavy](#read-heavy) (1) · [read-replicas](#read-replicas) (2) · [read-your-writes](#read-your-writes) (2) · [readability](#readability) (1) · [real-time](#real-time) (8) · [realms](#realms) (1) · [realtime-systems](#realtime-systems) (1) · [reasoning](#reasoning) (4) · [reasoning-models](#reasoning-models) (5) · [rebalancing](#rebalancing) (6) · [recall](#recall) (1) · [recommendation-systems](#recommendation-systems) (4) · [reconciliation](#reconciliation) (2) · [recovery](#recovery) (1) · [recursion](#recursion) (1) · [recursive-self-improvement](#recursive-self-improvement) (1) · [red-teaming](#red-teaming) (1) · [redis](#redis) (24) · [redis-sorted-sets](#redis-sorted-sets) (1) · [redis-streams](#redis-streams) (1) · [redundancy](#redundancy) (1) · [refactoring](#refactoring) (9) · [reference-architecture](#reference-architecture) (1) · [regex](#regex) (7) · [regex-security](#regex-security) (1) · [regexp](#regexp) (1) · [region-selection](#region-selection) (1) · [regression](#regression) (1) · [regularization](#regularization) (1) · [regulated-industries](#regulated-industries) (1) · [reinforcement-learning](#reinforcement-learning) (24) · [release-engineering](#release-engineering) (1) · [release-lines](#release-lines) (1) · [release-notes](#release-notes) (3) · [release-process](#release-process) (1) · [release-schedule](#release-schedule) (3) · [relevance](#relevance) (1) · [reliability](#reliability) (15) · [remix](#remix) (1) · [replication](#replication) (30) · [replication-lag](#replication-lag) (1) · [require-esm](#require-esm) (3) · [reranking](#reranking) (8) · [research-papers](#research-papers) (8) · [reservations](#reservations) (2) · [resilience](#resilience) (23) · [resiliency](#resiliency) (1) · [rest](#rest) (10) · [resumes](#resumes) (2) · [retries](#retries) (24) · [retrieval](#retrieval) (14) · [reverse-engineering](#reverse-engineering) (1) · [reverse-proxy](#reverse-proxy) (2) · [reward-design](#reward-design) (1) · [reward-hacking](#reward-hacking) (6) · [rewrites](#rewrites) (1) · [rfc-7807](#rfc-7807) (1) · [risk-based-review](#risk-based-review) (1) · [rl-environments](#rl-environments) (1) · [rlhf](#rlhf) (10) · [robotics](#robotics) (1) · [rocksdb](#rocksdb) (3) · [rollup](#rollup) (2) · [rome](#rome) (4) · [root-cause-analysis](#root-cause-analysis) (1) · [roundup](#roundup) (1) · [routing](#routing) (2) · [row-level-security](#row-level-security) (2) · [rss](#rss) (1) · [rtp](#rtp) (1) · [runtime-validation](#runtime-validation) (1) · [runtimes](#runtimes) (2) · [rust](#rust) (33) · [rust-addons](#rust-addons) (1) · [rust-tooling](#rust-tooling) (1) · [s3](#s3) (1) · [saas](#saas) (2) · [saas-dependency](#saas-dependency) (1) · [saga](#saga) (5) · [saga-pattern](#saga-pattern) (2) · [saml](#saml) (1) · [sampling](#sampling) (1) · [sandboxes](#sandboxes) (1) · [sandboxing](#sandboxing) (16) · [sast](#sast) (1) · [scalability](#scalability) (23) · [scaling](#scaling) (2) · [scaling-laws](#scaling-laws) (3) · [scaling-teams](#scaling-teams) (1) · [scatter-gather](#scatter-gather) (2) · [scheduled-agents](#scheduled-agents) (1) · [schema-evolution](#schema-evolution) (8) · [schema-migrations](#schema-migrations) (1) · [schema-registry](#schema-registry) (2) · [schema-validation](#schema-validation) (1) · [sdk-design](#sdk-design) (3) · [search](#search) (4) · [seasonality](#seasonality) (1) · [secrets-management](#secrets-management) (11) · [security](#security) (27) · [security-news](#security-news) (6) · [security-operations](#security-operations) (5) · [security-releases](#security-releases) (50) · [self-assessment](#self-assessment) (2) · [self-healing](#self-healing) (1) · [self-improvement](#self-improvement) (3) · [self-improving-agents](#self-improving-agents) (5) · [self-play](#self-play) (1) · [semantic-cache](#semantic-cache) (1) · [semantic-caching](#semantic-caching) (3) · [semantic-highlighting](#semantic-highlighting) (1) · [semantic-layer](#semantic-layer) (2) · [semantic-routing](#semantic-routing) (1) · [semaphores](#semaphores) (1) · [senior-engineer](#senior-engineer) (1) · [seniority](#seniority) (1) · [serialization](#serialization) (4) · [server-sent-events](#server-sent-events) (5) · [serverless](#serverless) (26) · [service-discovery](#service-discovery) (5) · [service-mesh](#service-mesh) (2) · [serving](#serving) (1) · [ses](#ses) (1) · [session-management](#session-management) (1) · [session-state](#session-state) (1) · [sessions](#sessions) (3) · [set-methods](#set-methods) (1) · [sglang](#sglang) (3) · [shadow-traffic](#shadow-traffic) (2) · [shadowrealm](#shadowrealm) (2) · [shap](#shap) (1) · [sharding](#sharding) (14) · [shared-memory](#shared-memory) (1) · [shell-scripting](#shell-scripting) (6) · [sidecar](#sidecar) (1) · [signal-smoothing](#signal-smoothing) (1) · [simplicity](#simplicity) (2) · [simplification](#simplification) (2) · [simulation](#simulation) (1) · [single-executable](#single-executable) (2) · [single-executable-apps](#single-executable-apps) (3) · [sink-connector](#sink-connector) (1) · [skills-roadmap](#skills-roadmap) (1) · [sla](#sla) (1) · [sli](#sli) (1) · [sliding-window](#sliding-window) (1) · [slo](#slo) (1) · [slopsquatting](#slopsquatting) (1) · [slow-query-log](#slow-query-log) (1) · [small-language-models](#small-language-models) (1) · [small-models](#small-models) (4) · [small-teams](#small-teams) (1) · [snapshot-testing](#snapshot-testing) (1) · [soft-skills](#soft-skills) (4) · [softmax](#softmax) (2) · [software-design](#software-design) (1) · [software-factory](#software-factory) (9) · [software-fundamentals](#software-fundamentals) (1) · [software-history](#software-history) (1) · [software-quality](#software-quality) (2) · [solutions-architect](#solutions-architect) (1) · [source-maps](#source-maps) (1) · [sparse-matrices](#sparse-matrices) (1) · [spec-driven-development](#spec-driven-development) (7) · [speculative-decoding](#speculative-decoding) (14) · [spidermonkey](#spidermonkey) (2) · [split-brain](#split-brain) (2) · [spot-instances](#spot-instances) (1) · [spring-boot](#spring-boot) (6) · [spring-kafka](#spring-kafka) (2) · [sql](#sql) (7) · [sql-query-builder](#sql-query-builder) (1) · [sql-query-builders](#sql-query-builders) (1) · [sqlite](#sqlite) (19) · [sqs](#sqs) (1) · [sre](#sre) (5) · [sse](#sse) (6) · [ssh](#ssh) (2) · [sso](#sso) (1) · [staff-engineer](#staff-engineer) (8) · [staff-plus](#staff-plus) (1) · [staging](#staging) (1) · [stakeholder-communication](#stakeholder-communication) (1) · [staleness](#staleness) (1) · [star-method](#star-method) (3) · [state-machines](#state-machines) (1) · [state-management](#state-management) (2) · [state-of-js](#state-of-js) (4) · [state-stores](#state-stores) (1) · [stateful-services](#stateful-services) (1) · [stateless](#stateless) (2) · [stateless-services](#stateless-services) (1) · [static-analysis](#static-analysis) (2) · [static-site-generators](#static-site-generators) (1) · [statistics](#statistics) (10) · [status-codes](#status-codes) (1) · [status-pages](#status-pages) (1) · [status-reporting](#status-reporting) (1) · [step-functions](#step-functions) (1) · [sticky-sessions](#sticky-sessions) (2) · [stomp](#stomp) (1) · [storage](#storage) (3) · [storage-engines](#storage-engines) (3) · [story-bank](#story-bank) (1) · [strangler-fig](#strangler-fig) (3) · [strategy](#strategy) (1) · [stream-processing](#stream-processing) (5) · [streaming](#streaming) (5) · [streams](#streams) (10) · [stripe](#stripe) (1) · [structured-concurrency](#structured-concurrency) (1) · [structured-extraction](#structured-extraction) (1) · [structured-logging](#structured-logging) (1) · [structured-output](#structured-output) (13) · [structured-outputs](#structured-outputs) (2) · [structured-reasoning](#structured-reasoning) (1) · [structuredclone](#structuredclone) (2) · [subagents](#subagents) (4) · [supervised-learning](#supervised-learning) (1) · [supply-chain](#supply-chain) (9) · [supply-chain-security](#supply-chain-security) (90) · [swe-bench](#swe-bench) (2) · [sycophancy](#sycophancy) (3) · [synthetic-data](#synthetic-data) (3) · [system-design](#system-design) (10) · [system-design-interview](#system-design-interview) (65) · [system-prompts](#system-prompts) (1) · [systems-thinking](#systems-thinking) (1) · [systolic-array](#systolic-array) (1) · [tabular-ml](#tabular-ml) (1) · [tail-latency](#tail-latency) (1) · [task-runner](#task-runner) (1) · [task-runners](#task-runners) (1) · [tc39](#tc39) (32) · [tc39-proposals](#tc39-proposals) (4) · [tdd](#tdd) (6) · [team-lead](#team-lead) (3) · [team-practices](#team-practices) (3) · [team-structure](#team-structure) (4) · [team-workflows](#team-workflows) (2) · [tech-careers](#tech-careers) (1) · [tech-lead](#tech-lead) (8) · [technical-debt](#technical-debt) (4) · [technical-leadership](#technical-leadership) (5) · [technical-writing](#technical-writing) (4) · [telegram](#telegram) (2) · [telemetry](#telemetry) (1) · [temporal](#temporal) (7) · [temporal-api](#temporal-api) (3) · [terminal-ui](#terminal-ui) (1) · [terraform](#terraform) (2) · [test-runner](#test-runner) (4) · [test-time-compute](#test-time-compute) (5) · [testcontainers](#testcontainers) (2) · [testing](#testing) (87) · [text-generation](#text-generation) (1) · [thinking-tools](#thinking-tools) (1) · [thread-pools](#thread-pools) (5) · [threads](#threads) (2) · [threat-landscape](#threat-landscape) (7) · [threat-modeling](#threat-modeling) (2) · [three-tier-architecture](#three-tier-architecture) (1) · [throttling](#throttling) (1) · [throughput](#throughput) (5) · [thundering-herd](#thundering-herd) (6) · [time](#time) (2) · [time-series](#time-series) (5) · [timeouts](#timeouts) (10) · [tls](#tls) (16) · [tls-certificates](#tls-certificates) (1) · [token-bucket](#token-bucket) (8) · [token-cost](#token-cost) (3) · [token-costs](#token-costs) (4) · [token-optimization](#token-optimization) (3) · [tokenization](#tokenization) (8) · [tool-calling](#tool-calling) (23) · [tool-calls](#tool-calls) (1) · [tool-design](#tool-design) (6) · [tool-use](#tool-use) (3) · [tooling](#tooling) (10) · [tooling-releases](#tooling-releases) (1) · [top-k](#top-k) (1) · [top-level-await](#top-level-await) (2) · [tpu](#tpu) (1) · [tracing](#tracing) (6) · [trade-offs](#trade-offs) (11) · [tradeoffs](#tradeoffs) (1) · [training-data](#training-data) (1) · [transactional-outbox](#transactional-outbox) (5) · [transactions](#transactions) (3) · [transformers](#transformers) (18) · [trpc](#trpc) (1) · [trusted-publishing](#trusted-publishing) (1) · [trusted-types](#trusted-types) (1) · [tsne](#tsne) (1) · [ttl](#ttl) (4) · [tunable-consistency](#tunable-consistency) (1) · [turbopack](#turbopack) (3) · [twelve-factor](#twelve-factor) (1) · [two-factor-auth](#two-factor-auth) (1) · [two-phase-commit](#two-phase-commit) (3) · [two-pointers](#two-pointers) (2) · [type-annotations](#type-annotations) (1) · [type-checking](#type-checking) (2) · [type-stripping](#type-stripping) (8) · [typescript](#typescript) (81) · [typescript-esm](#typescript-esm) (2) · [typescript-go](#typescript-go) (1) · [typescript-tooling](#typescript-tooling) (1) · [undefined-behavior](#undefined-behavior) (1) · [undici](#undici) (2) · [unhandled-rejections](#unhandled-rejections) (2) · [unicode](#unicode) (2) · [unsloth](#unsloth) (2) · [url-parsing](#url-parsing) (1) · [url-shortener](#url-shortener) (2) · [urlpattern](#urlpattern) (2) · [uuid](#uuid) (2) · [v8](#v8) (42) · [v8-performance](#v8-performance) (1) · [vacuum](#vacuum) (1) · [validation](#validation) (2) · [vector-clocks](#vector-clocks) (6) · [vector-databases](#vector-databases) (4) · [vector-search](#vector-search) (24) · [velocity](#velocity) (1) · [vendor-lock-in](#vendor-lock-in) (2) · [verification](#verification) (7) · [version-control](#version-control) (2) · [version-managers](#version-managers) (3) · [versioning](#versioning) (4) · [vibe-coding](#vibe-coding) (6) · [video-generation](#video-generation) (2) · [video-streaming](#video-streaming) (4) · [viewstamped-replication](#viewstamped-replication) (1) · [virtual-file-system](#virtual-file-system) (1) · [virtual-threads](#virtual-threads) (1) · [virtualization](#virtualization) (1) · [visibility](#visibility) (1) · [vision-language-models](#vision-language-models) (1) · [vision-transformer](#vision-transformer) (1) · [vite](#vite) (7) · [vllm](#vllm) (17) · [voice](#voice) (1) · [voice-agents](#voice-agents) (4) · [voice-ai](#voice-ai) (4) · [vpc](#vpc) (2) · [vscode](#vscode) (1) · [vscode-extensions](#vscode-extensions) (2) · [vulnerabilities](#vulnerabilities) (5) · [vulnerability](#vulnerability) (1) · [vulnerability-management](#vulnerability-management) (11) · [vulnerability-research](#vulnerability-research) (1) · [wal](#wal) (4) · [watch-mode](#watch-mode) (2) · [weak-references](#weak-references) (1) · [web-apis](#web-apis) (1) · [web-frameworks](#web-frameworks) (11) · [web-performance](#web-performance) (1) · [web-pki](#web-pki) (1) · [web-scraping](#web-scraping) (6) · [web-standards](#web-standards) (1) · [web-streams](#web-streams) (6) · [web-workers](#web-workers) (4) · [webassembly](#webassembly) (26) · [webcontainers](#webcontainers) (1) · [webgpu](#webgpu) (4) · [webhooks](#webhooks) (16) · [webpack](#webpack) (5) · [webrtc](#webrtc) (3) · [websockets](#websockets) (29) · [weekly-digest](#weekly-digest) (5) · [wintercg](#wintercg) (2) · [worker-threads](#worker-threads) (19) · [workflow](#workflow) (1) · [workflow-automation](#workflow-automation) (1) · [workflow-orchestration](#workflow-orchestration) (1) · [workflows](#workflows) (9) · [workspaces](#workspaces) (1) · [world-models](#world-models) (5) · [write-amplification](#write-amplification) (3) · [write-performance](#write-performance) (1) · [write-through](#write-through) (1) · [writing](#writing) (1) · [yarn](#yarn) (5) · [year-in-review](#year-in-review) (10) · [zero-downtime](#zero-downtime) (6) · [zig](#zig) (2) · [zip](#zip) (1) · [zookeeper](#zookeeper) (4) · [zx](#zx) (1)
 
 ## a2a
 
@@ -47,6 +47,7 @@
 - 2026-11-17 [Security Breaks in the Gaps Between Your Reviews](security/2026-11-17-avichawla-security-gaps-between-reviews.md)
 - 2026-11-16 [50 RAG Interview Questions Reported From Real Loops (2026)](ai-engineering/2026-11-16-aiengineeringinsider-50-rag-interview-questions.md)
 - 2026-09-04 [#250: Building an AI-Ready SOC, part III](security/2026-09-04-secpro-250-ai-ready-soc-part-3.md)
+- 2026-01-27 [How Google Manages Trillions of Authorizations with Zanzibar](system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md)
 
 ## acid
 
@@ -71,6 +72,7 @@
 
 - 2026-11-21 [20 Architecture Decision Trees: Choosing the Right Component for Every Bottleneck](system-design/2026-11-21-designgurus-architecture-decision-trees-bottlenecks.md)
 - 2026-11-17 [How to build a Software Factory and not screw up. Part 3: Doing things right](llm-usage/2026-11-17-softwarearchitectureweekly-software-factory-part-3-doing-things-right.md)
+- 2026-01-26 [Specialists, AI docs, and neuroleadership](engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md)
 
 ## agent-costs
 
@@ -96,6 +98,8 @@
 - 2026-09-13 [Stop Building AI Agents. Start Building AI Employees (Live Demo) | Pedro Franceschi](ai-engineering/2026-09-13-peteryang-build-ai-employees-not-agents.md)
 - 2026-09-08 [My agents are moving to the cloud](llm-usage/2026-09-08-refactoring-agents-moving-to-cloud.md)
 - 2026-09-07 [How I AI: GPT-6 Astra is a banger + Stripe's AI playbook + Grok Bot vs. OpenClaw](llm-usage/2026-09-07-lenny-how-i-ai-astra-stripe-kai-grok-bot.md)
+- 2026-01-28 [[New] Generative UI for Agents](ai-engineering/2026-01-28-avichawla-generative-ui-for-agents.md)
+- 2026-01-21 [Making AI agents work in the real world](ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md)
 - 2026-01-08 [The Sequence Opinion #786: The Great Absorption: When System Code Becomes Model Weights](ai-engineering/2026-01-08-thesequence-opinion-786-great-absorption.md)
 - 2026-01-03 [Reasoning Models Are a Dead End [Breakdowns]](ai-engineering/2026-01-03-aimadesimple-reasoning-models-dead-end.md)
 
@@ -126,6 +130,7 @@
 - 2026-09-21 [How I AI: Meta's Muse review + How Warp ships 2,000 PRs a month with AI factories](llm-usage/2026-09-21-lenny-how-i-ai-warp-software-factory-muse.md)
 - 2026-09-15 [What It Takes to Build a Production Agent Harness](ai-engineering/2026-09-15-avichawla-production-agent-harness-self-repair.md)
 - 2026-09-06 [The Sequence Radar - Issue 927: Last Week in AI: Model Madness: The Frontier Has a Refresh Button](ai-engineering/2026-09-06-thesequence-radar-927-model-madness.md)
+- 2026-01-21 [Test Agents Using Agents](ai-engineering/2026-01-21-avichawla-test-agents-using-agents.md)
 - 2026-01-11 [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md)
 - 2026-01-06 [How AI Transformed Database Debugging at Databricks](ai-engineering/2026-01-06-bytebytego-ai-database-debugging-databricks.md)
 
@@ -177,6 +182,7 @@
 - 2026-09-07 [How Anthropic Builds And How Engineering Will Change Soon | Thariq Shihipar](llm-usage/2026-09-07-ryanlpeterman-how-anthropic-builds-thariq-shihipar.md)
 - 2026-09-06 [The Sequence Radar - Issue 927: Last Week in AI: Model Madness: The Frontier Has a Refresh Button](ai-engineering/2026-09-06-thesequence-radar-927-model-madness.md)
 - 2026-09-05 [OpenAI will sell you Astra, but not this](llm-usage/2026-09-05-thenewstack-weekly-536-astra-harness-engineering.md)
+- 2026-01-26 [How Cursor Shipped its Coding Agent to Production](ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md)
 - 2026-01-08 [The Sequence Opinion #786: The Great Absorption: When System Code Becomes Model Weights](ai-engineering/2026-01-08-thesequence-opinion-786-great-absorption.md)
 
 ## agent-identity
@@ -197,6 +203,8 @@
 ## agent-loop
 
 - 2026-10-01 [An Animated Guide to ReAct Agents](ai-engineering/2026-10-01-mlpills-animated-guide-react-agents.md)
+- 2026-01-29 [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md)
+- 2026-01-24 [Ralph Wiggum for Claude Code is Insane: AI Update #11](llm-usage/2026-01-24-aakashgupta-ralph-wiggum-claude-code-ai-update-11.md)
 
 ## agent-memory
 
@@ -235,6 +243,8 @@
 - 2026-09-15 [Do LLMs Have the Memory of a Goldfish?](ai-engineering/2026-09-15-bytebytego-llm-memory-goldfish.md)
 - 2026-09-12 [The Most Dangerous Agent Memory Was Once Correct](ai-engineering/2026-09-12-systemdesignclassroom-dangerous-agent-memory-once-correct.md)
 - 2026-09-11 [Why Multi-turn Agents Need More Than a Task Graph](ai-engineering/2026-09-11-avichawla-multi-turn-agents-more-than-task-graph.md)
+- 2026-01-30 [Why Similarity Isn't Enough for Memory](ai-engineering/2026-01-30-avichawla-why-similarity-isnt-enough-memory.md)
+- 2026-01-21 [Test Agents Using Agents](ai-engineering/2026-01-21-avichawla-test-agents-using-agents.md)
 - 2026-01-17 [AI is Hitting a Measurement Wall](ml-fundamentals/2026-01-17-aimadesimple-ai-hitting-measurement-wall.md)
 - 2026-01-15 [6 Components of Context Engineering](ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md)
 
@@ -246,6 +256,7 @@
 
 - 2026-11-30 [DEV Community: Can AI agents maintain our software architecture documentation? | DEV Digest](llm-usage/2026-11-30-devto-dev-digest-agents-architecture-documentation.md)
 - 2026-09-15 [What It Takes to Build a Production Agent Harness](ai-engineering/2026-09-15-avichawla-production-agent-harness-self-repair.md)
+- 2026-01-21 [Making AI agents work in the real world](ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md)
 - 2026-01-09 [Week in Review: New Year, New Editor, New Stack](devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md)
 
 ## agent-orchestration
@@ -264,6 +275,9 @@
 - 2026-12-19 [How AI Agent Guardrails Actually Work](ai-engineering/2026-12-19-thecodinggopher-ai-agent-guardrails-work.md)
 - 2026-12-18 [Weekly Dose #31 - Mistral 5, Skydive, and what happens after the first demo](ai-engineering/2026-12-18-mlpills-weekly-dose-31-mistral-5-skydive.md)
 - 2026-11-16 [DEV Community: Stratagem #34: Derek Gave Up Acceptance Sign-Off. The AI Still Can't Tell Who Won. | DEV Digest](llm-usage/2026-11-16-devto-dev-digest-stratagem-acceptance-sign-off.md)
+- 2026-01-28 [How I AI: I gave Clawdbot (aka Moltbot) full access to my computer](llm-usage/2026-01-28-lenny-how-i-ai-24-hours-clawdbot.md)
+- 2026-01-28 [Full Tutorial: Set Up Your 24/7 AI Employee in 20 Minutes](llm-usage/2026-01-28-peteryang-set-up-24-7-ai-employee-molt.md)
+- 2026-01-27 [Inside one startup's crazy fast AI-first makeover](llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md)
 
 ## agent-platform
 
@@ -317,6 +331,10 @@
 - 2026-09-05 [OpenAI will sell you Astra, but not this](llm-usage/2026-09-05-thenewstack-weekly-536-astra-harness-engineering.md)
 - 2026-09-04 [#250: Building an AI-Ready SOC, part III](security/2026-09-04-secpro-250-ai-ready-soc-part-3.md)
 - 2026-09-02 [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md)
+- 2026-01-30 [AI Agent Browsers: Should you use one? | ChatGPT Atlas vs Perplexity Comet vs Arc Dia](llm-usage/2026-01-30-aakashgupta-ai-agent-browsers-atlas-comet-dia.md)
+- 2026-01-28 [How I AI: I gave Clawdbot (aka Moltbot) full access to my computer](llm-usage/2026-01-28-lenny-how-i-ai-24-hours-clawdbot.md)
+- 2026-01-28 [Full Tutorial: Set Up Your 24/7 AI Employee in 20 Minutes](llm-usage/2026-01-28-peteryang-set-up-24-7-ai-employee-molt.md)
+- 2026-01-26 [setup your 24/7 ai assistant](llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md)
 
 ## agent-skills
 
@@ -338,6 +356,10 @@
 - 2026-09-17 [AI Skills with Matt Pocock](llm-usage/2026-09-17-pragmaticengineer-ai-skills-matt-pocock.md)
 - 2026-09-09 [GPT-6 Astra Is Both Incredible and Frustrating](llm-usage/2026-09-09-peteryang-gpt-6-astra-incredible-frustrating.md)
 - 2026-09-07 [How I AI: GPT-6 Astra is a banger + Stripe's AI playbook + Grok Bot vs. OpenClaw](llm-usage/2026-09-07-lenny-how-i-ai-astra-stripe-kai-grok-bot.md)
+- 2026-01-27 [Inside one startup's crazy fast AI-first makeover](llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md)
+- 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
+- 2026-01-20 [claude skills 101](llm-usage/2026-01-20-stayingahead-claude-skills-101.md)
+- 2026-01-18 [Turn Claude Code into Your AI Analyst in 50 Min | Sumeet Marwaha](llm-usage/2026-01-18-peteryang-claude-code-ai-data-analyst.md)
 - 2026-01-14 [Claude Skills, Clearly Explained in 15 Minutes](llm-usage/2026-01-14-peteryang-claude-skills-clearly-explained.md)
 - 2026-01-13 [8 months of Claude Code Lessons in 80 minutes, with Carl Vellotti](llm-usage/2026-01-13-aakashgupta-claude-code-lessons-carl-vellotti.md)
 - 2026-01-09 [Claude Code v2.1 is insane: AI Update #9](llm-usage/2026-01-09-aakashgupta-claude-code-v21-ai-update-9.md)
@@ -353,6 +375,7 @@
 - 2026-10-25 [How CUDA Graph Replay Cuts Inference Overhead](ai-engineering/2026-10-25-avichawla-cuda-graph-replay-inference-overhead.md)
 - 2026-10-24 [EP230: RAG vs Agentic RAG](ai-engineering/2026-10-24-bytebytego-ep230-rag-vs-agentic-rag.md)
 - 2026-10-23 [Build a Jev-powered Agentic RAG](ai-engineering/2026-10-23-avichawla-jev-powered-agentic-rag.md)
+- 2026-01-21 [Understanding AI Agents and Agentic AI; Unlocking the Power of Agentic RAG](ai-engineering/2026-01-21-codemag-understanding-ai-agents-smolagents.md)
 
 ## agents
 
@@ -462,6 +485,9 @@
 - 2026-09-03 [The Pulse: Meta wanted to reduce teams by 60% because of AI](engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md)
 - 2026-09-02 [Mental marathoners 🏃‍♂️](engineering-career/2026-09-02-refactoring-mental-marathoners.md)
 - 2026-09-01 [The Pragmatic Engineer: Five years](engineering-career/2026-09-01-pragmaticengineer-five-years.md)
+- 2026-01-29 [AI Adoption tells Two separate Stories](ai-engineering/2026-01-29-aisupremacy-ai-adoption-two-separate-stories.md)
+- 2026-01-27 [Inside one startup's crazy fast AI-first makeover](llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md)
+- 2026-01-27 [AI Still Can't Prove Value. Companies Are Firing 30k Anyway.](ai-engineering/2026-01-27-ipenewsletter-ai-cant-prove-value-amazon-layoffs.md)
 - 2026-01-15 [AI Trends: 2025 Lookback and 2026 Outlook](ai-engineering/2026-01-15-aisupremacy-ai-trends-2025-lookback-2026-outlook.md)
 - 2026-01-14 [a16z Founder on How to unlock extra capacity for hardware development](ai-engineering/2026-01-14-aimadesimple-hardware-knowledge-dependency-graph.md)
 - 2026-01-14 [Finding yourself in the AI era](engineering-career/2026-01-14-refactoring-finding-yourself-in-ai-era.md)
@@ -538,7 +564,13 @@
 - 2026-08-13 [Node Weekly #637: Building terminal UIs with HTML and CSS](nodejs/2026-08-13-node-weekly-637-terminal-uis-html-css.md)
 - 2026-07-23 [Node Weekly #634: Domenic Denicola's modern dev setup](nodejs/2026-07-23-node-weekly-634-domenic-denicola-dev-setup.md)
 - 2026-05-28 [Node Weekly #626: Deno hits 76% Node.js compatibility](nodejs/2026-05-28-node-weekly-626-deno-node-compatibility.md)
+- 2026-01-28 [[New] Generative UI for Agents](ai-engineering/2026-01-28-avichawla-generative-ui-for-agents.md)
+- 2026-01-28 [CSS optical illusions, community wins, hackathons, and more! | DEV Digest](llm-usage/2026-01-28-devto-dev-digest-css-illusions-66-percent-problem.md)
+- 2026-01-27 [Inside one startup's crazy fast AI-first makeover](llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md)
+- 2026-01-26 [GraphQL Weekly - Issue 401](backend-apis/2026-01-26-graphql-weekly-401-persisted-queries-stream-ai-wg.md)
 - 2026-01-22 [Node Weekly #608: require(esm) now stable in Node 25](nodejs/2026-01-22-node-weekly-608-require-esm-stable-node-25.md)
+- 2026-01-21 [Understanding AI Agents and Agentic AI; Unlocking the Power of Agentic RAG](ai-engineering/2026-01-21-codemag-understanding-ai-agents-smolagents.md)
+- 2026-01-21 [Making AI agents work in the real world](ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md)
 - 2026-01-16 [meta manus details](llm-usage/2026-01-16-stayingahead-meta-manus-details.md)
 - 2026-01-16 [Your Guide to Claude Cowork: AI Update #10](llm-usage/2026-01-16-aakashgupta-guide-claude-cowork-ai-update-10.md)
 - 2026-01-16 [Week in Review: BASH, Sigment, and 2026 AI Trends](devops-observability/2026-01-16-thenewstack-weekly-503-bash-sigment-ai-trends.md)
@@ -549,6 +581,10 @@
 - 2026-01-05 [What Makes an AI Agent Different From ChatGPT?](ai-engineering/2026-01-05-systemdesignone-ai-agents-explained-instructions-action.md)
 - 2026-01-05 [This week on How I AI: Zapier's CEO shares his personal AI stack](llm-usage/2026-01-05-lenny-how-i-ai-zapier-ceo-ai-stack.md)
 - 2025-02-25 [Node Weekly #567: Node 23.8 introduces the URL Pattern API](nodejs/2025-02-25-node-weekly-567-node-23-8-url-pattern.md)
+
+## ai-app-builders
+
+- 2026-01-22 [building automations 101](ai-engineering/2026-01-22-stayingahead-building-automations-101.md)
 
 ## ai-assisted-coding
 
@@ -568,6 +604,8 @@
 - 2026-10-19 [Making room for hard things, stories for feedback, and weekly readings!](engineering-career/2026-10-19-refactoring-room-for-hard-things-feedback-stories.md)
 - 2026-10-12 [How to Use AI to Learn Faster](llm-usage/2026-10-12-gregorojstersek-use-ai-to-learn-faster.md)
 - 2026-10-05 [I Turned My GitHub Profile Into a Cyberpunk Console With a City Built From My Contributions | DEV Digest](llm-usage/2026-10-05-devto-dev-digest-cyberpunk-profile-langchain4j.md)
+- 2026-01-21 [Build a Retro Game with Claude Code in 20 Minutes](llm-usage/2026-01-21-peteryang-build-retro-game-claude-code.md)
+- 2026-01-18 [Don't Outsource Knowledge](llm-usage/2026-01-18-sweekly-dont-outsource-knowledge.md)
 
 ## ai-assisted-development
 
@@ -612,6 +650,7 @@
 - 2026-09-15 [Inside OpenAI's agentic software factory](llm-usage/2026-09-15-pragmaticengineer-openai-agentic-software-factory.md)
 - 2026-09-15 [Have a Career-Making Idea? Don't Tell Your AI About It.](llm-usage/2026-09-15-ipenewsletter-career-idea-dont-tell-your-ai.md)
 - 2026-09-08 [What is happening with code reviews?](llm-usage/2026-09-08-pragmaticengineer-what-is-happening-code-reviews.md)
+- 2026-01-28 [CSS optical illusions, community wins, hackathons, and more! | DEV Digest](llm-usage/2026-01-28-devto-dev-digest-css-illusions-66-percent-problem.md)
 - 2026-01-12 [This week on How I AI: The power user's guide to Codex](llm-usage/2026-01-12-lenny-how-i-ai-power-users-guide-codex.md)
 
 ## ai-coding
@@ -642,6 +681,12 @@
 - 2026-09-23 [A desktop robot, AI cognitive atrophy, rethinking your tech identity, and more!](llm-usage/2026-09-23-devto-dev-digest-desktop-robot-cognitive-atrophy.md)
 - 2026-09-19 [The 5 biggest AI stories](llm-usage/2026-09-19-thenewstack-weekly-538-ai-harness-stories.md)
 - 2026-09-02 [How OpenAI Made Chip Design 3× Faster [Guest]](ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md)
+- 2026-01-27 [How to Use NotebookLM with Claude Code](llm-usage/2026-01-27-aisupremacy-notebooklm-with-claude-code.md)
+- 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
+- 2026-01-21 [Is an AI model actually software? Top 7 posts from last week, community wins, and more!](backend-apis/2026-01-21-devto-dev-top-7-ai-model-software.md)
+- 2026-01-20 [Taming the Genie: "Like Kent Beck"](llm-usage/2026-01-20-tidyfirst-taming-genie-like-kent-beck.md)
+- 2026-01-20 [Meme Monday | DEV Digest](engineering-career/2026-01-20-devto-dev-digest-meme-monday-chatgpt-paid-for.md)
+- 2026-01-18 [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md)
 - 2026-01-15 [Bytes: Practice safe npx with Deno](nodejs/2026-01-15-bytes-454-safe-npx-with-deno.md)
 - 2026-01-12 [Why I'm Telling Junior Developers to Stop Learning Frameworks in 2026 | DEV Digest](engineering-career/2026-01-12-devto-dev-digest-stop-learning-frameworks-2026.md)
 - 2026-01-06 [When AI writes almost all code, what happens to software engineering?](engineering-career/2026-01-06-pragmaticengineer-when-ai-writes-almost-all-code.md)
@@ -649,6 +694,9 @@
 ## ai-coding-agents
 
 - 2026-10-06 [The state of the tech industry in 2026](engineering-career/2026-10-06-pragmaticengineer-state-of-tech-industry-2026.md)
+- 2026-01-30 [Week in Review: Open Source AI Takes on Weather](devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md)
+- 2026-01-28 [The creator of Clawd: "I ship code I don't read"](llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md)
+- 2026-01-19 [[PTLAB] When Code Is Cheap, What Happens to AppSec?](security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md)
 - 2026-01-03 [Big moment for Postgres!](databases/2026-01-03-avichawla-big-moment-postgres-pg-aiguide.md)
 
 ## ai-collaboration
@@ -673,10 +721,13 @@
 - 2026-12-18 [Anthropic Is Spending $100 Million to Train 10,000 of Forward Deployed Engineer. Here Is How to Start for Free.](engineering-career/2026-12-18-aiengineeringinsider-forward-deployed-engineer-start-free.md)
 - 2026-11-27 [Data Privacy in AI Systems: Designing PII Masking for Model Training](security/2026-11-27-systemdr-pii-masking-model-training.md)
 - 2026-10-09 [The New Stack: What Engineers Are Expected to Know in 2026-27](engineering-career/2026-10-09-dglearning-new-stack-engineers-2026-27.md)
+- 2026-01-19 [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md)
 
 ## ai-evals
 
 - 2026-10-05 [Security in the AI era, Why has Shopify dropped React Native, FTS for PostgreSQL and many more in Architecture Weekly #204](architecture/2026-10-05-softwarearchitectureweekly-204-security-ai-era-shopify-react-native.md)
+- 2026-01-31 [The AI Product Success Metrics Interview: Your Complete Guide](engineering-career/2026-01-31-aakashgupta-ai-product-success-metrics-interview.md)
+- 2026-01-19 [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md)
 - 2026-01-15 [How to Do AI Evals Step-by-Step with Real Production Data | Tutorial by Hamel Husain and Shreya Shankar](ai-engineering/2026-01-15-aakashgupta-ai-evals-step-by-step-production-data.md)
 
 ## ai-glossary
@@ -690,6 +741,7 @@
 
 ## ai-hardware
 
+- 2026-01-19 [Why AI Needs GPUs and TPUs: The Hardware Behind LLMs](ml-fundamentals/2026-01-19-bytebytego-why-ai-needs-gpus-tpus.md)
 - 2026-01-06 [Most Important AI Updates of the week](ai-engineering/2026-01-06-aimadesimple-ai-updates-groq-manus-mhc.md)
 - 2026-01-05 [[AWARD] Hardware X AI 2025](ai-engineering/2026-01-05-stayingahead-award-hardware-x-ai-2025.md)
 - 2026-01-05 [How Google's Tensor Processing Unit (TPU) Works?](ai-engineering/2026-01-05-bytebytego-how-google-tpu-works.md)
@@ -698,12 +750,18 @@
 
 - 2026-10-10 [How Big Tech Is Restructuring Engineering Teams Around AI](engineering-career/2026-10-10-dglearning-big-tech-restructuring-engineering-ai.md)
 - 2026-10-08 [The Roles AI Is Killing vs. The Roles It's Creating](engineering-career/2026-10-08-dglearning-roles-ai-killing-vs-creating.md)
+- 2026-01-29 [We're Creating a Knowledge Collapse and No One's Talking About It | DEV Digest](llm-usage/2026-01-29-devto-dev-digest-knowledge-collapse-vibe-coders.md)
+- 2026-01-29 [Marc Andreessen: The real AI boom hasn't even started yet](engineering-career/2026-01-29-lenny-marc-andreessen-real-ai-boom.md)
+- 2026-01-22 [Companies Should Hire Junior Engineers](engineering-career/2026-01-22-gregorojstersek-companies-should-hire-junior-engineers.md)
+- 2026-01-19 [ai dependency test](llm-usage/2026-01-19-stayingahead-ai-dependency-test.md)
 - 2026-01-14 [Finding yourself in the AI era](engineering-career/2026-01-14-refactoring-finding-yourself-in-ai-era.md)
 - 2026-01-13 [Tailwind, Claude, and NPM at a Crossroads in the New AI Era](nodejs/2026-01-13-ipenewsletter-tailwind-claude-npm-crossroads.md)
 - 2026-01-13 [LA Times reporting on entry-level collapse: Why even Stanford grads are getting ghosted](engineering-career/2026-01-13-newline-entry-level-collapse-stanford-grads.md)
 
 ## ai-industry
 
+- 2026-02-01 [Why Open Source AI is Suddenly Raising Hundreds of Millions of Dollars](engineering-career/2026-02-01-aimadesimple-open-source-ai-raising-millions.md)
+- 2026-01-29 [AI Adoption tells Two separate Stories](ai-engineering/2026-01-29-aisupremacy-ai-adoption-two-separate-stories.md)
 - 2026-01-06 [[AWARD] Video Gen 2025](ai-engineering/2026-01-06-stayingahead-award-video-gen-2025.md)
 - 2026-01-05 [[AWARD] Hardware X AI 2025](ai-engineering/2026-01-05-stayingahead-award-hardware-x-ai-2025.md)
 
@@ -712,6 +770,8 @@
 - 2026-12-01 [Inside Ramp's AI Transformation](llm-usage/2026-12-01-pragmaticengineer-inside-ramps-ai-transformation.md)
 - 2026-10-23 [CXL: The Interconnect Reshaping Server Memory for Modern Backends](architecture/2026-10-23-thebackenddevelopers-cxl-interconnect-server-memory.md)
 - 2026-10-15 [The Pulse: new trend of building "internal vibe-coding apps" at tech companies](llm-usage/2026-10-15-pragmaticengineer-internal-vibe-coding-apps.md)
+- 2026-01-29 [AI Adoption tells Two separate Stories](ai-engineering/2026-01-29-aisupremacy-ai-adoption-two-separate-stories.md)
+- 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
 - 2026-01-15 [AI Trends: 2025 Lookback and 2026 Outlook](ai-engineering/2026-01-15-aisupremacy-ai-trends-2025-lookback-2026-outlook.md)
 
 ## ai-interview
@@ -752,6 +812,14 @@
 - 2026-09-03 [The Sequence Opinion - Issue 926: AI Moats in the Age of Scaling Laws](ai-engineering/2026-09-03-thesequence-opinion-926-ai-moats-scaling-laws.md)
 - 2026-09-02 [The Sequence Learning Loop - Issue 925: Learn About Fable and Mythos 5.1, GLM-5.3-Flash, and Qwen 3.8](ai-engineering/2026-09-02-thesequence-learning-loop-925-fable-glm-qwen.md)
 - 2026-09-01 [One Company Is About to Control How You Run Every AI Model](ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md)
+- 2026-02-01 [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md)
+- 2026-01-30 [ux designer vs agent](llm-usage/2026-01-30-stayingahead-ux-designer-vs-agent-variant.md)
+- 2026-01-27 [jailbreaking claude](llm-usage/2026-01-27-stayingahead-claude-constitution-refusals.md)
+- 2026-01-27 [AI Still Can't Prove Value. Companies Are Firing 30k Anyway.](ai-engineering/2026-01-27-ipenewsletter-ai-cant-prove-value-amazon-layoffs.md)
+- 2026-01-25 [The Sequence Radar #795: The New Inference Kids](ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md)
+- 2026-01-24 [Ralph Wiggum for Claude Code is Insane: AI Update #11](llm-usage/2026-01-24-aakashgupta-ralph-wiggum-claude-code-ai-update-11.md)
+- 2026-01-23 [learn your way](llm-usage/2026-01-23-stayingahead-learn-your-way-google.md)
+- 2026-01-21 [google flow instructions](ai-engineering/2026-01-21-stayingahead-google-flow-instructions.md)
 - 2026-01-18 [The Sequence Radar #791: The Eastern Surge & The Silicon Valley Shuffle](ai-engineering/2026-01-18-thesequence-radar-791-eastern-surge-engram.md)
 - 2026-01-17 [Cowork, Personal Intelligence, Ads in ChatGPT and the Great Beyond](ai-engineering/2026-01-17-aisupremacy-cowork-personal-intelligence-claude-code.md)
 - 2026-01-16 [meta manus details](llm-usage/2026-01-16-stayingahead-meta-manus-details.md)
@@ -759,6 +827,10 @@
 - 2026-01-11 [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md)
 - 2026-01-09 [Claude Code v2.1 is insane: AI Update #9](llm-usage/2026-01-09-aakashgupta-claude-code-v21-ai-update-9.md)
 - 2026-01-04 [The Sequence Radar #783: Softbank, DeepSeek, MiniMax and The Sequence 2026](ai-engineering/2026-01-04-thesequence-radar-783-softbank-deepseek-minimax.md)
+
+## ai-pm
+
+- 2026-01-31 [The AI Product Success Metrics Interview: Your Complete Guide](engineering-career/2026-01-31-aakashgupta-ai-product-success-metrics-interview.md)
 
 ## ai-policy
 
@@ -771,6 +843,9 @@
 - 2026-12-15 [The Sequence Knowledge - Issue #993: Decision Models: Inside Jev and the System One Thesis](ai-engineering/2026-12-15-thesequence-knowledge-993-decision-models-jev.md)
 - 2026-12-10 [How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office](ai-engineering/2026-12-10-aakashgupta-how-to-measure-ai-features.md)
 - 2026-11-24 [A FAANG PM's Guide to Practical AI Evals](ai-engineering/2026-11-24-aakashgupta-practical-ai-evals.md)
+- 2026-01-26 [An honest review of ChatGPT Health [Guest]](ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md)
+- 2026-01-23 [learn your way](llm-usage/2026-01-23-stayingahead-learn-your-way-google.md)
+- 2026-01-20 [ChatGPT apps are about to be the next big distribution channel: Here's how to build one](ai-engineering/2026-01-20-lenny-chatgpt-apps-next-distribution-channel.md)
 - 2026-01-17 [Cowork, Personal Intelligence, Ads in ChatGPT and the Great Beyond](ai-engineering/2026-01-17-aisupremacy-cowork-personal-intelligence-claude-code.md)
 - 2026-01-16 [Why I picked Legal AI, How to Build AI Features with Differentiation, and More](ai-engineering/2026-01-16-aimadesimple-legal-ai-build-ai-features-differentiation.md)
 - 2026-01-15 [How to Do AI Evals Step-by-Step with Real Production Data | Tutorial by Hamel Husain and Shreya Shankar](ai-engineering/2026-01-15-aakashgupta-ai-evals-step-by-step-production-data.md)
@@ -784,6 +859,8 @@
 - 2026-12-20 [I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja](llm-usage/2026-12-20-peteryang-claude-duet-10-use-cases.md)
 - 2026-11-12 [DEV Community: Ultimate AI Roast! 😂😹 | DEV Digest](engineering-career/2026-11-12-devto-dev-digest-ultimate-ai-roast.md)
 - 2026-09-11 [Bytes: Tailwind joins Shopify](nodejs/2026-09-11-bytes-520-tailwind-joins-shopify.md)
+- 2026-01-29 [AI Adoption tells Two separate Stories](ai-engineering/2026-01-29-aisupremacy-ai-adoption-two-separate-stories.md)
+- 2026-01-19 [ai dependency test](llm-usage/2026-01-19-stayingahead-ai-dependency-test.md)
 - 2026-01-11 [This is what a Google AI PM's Tool Stack Looks Like - Live Demo from Marily Nika](engineering-career/2026-01-11-aakashgupta-google-ai-pm-tool-stack.md)
 
 ## ai-refactoring
@@ -793,6 +870,7 @@
 ## ai-regulation
 
 - 2026-09-08 [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md)
+- 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
 
 ## ai-research
 
@@ -806,12 +884,15 @@
 - 2026-09-20 [The Sequence Radar - Issue 936: Last Week in AI: Gemini Talks, Astra Practices Law, Figure Folds Laundry, and Crusoe Powers It All](ai-engineering/2026-09-20-thesequence-radar-936-gemini-live-astra-law.md)
 - 2026-09-15 [The Sequence Knowledge - Issue 933: When the Factory Starts Building Itself](ai-engineering/2026-09-15-thesequence-knowledge-933-factory-builds-itself.md)
 - 2026-09-11 [The Sequence Opinion - Issue 931: Robotics Is Waiting for Its ChatGPT Moment](ml-fundamentals/2026-09-11-thesequence-opinion-931-robotics-chatgpt-moment.md)
+- 2026-02-01 [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md)
+- 2026-01-25 [The Sequence Radar #795: The New Inference Kids](ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md)
 - 2026-01-11 [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md)
 - 2026-01-02 [[GUIDE] ai research tools](llm-usage/2026-01-02-stayingahead-guide-ai-research-tools.md)
 
 ## ai-safety
 
 - 2026-09-12 [Anthropic just exposed safety gaps amid a dire warning](llm-usage/2026-09-12-thenewstack-537-anthropic-safety-monitor-gaps.md)
+- 2026-01-27 [jailbreaking claude](llm-usage/2026-01-27-stayingahead-claude-constitution-refusals.md)
 - 2026-01-06 [Most Important AI Updates of the week](ai-engineering/2026-01-06-aimadesimple-ai-updates-groq-manus-mhc.md)
 
 ## ai-security
@@ -822,6 +903,8 @@
 - 2026-11-20 [The Pulse: What can we learn from the Railway hack?](security/2026-11-20-pragmaticengineer-railway-hack-lessons.md)
 - 2026-11-06 [Weekly Dose #25 - AI Security Just Entered a New Era](ai-engineering/2026-11-06-mlpills-weekly-dose-25-ai-security-new-era.md)
 - 2026-09-19 [AI Evals, Guardrails & Security - A Deep Dive](ai-engineering/2026-09-19-systemdesignone-ai-evals-guardrails-security.md)
+- 2026-01-30 [#231: Practical Advice for Dealing with Cl0p](security/2026-01-30-secpro-231-practical-advice-cl0p.md)
+- 2026-01-23 [#230: Cl0pped Out](security/2026-01-23-secpro-230-cl0pped-out.md)
 - 2026-01-06 [The Agent Protocol Handbook](ai-engineering/2026-01-06-aisupremacy-agent-protocol-handbook.md)
 
 ## ai-spend
@@ -852,11 +935,16 @@
 
 - 2026-10-07 [What "AI-Assisted Development" Actually Looks Like Day-to-Day](llm-usage/2026-10-07-dglearning-ai-assisted-development-day-to-day.md)
 - 2026-09-08 [My agents are moving to the cloud](llm-usage/2026-09-08-refactoring-agents-moving-to-cloud.md)
+- 2026-01-19 [This week on How I AI: Claude Code for product managers](llm-usage/2026-01-19-lenny-how-i-ai-claude-code-product-managers.md)
+- 2026-01-18 [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md)
 - 2026-01-16 [meta manus details](llm-usage/2026-01-16-stayingahead-meta-manus-details.md)
 - 2026-01-16 [Your Guide to Claude Cowork: AI Update #10](llm-usage/2026-01-16-aakashgupta-guide-claude-cowork-ai-update-10.md)
 
 ## ai-workflows
 
+- 2026-01-28 [How I AI: I gave Clawdbot (aka Moltbot) full access to my computer](llm-usage/2026-01-28-lenny-how-i-ai-24-hours-clawdbot.md)
+- 2026-01-28 [Full Tutorial: Set Up Your 24/7 AI Employee in 20 Minutes](llm-usage/2026-01-28-peteryang-set-up-24-7-ai-employee-molt.md)
+- 2026-01-20 [claude skills 101](llm-usage/2026-01-20-stayingahead-claude-skills-101.md)
 - 2026-01-05 [This week on How I AI: Zapier's CEO shares his personal AI stack](llm-usage/2026-01-05-lenny-how-i-ai-zapier-ceo-ai-stack.md)
 
 ## alerting
@@ -881,6 +969,7 @@
 - 2026-09-24 [Cracking DSA Interview Preparation for AI Engineers](engineering-career/2026-09-24-aiengineeringinsider-dsa-interview-triage-patterns.md)
 - 2026-09-23 [Before Using Backtracking, Ask These 3 Questions](engineering-career/2026-09-23-dglearning-backtracking-3-questions.md)
 - 2026-09-22 [The 7 Reasons Good Engineers Fail Coding Interviews](engineering-career/2026-09-22-dglearning-7-reasons-good-engineers-fail-coding-interviews.md)
+- 2026-01-20 [DSA was HARD until I Learned these 20 Patterns](engineering-career/2026-01-20-algomaster-20-dsa-patterns.md)
 
 ## alignment
 
@@ -945,6 +1034,10 @@
 - 2026-09-19 [EP226: API Concepts Every Software Engineer Should Know](backend-apis/2026-09-19-bytebytego-ep226-api-concepts-prompt-injection.md)
 - 2026-09-18 [Run Any Agent Harness Under One Interface](ai-engineering/2026-09-18-avichawla-run-any-agent-harness-one-interface.md)
 - 2026-09-18 [MCP vs API: What They Are, How They Work, and When to Use Each](backend-apis/2026-09-18-designgurus-mcp-vs-api.md)
+- 2026-01-31 [GraphQL Weekly - Issue 402](backend-apis/2026-01-31-graphql-weekly-402-schema-principles-response-caching.md)
+- 2026-01-26 [GraphQL Weekly - Issue 401](backend-apis/2026-01-26-graphql-weekly-401-persisted-queries-stream-ai-wg.md)
+- 2026-01-22 [12 API Design Mistakes to Avoid in Production](backend-apis/2026-01-22-systemdesignone-12-api-design-mistakes.md)
+- 2026-01-20 [The Product-Minded Engineer: The importance of good errors and warnings](backend-apis/2026-01-20-pragmaticengineer-product-minded-engineer-errors-warnings.md)
 - 2026-01-16 [Week in Review: BASH, Sigment, and 2026 AI Trends](devops-observability/2026-01-16-thenewstack-weekly-503-bash-sigment-ai-trends.md)
 - 2026-01-10 [Build Unified API Endpoints for Agents](ai-engineering/2026-01-10-avichawla-unified-api-endpoints-agents.md)
 - 2026-01-04 [MCP vs Traditional API Architecture](ai-engineering/2026-01-04-avichawla-mcp-vs-traditional-api-architecture.md)
@@ -985,11 +1078,16 @@
 - 2026-10-28 [JWT Authentication Explained: How It Works, Where It Fails, and When to Use It](security/2026-10-28-designgurus-jwt-authentication-explained.md)
 - 2026-09-20 [API Authentication Explained: Keys, JWTs, Access Tokens, and Refresh Tokens](security/2026-09-20-designgurus-api-keys-vs-tokens-authentication.md)
 - 2026-09-07 [API testing was "hard" until I learned these 53 techniques](backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md)
+- 2026-01-26 [GraphQL Weekly - Issue 401](backend-apis/2026-01-26-graphql-weekly-401-persisted-queries-stream-ai-wg.md)
 
 ## api-testing
 
 - 2026-09-07 [API testing was "hard" until I learned these 53 techniques](backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md)
 - 2025-07-08 [Node Weekly #585: A way to get your JSON under control](nodejs/2025-07-08-node-weekly-585-json-under-control.md)
+
+## api-versioning
+
+- 2026-01-22 [12 API Design Mistakes to Avoid in Production](backend-apis/2026-01-22-systemdesignone-12-api-design-mistakes.md)
 
 ## apis
 
@@ -1002,6 +1100,10 @@
 ## approximate-nearest-neighbor
 
 - 2026-10-04 [How Vector Database Search Billions of Vectors in Milliseconds](ai-engineering/2026-10-04-systemdesignone-hnsw-vector-search-explained.md)
+
+## appsec
+
+- 2026-01-19 [[PTLAB] When Code Is Cheap, What Happens to AppSec?](security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md)
 
 ## arbitrary-precision
 
@@ -1162,6 +1264,7 @@
 - 2026-10-03 [Beyond Authentication: 8 Security Topics for System Design Interviews](security/2026-10-03-designgurus-8-security-topics-system-design.md)
 - 2026-09-30 [How DoorDash Built a Toolbox for AI Agents](ai-engineering/2026-09-30-bytebytego-doordash-agent-gateway-toolbox.md)
 - 2026-09-26 [A Crash Course in Verifying Agent Code](llm-usage/2026-09-26-theaiengineer-crash-course-verifying-agent-code.md)
+- 2026-01-27 [How Google Manages Trillions of Authorizations with Zanzibar](system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md)
 - 2026-01-12 [21 Cybersecurity Basics You Need for Modern Software Roles](security/2026-01-12-systemdesignone-21-cybersecurity-basics.md)
 - 2022-03-24 [Node Weekly #430: A collection of proficient Node.js dev practices](nodejs/2022-03-24-node-weekly-430-tao-of-node-practices.md)
 - 2021-09-30 [Node Weekly #407: What to consider when picking a Node.js framework](nodejs/2021-09-30-node-weekly-407-picking-nodejs-framework.md)
@@ -1172,6 +1275,7 @@
 - 2026-12-08 [I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko](engineering-career/2026-12-08-aakashgupta-agentified-customer-feedback-loop.md)
 - 2026-10-06 [Claude Code on Autopilot: Schedule It Once and Walk Away](llm-usage/2026-10-06-systemdesignone-claude-code-autopilot-routines.md)
 - 2026-09-18 [#252: How Security Operations Will Adapt to a Changing Threat Landscape](security/2026-09-18-secpro-252-soc-2036-security-operations.md)
+- 2026-01-22 [building automations 101](ai-engineering/2026-01-22-stayingahead-building-automations-101.md)
 - 2026-01-17 [lead enrichment 101](ai-engineering/2026-01-17-stayingahead-lead-enrichment-n8n-ai-routing.md)
 - 2020-11-26 [Node Weekly #366: Automating things with Node](nodejs/2020-11-26-node-weekly-366-automating-things-with-node.md)
 
@@ -1179,6 +1283,7 @@
 
 - 2026-09-26 [Week 15: Advanced Operational Features](devops-observability/2026-09-26-sdcourse-week-15-advanced-operational-features.md)
 - 2026-09-22 [Day 77: Adaptive Resource Allocation for Log Processing Pipelines](kafka-messaging/2026-09-22-sdcourse-day-77-adaptive-resource-allocation-log-pipelines.md)
+- 2026-01-29 [How I'd Scale a System from 0 to 10 million+ Users](system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md)
 
 ## availability
 
@@ -1214,6 +1319,7 @@
 - 2026-09-30 [I Built a Serverless Project with the Agent Toolkit for AWS in Minutes](cloud-aws/2026-09-30-thecloudengineers-agent-toolkit-aws-serverless.md)
 - 2026-09-28 [Vector-Aware Object Storage: Making S3 Smart for AI](cloud-aws/2026-09-28-thebackenddevelopers-vector-aware-object-storage-s3.md)
 - 2026-09-23 [A Day in the Life of a Solutions Architect at AWS](engineering-career/2026-09-23-thecloudengineers-day-in-life-aws-solutions-architect.md)
+- 2026-01-21 [How AWS S3 is built](cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md)
 - 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
 
 ## aws-bedrock
@@ -1297,6 +1403,7 @@
 - 2026-12-08 [DEV Community: Mario 64 in Grafana, a browser god game, SQLite locks, and more!](backend-apis/2026-12-08-devto-dev-digest-mario-64-grafana-sqlite-locks.md)
 - 2026-11-28 [Coding Challenge #148 - Developer Signal](nodejs/2026-11-28-codingchallenges-148-developer-signal.md)
 - 2026-10-15 [10 Scaling Bottlenecks Every Backend Engineer Should Know](system-design/2026-10-15-designgurus-10-scaling-bottlenecks-backend.md)
+- 2026-01-20 [How Pinterest Built An Async Compute Platform for Billions of Task Executions](system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md)
 - 2025-08-19 [Node Weekly #590: Express support coming to Cloudflare Workers?](nodejs/2025-08-19-node-weekly-590-express-cloudflare-workers.md)
 - 2024-09-10 [Node Weekly #547: Express.js 5.0](nodejs/2024-09-10-node-weekly-547-express-js-5-0.md)
 - 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
@@ -1342,6 +1449,7 @@
 - 2026-11-05 [DEV Community: I shipped my biggest project ever and felt… nothing | DEV Digest](databases/2026-11-05-devto-dev-digest-shipped-biggest-project-nothing.md)
 - 2026-09-26 [Week 15: Advanced Operational Features](devops-observability/2026-09-26-sdcourse-week-15-advanced-operational-features.md)
 - 2026-09-24 [The Life of Data: From Creation to Deletion](system-design/2026-09-24-bytebytego-life-of-data-creation-to-deletion.md)
+- 2026-01-30 [Batten Down the Hatches: Cl0p](security/2026-01-30-secpro-batten-down-hatches-cl0p.md)
 
 ## bare-metal
 
@@ -1355,6 +1463,7 @@
 ## baselines
 
 - 2026-10-09 [An Animated Guide to Choosing the Right ML Model](ml-fundamentals/2026-10-09-mlpills-animated-guide-choosing-ml-model.md)
+- 2026-01-30 [Phases of ML Modeling](ml-fundamentals/2026-01-30-avichawla-phases-of-ml-modeling.md)
 
 ## batching
 
@@ -1374,6 +1483,7 @@
 - 2026-10-01 [Prepare First, Specialize Later: A Better Approach to Big Tech Behavioral Interviews](engineering-career/2026-10-01-behavioralosfortechies-prepare-first-specialize-later.md)
 - 2026-09-27 [How Companies Assess Fit of Engineers on a Behavioral Interview](engineering-career/2026-09-27-gregorojstersek-companies-assess-fit-behavioral-interview.md)
 - 2026-09-24 [You Will Never Feel Ready. Here's What to Check Instead.](engineering-career/2026-09-24-bigtechcareers-behavioral-story-bank-readiness.md)
+- 2026-01-25 [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md)
 
 ## benchmarking
 
@@ -1453,6 +1563,7 @@
 
 ## bitter-lesson
 
+- 2026-01-20 [Taming the Genie: "Like Kent Beck"](llm-usage/2026-01-20-tidyfirst-taming-genie-like-kent-beck.md)
 - 2026-01-08 [The Sequence Opinion #786: The Great Absorption: When System Code Becomes Model Weights](ai-engineering/2026-01-08-thesequence-opinion-786-great-absorption.md)
 
 ## bittorrent
@@ -1504,11 +1615,15 @@
 ## browser-ai
 
 - 2026-10-15 [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md)
+- 2026-01-30 [AI Agent Browsers: Should you use one? | ChatGPT Atlas vs Perplexity Comet vs Arc Dia](llm-usage/2026-01-30-aakashgupta-ai-agent-browsers-atlas-comet-dia.md)
 
 ## browser-automation
 
 - 2026-09-28 [AI Resources of the Week #17: agent infrastructure, browser automation, and AI deployment](ai-engineering/2026-09-28-dankornas-ai-resources-17-agent-infrastructure.md)
 - 2026-09-14 [You're Probably Using Claude Code Wrong](llm-usage/2026-09-14-systemdesignone-claude-code-mcp-vs-cli.md)
+- 2026-01-30 [ux designer vs agent](llm-usage/2026-01-30-stayingahead-ux-designer-vs-agent-variant.md)
+- 2026-01-30 [AI Agent Browsers: Should you use one? | ChatGPT Atlas vs Perplexity Comet vs Arc Dia](llm-usage/2026-01-30-aakashgupta-ai-agent-browsers-atlas-comet-dia.md)
+- 2026-01-21 [Making AI agents work in the real world](ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md)
 - 2026-01-09 [Claude Code v2.1 is insane: AI Update #9](llm-usage/2026-01-09-aakashgupta-claude-code-v21-ai-update-9.md)
 - 2020-12-17 [Node Weekly #369: The top Node best practices, ORMs, and tools of 2020](nodejs/2020-12-17-node-weekly-369-top-node-best-practices-2020.md)
 - 2020-12-10 [Node Weekly #368: Spelunking Node's event loop](nodejs/2020-12-10-node-weekly-368-spelunking-node-event-loop.md)
@@ -1563,6 +1678,7 @@
 ## bulkhead
 
 - 2026-12-05 [Retry vs. Circuit Breaker vs. Bulkhead](backend-apis/2026-12-05-thecodinggopher-retry-circuit-breaker-bulkhead.md)
+- 2026-01-20 [How Pinterest Built An Async Compute Platform for Billions of Task Executions](system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md)
 
 ## bun
 
@@ -1571,6 +1687,7 @@
 - 2026-09-08 [When 8 chunks weigh more than 355](nodejs/2026-09-08-javascript-weekly-801-turbopack-chunks-vitest-5.md)
 - 2026-09-03 [Node Weekly #639: Bun now passes 80.5% of Node's test suite](nodejs/2026-09-03-node-weekly-639-bun-passes-node-test-suite.md)
 - 2026-05-14 [Node Weekly #624: Let's go deep into Node's internals](nodejs/2026-05-14-node-weekly-624-deep-into-node-internals.md)
+- 2026-01-28 [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md)
 - 2025-04-29 [Node Weekly #576: Koa 3.0, Node 22.15.0, and a V8 boost](nodejs/2025-04-29-node-weekly-576-koa-3-node-22-15.md)
 - 2025-03-25 [Node Weekly #571: Node gets the URLPattern API](nodejs/2025-03-25-node-weekly-571-node-gets-urlpattern-api.md)
 - 2025-01-28 [Node Weekly #564: Things people get wrong about Electron](nodejs/2025-01-28-node-weekly-564-things-wrong-about-electron.md)
@@ -1590,6 +1707,7 @@
 ## bundlers
 
 - 2026-05-07 [Node Weekly #623: Node 26.0 ships Temporal; Node 26.1 brings FFI](nodejs/2026-05-07-node-weekly-623-node-26-temporal-ffi.md)
+- 2026-01-28 [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md)
 - 2023-05-30 [ES.next News: Parcel v2.9.0; npm provenance; try esbuild online](nodejs/2023-05-30-esnext-news-parcel-npm-provenance-esbuild.md)
 - 2023-03-14 [ES.next News: All ES2020+ features; new Rust-based JS bundler; making let/const faster](nodejs/2023-03-14-esnext-news-es2020-features-rspack-let-const.md)
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
@@ -1607,6 +1725,7 @@
 - 2026-12-14 [AI practice, emotional work, and readings!](engineering-career/2026-12-14-refactoring-ai-practice-emotional-work-readings.md)
 - 2026-12-01 [DEV Community: A DIY Linux desktop, a code-drawn epic, WoW nostalgia, and more!](engineering-career/2026-12-01-devto-dev-digest-diy-linux-desktop-wow-nostalgia.md)
 - 2026-10-15 [DEV Community: I Vibe-Coded My Way Out of Angular Upgrades | DEV Digest](llm-usage/2026-10-15-devto-dev-digest-vibe-coded-angular-upgrades.md)
+- 2026-01-20 [Meme Monday | DEV Digest](engineering-career/2026-01-20-devto-dev-digest-meme-monday-chatgpt-paid-for.md)
 - 2026-01-15 [Avoid the New Leader Syndrome as an Engineer](engineering-career/2026-01-15-gregorojstersek-avoid-new-leader-syndrome.md)
 
 ## business-continuity
@@ -1624,6 +1743,7 @@
 - 2026-10-21 [Bytes: A TypeScript Compiler Journey from Hell](nodejs/2026-10-21-bytes-typescript-compiler-journey-from-hell.md)
 - 2026-10-17 [Bytes: TanStack Strikes Back](nodejs/2026-10-17-bytes-tanstack-strikes-back.md)
 - 2026-10-14 [Bytes: A Eulogy for Deno](nodejs/2026-10-14-bytes-eulogy-for-deno.md)
+- 2026-01-23 [Bytes: Nothing can kill jQuery](nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md)
 
 ## c-compilation
 
@@ -1691,6 +1811,9 @@
 - 2026-09-23 [Redis in System Design: 8 Patterns, Their Trade-offs, and When to Use Them](databases/2026-09-23-designgurus-redis-8-patterns-trade-offs.md)
 - 2026-09-12 [EP225: Why Does Git Revert Cause Conflicts?](system-design/2026-09-12-bytebytego-ep225-git-revert-conflicts-cache-failures.md)
 - 2026-09-03 [50 shades of system design](system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md)
+- 2026-01-31 [GraphQL Weekly - Issue 402](backend-apis/2026-01-31-graphql-weekly-402-schema-principles-response-caching.md)
+- 2026-01-29 [How I'd Scale a System from 0 to 10 million+ Users](system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md)
+- 2026-01-27 [How Google Manages Trillions of Authorizations with Zanzibar](system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md)
 - 2026-01-14 [How Uber Serves over 150 Million Reads per Second from Integrated Cache](system-design/2026-01-14-bytebytego-uber-cachefront-150m-reads.md)
 - 2026-01-14 [Community wins, Top 7 posts from last week, GitLab Transcend, and more!](databases/2026-01-14-devto-dev-newsletter-top-7-redis-to-postgres.md)
 - 2026-01-14 [10 Cache Concepts for Software Engineers](system-design/2026-01-14-systemdesignone-10-cache-concepts.md)
@@ -1763,6 +1886,11 @@
 - 2026-11-10 [State of the tech job market: late 2026](engineering-career/2026-11-10-lenny-state-tech-job-market-late-2026.md)
 - 2026-10-27 [DEV Community: Join the newest Hacktoberfest Challenge: Ghost in the Machine! Plus, AI literature awards, talking to a co-worker's AI, and more!](llm-usage/2026-10-27-devto-dev-digest-ghost-machine-ai-literature.md)
 - 2026-09-02 [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md)
+- 2026-01-31 [I Quit Google to Build a $10k MRR SaaS](engineering-career/2026-01-31-thesweekly-quit-google-build-10k-mrr-saas.md)
+- 2026-01-29 [We're Creating a Knowledge Collapse and No One's Talking About It | DEV Digest](llm-usage/2026-01-29-devto-dev-digest-knowledge-collapse-vibe-coders.md)
+- 2026-01-22 [Companies Should Hire Junior Engineers](engineering-career/2026-01-22-gregorojstersek-companies-should-hire-junior-engineers.md)
+- 2026-01-19 [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md)
+- 2026-01-19 [Context, capabilities, and tech hubs](engineering-career/2026-01-19-refactoring-context-capabilities-tech-hubs.md)
 - 2026-01-13 [LA Times reporting on entry-level collapse: Why even Stanford grads are getting ghosted](engineering-career/2026-01-13-newline-entry-level-collapse-stanford-grads.md)
 
 ## career-growth
@@ -1819,6 +1947,11 @@
 - 2026-09-08 [How to Grow Past Senior Engineer](engineering-career/2026-09-08-gregorojstersek-grow-past-senior-engineer.md)
 - 2026-09-02 [Mental marathoners 🏃‍♂️](engineering-career/2026-09-02-refactoring-mental-marathoners.md)
 - 2026-09-01 [The Pragmatic Engineer: Five years](engineering-career/2026-09-01-pragmaticengineer-five-years.md)
+- 2026-01-29 [Marc Andreessen: The real AI boom hasn't even started yet](engineering-career/2026-01-29-lenny-marc-andreessen-real-ai-boom.md)
+- 2026-01-29 [How to Build a Successful Engineer <> Manager Relationship](engineering-career/2026-01-29-gregorojstersek-successful-engineer-manager-relationship.md)
+- 2026-01-25 [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md)
+- 2026-01-19 [ai dependency test](llm-usage/2026-01-19-stayingahead-ai-dependency-test.md)
+- 2026-01-18 [Don't Outsource Knowledge](llm-usage/2026-01-18-sweekly-dont-outsource-knowledge.md)
 - 2026-01-14 [Finding yourself in the AI era](engineering-career/2026-01-14-refactoring-finding-yourself-in-ai-era.md)
 - 2026-01-12 [Why I'm Telling Junior Developers to Stop Learning Frameworks in 2026 | DEV Digest](engineering-career/2026-01-12-devto-dev-digest-stop-learning-frameworks-2026.md)
 - 2026-01-12 [Differences Between Lead Roles and How to Find Your Right Path](engineering-career/2026-01-12-gregorojstersek-differences-between-lead-roles.md)
@@ -1876,6 +2009,12 @@
 - 2026-09-27 [Caching doesn't mean Redis](system-design/2026-09-27-systemdesignfromscratch-caching-doesnt-mean-redis.md)
 - 2026-09-09 [Built for Reliability: How American Express Processes Payments at Scale](system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md)
 - 2026-09-02 [How OpenAI Made Chip Design 3× Faster [Guest]](ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md)
+- 2026-01-27 [Inside one startup's crazy fast AI-first makeover](llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md)
+- 2026-01-27 [How Google Manages Trillions of Authorizations with Zanzibar](system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md)
+- 2026-01-26 [An honest review of ChatGPT Health [Guest]](ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md)
+- 2026-01-21 [How Netflix Built a Real-Time Distributed Graph for Internet Scale](system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md)
+- 2026-01-20 [How Uber Payment System Handles 30 Million Transactions Per Day](system-design/2026-01-20-systemdesignone-uber-payment-system-30m-transactions.md)
+- 2026-01-20 [How Pinterest Built An Async Compute Platform for Billions of Task Executions](system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md)
 - 2026-01-13 [How Lyft Built an ML Platform That Serves Millions of Predictions Per Second](ai-engineering/2026-01-13-bytebytego-lyft-ml-platform-millions-predictions.md)
 - 2026-01-06 [How AI Transformed Database Debugging at Databricks](ai-engineering/2026-01-06-bytebytego-ai-database-debugging-databricks.md)
 
@@ -1887,6 +2026,7 @@
 - 2026-12-14 [Quorum Intersection: Why Two Wrong Answers Can't Both Win](databases/2026-12-14-systemdesignprimer-quorum-intersection.md)
 - 2026-12-10 [Day 194: Sloppy Quorums and Hinted Handoff](databases/2026-12-10-sdcourse-sloppy-quorums-hinted-handoff.md)
 - 2026-10-04 [Gossip Protocols](system-design/2026-10-04-systemdesignprimer-gossip-protocols.md)
+- 2026-01-21 [How Netflix Built a Real-Time Distributed Graph for Internet Scale](system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md)
 
 ## causal-inference
 
@@ -1921,6 +2061,7 @@
 - 2026-11-17 [What Happens When You Type a URL (2026 Edition)](backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md)
 - 2026-11-06 [System Design Interview: Design Live Streaming System](system-design/2026-11-06-systemdesignone-design-live-streaming-system.md)
 - 2026-09-25 [30 Networking Concepts for System Design Interviews in 90 Minutes [2026 Edition]](backend-apis/2026-09-25-designgurus-30-networking-concepts-system-design.md)
+- 2026-01-29 [System Design Interview: Design YouTube](system-design/2026-01-29-systemdesignone-design-youtube-interview.md)
 - 2026-01-14 [10 Cache Concepts for Software Engineers](system-design/2026-01-14-systemdesignone-10-cache-concepts.md)
 - 2020-06-23 [ES.next News: CDN for ES modules; Working on a JS engine; 20 years of JS; pushing limits of Wasm](nodejs/2020-06-23-esnext-news-jspm-cdn-js-engine-wasm.md)
 
@@ -2045,6 +2186,8 @@
 ## classical-ml
 
 - 2026-10-10 [How to Choose an AI Model: 4 Approaches and Their Trade-offs](ai-engineering/2026-10-10-designgurus-choose-ai-model-4-approaches.md)
+- 2026-01-30 [Phases of ML Modeling](ml-fundamentals/2026-01-30-avichawla-phases-of-ml-modeling.md)
+- 2026-01-27 [Introduction to Quantile regression](ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md)
 - 2026-01-16 [Feature Discretization in Machine Learning](ml-fundamentals/2026-01-16-avichawla-feature-discretization-machine-learning.md)
 - 2026-01-01 [A Simple Implementation of Boosting Algorithm](ml-fundamentals/2026-01-01-avichawla-simple-implementation-boosting-algorithm.md)
 
@@ -2068,6 +2211,7 @@
 
 - 2026-12-18 [Weekly Dose #31 - Mistral 5, Skydive, and what happens after the first demo](ai-engineering/2026-12-18-mlpills-weekly-dose-31-mistral-5-skydive.md)
 - 2026-12-11 [This Week in AI Engineering: Your Agent Can Stop Waiting on Slow Tools](ai-engineering/2026-12-11-thecodinggopher-async-tools-slow-agent-tools.md)
+- 2026-01-27 [jailbreaking claude](llm-usage/2026-01-27-stayingahead-claude-constitution-refusals.md)
 
 ## claude-code
 
@@ -2100,6 +2244,16 @@
 - 2026-09-12 [EP225: Why Does Git Revert Cause Conflicts?](system-design/2026-09-12-bytebytego-ep225-git-revert-conflicts-cache-failures.md)
 - 2026-09-10 [If you want to get started with Claude Code, read this](llm-usage/2026-09-10-systemdesignone-claude-code-getting-started-claude-md.md)
 - 2026-09-07 [How Anthropic Builds And How Engineering Will Change Soon | Thariq Shihipar](llm-usage/2026-09-07-ryanlpeterman-how-anthropic-builds-thariq-shihipar.md)
+- 2026-01-28 [The creator of Clawd: "I ship code I don't read"](llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md)
+- 2026-01-28 [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md)
+- 2026-01-27 [Inside one startup's crazy fast AI-first makeover](llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md)
+- 2026-01-27 [How to Use NotebookLM with Claude Code](llm-usage/2026-01-27-aisupremacy-notebooklm-with-claude-code.md)
+- 2026-01-26 [This week on How I AI: Advanced Claude Code and Cursor techniques for power users](llm-usage/2026-01-26-lenny-how-i-ai-advanced-claude-code-cursor.md)
+- 2026-01-24 [Ralph Wiggum for Claude Code is Insane: AI Update #11](llm-usage/2026-01-24-aakashgupta-ralph-wiggum-claude-code-ai-update-11.md)
+- 2026-01-21 [Build a Retro Game with Claude Code in 20 Minutes](llm-usage/2026-01-21-peteryang-build-retro-game-claude-code.md)
+- 2026-01-20 [claude skills 101](llm-usage/2026-01-20-stayingahead-claude-skills-101.md)
+- 2026-01-19 [This week on How I AI: Claude Code for product managers](llm-usage/2026-01-19-lenny-how-i-ai-claude-code-product-managers.md)
+- 2026-01-18 [Turn Claude Code into Your AI Analyst in 50 Min | Sumeet Marwaha](llm-usage/2026-01-18-peteryang-claude-code-ai-data-analyst.md)
 - 2026-01-17 [Cowork, Personal Intelligence, Ads in ChatGPT and the Great Beyond](ai-engineering/2026-01-17-aisupremacy-cowork-personal-intelligence-claude-code.md)
 - 2026-01-16 [Your Guide to Claude Cowork: AI Update #10](llm-usage/2026-01-16-aakashgupta-guide-claude-cowork-ai-update-10.md)
 - 2026-01-14 [Claude Skills, Clearly Explained in 15 Minutes](llm-usage/2026-01-14-peteryang-claude-skills-clearly-explained.md)
@@ -2112,6 +2266,7 @@
 ## claude-md
 
 - 2026-09-10 [If you want to get started with Claude Code, read this](llm-usage/2026-09-10-systemdesignone-claude-code-getting-started-claude-md.md)
+- 2026-01-19 [This week on How I AI: Claude Code for product managers](llm-usage/2026-01-19-lenny-how-i-ai-claude-code-product-managers.md)
 
 ## clean-code
 
@@ -2124,6 +2279,7 @@
 - 2026-10-10 [Coding Challenge #140 - Bluetooth Proximity Finder](backend-apis/2026-10-10-codingchallenges-140-bluetooth-proximity-finder.md)
 - 2026-09-14 [You're Probably Using Claude Code Wrong](llm-usage/2026-09-14-systemdesignone-claude-code-mcp-vs-cli.md)
 - 2026-07-02 [Node Weekly #631: 37 CLI best practices for Node devs](nodejs/2026-07-02-node-weekly-631-cli-best-practices.md)
+- 2026-02-01 [How OpenClaw's Creator Uses AI to Run His Life (Full Demo) | Peter Steinberger](llm-usage/2026-02-01-peteryang-openclaw-creator-uses-ai-peter-steinberger.md)
 - 2024-10-15 [Node Weekly #551: Jod only knows what Node v22 LTS will be called](nodejs/2024-10-15-node-weekly-551-jod-node-22-lts-name.md)
 - 2023-03-16 [Node Weekly #478: Shell-free scripting from Node](nodejs/2023-03-16-node-weekly-478-shell-free-scripting-node.md)
 - 2023-03-09 [Node Weekly #477: Taking flight with Feathers 5](nodejs/2023-03-09-node-weekly-477-taking-flight-feathers-5.md)
@@ -2215,6 +2371,10 @@
 - 2026-09-30 [Distributed databases with Peter Mattis](databases/2026-09-30-pragmaticengineer-distributed-databases-peter-mattis.md)
 - 2021-09-16 [Node Weekly #405: Boarding the Fastify train](nodejs/2021-09-16-node-weekly-405-boarding-fastify-train.md)
 
+## code-agents
+
+- 2026-01-21 [Understanding AI Agents and Agentic AI; Unlocking the Power of Agentic RAG](ai-engineering/2026-01-21-codemag-understanding-ai-agents-smolagents.md)
+
 ## code-completion
 
 - 2026-09-29 [AI Agent Engineering Interview #10 - The Prompt Boundary Tokenizer Trap](ai-engineering/2026-09-29-aiinterviewprep-prompt-boundary-tokenizer-trap.md)
@@ -2299,11 +2459,15 @@
 - 2026-09-09 [Building Codex with Tibo Sottiaux](llm-usage/2026-09-09-pragmaticengineer-building-codex-tibo-sottiaux.md)
 - 2026-09-08 [What is happening with code reviews?](llm-usage/2026-09-08-pragmaticengineer-what-is-happening-code-reviews.md)
 - 2026-09-04 [Making AI agents work in your team 🤖 — with Dennis Pilarinos](llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md)
+- 2026-01-25 [3 Reasons to Ship Smaller Code Changes](engineering-career/2026-01-25-thesweekly-ship-smaller-code-changes.md)
+- 2026-01-19 [[PTLAB] When Code Is Cheap, What Happens to AppSec?](security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md)
+- 2026-01-18 [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md)
 - 2026-01-16 [Week in Review: BASH, Sigment, and 2026 AI Trends](devops-observability/2026-01-16-thenewstack-weekly-503-bash-sigment-ai-trends.md)
 
 ## code-search
 
 - 2026-10-03 [Coding Challenge #139 - Code Context MCP Server](ai-engineering/2026-10-03-codingchallenges-139-code-context-mcp-server.md)
+- 2026-01-19 [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md)
 
 ## codemods
 
@@ -2314,6 +2478,8 @@
 ## codex
 
 - 2026-09-09 [Building Codex with Tibo Sottiaux](llm-usage/2026-09-09-pragmaticengineer-building-codex-tibo-sottiaux.md)
+- 2026-02-01 [How OpenClaw's Creator Uses AI to Run His Life (Full Demo) | Peter Steinberger](llm-usage/2026-02-01-peteryang-openclaw-creator-uses-ai-peter-steinberger.md)
+- 2026-01-28 [The creator of Clawd: "I ship code I don't read"](llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md)
 - 2026-01-12 [This week on How I AI: The power user's guide to Codex](llm-usage/2026-01-12-lenny-how-i-ai-power-users-guide-codex.md)
 
 ## coding-agents
@@ -2461,6 +2627,11 @@
 - 2026-09-04 [Making AI agents work in your team 🤖 — with Dennis Pilarinos](llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md)
 - 2026-09-03 [Stop Guessing Which Local Model To Run](llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md)
 - 2026-09-01 [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md)
+- 2026-02-01 [How OpenClaw's Creator Uses AI to Run His Life (Full Demo) | Peter Steinberger](llm-usage/2026-02-01-peteryang-openclaw-creator-uses-ai-peter-steinberger.md)
+- 2026-01-28 [The creator of Clawd: "I ship code I don't read"](llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md)
+- 2026-01-26 [This week on How I AI: Advanced Claude Code and Cursor techniques for power users](llm-usage/2026-01-26-lenny-how-i-ai-advanced-claude-code-cursor.md)
+- 2026-01-26 [How Cursor Shipped its Coding Agent to Production](ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md)
+- 2026-01-24 [Ralph Wiggum for Claude Code is Insane: AI Update #11](llm-usage/2026-01-24-aakashgupta-ralph-wiggum-claude-code-ai-update-11.md)
 - 2026-01-17 [Cowork, Personal Intelligence, Ads in ChatGPT and the Great Beyond](ai-engineering/2026-01-17-aisupremacy-cowork-personal-intelligence-claude-code.md)
 - 2026-01-15 [Why AI Agents are Quietly Turning Senior Developers into Managers](engineering-career/2026-01-15-newline-ai-agents-seniors-into-managers.md)
 - 2026-01-12 [This week on How I AI: The power user's guide to Codex](llm-usage/2026-01-12-lenny-how-i-ai-power-users-guide-codex.md)
@@ -2503,6 +2674,7 @@
 - 2026-09-24 [Cracking DSA Interview Preparation for AI Engineers](engineering-career/2026-09-24-aiengineeringinsider-dsa-interview-triage-patterns.md)
 - 2026-09-23 [Before Using Backtracking, Ask These 3 Questions](engineering-career/2026-09-23-dglearning-backtracking-3-questions.md)
 - 2026-09-22 [The 7 Reasons Good Engineers Fail Coding Interviews](engineering-career/2026-09-22-dglearning-7-reasons-good-engineers-fail-coding-interviews.md)
+- 2026-01-20 [DSA was HARD until I Learned these 20 Patterns](engineering-career/2026-01-20-algomaster-20-dsa-patterns.md)
 
 ## cold-start
 
@@ -2552,12 +2724,15 @@
 - 2026-12-14 [The identity shift you need to make as a software engineer](engineering-career/2026-12-14-gregorojstersek-identity-shift-software-engineer.md)
 - 2026-09-17 [How to Build a Reputation as a Reliable Engineer](engineering-career/2026-09-17-gregorojstersek-reputation-reliable-engineer.md)
 - 2026-09-07 [Quality controls, storytelling reps, and weekly readings!](engineering-career/2026-09-07-refactoring-quality-controls-storytelling-reps.md)
+- 2026-01-29 [How to Build a Successful Engineer <> Manager Relationship](engineering-career/2026-01-29-gregorojstersek-successful-engineer-manager-relationship.md)
+- 2026-01-28 [The Intensity Dial: Knowing When to Escalate and When to Back Off](engineering-career/2026-01-28-caringtechie-intensity-dial-escalate-back-off.md)
 - 2026-01-16 [Bridges](engineering-career/2026-01-16-tidyfirst-bridges-connection-collaboration.md)
 
 ## community-digest
 
 - 2026-10-08 [Meme Monday | DEV Digest](nodejs/2026-10-08-devto-dev-digest-meme-monday-typescript-crashes.md)
 - 2026-10-07 [Join this week's Hacktoberfest Challenge! Plus: Birdsong cyberdecks, Socratic prompting, and more!](ai-engineering/2026-10-07-devto-dev-newsletter-hacktoberfest-week-1-top-7.md)
+- 2026-01-26 [Join the GitHub Copilot CLI Challenge! | DEV Digest](engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md)
 - 2026-01-14 [Community wins, Top 7 posts from last week, GitLab Transcend, and more!](databases/2026-01-14-devto-dev-newsletter-top-7-redis-to-postgres.md)
 - 2026-01-06 [The strength of boring stacks, a 30-minute security audit, 3D rollercoasters & more!](backend-apis/2026-01-06-devto-dev-newsletter-boring-stacks-security-audit.md)
 
@@ -2573,6 +2748,7 @@
 ## compilers
 
 - 2026-12-15 [One dev, a new language, three months: the story of Exact](llm-usage/2026-12-15-pragmaticengineer-story-of-exact.md)
+- 2026-01-24 [The Entire Computer Science Stack, Explained In 51 Images](system-design/2026-01-24-systemdesignone-computer-science-stack-51-images.md)
 - 2022-11-01 [ES.next News: Turbopack bundler; Babel 7.20.0; npm v9.0.0; Deno 1.27; ahead-of-time compilation for JS](nodejs/2022-11-01-esnext-news-turbopack-babel-npm-9.md)
 - 2022-09-27 [ES.next News: Ezno JS compiler; ESLint v8.24.0; import maps; JS landscape](nodejs/2022-09-27-esnext-news-ezno-eslint-import-maps.md)
 - 2021-06-01 [ES.next News: New compiler in V8; TC39 meeting; CSS Weekly; Array method cheat sheet; interview TC39er Daniel Ehrenberg](nodejs/2021-06-01-esnext-news-sparkplug-v8-compiler-tc39.md)
@@ -2666,6 +2842,7 @@
 - 2026-10-15 [10 Scaling Bottlenecks Every Backend Engineer Should Know](system-design/2026-10-15-designgurus-10-scaling-bottlenecks-backend.md)
 - 2026-10-14 [PostgreSQL vs MySQL in System Design Interviews: Explain Your Choice and Its Trade-offs](databases/2026-10-14-designgurus-postgresql-vs-mysql-trade-offs.md)
 - 2026-09-25 [Lesson 63: Local vs. Remote Queries — The In-Process Fast Path](kafka-messaging/2026-09-25-handsonkafka-lesson-63-local-vs-remote-queries.md)
+- 2026-01-29 [How I'd Scale a System from 0 to 10 million+ Users](system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md)
 
 ## consensus
 
@@ -2704,6 +2881,8 @@
 - 2026-10-02 [Saga Pattern vs Two-Phase Commit (distributed transactions)](architecture/2026-10-02-thecodinggopher-saga-vs-two-phase-commit.md)
 - 2026-09-24 [Beyond Busting Caches: Transactional Outbox Patterns for Invalidation](backend-apis/2026-09-24-thebackenddevelopers-transactional-outbox-cache-invalidation.md)
 - 2026-09-03 [50 shades of system design](system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md)
+- 2026-01-27 [How Google Manages Trillions of Authorizations with Zanzibar](system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md)
+- 2026-01-21 [How AWS S3 is built](cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md)
 
 ## consistent-hashing
 
@@ -2746,6 +2925,7 @@
 ## context-compaction
 
 - 2026-09-20 [Weekly Dose #19 - Context, Voice, Multimodality](ai-engineering/2026-09-20-mlpills-weekly-dose-19-context-voice-multimodality.md)
+- 2026-01-26 [How Cursor Shipped its Coding Agent to Production](ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md)
 
 ## context-engineering
 
@@ -2782,6 +2962,12 @@
 - 2026-09-15 [Do LLMs Have the Memory of a Goldfish?](ai-engineering/2026-09-15-bytebytego-llm-memory-goldfish.md)
 - 2026-09-10 [If you want to get started with Claude Code, read this](llm-usage/2026-09-10-systemdesignone-claude-code-getting-started-claude-md.md)
 - 2026-09-04 [Making AI agents work in your team 🤖 — with Dennis Pilarinos](llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md)
+- 2026-01-27 [How to Use NotebookLM with Claude Code](llm-usage/2026-01-27-aisupremacy-notebooklm-with-claude-code.md)
+- 2026-01-26 [This week on How I AI: Advanced Claude Code and Cursor techniques for power users](llm-usage/2026-01-26-lenny-how-i-ai-advanced-claude-code-cursor.md)
+- 2026-01-24 [Ralph Wiggum for Claude Code is Insane: AI Update #11](llm-usage/2026-01-24-aakashgupta-ralph-wiggum-claude-code-ai-update-11.md)
+- 2026-01-19 [This week on How I AI: Claude Code for product managers](llm-usage/2026-01-19-lenny-how-i-ai-claude-code-product-managers.md)
+- 2026-01-19 [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md)
+- 2026-01-19 [Context, capabilities, and tech hubs](engineering-career/2026-01-19-refactoring-context-capabilities-tech-hubs.md)
 - 2026-01-17 [Recursive Language Models](ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md)
 - 2026-01-15 [6 Components of Context Engineering](ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md)
 - 2026-01-12 [This week on How I AI: The power user's guide to Codex](llm-usage/2026-01-12-lenny-how-i-ai-power-users-guide-codex.md)
@@ -2805,6 +2991,8 @@
 - 2026-10-22 [What is a Transformer?](ml-fundamentals/2026-10-22-theaiengineer-what-is-a-transformer.md)
 - 2026-10-05 [The LLM Blindspot: Why Models Forget What's in the Middle of Your Prompt](llm-usage/2026-10-05-bytebytego-llm-blindspot-lost-in-the-middle.md)
 - 2026-09-15 [Do LLMs Have the Memory of a Goldfish?](ai-engineering/2026-09-15-bytebytego-llm-memory-goldfish.md)
+- 2026-01-26 [An honest review of ChatGPT Health [Guest]](ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md)
+- 2026-01-18 [Turn Claude Code into Your AI Analyst in 50 Min | Sumeet Marwaha](llm-usage/2026-01-18-peteryang-claude-code-ai-data-analyst.md)
 
 ## continuous-batching
 
@@ -2812,6 +3000,10 @@
 - 2026-10-20 [Agents 2.0 is here!](ai-engineering/2026-10-20-avichawla-agents-2-uzu-continuous-batching.md)
 - 2026-10-17 [Continuous Batching vs Speculative Decoding](ai-engineering/2026-10-17-theaiengineer-continuous-batching-vs-speculative-decoding.md)
 - 2026-10-02 [Building a Production Agent Harness with LangGraph and Jev](ai-engineering/2026-10-02-avichawla-production-agent-harness-langgraph.md)
+
+## continuous-delivery
+
+- 2026-01-19 [Context, capabilities, and tech hubs](engineering-career/2026-01-19-refactoring-context-capabilities-tech-hubs.md)
 
 ## contract-testing
 
@@ -2887,6 +3079,7 @@
 - 2026-09-25 [The Hidden Cost of Database Observability: When Instrumentation Slows Your Queries](devops-observability/2026-09-25-thebackenddevelopers-hidden-cost-database-observability.md)
 - 2026-09-05 [The Monthly Build - Google Developer Program - September 2026](cloud-aws/2026-09-05-googledev-monthly-build-september-2026.md)
 - 2026-09-05 [5 Embedding Compression Techniques](ai-engineering/2026-09-05-avichawla-5-embedding-compression-techniques.md)
+- 2026-01-20 [Meme Monday | DEV Digest](engineering-career/2026-01-20-devto-dev-digest-meme-monday-chatgpt-paid-for.md)
 
 ## cost-tracking
 
@@ -2909,10 +3102,12 @@
 ## cpu
 
 - 2026-09-24 [The Pulse: a new trend of CPU shortages](cloud-aws/2026-09-24-pragmaticengineer-pulse-cpu-shortages.md)
+- 2026-01-24 [The Entire Computer Science Stack, Explained In 51 Images](system-design/2026-01-24-systemdesignone-computer-science-stack-51-images.md)
 
 ## cpu-cache
 
 - 2026-09-25 [The Memory Hierarchy Explained](system-design/2026-09-25-thecodinggopher-memory-hierarchy-explained.md)
+- 2026-01-28 [How to Write High-Performance Code](architecture/2026-01-28-bytebytego-how-to-write-high-performance-code.md)
 
 ## cqrs
 
@@ -2943,6 +3138,7 @@
 
 - 2026-12-01 [Agentic AI System Design with CrewAI: Who Is Hiring, Who Uses It, and the Top 50 Interview Questions](ai-engineering/2026-12-01-aiengineeringinsider-crewai-system-design-interview-questions.md)
 - 2026-11-28 [Test Agents Using Agents](ai-engineering/2026-11-28-avichawla-test-agents-using-agents.md)
+- 2026-01-21 [Test Agents Using Agents](ai-engineering/2026-01-21-avichawla-test-agents-using-agents.md)
 - 2026-01-10 [Build Unified API Endpoints for Agents](ai-engineering/2026-01-10-avichawla-unified-api-endpoints-agents.md)
 - 2026-01-09 [Join the Algolia Agent Studio Challenge: $3,000 in Prizes! | DEV Digest](ai-engineering/2026-01-09-devto-dev-digest-optimizing-json-agent-frameworks.md)
 
@@ -2996,12 +3192,18 @@
 ## css
 
 - 2026-11-16 [DEV Community: Stratagem #34: Derek Gave Up Acceptance Sign-Off. The AI Still Can't Tell Who Won. | DEV Digest](llm-usage/2026-11-16-devto-dev-digest-stratagem-acceptance-sign-off.md)
+- 2026-01-29 [We're Creating a Knowledge Collapse and No One's Talking About It | DEV Digest](llm-usage/2026-01-29-devto-dev-digest-knowledge-collapse-vibe-coders.md)
 
 ## cuda
 
 - 2026-10-04 [How Work is Organized Inside a GPU](ml-fundamentals/2026-10-04-avichawla-how-work-organized-inside-gpu.md)
 - 2026-10-03 [What is a GPU Kernel?](ml-fundamentals/2026-10-03-theaiengineer-what-is-a-gpu-kernel.md)
 - 2026-09-23 [What is CUDA?](ai-engineering/2026-09-23-theaiengineer-what-is-cuda.md)
+- 2026-01-28 [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md)
+
+## cursor
+
+- 2026-01-18 [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md)
 
 ## customer-facing-agents
 
@@ -3018,6 +3220,7 @@
 ## data-analysis
 
 - 2026-12-15 [TDS Daily: Same correlations, 32.6 points apart (plus a 5-level layer for company expertise)](ml-fundamentals/2026-12-15-tds-same-correlations-32-points-apart.md)
+- 2026-01-18 [Turn Claude Code into Your AI Analyst in 50 Min | Sumeet Marwaha](llm-usage/2026-01-18-peteryang-claude-code-ai-data-analyst.md)
 
 ## data-centers
 
@@ -3038,9 +3241,17 @@
 - 2026-12-02 [CODE Magazine: CODE Connections: What does 100x developer productivity look like?](llm-usage/2026-12-02-codemag-connections-100x-developer-productivity.md)
 - 2026-11-30 [DEV Community: Can AI agents maintain our software architecture documentation? | DEV Digest](llm-usage/2026-11-30-devto-dev-digest-agents-architecture-documentation.md)
 
+## data-exfiltration
+
+- 2026-01-23 [Cl0p's IoCs](security/2026-01-23-secpro-cl0p-iocs.md)
+
 ## data-fetching
 
 - 2026-01-07 [Bytes #452: The fate of React](nodejs/2026-01-07-bytes-452-fate-of-react.md)
+
+## data-generation
+
+- 2026-01-20 [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md)
 
 ## data-leakage
 
@@ -3098,10 +3309,16 @@
 - 2026-11-03 [AI Engineering Interviews in Europe: 20 Markets, 150 Questions](ai-engineering/2026-11-03-aiengineeringinsider-ai-engineering-interviews-europe.md)
 - 2026-10-18 [Week 10: Security and Compliance](security/2026-10-18-sdcourse-week-10-log-security-compliance.md)
 - 2026-09-15 [Have a Career-Making Idea? Don't Tell Your AI About It.](llm-usage/2026-09-15-ipenewsletter-career-idea-dont-tell-your-ai.md)
+- 2026-01-30 [AI Agent Browsers: Should you use one? | ChatGPT Atlas vs Perplexity Comet vs Arc Dia](llm-usage/2026-01-30-aakashgupta-ai-agent-browsers-atlas-comet-dia.md)
+- 2026-01-26 [An honest review of ChatGPT Health [Guest]](ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md)
 
 ## data-processing
 
 - 2020-09-03 [Node Weekly #354: The art of working with low level formats in Node](nodejs/2020-09-03-node-weekly-354-low-level-formats-node.md)
+
+## data-quality
+
+- 2026-01-21 [Test Agents Using Agents](ai-engineering/2026-01-21-avichawla-test-agents-using-agents.md)
 
 ## data-residency
 
@@ -3123,6 +3340,9 @@
 - 2026-10-02 [Before Using a Hash Map, Ask These 3 Questions](engineering-career/2026-10-02-dglearning-before-using-hash-map-3-questions.md)
 - 2026-09-25 [The Memory Hierarchy Explained](system-design/2026-09-25-thecodinggopher-memory-hierarchy-explained.md)
 - 2026-09-25 [Before Using a Heap, Ask These 3 Questions](engineering-career/2026-09-25-dglearning-before-using-heap-3-questions.md)
+- 2026-01-28 [How to Write High-Performance Code](architecture/2026-01-28-bytebytego-how-to-write-high-performance-code.md)
+- 2026-01-24 [The Entire Computer Science Stack, Explained In 51 Images](system-design/2026-01-24-systemdesignone-computer-science-stack-51-images.md)
+- 2026-01-20 [DSA was HARD until I Learned these 20 Patterns](engineering-career/2026-01-20-algomaster-20-dsa-patterns.md)
 - 2026-01-15 [How Git Works Internally](devops-observability/2026-01-15-algomaster-how-git-works-internally.md)
 
 ## data-validation
@@ -3384,6 +3604,7 @@
 ## deployment
 
 - 2026-09-28 [AI Resources of the Week #17: agent infrastructure, browser automation, and AI deployment](ai-engineering/2026-09-28-dankornas-ai-resources-17-agent-infrastructure.md)
+- 2026-01-25 [3 Reasons to Ship Smaller Code Changes](engineering-career/2026-01-25-thesweekly-ship-smaller-code-changes.md)
 
 ## deployments
 
@@ -3424,6 +3645,7 @@
 - 2026-10-14 [Mastering the Strategy Design Pattern](architecture/2026-10-14-thecodinggopher-strategy-design-pattern.md)
 - 2026-10-07 [Python Decorators Explained](backend-apis/2026-10-07-thecodinggopher-python-decorators-explained.md)
 - 2026-09-16 [20 Design Patterns Every Software Engineer Should Learn, in the Right Order](architecture/2026-09-16-designgurus-20-design-patterns-right-order.md)
+- 2026-01-20 [Taming the Genie: "Like Kent Beck"](llm-usage/2026-01-20-tidyfirst-taming-genie-like-kent-beck.md)
 
 ## design-review
 
@@ -3436,11 +3658,19 @@
 
 - 2026-01-13 [Design Systems for Software Engineers](architecture/2026-01-13-pragmaticengineer-design-systems-for-software-engineers.md)
 
+## deskilling
+
+- 2026-01-19 [ai dependency test](llm-usage/2026-01-19-stayingahead-ai-dependency-test.md)
+
 ## desktop-apps
 
 - 2026-09-22 [JavaScript desktop apps in under 10MB](nodejs/2026-09-22-javascript-weekly-803-tinyjs-desktop-apps.md)
 - 2023-01-05 [Node Weekly #468: Music to our ears](nodejs/2023-01-05-node-weekly-468-music-to-our-ears.md)
 - 2021-02-25 [Node Weekly #377: An array of important security releases](nodejs/2021-02-25-node-weekly-377-important-security-releases.md)
+
+## detection
+
+- 2026-01-23 [Cl0p's IoCs](security/2026-01-23-secpro-cl0p-iocs.md)
 
 ## detection-engineering
 
@@ -3462,6 +3692,8 @@
 
 - 2026-12-21 [Flutter Monorepo Lessons: How Our Modules Got Tangled | DEV Digest](architecture/2026-12-21-devto-dev-digest-flutter-monorepo-lessons.md)
 - 2026-12-16 [Rust vs Flutter, TypeScript's escape hatches, nginx to Caddy, and more!](backend-apis/2026-12-16-devto-dev-digest-typescript-escape-hatches-caddy.md)
+- 2026-01-29 [We're Creating a Knowledge Collapse and No One's Talking About It | DEV Digest](llm-usage/2026-01-29-devto-dev-digest-knowledge-collapse-vibe-coders.md)
+- 2026-01-26 [Join the GitHub Copilot CLI Challenge! | DEV Digest](engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md)
 - 2026-01-15 [Websockets with Socket.IO | DEV Digest](nodejs/2026-01-15-devto-dev-digest-websockets-socketio.md)
 - 2026-01-12 [Why I'm Telling Junior Developers to Stop Learning Frameworks in 2026 | DEV Digest](engineering-career/2026-01-12-devto-dev-digest-stop-learning-frameworks-2026.md)
 
@@ -3472,6 +3704,7 @@
 - 2026-11-03 [Indie Developers Have Leverage. Here's How to Use It.](backend-apis/2026-11-03-ipenewsletter-indie-developers-leverage-agent-ready.md)
 - 2026-10-27 [Engineering vs. Vibe-Coding: Where to Spend Your Budget](llm-usage/2026-10-27-ipenewsletter-engineering-vs-vibe-coding-budget.md)
 - 2026-10-19 [Making room for hard things, stories for feedback, and weekly readings!](engineering-career/2026-10-19-refactoring-room-for-hard-things-feedback-stories.md)
+- 2026-01-20 [The Product-Minded Engineer: The importance of good errors and warnings](backend-apis/2026-01-20-pragmaticengineer-product-minded-engineer-errors-warnings.md)
 
 ## developer-hardware
 
@@ -3500,6 +3733,8 @@
 - 2026-09-08 [My agents are moving to the cloud](llm-usage/2026-09-08-refactoring-agents-moving-to-cloud.md)
 - 2026-09-04 [Making AI agents work in your team 🤖 — with Dennis Pilarinos](llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md)
 - 2026-09-03 [What Elite Engineering Teams Do Differently in the Age of AI](engineering-career/2026-09-03-gregorojstersek-elite-engineering-teams-age-of-ai.md)
+- 2026-01-25 [3 Reasons to Ship Smaller Code Changes](engineering-career/2026-01-25-thesweekly-ship-smaller-code-changes.md)
+- 2026-01-18 [Don't Outsource Knowledge](llm-usage/2026-01-18-sweekly-dont-outsource-knowledge.md)
 
 ## developer-tools
 
@@ -3515,7 +3750,12 @@
 ## developer-workflow
 
 - 2026-12-14 [The AI Coding Workflow Every Junior Developer Should Learn](llm-usage/2026-12-14-dglearning-ai-coding-workflow-junior-developers.md)
+- 2026-01-28 [The creator of Clawd: "I ship code I don't read"](llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md)
 - 2026-01-13 [The software practices teams didn't abandon in 2025 (and why they still matter)](devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md)
+
+## devops
+
+- 2026-01-19 [Context, capabilities, and tech hubs](engineering-career/2026-01-19-refactoring-context-capabilities-tech-hubs.md)
 
 ## devsecops
 
@@ -3612,6 +3852,10 @@
 - 2026-09-09 [Apply to host a Fest this October! Plus: Adventures with Ryan Gosling, a chatty thermostat, and more!](llm-usage/2026-09-09-devto-dev-newsletter-host-fest-ryan-gosling-thermostat.md)
 - 2026-09-07 [AI Resources of the Week #15: AI builder workflows, agents, and developer tools](llm-usage/2026-09-07-dankornas-ai-resources-15-builder-workflows.md)
 - 2026-09-02 [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md)
+- 2026-01-28 [CSS optical illusions, community wins, hackathons, and more! | DEV Digest](llm-usage/2026-01-28-devto-dev-digest-css-illusions-66-percent-problem.md)
+- 2026-01-21 [Is an AI model actually software? Top 7 posts from last week, community wins, and more!](backend-apis/2026-01-21-devto-dev-top-7-ai-model-software.md)
+- 2026-01-21 [A big week for jQuery](nodejs/2026-01-21-javascript-weekly-769-big-week-for-jquery.md)
+- 2026-01-20 [Meme Monday | DEV Digest](engineering-career/2026-01-20-devto-dev-digest-meme-monday-chatgpt-paid-for.md)
 - 2026-01-13 [Tailwind, Claude, and NPM at a Crossroads in the New AI Era](nodejs/2026-01-13-ipenewsletter-tailwind-claude-npm-crossroads.md)
 - 2026-01-09 [Week in Review: New Year, New Editor, New Stack](devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md)
 - 2026-01-09 [Join the Algolia Agent Studio Challenge: $3,000 in Prizes! | DEV Digest](ai-engineering/2026-01-09-devto-dev-digest-optimizing-json-agent-frameworks.md)
@@ -3642,6 +3886,7 @@
 - 2026-09-03 [Issue #139 - Small Language Models: When a Smaller Model Is the Better Choice](ai-engineering/2026-09-03-mlpills-139-small-language-models.md)
 - 2026-09-01 [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md)
 - 2026-09-01 [How to Shrink a Language Model Without Making it Too Dumb](ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md)
+- 2026-01-23 [Your RAG System Has a Hidden UX Problem](ai-engineering/2026-01-23-avichawla-rag-hidden-ux-problem-semantic-highlighting.md)
 
 ## distributed-databases
 
@@ -3701,6 +3946,8 @@
 - 2026-09-22 [5 Distributed System Communication Patterns and When to Use Each](system-design/2026-09-22-designgurus-5-distributed-communication-patterns.md)
 - 2026-09-20 [10 Distributed Systems Algorithms Every Senior Engineer Should Know](system-design/2026-09-20-designgurus-10-distributed-systems-algorithms.md)
 - 2026-09-05 [EP224: MCP vs RAG vs AI Agents](system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md)
+- 2026-01-27 [How Google Manages Trillions of Authorizations with Zanzibar](system-design/2026-01-27-bytebytego-google-zanzibar-authorization.md)
+- 2026-01-21 [How AWS S3 is built](cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md)
 
 ## distributed-transactions
 
@@ -3709,6 +3956,10 @@
 - 2026-11-25 [Master Microservices: Top 14 Scenario-Based Interview Questions You Need to Know in 2027](architecture/2026-11-25-systemdesignone-microservices-scenario-interview-questions.md)
 - 2026-10-22 [Good Saga Design Starts with the Order of the Steps](architecture/2026-10-22-systemdesignclassroom-saga-design-order-of-steps.md)
 - 2026-10-02 [Saga Pattern vs Two-Phase Commit (distributed transactions)](architecture/2026-10-02-thecodinggopher-saga-vs-two-phase-commit.md)
+
+## distribution
+
+- 2026-01-20 [ChatGPT apps are about to be the next big distribution channel: Here's how to build one](ai-engineering/2026-01-20-lenny-chatgpt-apps-next-distribution-channel.md)
 
 ## dns
 
@@ -3774,6 +4025,9 @@
 - 2026-11-03 [How Adobe's Tech Lead Works and Uses AI](engineering-career/2026-11-03-gregorojstersek-adobe-tech-lead-uses-ai.md)
 - 2026-10-12 [Knowledge capturing, human relationships, and weekly readings!](engineering-career/2026-10-12-refactoring-knowledge-capturing-human-relationships.md)
 - 2026-07-30 [Node Weekly #635: npm to scan packages for malware at publish time](nodejs/2026-07-30-node-weekly-635-npm-publish-malware-scanning.md)
+- 2026-01-27 [How to Use NotebookLM with Claude Code](llm-usage/2026-01-27-aisupremacy-notebooklm-with-claude-code.md)
+- 2026-01-26 [Specialists, AI docs, and neuroleadership](engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md)
+- 2026-01-21 [Is an AI model actually software? Top 7 posts from last week, community wins, and more!](backend-apis/2026-01-21-devto-dev-top-7-ai-model-software.md)
 - 2026-01-13 [The software practices teams didn't abandon in 2025 (and why they still matter)](devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md)
 - 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 - 2023-04-18 [ES.next News: MDN page titles; SpiderMonkey; Socket `npm` wrapper; Deno third party module registry](nodejs/2023-04-18-esnext-news-mdn-spidermonkey-socket-deno.md)
@@ -3807,6 +4061,7 @@
 
 - 2026-09-24 [The Coding Interview Pattern Decision Tree: 15 Questions to Ask Before You Code](engineering-career/2026-09-24-dglearning-coding-interview-pattern-decision-tree.md)
 - 2026-09-24 [Cracking DSA Interview Preparation for AI Engineers](engineering-career/2026-09-24-aiengineeringinsider-dsa-interview-triage-patterns.md)
+- 2026-01-20 [DSA was HARD until I Learned these 20 Patterns](engineering-career/2026-01-20-algomaster-20-dsa-patterns.md)
 
 ## dspy
 
@@ -3839,6 +4094,7 @@
 - 2026-11-27 [10 Reasons Your Distributed System Loses Data Without Throwing an Error](databases/2026-11-27-designgurus-distributed-system-loses-data-silently.md)
 - 2026-11-22 [How Write-Ahead Logging (WAL) Actually Works](databases/2026-11-22-thecodinggopher-write-ahead-logging-wal.md)
 - 2026-10-16 [Day 20: Replication & ISR Management](kafka-messaging/2026-10-16-handsonkafka-day-20-replication-isr.md)
+- 2026-01-21 [How AWS S3 is built](cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md)
 
 ## durable-execution
 
@@ -3857,6 +4113,7 @@
 ## dynamic-programming
 
 - 2026-09-28 [Before Using Dynamic Programming, Ask These 3 Questions](engineering-career/2026-09-28-dglearning-before-using-dynamic-programming-3-questions.md)
+- 2026-01-20 [DSA was HARD until I Learned these 20 Patterns](engineering-career/2026-01-20-algomaster-20-dsa-patterns.md)
 
 ## dynamo
 
@@ -3968,12 +4225,14 @@
 - 2026-09-15 [Do LLMs Have the Memory of a Goldfish?](ai-engineering/2026-09-15-bytebytego-llm-memory-goldfish.md)
 - 2026-09-05 [5 Embedding Compression Techniques](ai-engineering/2026-09-05-avichawla-5-embedding-compression-techniques.md)
 - 2026-09-02 [Why Your RAG System Is Only as Good as Its Translator Model](ai-engineering/2026-09-02-bytebytego-rag-only-as-good-as-embedding-model.md)
+- 2026-01-30 [Why Similarity Isn't Enough for Memory](ai-engineering/2026-01-30-avichawla-why-similarity-isnt-enough-memory.md)
 - 2026-01-18 [The Sequence Radar #791: The Eastern Surge & The Silicon Valley Shuffle](ai-engineering/2026-01-18-thesequence-radar-791-eastern-surge-engram.md)
 - 2026-01-14 [SNE vs. tSNE Algorithm](ml-fundamentals/2026-01-14-avichawla-sne-vs-tsne-algorithm.md)
 
 ## encryption
 
 - 2026-09-12 [EP225: Why Does Git Revert Cause Conflicts?](system-design/2026-09-12-bytebytego-ep225-git-revert-conflicts-cache-failures.md)
+- 2026-01-21 [Is an AI model actually software? Top 7 posts from last week, community wins, and more!](backend-apis/2026-01-21-devto-dev-top-7-ai-model-software.md)
 
 ## end-of-life
 
@@ -4003,6 +4262,7 @@
 - 2026-09-03 [What Elite Engineering Teams Do Differently in the Age of AI](engineering-career/2026-09-03-gregorojstersek-elite-engineering-teams-age-of-ai.md)
 - 2026-09-03 [The Pulse: Meta wanted to reduce teams by 60% because of AI](engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md)
 - 2026-09-01 [The Pragmatic Engineer: Five years](engineering-career/2026-09-01-pragmaticengineer-five-years.md)
+- 2026-01-19 [Context, capabilities, and tech hubs](engineering-career/2026-01-19-refactoring-context-capabilities-tech-hubs.md)
 - 2026-01-12 [AI skeptics, generalists, and precision vs accuracy](engineering-career/2026-01-12-refactoring-ai-skeptics-generalists-precision.md)
 
 ## engineering-identity
@@ -4067,6 +4327,9 @@
 - 2026-09-21 [The Most Important Laws you Need to Know For Leading Engineering Teams](engineering-career/2026-09-21-gregorojstersek-laws-for-leading-engineering-teams.md)
 - 2026-09-21 [Growing juniors, native AI products, and weekly readings!](engineering-career/2026-09-21-refactoring-growing-juniors-native-ai-products.md)
 - 2026-09-03 [The Pulse: Meta wanted to reduce teams by 60% because of AI](engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md)
+- 2026-01-29 [How to Build a Successful Engineer <> Manager Relationship](engineering-career/2026-01-29-gregorojstersek-successful-engineer-manager-relationship.md)
+- 2026-01-26 [Specialists, AI docs, and neuroleadership](engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md)
+- 2026-01-19 [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md)
 - 2026-01-12 [Differences Between Lead Roles and How to Find Your Right Path](engineering-career/2026-01-12-gregorojstersek-differences-between-lead-roles.md)
 - 2026-01-12 [AI skeptics, generalists, and precision vs accuracy](engineering-career/2026-01-12-refactoring-ai-skeptics-generalists-precision.md)
 - 2026-01-05 [Leaps of faith, fragmentation, and hands-on managers](engineering-career/2026-01-05-refactoring-leaps-faith-fragmentation-managers.md)
@@ -4123,6 +4386,7 @@
 - 2026-10-15 [How to Design a Good MCP Server](ai-engineering/2026-10-15-refactoring-how-to-design-good-mcp-server.md)
 - 2026-10-15 [Build Your First LLM-Powered Tool in an Afternoon](ai-engineering/2026-10-15-dglearning-build-first-llm-powered-tool.md)
 - 2026-09-07 [How to Deal With Errors and Failures in LLM-Powered Applications](ai-engineering/2026-09-07-bytebytego-errors-failures-llm-applications.md)
+- 2026-01-20 [The Product-Minded Engineer: The importance of good errors and warnings](backend-apis/2026-01-20-pragmaticengineer-product-minded-engineer-errors-warnings.md)
 - 2026-01-17 [lead enrichment 101](ai-engineering/2026-01-17-stayingahead-lead-enrichment-n8n-ai-routing.md)
 - 2023-01-17 [ES.next News: Esbuild v0.17.0; plans for Turbopack; ESLint 2022 review; unhandled promise rejections; runtime environment keys](nodejs/2023-01-17-esnext-news-esbuild-turbopack-unhandled-rejections.md)
 - 2022-12-06 [ES.next News: TC39 meeting November; ESLint v8.29.0; typing import statements; error handling; making libraries faster](nodejs/2022-12-06-esnext-news-tc39-november-eslint-modern-errors.md)
@@ -4206,7 +4470,9 @@
 - 2026-10-08 [Node Weekly #643: When worker threads beat processes for Node efficiency](nodejs/2026-10-08-node-weekly-643-worker-threads-beat-processes.md)
 - 2026-10-03 [Bytes #526: Pi Pilled](llm-usage/2026-10-03-bytes-526-pi-pilled.md)
 - 2026-06-11 [Node Weekly #628: npm install is (finally) getting safer](nodejs/2026-06-11-node-weekly-628-npm-install-getting-safer.md)
+- 2026-01-23 [Bytes: Nothing can kill jQuery](nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md)
 - 2026-01-22 [Node Weekly #608: require(esm) now stable in Node 25](nodejs/2026-01-22-node-weekly-608-require-esm-stable-node-25.md)
+- 2026-01-21 [A big week for jQuery](nodejs/2026-01-21-javascript-weekly-769-big-week-for-jquery.md)
 - 2026-01-15 [Node Weekly #607: A new guide to configuring Node packages](nodejs/2026-01-15-node-weekly-607-guide-configuring-node-packages.md)
 - 2026-01-08 [Node Weekly #606: The story of how require(esm) became stable](nodejs/2026-01-08-node-weekly-606-story-require-esm-stable.md)
 - 2025-02-11 [Node Weekly #566: Why it's time to go 'ESM only'](nodejs/2025-02-11-node-weekly-566-time-to-go-esm-only.md)
@@ -4679,9 +4945,17 @@
 
 - 2026-12-09 [Fine-tune AI without sharing data](ai-engineering/2026-12-09-tds-fine-tune-ai-without-sharing-data.md)
 
+## federation
+
+- 2026-01-31 [GraphQL Weekly - Issue 402](backend-apis/2026-01-31-graphql-weekly-402-schema-principles-response-caching.md)
+
 ## feed-design
 
 - 2026-10-06 [Design Reddit's Front Page — Walkthrough](system-design/2026-10-06-systemdr-design-reddit-front-page-walkthrough.md)
+
+## feedback
+
+- 2026-01-28 [The Intensity Dial: Knowing When to Escalate and When to Back Off](engineering-career/2026-01-28-caringtechie-intensity-dial-escalate-back-off.md)
 
 ## fencing-tokens
 
@@ -4764,6 +5038,8 @@
 - 2026-09-09 [Momentum in ML, Explained Visually and Intuitively!](ml-fundamentals/2026-09-09-avichawla-momentum-ml-grpo-reasoning.md)
 - 2026-09-03 [Members-only Weekly Call session, open for 24 hours](ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md)
 - 2026-09-03 [Issue #139 - Small Language Models: When a Smaller Model Is the Better Choice](ai-engineering/2026-09-03-mlpills-139-small-language-models.md)
+- 2026-01-29 [Build Agents That Can Learn Like Humans](ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md)
+- 2026-01-23 [Fine-tuning and Deploying LLM with Unsloth, SGLang and Runpod](ai-engineering/2026-01-23-avichawla-fine-tune-deploy-llm-unsloth-sglang-runpod.md)
 
 ## finops
 
@@ -4783,6 +5059,10 @@
 - 2026-11-19 [GPU architecture, clearly explained](ml-fundamentals/2026-11-19-avichawla-gpu-architecture-explained.md)
 - 2026-11-17 [AI Agent Engineering Interview #46 - The Bit-Identical Trap](ml-fundamentals/2026-11-17-aiinterviewprep-flash-attention-bit-identical-trap.md)
 - 2026-11-16 [AI Agent Engineering Interview #45 - The Online Softmax Trick](ml-fundamentals/2026-11-16-aiinterviewprep-online-softmax-trick.md)
+
+## flink
+
+- 2026-01-21 [How Netflix Built a Real-Time Distributed Graph for Internet Scale](system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md)
 
 ## floating-point
 
@@ -4811,6 +5091,7 @@
 
 - 2026-12-21 [TLA+ for Consensus Verification](system-design/2026-12-21-systemdesignprimer-tla-plus-consensus-verification.md)
 - 2026-11-18 [Software factories and code reviews with Harjot Gill](llm-usage/2026-11-18-pragmaticengineer-software-factories-code-reviews-harjot-gill.md)
+- 2026-01-21 [How AWS S3 is built](cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md)
 
 ## formal-verification
 
@@ -4839,6 +5120,8 @@
 
 - 2026-12-12 [Lesson 84: Frontend Visualization](backend-apis/2026-12-12-handsonkafka-lesson-84-frontend-visualization.md)
 - 2026-09-11 [Bytes: Tailwind joins Shopify](nodejs/2026-09-11-bytes-520-tailwind-joins-shopify.md)
+- 2026-01-28 [CSS optical illusions, community wins, hackathons, and more! | DEV Digest](llm-usage/2026-01-28-devto-dev-digest-css-illusions-66-percent-problem.md)
+- 2026-01-25 [Master Google AI Studio for Prototyping in 40 Minutes | Logan Kilpatrick](llm-usage/2026-01-25-peteryang-google-ai-studio-prototyping.md)
 - 2026-01-13 [Design Systems for Software Engineers](architecture/2026-01-13-pragmaticengineer-design-systems-for-software-engineers.md)
 
 ## frontend-frameworks
@@ -4873,6 +5156,7 @@
 
 - 2026-12-22 [I've changed my mind about CS degrees](engineering-career/2026-12-22-gregorojstersek-changed-my-mind-cs-degrees.md)
 - 2026-12-14 [How To Be A Great Engineer In The AI Era | Mitchell Hashimoto](engineering-career/2026-12-14-ryanlpeterman-great-engineer-ai-era-mitchell-hashimoto.md)
+- 2026-01-24 [The Entire Computer Science Stack, Explained In 51 Images](system-design/2026-01-24-systemdesignone-computer-science-stack-51-images.md)
 
 ## future-of-software-engineering
 
@@ -4898,6 +5182,7 @@
 ## gemini
 
 - 2026-10-06 [The Monthly Build - Google Developer Program - Oct 2026](cloud-aws/2026-10-06-googledev-monthly-build-october-2026.md)
+- 2026-01-25 [Master Google AI Studio for Prototyping in 40 Minutes | Logan Kilpatrick](llm-usage/2026-01-25-peteryang-google-ai-studio-prototyping.md)
 
 ## generalist-models
 
@@ -4906,6 +5191,7 @@
 ## generative-ai
 
 - 2026-10-10 [How to Choose an AI Model: 4 Approaches and Their Trade-offs](ai-engineering/2026-10-10-designgurus-choose-ai-model-4-approaches.md)
+- 2026-01-21 [google flow instructions](ai-engineering/2026-01-21-stayingahead-google-flow-instructions.md)
 - 2026-01-06 [[AWARD] Video Gen 2025](ai-engineering/2026-01-06-stayingahead-award-video-gen-2025.md)
 
 ## generative-models
@@ -4915,6 +5201,8 @@
 ## generative-ui
 
 - 2026-09-21 [AI Resources of the Week #16: AI builder interfaces, agent workflows, and research systems](llm-usage/2026-09-21-dankornas-ai-resources-16-builder-interfaces.md)
+- 2026-01-30 [ux designer vs agent](llm-usage/2026-01-30-stayingahead-ux-designer-vs-agent-variant.md)
+- 2026-01-28 [[New] Generative UI for Agents](ai-engineering/2026-01-28-avichawla-generative-ui-for-agents.md)
 
 ## gguf
 
@@ -4931,6 +5219,9 @@
 - 2026-10-23 [30 Git Commands Every Engineer Should Know (And the Mental Model Behind Them)](devops-observability/2026-10-23-designgurus-30-git-commands-mental-model.md)
 - 2026-09-23 [20 Essential Git Commands for Software Engineers: From Rookie to Pro](devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md)
 - 2026-09-12 [EP225: Why Does Git Revert Cause Conflicts?](system-design/2026-09-12-bytebytego-ep225-git-revert-conflicts-cache-failures.md)
+- 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
+- 2026-01-26 [Join the GitHub Copilot CLI Challenge! | DEV Digest](engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md)
+- 2026-01-20 [Meme Monday | DEV Digest](engineering-career/2026-01-20-devto-dev-digest-meme-monday-chatgpt-paid-for.md)
 - 2026-01-15 [Websockets with Socket.IO | DEV Digest](nodejs/2026-01-15-devto-dev-digest-websockets-socketio.md)
 - 2026-01-15 [How Git Works Internally](devops-observability/2026-01-15-algomaster-how-git-works-internally.md)
 - 2020-11-24 [ES.next News: Prettier 2.2; automating development; ESM-CJS interop; weak dependencies; JS git implementation](nodejs/2020-11-24-esnext-news-prettier-2-2-esm-cjs-interop.md)
@@ -4956,6 +5247,7 @@
 
 ## github-copilot
 
+- 2026-01-26 [Join the GitHub Copilot CLI Challenge! | DEV Digest](engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md)
 - 2026-01-13 [The software practices teams didn't abandon in 2025 (and why they still matter)](devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md)
 
 ## golden-signals
@@ -5028,6 +5320,10 @@
 - 2026-09-18 [Where does all the VRAM go during LLM inference?](ai-engineering/2026-09-18-avichawla-where-vram-goes-llm-inference.md)
 - 2026-09-02 [How OpenAI Made Chip Design 3× Faster [Guest]](ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md)
 - 2026-09-01 [How to Shrink a Language Model Without Making it Too Dumb](ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md)
+- 2026-01-28 [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md)
+- 2026-01-23 [Fine-tuning and Deploying LLM with Unsloth, SGLang and Runpod](ai-engineering/2026-01-23-avichawla-fine-tune-deploy-llm-unsloth-sglang-runpod.md)
+- 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
+- 2026-01-19 [Why AI Needs GPUs and TPUs: The Hardware Behind LLMs](ml-fundamentals/2026-01-19-bytebytego-why-ai-needs-gpus-tpus.md)
 - 2026-01-11 [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md)
 
 ## gpu-memory
@@ -5050,6 +5346,10 @@
 
 - 2026-09-09 [Momentum in ML, Explained Visually and Intuitively!](ml-fundamentals/2026-09-09-avichawla-momentum-ml-grpo-reasoning.md)
 
+## graph-data
+
+- 2026-01-21 [How Netflix Built a Real-Time Distributed Graph for Internet Scale](system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md)
+
 ## graph-database
 
 - 2026-12-04 [Why Your Graph Database Is Slow](databases/2026-12-04-avichawla-why-your-graph-database-is-slow.md)
@@ -5067,6 +5367,8 @@
 - 2026-11-09 [Beyond REST: 8 API Communication Patterns and Their Trade-offs](backend-apis/2026-11-09-designgurus-8-api-communication-patterns.md)
 - 2026-10-02 [I struggled with "API design" until I learned these 33 concepts](backend-apis/2026-10-02-systemdesignone-33-api-design-concepts-part-1.md)
 - 2026-09-25 [Federated GraphQL: The Distributed Schema That's Rewriting Microservices](backend-apis/2026-09-25-thebackenddevelopers-federated-graphql-distributed-schema.md)
+- 2026-01-31 [GraphQL Weekly - Issue 402](backend-apis/2026-01-31-graphql-weekly-402-schema-principles-response-caching.md)
+- 2026-01-26 [GraphQL Weekly - Issue 401](backend-apis/2026-01-26-graphql-weekly-401-persisted-queries-stream-ai-wg.md)
 - 2024-05-14 [Node Weekly #532: Running other processes from Node, but better](nodejs/2024-05-14-node-weekly-532-running-processes-node-better.md)
 - 2022-06-09 [Node Weekly #441: A big week for Fastify](nodejs/2022-06-09-node-weekly-441-fastify-4-released.md)
 - 2022-05-12 [Node Weekly #437: The one with the npm security stories](nodejs/2022-05-12-node-weekly-437-npm-security-stories.md)
@@ -5115,6 +5417,7 @@
 - 2026-09-17 [How to Fine-Tune LLMs in 2026](ai-engineering/2026-09-17-avichawla-fine-tune-llms-2026-grpo-ruler.md)
 - 2026-09-09 [Momentum in ML, Explained Visually and Intuitively!](ml-fundamentals/2026-09-09-avichawla-momentum-ml-grpo-reasoning.md)
 - 2026-09-03 [Members-only Weekly Call session, open for 24 hours](ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md)
+- 2026-01-29 [Build Agents That Can Learn Like Humans](ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md)
 
 ## guardrails
 
@@ -5186,6 +5489,7 @@
 ## head-of-line-blocking
 
 - 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
+- 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
 
 ## headless-cms
 
@@ -5233,6 +5537,8 @@
 - 2026-12-06 [Are Entry-Level Software Engineering Jobs Disappearing? What the Evidence Says](engineering-career/2026-12-06-dglearning-entry-level-jobs-disappearing.md)
 - 2026-10-28 [Is LeetCode Dead? What's the Alternative?](engineering-career/2026-10-28-gregorojstersek-is-leetcode-dead-alternatives.md)
 - 2026-10-05 [High agency, personal growth, and weekly readings!](engineering-career/2026-10-05-refactoring-high-agency-personal-growth.md)
+- 2026-01-22 [Companies Should Hire Junior Engineers](engineering-career/2026-01-22-gregorojstersek-companies-should-hire-junior-engineers.md)
+- 2026-01-19 [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md)
 - 2026-01-15 [Why AI Agents are Quietly Turning Senior Developers into Managers](engineering-career/2026-01-15-newline-ai-agents-seniors-into-managers.md)
 - 2026-01-13 [LA Times reporting on entry-level collapse: Why even Stanford grads are getting ghosted](engineering-career/2026-01-13-newline-entry-level-collapse-stanford-grads.md)
 - 2026-01-07 [25 Things I Believe In to Build Great Products](engineering-career/2026-01-07-peteryang-25-things-build-great-products.md)
@@ -5260,6 +5566,11 @@
 
 - 2026-12-09 [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](llm-usage/2026-12-09-bytebytego-spotify-portal-reduce-claude-code-tokens.md)
 - 2026-11-17 [The Second Brain Guide: How to Stop Re-Explaining Yourself to Claude (Full Build)](llm-usage/2026-11-17-secondbrainn-llm-wiki-second-brain-claude.md)
+- 2026-01-26 [This week on How I AI: Advanced Claude Code and Cursor techniques for power users](llm-usage/2026-01-26-lenny-how-i-ai-advanced-claude-code-cursor.md)
+
+## horizontal-scaling
+
+- 2026-01-31 [What a Supermarket Checkout Line Can Teach You About Message Queues](kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md)
 
 ## hot-keys
 
@@ -5322,6 +5633,7 @@
 ## http2
 
 - 2026-12-12 [HTTP/1.1 vs HTTP/2 vs HTTP/3: What Actually Changed](backend-apis/2026-12-12-thecodinggopher-http1-vs-http2-vs-http3.md)
+- 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
 - 2021-02-25 [Node Weekly #377: An array of important security releases](nodejs/2021-02-25-node-weekly-377-important-security-releases.md)
 
 ## http3
@@ -5330,6 +5642,7 @@
 - 2026-11-17 [What Happens When You Type a URL (2026 Edition)](backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md)
 - 2026-10-17 [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md)
 - 2026-05-14 [Node Weekly #624: Let's go deep into Node's internals](nodejs/2026-05-14-node-weekly-624-deep-into-node-internals.md)
+- 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
 
 ## https
 
@@ -5350,6 +5663,7 @@
 - 2026-09-27 [Spec Driven Development - A Deep Dive](llm-usage/2026-09-27-systemdesignone-spec-driven-development-deep-dive.md)
 - 2026-09-13 [Stop Building AI Agents. Start Building AI Employees (Live Demo) | Pedro Franceschi](ai-engineering/2026-09-13-peteryang-build-ai-employees-not-agents.md)
 - 2026-09-04 [#250: Building an AI-Ready SOC, part III](security/2026-09-04-secpro-250-ai-ready-soc-part-3.md)
+- 2026-01-21 [Making AI agents work in the real world](ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md)
 - 2026-01-17 [lead enrichment 101](ai-engineering/2026-01-17-stayingahead-lead-enrichment-n8n-ai-routing.md)
 - 2026-01-11 [What OpenAI and Google engineers learned deploying 50+ AI products in production](ai-engineering/2026-01-11-lenny-why-ai-products-fail-50-deployments.md)
 
@@ -5425,6 +5739,8 @@
 - 2026-09-22 [5 Distributed System Communication Patterns and When to Use Each](system-design/2026-09-22-designgurus-5-distributed-communication-patterns.md)
 - 2026-09-17 [6 Service Communication Patterns Every System Designer Should Know](system-design/2026-09-17-designgurus-6-service-communication-patterns.md)
 - 2026-09-09 [Built for Reliability: How American Express Processes Payments at Scale](system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md)
+- 2026-01-28 [How ChatGPT's New Marketplace Actually Works](ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md)
+- 2026-01-22 [12 API Design Mistakes to Avoid in Production](backend-apis/2026-01-22-systemdesignone-12-api-design-mistakes.md)
 - 2026-01-15 [System Design Interview: Design Airbnb](system-design/2026-01-15-systemdesignone-design-airbnb-hotel-booking.md)
 - 2026-01-03 [If I had to start with API Design in 2026, I'd learn these 20 concepts](backend-apis/2026-01-03-systemdesignone-20-api-design-concepts.md)
 
@@ -5516,6 +5832,8 @@
 - 2026-09-18 [#252: How Security Operations Will Adapt to a Changing Threat Landscape](security/2026-09-18-secpro-252-soc-2036-security-operations.md)
 - 2026-09-06 [Weekly Dose #17 - AI Agents Are Growing Up, and So Are the Risks](ai-engineering/2026-09-06-mlpills-weekly-dose-17-ai-agents-growing-up.md)
 - 2026-09-03 [The Pulse: Meta wanted to reduce teams by 60% because of AI](engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md)
+- 2026-01-30 [Batten Down the Hatches: Cl0p](security/2026-01-30-secpro-batten-down-hatches-cl0p.md)
+- 2026-01-23 [Cl0p's IoCs](security/2026-01-23-secpro-cl0p-iocs.md)
 
 ## incidents
 
@@ -5574,6 +5892,10 @@
 - 2026-09-21 [How to Run a Big Model on Cheap Hardware?](ai-engineering/2026-09-21-bytebytego-run-big-model-cheap-hardware.md)
 - 2026-09-02 [How OpenAI Made Chip Design 3× Faster [Guest]](ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md)
 - 2026-09-01 [One Company Is About to Control How You Run Every AI Model](ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md)
+- 2026-01-28 [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md)
+- 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
+- 2026-01-20 [Build Portable ML Models with ONNX](ml-fundamentals/2026-01-20-avichawla-portable-ml-models-onnx.md)
+- 2026-01-19 [Why AI Needs GPUs and TPUs: The Hardware Behind LLMs](ml-fundamentals/2026-01-19-bytebytego-why-ai-needs-gpus-tpus.md)
 - 2026-01-06 [Most Important AI Updates of the week](ai-engineering/2026-01-06-aimadesimple-ai-updates-groq-manus-mhc.md)
 - 2026-01-05 [How Google's Tensor Processing Unit (TPU) Works?](ai-engineering/2026-01-05-bytebytego-how-google-tpu-works.md)
 
@@ -5601,6 +5923,8 @@
 - 2026-10-22 [The 80/20 of AI Concepts](ml-fundamentals/2026-10-22-systemdesignone-80-20-of-ai-concepts.md)
 - 2026-10-13 [6 Parallelism Strategies for LLM Inference in Production](ai-engineering/2026-10-13-avichawla-6-parallelism-strategies-llm-inference.md)
 - 2026-09-12 [The Architecture for Serving 100 Fine-Tuned Models on One GPU](ai-engineering/2026-09-12-avichawla-serving-100-fine-tuned-models-one-gpu.md)
+- 2026-01-25 [The Sequence Radar #795: The New Inference Kids](ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md)
+- 2026-01-23 [Fine-tuning and Deploying LLM with Unsloth, SGLang and Runpod](ai-engineering/2026-01-23-avichawla-fine-tune-deploy-llm-unsloth-sglang-runpod.md)
 
 ## influence
 
@@ -5614,6 +5938,7 @@
 - 2026-10-22 [How to Communicate Your Impact](engineering-career/2026-10-22-gregorojstersek-how-to-communicate-your-impact.md)
 - 2026-10-22 [Doing Great Work Isn't Enough. Here's How to Get It Recognized.](engineering-career/2026-10-22-behavioralosfortechies-get-great-work-recognized.md)
 - 2026-09-14 [How to Deal With Company Politics as an Engineering Leader](engineering-career/2026-09-14-gregorojstersek-company-politics-engineering-leader.md)
+- 2026-01-28 [The Intensity Dial: Knowing When to Escalate and When to Back Off](engineering-career/2026-01-28-caringtechie-intensity-dial-escalate-back-off.md)
 
 ## infrastructure
 
@@ -5767,8 +6092,14 @@
 - 2026-09-25 [AI Agent Engineering Interview #26 - The Benchmark Autonomy Trap](ai-engineering/2026-09-25-aiinterviewprep-benchmark-autonomy-trap.md)
 - 2026-09-23 [Before Using Backtracking, Ask These 3 Questions](engineering-career/2026-09-23-dglearning-backtracking-3-questions.md)
 - 2026-09-22 [The 7 Reasons Good Engineers Fail Coding Interviews](engineering-career/2026-09-22-dglearning-7-reasons-good-engineers-fail-coding-interviews.md)
+- 2026-01-31 [The AI Product Success Metrics Interview: Your Complete Guide](engineering-career/2026-01-31-aakashgupta-ai-product-success-metrics-interview.md)
+- 2026-01-25 [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md)
 - 2026-01-10 [EP197: 12 Architectural Concepts Developers Should Know](system-design/2026-01-10-bytebytego-ep197-12-architectural-concepts.md)
 - 2026-01-10 [80% Of The Times, Scaling Is Not a Rewrite Problem](system-design/2026-01-10-systemdesignclassroom-scaling-not-rewrite-problem.md)
+
+## interviewing
+
+- 2026-01-19 [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md)
 
 ## interviews
 
@@ -5854,6 +6185,9 @@
 - 2026-09-11 [Bytes: Tailwind joins Shopify](nodejs/2026-09-11-bytes-520-tailwind-joins-shopify.md)
 - 2026-09-08 [When 8 chunks weigh more than 355](nodejs/2026-09-08-javascript-weekly-801-turbopack-chunks-vitest-5.md)
 - 2026-09-02 [Reject Change, Sometimes](architecture/2026-09-02-tidyfirst-reject-change-sometimes.md)
+- 2026-01-28 [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md)
+- 2026-01-23 [Bytes: Nothing can kill jQuery](nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md)
+- 2026-01-21 [A big week for jQuery](nodejs/2026-01-21-javascript-weekly-769-big-week-for-jquery.md)
 - 2026-01-13 [JavaScript Weekly #768: Can we ever fix the web dependency mess?](nodejs/2026-01-13-javascript-weekly-768-web-dependency-mess.md)
 - 2023-04-18 [ES.next News: MDN page titles; SpiderMonkey; Socket `npm` wrapper; Deno third party module registry](nodejs/2023-04-18-esnext-news-mdn-spidermonkey-socket-deno.md)
 - 2023-04-04 [ES.next News: Safari 16.4; pnpm v8.1.0; Rome v12; import maps in all major browsers; es-module-shims](nodejs/2023-04-04-esnext-news-safari-pnpm-rome-import-maps.md)
@@ -6010,6 +6344,7 @@
 ## job-queues
 
 - 2026-11-24 [DEV Community: Agent-hijacking tables, chatting with gzip, a SQLite job queue, and more!](security/2026-11-24-devto-dev-digest-agent-hijacking-tables-sqlite-queue.md)
+- 2026-01-20 [How Pinterest Built An Async Compute Platform for Billions of Task Executions](system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md)
 - 2026-01-15 [Node Weekly #607: A new guide to configuring Node packages](nodejs/2026-01-15-node-weekly-607-guide-configuring-node-packages.md)
 - 2026-01-14 [Community wins, Top 7 posts from last week, GitLab Transcend, and more!](databases/2026-01-14-devto-dev-newsletter-top-7-redis-to-postgres.md)
 - 2023-09-12 [Node Weekly #501: You can run GitHub Gists with npx](nodejs/2023-09-12-node-weekly-501-run-github-gists-npx.md)
@@ -6046,6 +6381,10 @@
 
 - 2022-10-11 [ES.next News: Querying package dependencies](nodejs/2022-10-11-esnext-news-querying-package-dependencies.md)
 
+## jquery
+
+- 2026-01-23 [Bytes: Nothing can kill jQuery](nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md)
+
 ## json
 
 - 2026-12-10 [The Hidden Cost of JSON: Why Binary Schemas Are Reshaping Backend APIs](backend-apis/2026-12-10-thebackenddevelopers-hidden-cost-of-json-binary-schemas.md)
@@ -6081,6 +6420,7 @@
 
 - 2026-10-08 [The Roles AI Is Killing vs. The Roles It's Creating](engineering-career/2026-10-08-dglearning-roles-ai-killing-vs-creating.md)
 - 2026-09-21 [Growing juniors, native AI products, and weekly readings!](engineering-career/2026-09-21-refactoring-growing-juniors-native-ai-products.md)
+- 2026-01-22 [Companies Should Hire Junior Engineers](engineering-career/2026-01-22-gregorojstersek-companies-should-hire-junior-engineers.md)
 - 2026-01-15 [Why AI Agents are Quietly Turning Senior Developers into Managers](engineering-career/2026-01-15-newline-ai-agents-seniors-into-managers.md)
 
 ## jvm
@@ -6100,6 +6440,7 @@
 - 2026-10-28 [JWT Authentication Explained: How It Works, Where It Fails, and When to Use It](security/2026-10-28-designgurus-jwt-authentication-explained.md)
 - 2026-10-03 [API design was HARD until I learned these 33 concepts](backend-apis/2026-10-03-systemdesignone-33-api-design-concepts-part-2.md)
 - 2026-09-20 [API Authentication Explained: Keys, JWTs, Access Tokens, and Refresh Tokens](security/2026-09-20-designgurus-api-keys-vs-tokens-authentication.md)
+- 2026-01-19 [[PTLAB] When Code Is Cheap, What Happens to AppSec?](security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md)
 - 2022-09-15 [Node Weekly #454: Creating an npm package in 2022](nodejs/2022-09-15-node-weekly-454-creating-npm-package-2022.md)
 
 ## kafka
@@ -6153,6 +6494,7 @@
 - 2026-09-25 [Change Data Capture: The Hidden Engine of Real-Time Backends](databases/2026-09-25-thebackenddevelopers-change-data-capture-real-time-backends.md)
 - 2026-09-22 [Day 77: Adaptive Resource Allocation for Log Processing Pipelines](kafka-messaging/2026-09-22-sdcourse-day-77-adaptive-resource-allocation-log-pipelines.md)
 - 2026-09-12 [Anthropic just exposed safety gaps amid a dire warning](llm-usage/2026-09-12-thenewstack-537-anthropic-safety-monitor-gaps.md)
+- 2026-01-21 [How Netflix Built a Real-Time Distributed Graph for Internet Scale](system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md)
 - 2025-12-09 [Node Weekly #604: How the Seattle Times is using pnpm](nodejs/2025-12-09-node-weekly-604-seattle-times-pnpm.md)
 - 2025-05-06 [Node Weekly #577: Node.js 24 released](nodejs/2025-05-06-node-weekly-577-nodejs-24-released.md)
 - 2024-07-16 [Node Weekly #540: Stream if you wanna go faster](nodejs/2024-07-16-node-weekly-540-stream-wanna-go-faster.md)
@@ -6224,6 +6566,7 @@
 - 2026-10-27 [AI SRE: what is it, how could it change on-call – and does it work?](devops-observability/2026-10-27-pragmaticengineer-ai-sre-on-call.md)
 - 2026-10-13 [6 Parallelism Strategies for LLM Inference in Production](ai-engineering/2026-10-13-avichawla-6-parallelism-strategies-llm-inference.md)
 - 2026-10-10 [Train your own Jev-style decision model locally!](ai-engineering/2026-10-10-avichawla-train-jev-style-decision-model-agent-memory.md)
+- 2026-01-30 [Why Similarity Isn't Enough for Memory](ai-engineering/2026-01-30-avichawla-why-similarity-isnt-enough-memory.md)
 - 2026-01-08 [Graph DBs vs. FalkorDB](databases/2026-01-08-avichawla-graph-dbs-vs-falkordb.md)
 
 ## knowledge-management
@@ -6317,6 +6660,9 @@
 - 2026-09-07 [KV Cache Engineering for LLM Serving](ai-engineering/2026-09-07-avichawla-kv-cache-engineering-llm-serving.md)
 - 2026-09-04 [Attention Mechanisms in LLMs, clearly explained](ml-fundamentals/2026-09-04-avichawla-attention-mechanisms-llms-explained.md)
 - 2026-09-02 [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md)
+- 2026-02-01 [Why Open Source AI is Suddenly Raising Hundreds of Millions of Dollars](engineering-career/2026-02-01-aimadesimple-open-source-ai-raising-millions.md)
+- 2026-01-25 [The Sequence Radar #795: The New Inference Kids](ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md)
+- 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
 
 ## lakehouse
 
@@ -6389,6 +6735,7 @@
 - 2026-09-29 [Day 74: Region Selection - Geography Gets You Close, Measurement Gets You Right](backend-apis/2026-09-29-javatsc-day-74-region-selection-measurement.md)
 - 2026-09-25 [Lesson 63: Local vs. Remote Queries — The In-Process Fast Path](kafka-messaging/2026-09-25-handsonkafka-lesson-63-local-vs-remote-queries.md)
 - 2026-09-25 [30 Networking Concepts for System Design Interviews in 90 Minutes [2026 Edition]](backend-apis/2026-09-25-designgurus-30-networking-concepts-system-design.md)
+- 2026-01-31 [What a Supermarket Checkout Line Can Teach You About Message Queues](kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md)
 
 ## layered-architecture
 
@@ -6435,6 +6782,7 @@
 - 2026-10-21 [The revised rules of engineering management with Will Larson](engineering-career/2026-10-21-pragmaticengineer-revised-rules-engineering-management-will-larson.md)
 - 2026-10-13 [Put a name on it](engineering-career/2026-10-13-theengineeringmanager-put-a-name-on-it.md)
 - 2026-09-22 [Building a truth-seeking organisation](engineering-career/2026-09-22-theengineeringmanager-truth-seeking-organisation.md)
+- 2026-01-26 [Specialists, AI docs, and neuroleadership](engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md)
 - 2026-01-12 [Differences Between Lead Roles and How to Find Your Right Path](engineering-career/2026-01-12-gregorojstersek-differences-between-lead-roles.md)
 - 2026-01-08 [Become a Great Engineering Leader in 2026](engineering-career/2026-01-08-gregorojstersek-great-engineering-leader-2026.md)
 - 2026-01-05 [How to Help Engineers Define Their Growth Goals](engineering-career/2026-01-05-gregorojstersek-help-engineers-define-growth-goals.md)
@@ -6461,6 +6809,9 @@
 - 2026-10-20 [Take My Toil, Leave Me My Struggle](engineering-career/2026-10-20-tidyfirst-take-my-toil-leave-me-my-struggle.md)
 - 2026-10-12 [How to Use AI to Learn Faster](llm-usage/2026-10-12-gregorojstersek-use-ai-to-learn-faster.md)
 - 2026-09-02 [Mental marathoners 🏃‍♂️](engineering-career/2026-09-02-refactoring-mental-marathoners.md)
+- 2026-01-26 [Join the GitHub Copilot CLI Challenge! | DEV Digest](engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md)
+- 2026-01-23 [learn your way](llm-usage/2026-01-23-stayingahead-learn-your-way-google.md)
+- 2026-01-18 [Don't Outsource Knowledge](llm-usage/2026-01-18-sweekly-dont-outsource-knowledge.md)
 - 2026-01-17 [EP198: Best Resources to Learn AI in 2026](ai-engineering/2026-01-17-bytebytego-ep198-resources-learn-ai-storage.md)
 - 2026-01-16 [Why I picked Legal AI, How to Build AI Features with Differentiation, and More](ai-engineering/2026-01-16-aimadesimple-legal-ai-build-ai-features-differentiation.md)
 
@@ -6561,6 +6912,7 @@
 - 2026-10-11 [The Sequence Radar #948: Billions in Funding, Hundreds of Papers, One Big Leap?](ai-engineering/2026-10-11-thesequence-radar-948-billions-papers-one-leap.md)
 - 2026-10-07 [An Animated Guide to Large Language Models](ml-fundamentals/2026-10-07-mlpills-animated-guide-large-language-models.md)
 - 2026-09-24 [The Sequence Opinion - Issue 939: Beyond the Next Token](ml-fundamentals/2026-09-24-thesequence-opinion-939-text-diffusion-beyond-next-token.md)
+- 2026-01-19 [Why AI Needs GPUs and TPUs: The Hardware Behind LLMs](ml-fundamentals/2026-01-19-bytebytego-why-ai-needs-gpus-tpus.md)
 - 2025-05-06 [Node Weekly #577: Node.js 24 released](nodejs/2025-05-06-node-weekly-577-nodejs-24-released.md)
 - 2025-04-08 [Node Weekly #573: Three petabytes a month](nodejs/2025-04-08-node-weekly-573-three-petabytes-a-month.md)
 - 2024-11-19 [Node Weekly #556: Using Node to get ChatGPT on the phone](nodejs/2024-11-19-node-weekly-556-node-chatgpt-on-phone.md)
@@ -6573,6 +6925,7 @@
 - 2026-12-01 [How AI Agents Actually Work: Tool Calling and the Agent Loop](ai-engineering/2026-12-01-thecodinggopher-ai-agents-tool-calling-agent-loop.md)
 - 2026-10-24 [How to Read and Evaluate an LLM API (OpenAI, Anthropic, Gemini)](llm-usage/2026-10-24-dglearning-read-and-evaluate-llm-api.md)
 - 2026-10-15 [Build Your First LLM-Powered Tool in an Afternoon](ai-engineering/2026-10-15-dglearning-build-first-llm-powered-tool.md)
+- 2026-01-26 [An honest review of ChatGPT Health [Guest]](ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md)
 
 ## llm-architecture
 
@@ -6603,6 +6956,8 @@
 - 2026-09-17 [How to Fine-Tune LLMs in 2026](ai-engineering/2026-09-17-avichawla-fine-tune-llms-2026-grpo-ruler.md)
 - 2026-09-14 [LLMs as a Judge: How to Know if Your LLM is Healthy](ai-engineering/2026-09-14-bytebytego-llms-as-judge-llm-healthy.md)
 - 2026-09-06 [The Sequence Radar - Issue 927: Last Week in AI: Model Madness: The Frontier Has a Refresh Button](ai-engineering/2026-09-06-thesequence-radar-927-model-madness.md)
+- 2026-01-29 [Build Agents That Can Learn Like Humans](ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md)
+- 2026-01-21 [Test Agents Using Agents](ai-engineering/2026-01-21-avichawla-test-agents-using-agents.md)
 - 2026-01-15 [How to Do AI Evals Step-by-Step with Real Production Data | Tutorial by Hamel Husain and Shreya Shankar](ai-engineering/2026-01-15-aakashgupta-ai-evals-step-by-step-production-data.md)
 - 2026-01-12 [A Guide to LLM Evals](ai-engineering/2026-01-12-bytebytego-guide-to-llm-evals.md)
 - 2026-01-03 [Reasoning Models Are a Dead End [Breakdowns]](ai-engineering/2026-01-03-aimadesimple-reasoning-models-dead-end.md)
@@ -6745,6 +7100,7 @@
 - 2026-12-05 [Fine-tune 27B on one GPU](ai-engineering/2026-12-05-tds-fine-tune-27b-one-gpu.md)
 - 2026-11-17 [LangChain, LangGraph, LangSmith, LangServe, Langflow, Langfuse, LangMem and LangExtract](ai-engineering/2026-11-17-aiengineeringinsider-langchain-family-map-2026.md)
 - 2026-10-20 [How to debug in the age of AI, How to build a Software Factory, Redesigning Source Control at Anthropic and more](architecture/2026-10-20-softwarearchitectureweekly-205-debug-ai-code-source-control.md)
+- 2026-01-20 [Astro, Python, and Langfuse Hit the FOSS Monetization Wall](nodejs/2026-01-20-ipenewsletter-astro-python-langfuse-foss-monetization.md)
 - 2026-01-05 [Layers of Observability in AI Systems](ai-engineering/2026-01-05-avichawla-layers-observability-ai-systems.md)
 - 2026-01-01 [Trace and Monitor Any AI/LLM App](ai-engineering/2026-01-01-avichawla-trace-monitor-ai-llm-app.md)
 
@@ -6809,6 +7165,7 @@
 - 2026-09-22 [The Sequence Knowledge - Issue 937: RSI in Post-Training: The Loop That Already Shipped](ml-fundamentals/2026-09-22-thesequence-knowledge-937-rsi-post-training.md)
 - 2026-09-18 [Members-only: We trained a model without giving it the right answer. Open for 24 hours](ml-fundamentals/2026-09-18-newline-grpo-train-without-right-answer.md)
 - 2026-09-08 [The Sequence Knowledge - 928: The Missing 5%: Why Distillation Is Harder Than It Looks](ml-fundamentals/2026-09-08-thesequence-knowledge-928-missing-5-percent-distillation.md)
+- 2026-01-20 [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md)
 
 ## llmops
 
@@ -6940,6 +7297,7 @@
 - 2026-12-18 [Ring Attention in LLMs](ml-fundamentals/2026-12-18-avichawla-ring-attention-in-llms.md)
 - 2026-11-26 [RAG vs Fine-Tuning vs Long Context](ai-engineering/2026-11-26-thecodinggopher-rag-vs-fine-tuning-long-context.md)
 - 2026-10-24 [Advanced NLP Interview #10 - The Absolute Position Cliff](ml-fundamentals/2026-10-24-aiinterviewprep-absolute-position-cliff.md)
+- 2026-01-26 [An honest review of ChatGPT Health [Guest]](ai-engineering/2026-01-26-aimadesimple-honest-review-chatgpt-health.md)
 - 2026-01-17 [Recursive Language Models](ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md)
 - 2026-01-11 [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md)
 - 2026-01-06 [Most Important AI Updates of the week](ai-engineering/2026-01-06-aimadesimple-ai-updates-groq-manus-mhc.md)
@@ -6977,6 +7335,11 @@
 - 2026-10-06 [Fine-tune Meta AI's Muse Glimmer 100% locally](ml-fundamentals/2026-10-06-avichawla-fine-tune-muse-glimmer-locally.md)
 - 2026-09-23 [How to Customize a Model to Learn New Tricks](ai-engineering/2026-09-23-bytebytego-customize-model-lora-qlora.md)
 - 2026-09-12 [The Architecture for Serving 100 Fine-Tuned Models on One GPU](ai-engineering/2026-09-12-avichawla-serving-100-fine-tuned-models-one-gpu.md)
+- 2026-01-23 [Fine-tuning and Deploying LLM with Unsloth, SGLang and Runpod](ai-engineering/2026-01-23-avichawla-fine-tune-deploy-llm-unsloth-sglang-runpod.md)
+
+## loss-functions
+
+- 2026-01-27 [Introduction to Quantile regression](ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md)
 
 ## lost-in-the-middle
 
@@ -7050,6 +7413,7 @@
 ## managing-up
 
 - 2026-09-24 [How to Become a Leader Everyone Wants to Work With](engineering-career/2026-09-24-gregorojstersek-leader-everyone-wants-to-work-with.md)
+- 2026-01-29 [How to Build a Successful Engineer <> Manager Relationship](engineering-career/2026-01-29-gregorojstersek-successful-engineer-manager-relationship.md)
 
 ## mcp
 
@@ -7110,6 +7474,11 @@
 - 2026-09-14 [You're Probably Using Claude Code Wrong](llm-usage/2026-09-14-systemdesignone-claude-code-mcp-vs-cli.md)
 - 2026-09-05 [The Monthly Build - Google Developer Program - September 2026](cloud-aws/2026-09-05-googledev-monthly-build-september-2026.md)
 - 2026-09-05 [EP224: MCP vs RAG vs AI Agents](system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md)
+- 2026-02-01 [How OpenClaw's Creator Uses AI to Run His Life (Full Demo) | Peter Steinberger](llm-usage/2026-02-01-peteryang-openclaw-creator-uses-ai-peter-steinberger.md)
+- 2026-01-30 [Week in Review: Open Source AI Takes on Weather](devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md)
+- 2026-01-28 [How ChatGPT's New Marketplace Actually Works](ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md)
+- 2026-01-20 [ChatGPT apps are about to be the next big distribution channel: Here's how to build one](ai-engineering/2026-01-20-lenny-chatgpt-apps-next-distribution-channel.md)
+- 2026-01-18 [Turn Claude Code into Your AI Analyst in 50 Min | Sumeet Marwaha](llm-usage/2026-01-18-peteryang-claude-code-ai-data-analyst.md)
 - 2026-01-17 [Recursive Language Models](ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md)
 - 2026-01-15 [6 Components of Context Engineering](ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md)
 - 2026-01-13 [The software practices teams didn't abandon in 2025 (and why they still matter)](devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md)
@@ -7126,6 +7495,9 @@
 ## mcp-apps
 
 - 2026-10-03 [MCP Apps, clearly explained](ai-engineering/2026-10-03-avichawla-mcp-apps-clearly-explained.md)
+- 2026-01-28 [[New] Generative UI for Agents](ai-engineering/2026-01-28-avichawla-generative-ui-for-agents.md)
+- 2026-01-28 [How ChatGPT's New Marketplace Actually Works](ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md)
+- 2026-01-20 [ChatGPT apps are about to be the next big distribution channel: Here's how to build one](ai-engineering/2026-01-20-lenny-chatgpt-apps-next-distribution-channel.md)
 
 ## mdn
 
@@ -7147,6 +7519,10 @@
 - 2026-02-19 [Node Weekly #612: Halving Node.js memory usage with pointer compression](nodejs/2026-02-19-node-weekly-612-halving-memory-pointer-compression.md)
 - 2020-03-31 [ES.next News: Grunt 1.1.0; pointer compression in V8; AST, uses, tooling](nodejs/2020-03-31-esnext-news-grunt-1-1-v8-pointer-compression.md)
 
+## memory-allocation
+
+- 2026-01-28 [How to Write High-Performance Code](architecture/2026-01-28-bytebytego-how-to-write-high-performance-code.md)
+
 ## memory-bandwidth
 
 - 2026-11-19 [GPU architecture, clearly explained](ml-fundamentals/2026-11-19-avichawla-gpu-architecture-explained.md)
@@ -7154,6 +7530,7 @@
 - 2026-10-23 [CXL: The Interconnect Reshaping Server Memory for Modern Backends](architecture/2026-10-23-thebackenddevelopers-cxl-interconnect-server-memory.md)
 - 2026-10-20 [Agents 2.0 is here!](ai-engineering/2026-10-20-avichawla-agents-2-uzu-continuous-batching.md)
 - 2026-09-03 [Stop Guessing Which Local Model To Run](llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md)
+- 2026-01-19 [Why AI Needs GPUs and TPUs: The Hardware Behind LLMs](ml-fundamentals/2026-01-19-bytebytego-why-ai-needs-gpus-tpus.md)
 
 ## memory-leaks
 
@@ -7201,6 +7578,7 @@
 - 2026-09-21 [Message Queue vs. Event Bus vs. Broker: A System Design Interview Guide](kafka-messaging/2026-09-21-designgurus-message-queue-vs-event-bus-vs-broker.md)
 - 2026-09-17 [6 Service Communication Patterns Every System Designer Should Know](system-design/2026-09-17-designgurus-6-service-communication-patterns.md)
 - 2026-09-03 [50 shades of system design](system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md)
+- 2026-01-31 [What a Supermarket Checkout Line Can Teach You About Message Queues](kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md)
 - 2022-02-10 [Node Weekly #424: Writing an SD card driver in TypeScript](nodejs/2022-02-10-node-weekly-424-sd-card-driver-typescript.md)
 
 ## messaging-queues
@@ -7215,6 +7593,7 @@
 - 2026-10-28 [Advanced NLP Interview #13 - The Step-Function Accuracy Trap](ml-fundamentals/2026-10-28-aiinterviewprep-step-function-accuracy-trap.md)
 - 2026-09-25 [Community wisdom: developer productivity, AI wins, and next events!](engineering-career/2026-09-25-refactoring-community-wisdom-developer-productivity.md)
 - 2026-09-21 [The Most Important Laws you Need to Know For Leading Engineering Teams](engineering-career/2026-09-21-gregorojstersek-laws-for-leading-engineering-teams.md)
+- 2026-01-31 [The AI Product Success Metrics Interview: Your Complete Guide](engineering-career/2026-01-31-aakashgupta-ai-product-success-metrics-interview.md)
 - 2026-01-14 [My Fitbit Buzzed and I Understood Enshittification](engineering-career/2026-01-14-tidyfirst-fitbit-enshittification-metrics.md)
 
 ## metrics-cardinality
@@ -7303,6 +7682,7 @@
 - 2026-09-21 [How to Run a Big Model on Cheap Hardware?](ai-engineering/2026-09-21-bytebytego-run-big-model-cheap-hardware.md)
 - 2026-09-13 [The Sequence Radar - Issue 932: Last Week in AI: DeepSeek V4.1-Flash, AlphaGenome Atlas, Meta Muse, and OpenAI's Proposed Math Breakthrough](ai-engineering/2026-09-13-thesequence-radar-932-deepseek-muse-alphagenome.md)
 - 2026-09-02 [The Sequence Learning Loop - Issue 925: Learn About Fable and Mythos 5.1, GLM-5.3-Flash, and Qwen 3.8](ai-engineering/2026-09-02-thesequence-learning-loop-925-fable-glm-qwen.md)
+- 2026-01-26 [How Cursor Shipped its Coding Agent to Production](ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md)
 - 2026-01-18 [The Sequence Radar #791: The Eastern Surge & The Silicon Valley Shuffle](ai-engineering/2026-01-18-thesequence-radar-791-eastern-surge-engram.md)
 
 ## ml-basics
@@ -7310,6 +7690,7 @@
 - 2026-10-09 [An Animated Guide to Choosing the Right ML Model](ml-fundamentals/2026-10-09-mlpills-animated-guide-choosing-ml-model.md)
 - 2026-10-05 [An Animated Guide to Linear Regression](ml-fundamentals/2026-10-05-mlpills-animated-guide-linear-regression.md)
 - 2026-10-04 [An Animated Guide to Time Series](ml-fundamentals/2026-10-04-mlpills-animated-guide-time-series.md)
+- 2026-01-27 [Introduction to Quantile regression](ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md)
 - 2026-01-01 [A Simple Implementation of Boosting Algorithm](ml-fundamentals/2026-01-01-avichawla-simple-implementation-boosting-algorithm.md)
 
 ## ml-inference
@@ -7325,6 +7706,8 @@
 - 2026-12-10 [16 AI Engineering Concepts For Software Engineers](ai-engineering/2026-12-10-systemdesignone-16-ai-engineering-concepts.md)
 - 2026-11-22 [MLOps, AIOps & AI Observability Roadmap, System Design & Insider](ai-engineering/2026-11-22-aiengineeringinsider-mlops-aiops-observability-roadmap.md)
 - 2026-10-15 [Advanced NLP Interview #1 - The Innocent Checkpoint](ml-fundamentals/2026-10-15-aiinterviewprep-innocent-checkpoint.md)
+- 2026-01-30 [Phases of ML Modeling](ml-fundamentals/2026-01-30-avichawla-phases-of-ml-modeling.md)
+- 2026-01-20 [Build Portable ML Models with ONNX](ml-fundamentals/2026-01-20-avichawla-portable-ml-models-onnx.md)
 
 ## mobile
 
@@ -7347,6 +7730,10 @@
 ## model-comparison
 
 - 2026-01-06 [[AWARD] Video Gen 2025](ai-engineering/2026-01-06-stayingahead-award-video-gen-2025.md)
+
+## model-deployment
+
+- 2026-01-20 [Build Portable ML Models with ONNX](ml-fundamentals/2026-01-20-avichawla-portable-ml-models-onnx.md)
 
 ## model-distillation
 
@@ -7421,6 +7808,7 @@
 - 2026-09-09 [How Smart Model Routing Can Cut LLM Costs by 10X](ai-engineering/2026-09-09-bytebytego-smart-model-routing-cut-llm-costs.md)
 - 2026-09-09 [GPT-6 Astra Is Both Incredible and Frustrating](llm-usage/2026-09-09-peteryang-gpt-6-astra-incredible-frustrating.md)
 - 2026-09-08 [LLM Routing Can Cost More Than Not Routing](ai-engineering/2026-09-08-avichawla-llm-routing-cost-more.md)
+- 2026-01-30 [Phases of ML Modeling](ml-fundamentals/2026-01-30-avichawla-phases-of-ml-modeling.md)
 
 ## model-serving
 
@@ -7555,6 +7943,12 @@
 - 2026-09-27 [We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan](llm-usage/2026-09-27-peteryang-grok-bot-team-14-best-bots.md)
 - 2026-09-21 [One Claude Is Not Enough. I Spawned an AI Team and Let It Manage Itself](llm-usage/2026-09-21-systemdesignone-claude-code-subagents-agent-teams.md)
 - 2026-09-01 [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md)
+- 2026-02-01 [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md)
+- 2026-01-29 [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md)
+
+## multi-model
+
+- 2026-01-18 [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md)
 
 ## multi-tenancy
 
@@ -7572,6 +7966,7 @@
 - 2026-12-02 [How LLMs See a Picture](ml-fundamentals/2026-12-02-bytebytego-how-llms-see-a-picture.md)
 - 2026-11-10 [Pages in Grok Bot, clearly explained](ai-engineering/2026-11-10-avichawla-pages-grok-bot-local-video-search.md)
 - 2026-10-23 [Build a Jev-powered Agentic RAG](ai-engineering/2026-10-23-avichawla-jev-powered-agentic-rag.md)
+- 2026-01-23 [learn your way](llm-usage/2026-01-23-stayingahead-learn-your-way-google.md)
 
 ## multiplier
 
@@ -7609,6 +8004,7 @@
 ## n8n
 
 - 2026-11-05 [DEV Community: I shipped my biggest project ever and felt… nothing | DEV Digest](databases/2026-11-05-devto-dev-digest-shipped-biggest-project-nothing.md)
+- 2026-01-22 [building automations 101](ai-engineering/2026-01-22-stayingahead-building-automations-101.md)
 - 2026-01-17 [lead enrichment 101](ai-engineering/2026-01-17-stayingahead-lead-enrichment-n8n-ai-routing.md)
 
 ## nat64
@@ -7666,6 +8062,7 @@
 - 2026-09-25 [30 Networking Concepts for System Design Interviews in 90 Minutes [2026 Edition]](backend-apis/2026-09-25-designgurus-30-networking-concepts-system-design.md)
 - 2026-09-10 [A Guide to Application Networking Basics](backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md)
 - 2026-09-09 [Apply to host a Fest this October! Plus: Adventures with Ryan Gosling, a chatty thermostat, and more!](llm-usage/2026-09-09-devto-dev-newsletter-host-fest-ryan-gosling-thermostat.md)
+- 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
 
 ## neural-networks
 
@@ -7696,6 +8093,10 @@
 - 2026-12-07 [What NGINX actually Does in Production](backend-apis/2026-12-07-betterengineers-what-nginx-does-in-production.md)
 - 2026-10-20 [Load Balancing Algorithms: How They Work, When to Use Each, and What the Choice Actually Changes](system-design/2026-10-20-designgurus-load-balancing-algorithms.md)
 - 2026-10-15 [HTTP1 vs HTTP2 vs HTTP3 (Part 1)](backend-apis/2026-10-15-systemdesignone-http1-vs-http2-vs-http3-part-1.md)
+
+## no-code
+
+- 2026-01-22 [building automations 101](ai-engineering/2026-01-22-stayingahead-building-automations-101.md)
 
 ## node-16-eol
 
@@ -8154,6 +8555,8 @@
 - 2026-02-26 [Node Weekly #613: AdonisJS v7 brings batteries-included framework upgrades](nodejs/2026-02-26-node-weekly-613-adonisjs-v7-framework-upgrades.md)
 - 2026-02-05 [Node Weekly #610: Hono tops developer satisfaction, but Express still leads](nodejs/2026-02-05-node-weekly-610-hono-satisfaction-express-leads.md)
 - 2026-01-29 [Node Weekly #609: A smoother way to ship Node apps](nodejs/2026-01-29-node-weekly-609-smoother-way-ship-node-apps.md)
+- 2026-01-28 [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md)
+- 2026-01-27 [AI Still Can't Prove Value. Companies Are Firing 30k Anyway.](ai-engineering/2026-01-27-ipenewsletter-ai-cant-prove-value-amazon-layoffs.md)
 - 2026-01-22 [Node Weekly #608: require(esm) now stable in Node 25](nodejs/2026-01-22-node-weekly-608-require-esm-stable-node-25.md)
 - 2025-12-16 [Node Weekly #605: 'Twas the Node before Christmas...](nodejs/2025-12-16-node-weekly-605-node-before-christmas.md)
 - 2025-11-18 [Node Weekly #601: Did you know Node has a 'deprecate' method?](nodejs/2025-11-18-node-weekly-601-node-deprecate-method.md)
@@ -8283,6 +8686,10 @@
 
 - 2026-12-04 [MongoDB or DynamoDB? 6 Scenarios That Show When to Use Each](databases/2026-12-04-designgurus-mongodb-vs-dynamodb-scenarios.md)
 - 2026-09-18 [Database Types - A Deep Dive](databases/2026-09-18-systemdesignone-database-types-deep-dive.md)
+
+## notebooklm
+
+- 2026-01-27 [How to Use NotebookLM with Claude Code](llm-usage/2026-01-27-aisupremacy-notebooklm-with-claude-code.md)
 
 ## notifications
 
@@ -8492,6 +8899,7 @@
 - 2026-10-16 [How Modern Login Systems Work: SSO vs OAuth vs OIDC vs SAML](security/2026-10-16-designgurus-sso-oauth-oidc-saml.md)
 - 2026-10-03 [Beyond Authentication: 8 Security Topics for System Design Interviews](security/2026-10-03-designgurus-8-security-topics-system-design.md)
 - 2026-09-30 [How DoorDash Built a Toolbox for AI Agents](ai-engineering/2026-09-30-bytebytego-doordash-agent-gateway-toolbox.md)
+- 2026-01-28 [How ChatGPT's New Marketplace Actually Works](ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md)
 - 2024-04-23 [Node Weekly #529: node --run send_newsletter](nodejs/2024-04-23-node-weekly-529-node-run-send-newsletter.md)
 - 2021-10-21 [Node Weekly #410: Node v17 released](nodejs/2021-10-21-node-weekly-410-node-v17-released.md)
 - 2020-09-17 [Node Weekly #356: Important Node security releases for 10.x, 12.x, and 14.x](nodejs/2020-09-17-node-weekly-356-security-releases-10-12-14.md)
@@ -8511,6 +8919,7 @@
 - 2026-12-20 [Data Lake vs Data Warehouse vs Lakehouse: How to Choose the Right Analytics Architecture](databases/2026-12-20-designgurus-data-lake-warehouse-lakehouse.md)
 - 2026-12-15 [Design iCloud Photos / Photo Storage Service - Walkthrough](system-design/2026-12-15-systemdr-design-icloud-photos-storage.md)
 - 2026-11-23 [GitHub Rebuilt Git Storage Around One Idea: Only the Pointer Needs Consensus](system-design/2026-11-23-bytesizeddesign-github-git-storage-pointer-consensus.md)
+- 2026-01-29 [System Design Interview: Design YouTube](system-design/2026-01-29-systemdesignone-design-youtube-interview.md)
 - 2026-01-17 [EP198: Best Resources to Learn AI in 2026](ai-engineering/2026-01-17-bytebytego-ep198-resources-learn-ai-storage.md)
 
 ## observability
@@ -8569,6 +8978,10 @@
 
 - 2026-12-20 [Data Lake vs Data Warehouse vs Lakehouse: How to Choose the Right Analytics Architecture](databases/2026-12-20-designgurus-data-lake-warehouse-lakehouse.md)
 
+## ollama
+
+- 2026-01-20 [Build Portable ML Models with ONNX](ml-fundamentals/2026-01-20-avichawla-portable-ml-models-onnx.md)
+
 ## on-call
 
 - 2026-11-26 [The Backend Engineer's On-Call Guide: 12 Incidents and How to Handle Them](devops-observability/2026-11-26-designgurus-backend-on-call-guide-12-incidents.md)
@@ -8578,6 +8991,10 @@
 
 - 2026-09-30 [Small Language Model System Design & Roadmap](ai-engineering/2026-09-30-aiengineeringinsider-small-language-model-system-design.md)
 
+## onboarding
+
+- 2026-01-19 [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md)
+
 ## oncall
 
 - 2026-11-25 [How Anthropic builds software in 2026 with Katelyn Lesse](engineering-career/2026-11-25-pragmaticengineer-how-anthropic-builds-software-2026.md)
@@ -8585,6 +9002,7 @@
 ## onnx
 
 - 2026-12-03 [DEV Community: Scanning Tread Wear Indicators: Two ONNX Detectors (Grid + Heatmap) | DEV Digest](databases/2026-12-03-devto-dev-digest-tread-wear-onnx-detectors.md)
+- 2026-01-20 [Build Portable ML Models with ONNX](ml-fundamentals/2026-01-20-avichawla-portable-ml-models-onnx.md)
 
 ## open-models
 
@@ -8604,6 +9022,7 @@
 - 2026-09-02 [The Sequence Learning Loop - Issue 925: Learn About Fable and Mythos 5.1, GLM-5.3-Flash, and Qwen 3.8](ai-engineering/2026-09-02-thesequence-learning-loop-925-fable-glm-qwen.md)
 - 2026-09-01 [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md)
 - 2026-09-01 [One Company Is About to Control How You Run Every AI Model](ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md)
+- 2026-01-30 [Week in Review: Open Source AI Takes on Weather](devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md)
 
 ## open-source
 
@@ -8617,6 +9036,9 @@
 - 2026-09-16 [Host an MLH Hack Day! Plus: a wombat spam saga, coding scars, and more!](llm-usage/2026-09-16-devto-newsletter-satisficing-ai-mistakes-wombat.md)
 - 2026-09-11 [Bytes: Tailwind joins Shopify](nodejs/2026-09-11-bytes-520-tailwind-joins-shopify.md)
 - 2026-09-02 [How OpenAI Made Chip Design 3× Faster [Guest]](ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md)
+- 2026-02-01 [Why Open Source AI is Suddenly Raising Hundreds of Millions of Dollars](engineering-career/2026-02-01-aimadesimple-open-source-ai-raising-millions.md)
+- 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
+- 2026-01-20 [Astro, Python, and Langfuse Hit the FOSS Monetization Wall](nodejs/2026-01-20-ipenewsletter-astro-python-langfuse-foss-monetization.md)
 - 2026-01-13 [The software practices teams didn't abandon in 2025 (and why they still matter)](devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md)
 - 2026-01-13 [Tailwind, Claude, and NPM at a Crossroads in the New AI Era](nodejs/2026-01-13-ipenewsletter-tailwind-claude-npm-crossroads.md)
 - 2026-01-13 [Comparing the Top Open-source OCR Solutions](ai-engineering/2026-01-13-avichawla-comparing-open-source-ocr.md)
@@ -8647,8 +9069,13 @@
 - 2026-12-18 [Weekly Dose #31 - Mistral 5, Skydive, and what happens after the first demo](ai-engineering/2026-12-18-mlpills-weekly-dose-31-mistral-5-skydive.md)
 - 2026-12-14 [Weekly Dose #30 - GPT-6.3 Astra, smarter coding agents and the future of AI workflows](ai-engineering/2026-12-14-mlpills-weekly-dose-30-astra-async-tools-routing.md)
 
+## open-weights
+
+- 2026-01-23 [Fine-tuning and Deploying LLM with Unsloth, SGLang and Runpod](ai-engineering/2026-01-23-avichawla-fine-tune-deploy-llm-unsloth-sglang-runpod.md)
+
 ## openai
 
+- 2026-01-28 [How ChatGPT's New Marketplace Actually Works](ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md)
 - 2025-06-03 [Node Weekly #580: PHP + Node: The odd couple of backend?](nodejs/2025-06-03-node-weekly-580-php-node-odd-couple.md)
 - 2023-08-29 [Node Weekly #499: .env support coming to Node](nodejs/2023-08-29-node-weekly-499-env-support-coming-node.md)
 - 2022-12-08 [Node Weekly #466: The official npm site gets a code explorer](nodejs/2022-12-08-node-weekly-466-npm-site-code-explorer.md)
@@ -8741,6 +9168,10 @@
 - 2022-02-10 [Node Weekly #424: Writing an SD card driver in TypeScript](nodejs/2022-02-10-node-weekly-424-sd-card-driver-typescript.md)
 - 2021-10-14 [Node Weekly #409: Three new security related Node releases](nodejs/2021-10-14-node-weekly-409-three-security-node-releases.md)
 - 2021-07-01 [Node Weekly #395: A little look back..](nodejs/2021-07-01-node-weekly-395-little-look-back.md)
+
+## oss-sustainability
+
+- 2026-01-20 [Astro, Python, and Langfuse Hit the FOSS Monetization Wall](nodejs/2026-01-20-ipenewsletter-astro-python-langfuse-foss-monetization.md)
 
 ## outages
 
@@ -8835,6 +9266,8 @@
 - 2026-11-18 [5 Biggest API Design Mistakes](backend-apis/2026-11-18-thecodinggopher-5-biggest-api-design-mistakes.md)
 - 2026-11-17 [Day 85: The API Gateway Problem — Putting a Front Door on Six Services](backend-apis/2026-11-17-sdcourse-api-gateway-front-door-six-services.md)
 - 2026-10-01 [Beyond REST: 20 API Design Patterns for System Design Interviews](backend-apis/2026-10-01-designgurus-20-api-design-patterns.md)
+- 2026-01-29 [System Design Interview: Design YouTube](system-design/2026-01-29-systemdesignone-design-youtube-interview.md)
+- 2026-01-22 [12 API Design Mistakes to Avoid in Production](backend-apis/2026-01-22-systemdesignone-12-api-design-mistakes.md)
 - 2026-01-03 [If I had to start with API Design in 2026, I'd learn these 20 concepts](backend-apis/2026-01-03-systemdesignone-20-api-design-concepts.md)
 - 2024-05-21 [Node Weekly #533: The Node.js Advocacy Ambassador program?](nodejs/2024-05-21-node-weekly-533-node-advocacy-ambassador-program.md)
 
@@ -8919,6 +9352,7 @@
 - 2026-09-26 [AI Agents Just Rediscovered the Dual-Write Problem](system-design/2026-09-26-systemdesignclassroom-ai-agents-dual-write-problem.md)
 - 2026-09-09 [Built for Reliability: How American Express Processes Payments at Scale](system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md)
 - 2026-09-03 [How Databases Keep Their Sanity with Concurrency Control](databases/2026-09-03-bytebytego-databases-concurrency-control.md)
+- 2026-01-20 [How Uber Payment System Handles 30 Million Transactions Per Day](system-design/2026-01-20-systemdesignone-uber-payment-system-30m-transactions.md)
 
 ## pdf-parsing
 
@@ -8957,6 +9391,7 @@
 - 2026-09-25 [The Memory Hierarchy Explained](system-design/2026-09-25-thecodinggopher-memory-hierarchy-explained.md)
 - 2026-09-23 [MoE inference engineering, clearly explained](ai-engineering/2026-09-23-avichawla-moe-inference-engineering.md)
 - 2026-09-14 [Casey Muratori: Surprises In Computer History And Where Bad Code Comes From](architecture/2026-09-14-ryanlpeterman-casey-muratori-where-bad-code-comes-from.md)
+- 2026-01-28 [How to Write High-Performance Code](architecture/2026-01-28-bytebytego-how-to-write-high-performance-code.md)
 - 2026-01-06 [How Google, Meta, and FOSS Are Learning to Work Differently](engineering-career/2026-01-06-ipenewsletter-google-meta-foss-work-differently.md)
 - 2025-12-02 [Node Weekly #603: Comparing performance across Node versions and ARM vs x86](nodejs/2025-12-02-node-weekly-603-node-versions-arm-x86.md)
 - 2025-08-26 [Node Weekly #591: The productivity benefits from type stripping](nodejs/2025-08-26-node-weekly-591-type-stripping-productivity.md)
@@ -9007,6 +9442,11 @@
 ## personal-agents
 
 - 2026-09-21 [How I AI: Meta's Muse review + How Warp ships 2,000 PRs a month with AI factories](llm-usage/2026-09-21-lenny-how-i-ai-warp-software-factory-muse.md)
+- 2026-02-01 [How OpenClaw's Creator Uses AI to Run His Life (Full Demo) | Peter Steinberger](llm-usage/2026-02-01-peteryang-openclaw-creator-uses-ai-peter-steinberger.md)
+- 2026-01-28 [The creator of Clawd: "I ship code I don't read"](llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md)
+- 2026-01-28 [How I AI: I gave Clawdbot (aka Moltbot) full access to my computer](llm-usage/2026-01-28-lenny-how-i-ai-24-hours-clawdbot.md)
+- 2026-01-28 [Full Tutorial: Set Up Your 24/7 AI Employee in 20 Minutes](llm-usage/2026-01-28-peteryang-set-up-24-7-ai-employee-molt.md)
+- 2026-01-26 [setup your 24/7 ai assistant](llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md)
 - 2026-01-17 [Cowork, Personal Intelligence, Ads in ChatGPT and the Great Beyond](ai-engineering/2026-01-17-aisupremacy-cowork-personal-intelligence-claude-code.md)
 
 ## pgvector
@@ -9019,6 +9459,7 @@
 ## phishing
 
 - 2026-11-05 [DEV Community: I shipped my biggest project ever and felt… nothing | DEV Digest](databases/2026-11-05-devto-dev-digest-shipped-biggest-project-nothing.md)
+- 2026-01-23 [#230: Cl0pped Out](security/2026-01-23-secpro-230-cl0pped-out.md)
 
 ## php
 
@@ -9040,6 +9481,8 @@
 ## platform-engineering
 
 - 2026-10-03 [Anthropic's answer to Dots and Muse](ai-engineering/2026-10-03-thenewstack-anthropics-answer-dots-muse.md)
+- 2026-01-26 [Specialists, AI docs, and neuroleadership](engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md)
+- 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
 - 2026-01-13 [How Lyft Built an ML Platform That Serves Millions of Predictions Per Second](ai-engineering/2026-01-13-bytebytego-lyft-ml-platform-millions-predictions.md)
 - 2026-01-09 [Week in Review: New Year, New Editor, New Stack](devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md)
 
@@ -9080,6 +9523,7 @@
 - 2026-10-07 [Building resilient systems with Sam Newman](architecture/2026-10-07-pragmaticengineer-resilient-systems-sam-newman.md)
 - 2026-09-23 [Design Engineering with Maggie Appleton](llm-usage/2026-09-23-pragmaticengineer-design-engineering-maggie-appleton.md)
 - 2026-09-21 [OpenAI & Meta Distinguished Eng (IC9): The Psychology Behind Tech Career Peaks | Philip Su](engineering-career/2026-09-21-ryanlpeterman-philip-su-career-peaks.md)
+- 2026-01-29 [Marc Andreessen: The real AI boom hasn't even started yet](engineering-career/2026-01-29-lenny-marc-andreessen-real-ai-boom.md)
 
 ## podman
 
@@ -9160,6 +9604,7 @@
 - 2026-10-05 [Security in the AI era, Why has Shopify dropped React Native, FTS for PostgreSQL and many more in Architecture Weekly #204](architecture/2026-10-05-softwarearchitectureweekly-204-security-ai-era-shopify-react-native.md)
 - 2026-09-25 [Change Data Capture: The Hidden Engine of Real-Time Backends](databases/2026-09-25-thebackenddevelopers-change-data-capture-real-time-backends.md)
 - 2026-08-27 [Node Weekly #638: Node 26.8 reads and writes ZIP files](nodejs/2026-08-27-node-weekly-638-node-26-8-zip-files.md)
+- 2026-01-31 [I Quit Google to Build a $10k MRR SaaS](engineering-career/2026-01-31-thesweekly-quit-google-build-10k-mrr-saas.md)
 - 2026-01-22 [Node Weekly #608: require(esm) now stable in Node 25](nodejs/2026-01-22-node-weekly-608-require-esm-stable-node-25.md)
 - 2026-01-14 [Community wins, Top 7 posts from last week, GitLab Transcend, and more!](databases/2026-01-14-devto-dev-newsletter-top-7-redis-to-postgres.md)
 - 2026-01-09 [Week in Review: New Year, New Editor, New Stack](devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md)
@@ -9287,11 +9732,21 @@
 ## product-design
 
 - 2026-11-02 [DEV Community: Ghost in the Shell: Can a Log File Hijack an AI? | DEV Digest](security/2026-11-02-devto-dev-digest-log-file-hijack-ai.md)
+- 2026-01-30 [ux designer vs agent](llm-usage/2026-01-30-stayingahead-ux-designer-vs-agent-variant.md)
+
+## product-engineering
+
+- 2026-01-20 [The Product-Minded Engineer: The importance of good errors and warnings](backend-apis/2026-01-20-pragmaticengineer-product-minded-engineer-errors-warnings.md)
 
 ## product-management
 
 - 2026-12-11 [How to Escape the Build Trap — with Melissa Perri](engineering-career/2026-12-11-refactoring-escape-the-build-trap-melissa-perri.md)
 - 2026-12-08 [I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko](engineering-career/2026-12-08-aakashgupta-agentified-customer-feedback-loop.md)
+- 2026-01-31 [The AI Product Success Metrics Interview: Your Complete Guide](engineering-career/2026-01-31-aakashgupta-ai-product-success-metrics-interview.md)
+- 2026-01-30 [AI Agent Browsers: Should you use one? | ChatGPT Atlas vs Perplexity Comet vs Arc Dia](llm-usage/2026-01-30-aakashgupta-ai-agent-browsers-atlas-comet-dia.md)
+- 2026-01-29 [Marc Andreessen: The real AI boom hasn't even started yet](engineering-career/2026-01-29-lenny-marc-andreessen-real-ai-boom.md)
+- 2026-01-25 [Master Google AI Studio for Prototyping in 40 Minutes | Logan Kilpatrick](llm-usage/2026-01-25-peteryang-google-ai-studio-prototyping.md)
+- 2026-01-18 [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md)
 - 2026-01-14 [My Fitbit Buzzed and I Understood Enshittification](engineering-career/2026-01-14-tidyfirst-fitbit-enshittification-metrics.md)
 - 2026-01-12 [How OpenAI Builds Amazing Products [Guest]](engineering-career/2026-01-12-aimadesimple-how-openai-builds-ai-products.md)
 - 2026-01-11 [This is what a Google AI PM's Tool Stack Looks Like - Live Demo from Marily Nika](engineering-career/2026-01-11-aakashgupta-google-ai-pm-tool-stack.md)
@@ -9324,6 +9779,8 @@
 
 ## profiling
 
+- 2026-01-28 [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md)
+- 2026-01-28 [How to Write High-Performance Code](architecture/2026-01-28-bytebytego-how-to-write-high-performance-code.md)
 - 2024-07-02 [Node Weekly #538: Taming event loop lag](nodejs/2024-07-02-node-weekly-538-taming-event-loop-lag.md)
 - 2024-04-16 [Node Weekly #528: What Node's contributors have been discussing](nodejs/2024-04-16-node-weekly-528-node-contributors-discussing.md)
 - 2020-07-09 [Node Weekly #346: Fastify 3.0, Puppeteer 5.0, and a new way to find user avatars](nodejs/2020-07-09-node-weekly-346-fastify-3-puppeteer-5-avatars.md)
@@ -9415,6 +9872,7 @@
 - 2026-10-14 [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](llm-usage/2026-10-14-dglearning-prompting-for-engineers.md)
 - 2026-10-12 [How to Use AI to Learn Faster](llm-usage/2026-10-12-gregorojstersek-use-ai-to-learn-faster.md)
 - 2026-10-05 [The LLM Blindspot: Why Models Forget What's in the Middle of Your Prompt](llm-usage/2026-10-05-bytebytego-llm-blindspot-lost-in-the-middle.md)
+- 2026-01-21 [google flow instructions](ai-engineering/2026-01-21-stayingahead-google-flow-instructions.md)
 - 2026-01-17 [EP198: Best Resources to Learn AI in 2026](ai-engineering/2026-01-17-bytebytego-ep198-resources-learn-ai-storage.md)
 - 2026-01-06 [CODE Magazine: Connections newsletter - Real World AI Dev Early Bird Price Ends Jan 15](llm-usage/2026-01-06-codemag-connections-agentic-rag-mcp-tokens.md)
 
@@ -9439,6 +9897,9 @@
 - 2026-09-14 [You're Probably Using Claude Code Wrong](llm-usage/2026-09-14-systemdesignone-claude-code-mcp-vs-cli.md)
 - 2026-09-04 [#250: Building an AI-Ready SOC, part III](security/2026-09-04-secpro-250-ai-ready-soc-part-3.md)
 - 2026-09-02 [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md)
+- 2026-01-30 [Week in Review: Open Source AI Takes on Weather](devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md)
+- 2026-01-28 [How I AI: I gave Clawdbot (aka Moltbot) full access to my computer](llm-usage/2026-01-28-lenny-how-i-ai-24-hours-clawdbot.md)
+- 2026-01-28 [Full Tutorial: Set Up Your 24/7 AI Employee in 20 Minutes](llm-usage/2026-01-28-peteryang-set-up-24-7-ai-employee-molt.md)
 
 ## prompt-optimization
 
@@ -9468,6 +9929,10 @@
 - 2026-10-14 [Prompting for Engineers: Not ChatGPT Tips — Actual Engineering Prompts](llm-usage/2026-10-14-dglearning-prompting-for-engineers.md)
 - 2026-10-07 [Join this week's Hacktoberfest Challenge! Plus: Birdsong cyberdecks, Socratic prompting, and more!](ai-engineering/2026-10-07-devto-dev-newsletter-hacktoberfest-week-1-top-7.md)
 - 2026-09-09 [GPT-6 Astra Is Both Incredible and Frustrating](llm-usage/2026-09-09-peteryang-gpt-6-astra-incredible-frustrating.md)
+- 2026-01-27 [jailbreaking claude](llm-usage/2026-01-27-stayingahead-claude-constitution-refusals.md)
+- 2026-01-20 [claude skills 101](llm-usage/2026-01-20-stayingahead-claude-skills-101.md)
+- 2026-01-20 [Taming the Genie: "Like Kent Beck"](llm-usage/2026-01-20-tidyfirst-taming-genie-like-kent-beck.md)
+- 2026-01-19 [ai dependency test](llm-usage/2026-01-19-stayingahead-ai-dependency-test.md)
 - 2026-01-15 [6 Components of Context Engineering](ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md)
 - 2026-01-14 [Claude Skills, Clearly Explained in 15 Minutes](llm-usage/2026-01-14-peteryang-claude-skills-clearly-explained.md)
 
@@ -9504,6 +9969,8 @@
 ## prototyping
 
 - 2026-09-23 [Design Engineering with Maggie Appleton](llm-usage/2026-09-23-pragmaticengineer-design-engineering-maggie-appleton.md)
+- 2026-01-26 [This week on How I AI: Advanced Claude Code and Cursor techniques for power users](llm-usage/2026-01-26-lenny-how-i-ai-advanced-claude-code-cursor.md)
+- 2026-01-25 [Master Google AI Studio for Prototyping in 40 Minutes | Logan Kilpatrick](llm-usage/2026-01-25-peteryang-google-ai-studio-prototyping.md)
 - 2026-01-11 [This is what a Google AI PM's Tool Stack Looks Like - Live Demo from Marily Nika](engineering-career/2026-01-11-aakashgupta-google-ai-pm-tool-stack.md)
 - 2026-01-07 [25 Things I Believe In to Build Great Products](engineering-career/2026-01-07-peteryang-25-things-build-great-products.md)
 
@@ -9536,6 +10003,7 @@
 ## pull-requests
 
 - 2026-11-30 [Human PRs, repetitions, and weekly readings!](engineering-career/2026-11-30-refactoring-human-prs-repetitions-weekly-readings.md)
+- 2026-01-25 [3 Reasons to Ship Smaller Code Changes](engineering-career/2026-01-25-thesweekly-ship-smaller-code-changes.md)
 
 ## puppeteer
 
@@ -9555,6 +10023,7 @@
 - 2026-10-07 [Python Decorators Explained](backend-apis/2026-10-07-thecodinggopher-python-decorators-explained.md)
 - 2026-09-15 [Extra - The Model Calibration Companion Notebook](ml-fundamentals/2026-09-15-mlpills-model-calibration-companion-notebook.md)
 - 2026-09-09 [Issue #140 - Your Model Says 80%. Should You Believe It?](ml-fundamentals/2026-09-09-mlpills-140-model-says-80-percent-calibration.md)
+- 2026-01-21 [Understanding AI Agents and Agentic AI; Unlocking the Power of Agentic RAG](ai-engineering/2026-01-21-codemag-understanding-ai-agents-smolagents.md)
 - 2026-01-09 [Join the Algolia Agent Studio Challenge: $3,000 in Prizes! | DEV Digest](ai-engineering/2026-01-09-devto-dev-digest-optimizing-json-agent-frameworks.md)
 
 ## python-tooling
@@ -9644,6 +10113,7 @@
 - 2026-11-06 [Beyond Kafka and RabbitMQ: 8 Messaging Models for Backend Systems](kafka-messaging/2026-11-06-designgurus-8-messaging-models-backend.md)
 - 2026-11-04 [Kafka Has Queues Now. Here's When to Use Them](kafka-messaging/2026-11-04-handsonkafka-kafka-has-queues-share-groups.md)
 - 2026-09-24 [Spotify Doubled Its Engineering Output. The Bottleneck Just Moved.](devops-observability/2026-09-24-bytesizeddesign-spotify-doubled-output-bottleneck-moved.md)
+- 2026-01-31 [What a Supermarket Checkout Line Can Teach You About Message Queues](kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md)
 
 ## quic
 
@@ -9652,6 +10122,7 @@
 - 2026-11-17 [What Happens When You Type a URL (2026 Edition)](backend-apis/2026-11-17-thecodinggopher-what-happens-type-url-2026.md)
 - 2026-10-22 [Post-Quantum TLS: Rolling Out PQC Without Breaking Your Latency Budget](security/2026-10-22-thebackenddevelopers-post-quantum-tls-latency-budget.md)
 - 2026-10-17 [HTTP1 vs HTTP2 vs HTTP3 (Part 2)](backend-apis/2026-10-17-systemdesignone-http1-vs-http2-vs-http3.md)
+- 2026-01-31 [EP200: HTTP/2 over TCP vs HTTP/3 over QUIC](backend-apis/2026-01-31-bytebytego-ep200-http2-tcp-vs-http3-quic.md)
 
 ## quorum
 
@@ -9753,6 +10224,8 @@
 - 2026-09-05 [5 Embedding Compression Techniques](ai-engineering/2026-09-05-avichawla-5-embedding-compression-techniques.md)
 - 2026-09-02 [Why Your RAG System Is Only as Good as Its Translator Model](ai-engineering/2026-09-02-bytebytego-rag-only-as-good-as-embedding-model.md)
 - 2026-09-02 [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md)
+- 2026-01-23 [Your RAG System Has a Hidden UX Problem](ai-engineering/2026-01-23-avichawla-rag-hidden-ux-problem-semantic-highlighting.md)
+- 2026-01-19 [The AI Engineering Stack Behind Cursor — and Why it's Changing Who Gets Hired](ai-engineering/2026-01-19-newline-ai-engineering-stack-behind-cursor.md)
 - 2026-01-15 [6 Components of Context Engineering](ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md)
 - 2026-01-13 [LA Times reporting on entry-level collapse: Why even Stanford grads are getting ghosted](engineering-career/2026-01-13-newline-entry-level-collapse-stanford-grads.md)
 - 2026-01-05 [What Makes an AI Agent Different From ChatGPT?](ai-engineering/2026-01-05-systemdesignone-ai-agents-explained-instructions-action.md)
@@ -9776,6 +10249,10 @@
 - 2026-10-05 [_secpro CISO Update, episode 1](security/2026-10-05-secpro-ciso-update-episode-1.md)
 - 2026-10-02 [#254: TeamCity, Ransomware and the New Value of Development Infrastructure](security/2026-10-02-secpro-teamcity-ransomware-dev-infrastructure.md)
 - 2026-09-25 [#253: Why Ransomware Gangs Are Targeting TeamCity](security/2026-09-25-secpro-253-ransomware-targeting-teamcity.md)
+- 2026-01-30 [Batten Down the Hatches: Cl0p](security/2026-01-30-secpro-batten-down-hatches-cl0p.md)
+- 2026-01-30 [#231: Practical Advice for Dealing with Cl0p](security/2026-01-30-secpro-231-practical-advice-cl0p.md)
+- 2026-01-23 [Cl0p's IoCs](security/2026-01-23-secpro-cl0p-iocs.md)
+- 2026-01-23 [#230: Cl0pped Out](security/2026-01-23-secpro-230-cl0pped-out.md)
 - 2026-01-17 [#229: Speak to Me, Oh Oracle!](security/2026-01-17-secpro-229-speak-to-me-oh-oracle.md)
 - 2026-01-16 [Clip, Clop!](security/2026-01-16-secpro-clip-clop-oracle-ebs.md)
 
@@ -9801,6 +10278,7 @@
 - 2026-09-23 [Redis in System Design: 8 Patterns, Their Trade-offs, and When to Use Them](databases/2026-09-23-designgurus-redis-8-patterns-trade-offs.md)
 - 2026-09-20 [10 Distributed Systems Algorithms Every Senior Engineer Should Know](system-design/2026-09-20-designgurus-10-distributed-systems-algorithms.md)
 - 2026-09-07 [How to Deal With Errors and Failures in LLM-Powered Applications](ai-engineering/2026-09-07-bytebytego-errors-failures-llm-applications.md)
+- 2026-01-22 [12 API Design Mistakes to Avoid in Production](backend-apis/2026-01-22-systemdesignone-12-api-design-mistakes.md)
 - 2026-01-10 [EP197: 12 Architectural Concepts Developers Should Know](system-design/2026-01-10-bytebytego-ep197-12-architectural-concepts.md)
 - 2026-01-03 [If I had to start with API Design in 2026, I'd learn these 20 concepts](backend-apis/2026-01-03-systemdesignone-20-api-design-concepts.md)
 - 2025-03-25 [Node Weekly #571: Node gets the URLPattern API](nodejs/2025-03-25-node-weekly-571-node-gets-urlpattern-api.md)
@@ -9817,9 +10295,14 @@
 - 2026-11-24 [Day 88: Permissions System - Bitwise Logic for Role Hierarchies and Overwrites](security/2026-11-24-javatsc-permissions-bitwise-role-hierarchies.md)
 - 2026-09-30 [Week 10: Management, Security & Testing (Days 46–50)](backend-apis/2026-09-30-javatsc-week-10-secure-scheduler-control-plane.md)
 
+## rdma
+
+- 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
+
 ## react
 
 - 2026-10-03 [MCP Apps, clearly explained](ai-engineering/2026-10-03-avichawla-mcp-apps-clearly-explained.md)
+- 2026-01-28 [[New] Generative UI for Agents](ai-engineering/2026-01-28-avichawla-generative-ui-for-agents.md)
 - 2026-01-13 [Design Systems for Software Engineers](architecture/2026-01-13-pragmaticengineer-design-systems-for-software-engineers.md)
 - 2026-01-07 [Bytes #452: The fate of React](nodejs/2026-01-07-bytes-452-fate-of-react.md)
 - 2025-04-15 [Node Weekly #574: Another way to package Node apps into small executables](nodejs/2025-04-15-node-weekly-574-package-node-small-executables.md)
@@ -9844,6 +10327,7 @@
 ## read-replicas
 
 - 2026-12-02 [Replication Lag: Why Users Can't See What They Just Saved](databases/2026-12-02-systemdr-replication-lag-read-your-writes.md)
+- 2026-01-29 [How I'd Scale a System from 0 to 10 million+ Users](system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md)
 
 ## read-your-writes
 
@@ -9877,6 +10361,7 @@
 
 - 2026-12-17 [How Production LLMs Reason Better At Inference Time](ai-engineering/2026-12-17-avichawla-llms-reason-better-inference-time.md)
 - 2026-10-12 [How to Build Models Without Language, with Logical Intelligence](ml-fundamentals/2026-10-12-bytebytego-build-models-without-language.md)
+- 2026-01-29 [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md)
 - 2026-01-04 [The Sequence Radar #783: Softbank, DeepSeek, MiniMax and The Sequence 2026](ai-engineering/2026-01-04-thesequence-radar-783-softbank-deepseek-minimax.md)
 
 ## reasoning-models
@@ -9884,6 +10369,7 @@
 - 2026-11-17 [Why Thinking More Can Make an LLM Dumb](llm-usage/2026-11-17-bytebytego-why-thinking-more-makes-llm-dumb.md)
 - 2026-10-29 [Latent Reasoning vs. Chain-of-Thought: How Models Think and Learn New Tasks](ml-fundamentals/2026-10-29-llmsresearch-latent-reasoning-vs-chain-of-thought.md)
 - 2026-09-20 [The Sequence Radar - Issue 936: Last Week in AI: Gemini Talks, Astra Practices Law, Figure Folds Laundry, and Crusoe Powers It All](ai-engineering/2026-09-20-thesequence-radar-936-gemini-live-astra-law.md)
+- 2026-02-01 [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md)
 - 2026-01-03 [Reasoning Models Are a Dead End [Breakdowns]](ai-engineering/2026-01-03-aimadesimple-reasoning-models-dead-end.md)
 
 ## rebalancing
@@ -10004,6 +10490,10 @@
 
 - 2026-09-29 [Day 74: Region Selection - Geography Gets You Close, Measurement Gets You Right](backend-apis/2026-09-29-javatsc-day-74-region-selection-measurement.md)
 
+## regression
+
+- 2026-01-27 [Introduction to Quantile regression](ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md)
+
 ## regularization
 
 - 2026-10-05 [An Animated Guide to Linear Regression](ml-fundamentals/2026-10-05-mlpills-animated-guide-linear-regression.md)
@@ -10032,6 +10522,9 @@
 - 2026-09-17 [How to Fine-Tune LLMs in 2026](ai-engineering/2026-09-17-avichawla-fine-tune-llms-2026-grpo-ruler.md)
 - 2026-09-09 [Momentum in ML, Explained Visually and Intuitively!](ml-fundamentals/2026-09-09-avichawla-momentum-ml-grpo-reasoning.md)
 - 2026-09-03 [Members-only Weekly Call session, open for 24 hours](ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md)
+- 2026-02-01 [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md)
+- 2026-01-29 [Build Agents That Can Learn Like Humans](ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md)
+- 2026-01-20 [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md)
 - 2026-01-11 [The Sequence Radar #787: Rubin, Raises, and Returns: 2026 Starts Fast](ai-engineering/2026-01-11-thesequence-radar-787-rubin-raises-returns.md)
 - 2026-01-04 [The Sequence Radar #783: Softbank, DeepSeek, MiniMax and The Sequence 2026](ai-engineering/2026-01-04-thesequence-radar-783-softbank-deepseek-minimax.md)
 - 2026-01-03 [Reasoning Models Are a Dead End [Breakdowns]](ai-engineering/2026-01-03-aimadesimple-reasoning-models-dead-end.md)
@@ -10046,6 +10539,8 @@
 
 ## release-notes
 
+- 2026-01-21 [A big week for jQuery](nodejs/2026-01-21-javascript-weekly-769-big-week-for-jquery.md)
+- 2026-01-20 [Astro, Python, and Langfuse Hit the FOSS Monetization Wall](nodejs/2026-01-20-ipenewsletter-astro-python-langfuse-foss-monetization.md)
 - 2026-01-06 [How Google, Meta, and FOSS Are Learning to Work Differently](engineering-career/2026-01-06-ipenewsletter-google-meta-foss-work-differently.md)
 
 ## release-process
@@ -10077,6 +10572,8 @@
 - 2026-10-06 [SRE in 90 Minutes: 15 Concepts Every Backend Engineer Should Know](devops-observability/2026-10-06-designgurus-sre-15-concepts-backend-engineer.md)
 - 2026-09-28 [Realtime AI Agent - A Deep Dive](ai-engineering/2026-09-28-systemdesignone-realtime-ai-agent-deep-dive.md)
 - 2026-09-07 [API testing was "hard" until I learned these 53 techniques](backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md)
+- 2026-01-21 [Making AI agents work in the real world](ai-engineering/2026-01-21-refactoring-making-ai-agents-work-real-world.md)
+- 2026-01-20 [How Uber Payment System Handles 30 Million Transactions Per Day](system-design/2026-01-20-systemdesignone-uber-payment-system-30m-transactions.md)
 
 ## remix
 
@@ -10140,6 +10637,8 @@
 
 - 2026-10-04 [The Sequence Radar - Issue 944 — Last Week in AI: OpenAI Connects the Dots, Gemini Levels Up, and Agents Cash In](ai-engineering/2026-10-04-thesequence-radar-944-openai-dots-gemini.md)
 - 2026-09-22 [14 Research Papers Every AI Engineer Should Read](ml-fundamentals/2026-09-22-aiengineeringinsider-14-research-papers-ai-engineers.md)
+- 2026-01-29 [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md)
+- 2026-01-23 [#230: Cl0pped Out](security/2026-01-23-secpro-230-cl0pped-out.md)
 - 2026-01-18 [The Sequence Radar #791: The Eastern Surge & The Silicon Valley Shuffle](ai-engineering/2026-01-18-thesequence-radar-791-eastern-surge-engram.md)
 - 2026-01-17 [Recursive Language Models](ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md)
 - 2026-01-17 [AI is Hitting a Measurement Wall](ml-fundamentals/2026-01-17-aimadesimple-ai-hitting-measurement-wall.md)
@@ -10190,6 +10689,7 @@
 - 2026-10-08 [The Complete API Protocol Guide for the AI Era](backend-apis/2026-10-08-designgurus-api-protocol-guide-ai-era.md)
 - 2026-10-02 [I struggled with "API design" until I learned these 33 concepts](backend-apis/2026-10-02-systemdesignone-33-api-design-concepts-part-1.md)
 - 2026-10-01 [Beyond REST: 20 API Design Patterns for System Design Interviews](backend-apis/2026-10-01-designgurus-20-api-design-patterns.md)
+- 2026-01-22 [12 API Design Mistakes to Avoid in Production](backend-apis/2026-01-22-systemdesignone-12-api-design-mistakes.md)
 - 2026-01-03 [If I had to start with API Design in 2026, I'd learn these 20 concepts](backend-apis/2026-01-03-systemdesignone-20-api-design-concepts.md)
 
 ## resumes
@@ -10237,6 +10737,7 @@
 - 2026-10-17 [Beyond Basic RAG: 12 Production Architectures Every AI Engineer Should Know](ai-engineering/2026-10-17-aiengineeringinsider-beyond-basic-rag-12-architectures.md)
 - 2026-09-30 [Jev for RAG, clearly explained!](ai-engineering/2026-09-30-avichawla-jev-for-rag-clearly-explained.md)
 - 2026-09-02 [Why Your RAG System Is Only as Good as Its Translator Model](ai-engineering/2026-09-02-bytebytego-rag-only-as-good-as-embedding-model.md)
+- 2026-01-23 [Your RAG System Has a Hidden UX Problem](ai-engineering/2026-01-23-avichawla-rag-hidden-ux-problem-semantic-highlighting.md)
 - 2026-01-15 [6 Components of Context Engineering](ai-engineering/2026-01-15-avichawla-6-components-context-engineering.md)
 - 2026-01-02 [[GUIDE] ai research tools](llm-usage/2026-01-02-stayingahead-guide-ai-research-tools.md)
 
@@ -10260,6 +10761,7 @@
 - 2026-12-08 [AI Agent Engineering Interview #65 - The Proposer Prompt Trap](ai-engineering/2026-12-08-aiinterviewprep-proposer-prompt-trap.md)
 - 2026-11-09 [AI Agent Engineering Interview #38 - The Goodhart Machine Trap](ml-fundamentals/2026-11-09-aiinterviewprep-goodhart-machine-trap.md)
 - 2026-10-02 [AI Agent Engineering Interview #13 - The Functional Correctness Trap](ai-engineering/2026-10-02-aiinterviewprep-functional-correctness-trap.md)
+- 2026-01-28 [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md)
 
 ## rewrites
 
@@ -10366,6 +10868,7 @@
 - 2026-10-20 [The up to 8x faster Rust port of TypeScript](nodejs/2026-10-20-javascript-weekly-807-rust-port-of-typescript.md)
 - 2026-09-17 [Node Weekly #641: Node 26.9 turns on FFI by default](nodejs/2026-09-17-node-weekly-641-node-26-9-ffi-default.md)
 - 2026-09-09 [Building Codex with Tibo Sottiaux](llm-usage/2026-09-09-pragmaticengineer-building-codex-tibo-sottiaux.md)
+- 2026-01-30 [Week in Review: Open Source AI Takes on Weather](devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md)
 - 2026-01-01 [First steps towards Codeberg | DEV Digest](docker-containers/2026-01-01-devto-dev-digest-codeberg-podman-containerd.md)
 - 2025-07-22 [Node Weekly #587: Running Laravel apps in the Node.js world](nodejs/2025-07-22-node-weekly-587-laravel-apps-nodejs-world.md)
 - 2024-08-06 [Node Weekly #543: Looking through the Node toolbox](nodejs/2024-08-06-node-weekly-543-looking-through-node-toolbox.md)
@@ -10397,6 +10900,7 @@
 ## saas
 
 - 2026-10-10 [Week 16 : Multi-tenancy and Enterprise Features](architecture/2026-10-10-sdcourse-week-16-multi-tenancy-enterprise.md)
+- 2026-01-31 [I Quit Google to Build a $10k MRR SaaS](engineering-career/2026-01-31-thesweekly-quit-google-build-10k-mrr-saas.md)
 
 ## saas-dependency
 
@@ -10414,6 +10918,10 @@
 
 - 2026-12-13 [Distributed Transactions: 2PC, Sagas, and the Outbox Pattern](system-design/2026-12-13-systemdr-distributed-transactions-2pc-sagas-outbox.md)
 - 2026-10-02 [Saga Pattern vs Two-Phase Commit (distributed transactions)](architecture/2026-10-02-thecodinggopher-saga-vs-two-phase-commit.md)
+
+## saml
+
+- 2026-01-19 [[PTLAB] When Code Is Cheap, What Happens to AppSec?](security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md)
 
 ## sampling
 
@@ -10436,6 +10944,9 @@
 - 2026-09-22 [How will AI change operating systems? Part 2: Windows](llm-usage/2026-09-22-pragmaticengineer-ai-operating-systems-windows.md)
 - 2026-09-13 [Weekly Dose #18 - From Agent Sandboxes to 9 Billion DNA Predictions](ai-engineering/2026-09-13-mlpills-weekly-dose-18-agent-sandboxes.md)
 - 2026-09-08 [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md)
+- 2026-01-28 [How ChatGPT's New Marketplace Actually Works](ai-engineering/2026-01-28-systemdesignone-how-chatgpt-apps-marketplace-works.md)
+- 2026-01-26 [setup your 24/7 ai assistant](llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md)
+- 2026-01-26 [How Cursor Shipped its Coding Agent to Production](ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md)
 - 2023-03-02 [Node Weekly #476: Playing in the sandbox](nodejs/2023-03-02-node-weekly-476-playing-in-the-sandbox.md)
 - 2022-12-01 [Node Weekly #465: Lots of Electron news](nodejs/2022-12-01-node-weekly-465-lots-of-electron-news.md)
 
@@ -10465,6 +10976,7 @@
 - 2026-10-01 [Why State is the Hardest Thing in Software Design](architecture/2026-10-01-bytebytego-why-state-is-hardest-thing.md)
 - 2026-09-26 [Cache, Queue, or Read Replica? A Decision Tree for Every Scaling Bottleneck](system-design/2026-09-26-designgurus-cache-queue-or-read-replica.md)
 - 2026-09-09 [How Load Balancers Actually Distribute Traffic](system-design/2026-09-09-algomaster-load-balancers-distribute-traffic.md)
+- 2026-01-29 [How I'd Scale a System from 0 to 10 million+ Users](system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md)
 - 2026-01-10 [80% Of The Times, Scaling Is Not a Rewrite Problem](system-design/2026-01-10-systemdesignclassroom-scaling-not-rewrite-problem.md)
 - 2023-02-16 [Node Weekly #474: Automatic integration tests for Express apps](nodejs/2023-02-16-node-weekly-474-automatic-integration-tests-express.md)
 
@@ -10478,6 +10990,10 @@
 - 2026-12-10 [Does Looping a Transformer Beat Training a Bigger One at the Same Compute?](ml-fundamentals/2026-12-10-llmsresearch-looping-transformer-vs-bigger-model.md)
 - 2026-11-23 [How LLMs Work: From Tokens to Transformers](ml-fundamentals/2026-11-23-pragmaticengineers-how-llms-work-tokens-transformers.md)
 - 2026-10-28 [Advanced NLP Interview #13 - The Step-Function Accuracy Trap](ml-fundamentals/2026-10-28-aiinterviewprep-step-function-accuracy-trap.md)
+
+## scaling-teams
+
+- 2026-01-19 [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md)
 
 ## scatter-gather
 
@@ -10555,6 +11071,8 @@
 - 2026-02-26 [Node Weekly #613: AdonisJS v7 brings batteries-included framework upgrades](nodejs/2026-02-26-node-weekly-613-adonisjs-v7-framework-upgrades.md)
 - 2026-02-05 [Node Weekly #610: Hono tops developer satisfaction, but Express still leads](nodejs/2026-02-05-node-weekly-610-hono-satisfaction-express-leads.md)
 - 2026-01-29 [Node Weekly #609: A smoother way to ship Node apps](nodejs/2026-01-29-node-weekly-609-smoother-way-ship-node-apps.md)
+- 2026-01-21 [A big week for jQuery](nodejs/2026-01-21-javascript-weekly-769-big-week-for-jquery.md)
+- 2026-01-20 [How Uber Payment System Handles 30 Million Transactions Per Day](system-design/2026-01-20-systemdesignone-uber-payment-system-30m-transactions.md)
 - 2025-11-11 [Node Weekly #600: Ten top web application security threats](nodejs/2025-11-11-node-weekly-600-web-application-security-threats.md)
 - 2025-06-03 [Node Weekly #580: PHP + Node: The odd couple of backend?](nodejs/2025-06-03-node-weekly-580-php-node-odd-couple.md)
 - 2025-03-18 [Node Weekly #570: Node 20 gains require(esm) support by default](nodejs/2025-03-18-node-weekly-570-node-20-require-esm.md)
@@ -10576,6 +11094,8 @@
 - 2026-12-04 [The encryption panic](security/2026-12-04-hardcoded-the-encryption-panic.md)
 - 2026-10-24 [Bytes: Pouring One Out for PHP](security/2026-10-24-bytes-532-pouring-one-out-for-php.md)
 - 2026-10-23 [The PHP iceberg](security/2026-10-23-hardcoded-the-php-iceberg.md)
+- 2026-01-27 [AI Still Can't Prove Value. Companies Are Firing 30k Anyway.](ai-engineering/2026-01-27-ipenewsletter-ai-cant-prove-value-amazon-layoffs.md)
+- 2026-01-23 [#230: Cl0pped Out](security/2026-01-23-secpro-230-cl0pped-out.md)
 - 2026-01-17 [#229: Speak to Me, Oh Oracle!](security/2026-01-17-secpro-229-speak-to-me-oh-oracle.md)
 
 ## security-operations
@@ -10660,6 +11180,7 @@
 - 2026-12-04 [AI Agent Engineering Interview #61 - The Evolved Harness Trap](ai-engineering/2026-12-04-aiinterviewprep-evolved-harness-trap.md)
 - 2026-12-01 [The Sequence Knowledge - Issue #983: Learning RSI: The State and Future of Recursive Self Improvement](ai-engineering/2026-12-01-thesequence-knowledge-983-recursive-self-improvement.md)
 - 2026-11-28 [Your Self-Improving Agent Can't Tell If It Improved](ai-engineering/2026-11-28-llmsresearch-self-improving-agent-cant-tell.md)
+- 2026-01-29 [The Sequence Opinion #798: Inside the Most Important Paper in Agentic Reasoning: Why the Loop is the Logic](ai-engineering/2026-01-29-thesequence-opinion-798-agentic-reasoning-loop.md)
 
 ## self-play
 
@@ -10674,6 +11195,10 @@
 - 2026-10-21 [LLM Prompt Caching Versus Semantic Caching](ai-engineering/2026-10-21-bytebytego-prompt-caching-vs-semantic-caching.md)
 - 2026-10-12 [How to Scale an "AI App" to 1 Million Users in Production](ai-engineering/2026-10-12-systemdesignone-scale-ai-app-1-million-users.md)
 - 2026-09-11 [Why Multi-turn Agents Need More Than a Task Graph](ai-engineering/2026-09-11-avichawla-multi-turn-agents-more-than-task-graph.md)
+
+## semantic-highlighting
+
+- 2026-01-23 [Your RAG System Has a Hidden UX Problem](ai-engineering/2026-01-23-avichawla-rag-hidden-ux-problem-semantic-highlighting.md)
 
 ## semantic-layer
 
@@ -10782,6 +11307,8 @@
 ## sglang
 
 - 2026-09-23 [Build your own Jev (100% local)](ai-engineering/2026-09-23-avichawla-build-your-own-jev-local-scoring.md)
+- 2026-02-01 [Why Open Source AI is Suddenly Raising Hundreds of Millions of Dollars](engineering-career/2026-02-01-aimadesimple-open-source-ai-raising-millions.md)
+- 2026-01-25 [The Sequence Radar #795: The New Inference Kids](ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md)
 
 ## shadow-traffic
 
@@ -10811,6 +11338,8 @@
 - 2026-10-29 [Everyone is a scalability expert till traffic spikes](system-design/2026-10-29-systemdesignone-scalability-patterns.md)
 - 2026-09-30 [System Design Interview: URL Shortener](system-design/2026-09-30-thecodinggopher-system-design-url-shortener.md)
 - 2026-09-20 [ACID, Indexes, Sharding, and 6 Other Database Concepts Every Developer Should Actually Understand](databases/2026-09-20-thecodinggopher-acid-indexes-sharding-database-concepts.md)
+- 2026-01-29 [How I'd Scale a System from 0 to 10 million+ Users](system-design/2026-01-29-algomaster-scale-system-0-to-10-million-users.md)
+- 2026-01-20 [How Pinterest Built An Async Compute Platform for Billions of Task Executions](system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md)
 
 ## shared-memory
 
@@ -10912,6 +11441,8 @@
 ## soft-skills
 
 - 2026-09-28 [Amazon VP: Questions On Corporate Politics But They Get Increasingly Darker | Ethan Evans](engineering-career/2026-09-28-ryanlpeterman-amazon-vp-corporate-politics-ethan-evans.md)
+- 2026-01-28 [The Intensity Dial: Knowing When to Escalate and When to Back Off](engineering-career/2026-01-28-caringtechie-intensity-dial-escalate-back-off.md)
+- 2026-01-25 [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md)
 - 2026-01-16 [Bridges](engineering-career/2026-01-16-tidyfirst-bridges-connection-collaboration.md)
 
 ## softmax
@@ -10968,6 +11499,7 @@
 - 2026-10-21 [DEV Community: Join the newest Hacktoberfest Challenge: Slow & Steady! Plus an AI torture chamber, Georgian as code, and more!](llm-usage/2026-10-21-devto-dev-digest-ai-torture-chamber-georgian.md)
 - 2026-10-15 [How to Build Better Software with Spec-Driven Development](llm-usage/2026-10-15-gregorojstersek-spec-driven-development.md)
 - 2026-09-27 [Spec Driven Development - A Deep Dive](llm-usage/2026-09-27-systemdesignone-spec-driven-development-deep-dive.md)
+- 2026-01-21 [Build a Retro Game with Claude Code in 20 Minutes](llm-usage/2026-01-21-peteryang-build-retro-game-claude-code.md)
 
 ## speculative-decoding
 
@@ -10984,6 +11516,7 @@
 - 2026-10-09 [Karpathy’s Trick for Faster Local LLMs Finally Has Proper Tooling](ai-engineering/2026-10-09-avichawla-faster-local-llms-uzu-speculative-decoding.md)
 - 2026-09-21 [How to Run a Big Model on Cheap Hardware?](ai-engineering/2026-09-21-bytebytego-run-big-model-cheap-hardware.md)
 - 2026-09-03 [Stop Guessing Which Local Model To Run](llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md)
+- 2026-01-26 [How Cursor Shipped its Coding Agent to Production](ai-engineering/2026-01-26-bytebytego-how-cursor-shipped-coding-agent.md)
 
 ## spidermonkey
 
@@ -11091,6 +11624,7 @@
 - 2026-10-08 [A Staff-Level System Design Interview: The Full 45-Minute Answer, Annotated](system-design/2026-10-08-designgurus-staff-level-system-design-interview-annotated.md)
 - 2026-09-21 [OpenAI & Meta Distinguished Eng (IC9): The Psychology Behind Tech Career Peaks | Philip Su](engineering-career/2026-09-21-ryanlpeterman-philip-su-career-peaks.md)
 - 2026-09-08 [How to Grow Past Senior Engineer](engineering-career/2026-09-08-gregorojstersek-grow-past-senior-engineer.md)
+- 2026-01-25 [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md)
 - 2026-01-12 [Differences Between Lead Roles and How to Find Your Right Path](engineering-career/2026-01-12-gregorojstersek-differences-between-lead-roles.md)
 
 ## staff-plus
@@ -11113,6 +11647,7 @@
 
 - 2026-10-01 [Prepare First, Specialize Later: A Better Approach to Big Tech Behavioral Interviews](engineering-career/2026-10-01-behavioralosfortechies-prepare-first-specialize-later.md)
 - 2026-09-24 [You Will Never Feel Ready. Here's What to Check Instead.](engineering-career/2026-09-24-bigtechcareers-behavioral-story-bank-readiness.md)
+- 2026-01-25 [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md)
 
 ## state-machines
 
@@ -11166,6 +11701,7 @@
 - 2026-10-22 [Issue #145 - Regression and Classification in Machine Learning](ml-fundamentals/2026-10-22-mlpills-regression-vs-classification.md)
 - 2026-10-08 [An Animated Guide to Time Series Decomposition](ml-fundamentals/2026-10-08-mlpills-animated-guide-time-series-decomposition.md)
 - 2026-09-25 [An Animated Guide to Causal Inference](ml-fundamentals/2026-09-25-mlpills-animated-guide-causal-inference.md)
+- 2026-01-27 [Introduction to Quantile regression](ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md)
 - 2026-01-01 [Trace and Monitor Any AI/LLM App](ai-engineering/2026-01-01-avichawla-trace-monitor-ai-llm-app.md)
 
 ## status-codes
@@ -11196,6 +11732,7 @@
 ## storage
 
 - 2026-09-22 [Direct Liquid Cooling (DLC) Constraints](cloud-aws/2026-09-22-systemdesignprimer-direct-liquid-cooling-constraints.md)
+- 2026-01-20 [How One Startup is Breaking Nvidia's Memory Bottleneck](ai-engineering/2026-01-20-aimadesimple-weka-breaking-nvidia-memory-bottleneck.md)
 - 2026-01-17 [EP198: Best Resources to Learn AI in 2026](ai-engineering/2026-01-17-bytebytego-ep198-resources-learn-ai-storage.md)
 
 ## storage-engines
@@ -11214,12 +11751,17 @@
 - 2026-11-25 [The Strangler Fig Design Pattern](architecture/2026-11-25-thecodinggopher-strangler-fig-design-pattern.md)
 - 2026-10-21 [The Adapter Design Pattern](architecture/2026-10-21-thecodinggopher-adapter-design-pattern.md)
 
+## strategy
+
+- 2026-02-01 [Why Open Source AI is Suddenly Raising Hundreds of Millions of Dollars](engineering-career/2026-02-01-aimadesimple-open-source-ai-raising-millions.md)
+
 ## stream-processing
 
 - 2026-12-12 [Week 21: Advanced Processing Integrations](devops-observability/2026-12-12-sdcourse-week-21-advanced-processing-integrations.md)
 - 2026-12-07 [Chandy-Lamport Snapshot Algorithm](system-design/2026-12-07-systemdesignprimer-chandy-lamport-snapshot-algorithm.md)
 - 2026-10-06 [Day 79: Clustering for Pattern Discovery in Log Streams](devops-observability/2026-10-06-sdcourse-day-79-clustering-pattern-discovery-logs.md)
 - 2026-10-02 [System Design of Top K Elements](system-design/2026-10-02-betterengineers-system-design-top-k-elements.md)
+- 2026-01-21 [How Netflix Built a Real-Time Distributed Graph for Internet Scale](system-design/2026-01-21-bytebytego-netflix-real-time-distributed-graph.md)
 
 ## streaming
 
@@ -11241,6 +11783,10 @@
 - 2022-03-10 [Node Weekly #428: What hides in your node_modules?](nodejs/2022-03-10-node-weekly-428-inside-node-modules.md)
 - 2022-02-03 [Node Weekly #423: That's so fetch](nodejs/2022-02-03-node-weekly-423-fetch-comes-to-node.md)
 - 2021-03-02 [ES.next News: Vite 2.0; Babel 7.13.0; Tuples and Records; streams; displaying dates; JS performance](nodejs/2021-03-02-esnext-news-vite-2-babel-7-13-records.md)
+
+## stripe
+
+- 2026-01-31 [I Quit Google to Build a $10k MRR SaaS](engineering-career/2026-01-31-thesweekly-quit-google-build-10k-mrr-saas.md)
 
 ## structured-concurrency
 
@@ -11340,6 +11886,9 @@
 - 2026-04-30 [Node Weekly #622: pnpm 11.0, AVA 8.0, and a Node 26 delay](nodejs/2026-04-30-node-weekly-622-pnpm-11-ava-8.md)
 - 2026-04-09 [Node Weekly #619: Social engineering attacks target high-impact Node.js maintainers](nodejs/2026-04-09-node-weekly-619-social-engineering-nodejs-maintainers.md)
 - 2026-04-02 [Node Weekly #618: Node.js 25.9 brings --max-heap-size and better, iterable streams](nodejs/2026-04-02-node-weekly-618-node-25-9-max-heap-size.md)
+- 2026-01-30 [#231: Practical Advice for Dealing with Cl0p](security/2026-01-30-secpro-231-practical-advice-cl0p.md)
+- 2026-01-27 [AI Still Can't Prove Value. Companies Are Firing 30k Anyway.](ai-engineering/2026-01-27-ipenewsletter-ai-cant-prove-value-amazon-layoffs.md)
+- 2026-01-20 [Astro, Python, and Langfuse Hit the FOSS Monetization Wall](nodejs/2026-01-20-ipenewsletter-astro-python-langfuse-foss-monetization.md)
 - 2026-01-16 [Clip, Clop!](security/2026-01-16-secpro-clip-clop-oracle-ebs.md)
 - 2026-01-15 [Bytes: Practice safe npx with Deno](nodejs/2026-01-15-bytes-454-safe-npx-with-deno.md)
 - 2026-01-07 [JavaScript Weekly #767: A new JavaScript engine from Fabrice Bellard](nodejs/2026-01-07-javascript-weekly-767-microquickjs-bellard.md)
@@ -11412,6 +11961,7 @@
 
 - 2026-10-11 [AI Agent Engineering Interview #22 - The Synthetic Bug Trap](ai-engineering/2026-10-11-aiinterviewprep-synthetic-bug-trap.md)
 - 2026-09-22 [Advanced evals: How to find (and fix) hidden AI failures in your product](ai-engineering/2026-09-22-lenny-advanced-evals-error-discovery.md)
+- 2026-01-20 [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md)
 
 ## system-design
 
@@ -11491,6 +12041,7 @@
 - 2026-09-20 [API Authentication Explained: Keys, JWTs, Access Tokens, and Refresh Tokens](security/2026-09-20-designgurus-api-keys-vs-tokens-authentication.md)
 - 2026-09-20 [10 Distributed Systems Algorithms Every Senior Engineer Should Know](system-design/2026-09-20-designgurus-10-distributed-systems-algorithms.md)
 - 2026-09-09 [How Load Balancers Actually Distribute Traffic](system-design/2026-09-09-algomaster-load-balancers-distribute-traffic.md)
+- 2026-01-29 [System Design Interview: Design YouTube](system-design/2026-01-29-systemdesignone-design-youtube-interview.md)
 - 2026-01-15 [System Design Interview: Design Airbnb](system-design/2026-01-15-systemdesignone-design-airbnb-hotel-booking.md)
 
 ## system-prompts
@@ -11569,6 +12120,7 @@
 - 2026-12-05 [Coding Challenge #149 - BLAKE3 Hash](security/2026-12-05-codingchallenges-149-blake3-hash.md)
 - 2026-10-13 [Decompose Run-On Tests](architecture/2026-10-13-tidyfirst-decompose-run-on-tests.md)
 - 2026-09-17 [AI Skills with Matt Pocock](llm-usage/2026-09-17-pragmaticengineer-ai-skills-matt-pocock.md)
+- 2026-01-20 [Taming the Genie: "Like Kent Beck"](llm-usage/2026-01-20-tidyfirst-taming-genie-like-kent-beck.md)
 - 2026-01-04 [The Importance of Unit Testing](architecture/2026-01-04-thesweekly-importance-of-unit-testing.md)
 
 ## team-lead
@@ -11586,6 +12138,7 @@
 ## team-structure
 
 - 2026-09-21 [The Most Important Laws you Need to Know For Leading Engineering Teams](engineering-career/2026-09-21-gregorojstersek-laws-for-leading-engineering-teams.md)
+- 2026-01-26 [Specialists, AI docs, and neuroleadership](engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md)
 - 2026-01-05 [Leaps of faith, fragmentation, and hands-on managers](engineering-career/2026-01-05-refactoring-leaps-faith-fragmentation-managers.md)
 - 2026-01-04 [The high-growth handbook: Molly Graham’s frameworks for leading through chaos, change, and scale](engineering-career/2026-01-04-lenny-high-growth-handbook-molly-graham.md)
 
@@ -11622,6 +12175,7 @@
 - 2026-11-12 [How an Experienced Staff Engineer Works and Uses AI](engineering-career/2026-11-12-gregorojstersek-staff-engineer-works-uses-ai.md)
 - 2026-11-05 [How to Communicate with Stakeholders](engineering-career/2026-11-05-gregorojstersek-communicate-with-stakeholders.md)
 - 2026-10-13 [Put a name on it](engineering-career/2026-10-13-theengineeringmanager-put-a-name-on-it.md)
+- 2026-01-28 [The Intensity Dial: Knowing When to Escalate and When to Back Off](engineering-career/2026-01-28-caringtechie-intensity-dial-escalate-back-off.md)
 
 ## technical-writing
 
@@ -11633,6 +12187,7 @@
 ## telegram
 
 - 2026-10-12 [DEV Community: AI Got Better While I Was Away. Software Didn't. | DEV Digest](security/2026-10-12-devto-dev-digest-ai-better-software-didnt.md)
+- 2026-01-26 [setup your 24/7 ai assistant](llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md)
 
 ## telemetry
 
@@ -11720,6 +12275,7 @@
 - 2026-09-08 [When 8 chunks weigh more than 355](nodejs/2026-09-08-javascript-weekly-801-turbopack-chunks-vitest-5.md)
 - 2026-07-30 [Node Weekly #635: npm to scan packages for malware at publish time](nodejs/2026-07-30-node-weekly-635-npm-publish-malware-scanning.md)
 - 2026-04-30 [Node Weekly #622: pnpm 11.0, AVA 8.0, and a Node 26 delay](nodejs/2026-04-30-node-weekly-622-pnpm-11-ava-8.md)
+- 2026-01-20 [The Product-Minded Engineer: The importance of good errors and warnings](backend-apis/2026-01-20-pragmaticengineer-product-minded-engineer-errors-warnings.md)
 - 2026-01-06 [When AI writes almost all code, what happens to software engineering?](engineering-career/2026-01-06-pragmaticengineer-when-ai-writes-almost-all-code.md)
 - 2026-01-05 [Leaps of faith, fragmentation, and hands-on managers](engineering-career/2026-01-05-refactoring-leaps-faith-fragmentation-managers.md)
 - 2026-01-04 [The Importance of Unit Testing](architecture/2026-01-04-thesweekly-importance-of-unit-testing.md)
@@ -11796,6 +12352,10 @@
 ## threat-landscape
 
 - 2026-09-11 [#251: Where Is Day-to-Day Cybersecurity Going These Days?](security/2026-09-11-secpro-251-day-to-day-cybersecurity-going.md)
+- 2026-01-30 [Batten Down the Hatches: Cl0p](security/2026-01-30-secpro-batten-down-hatches-cl0p.md)
+- 2026-01-30 [#231: Practical Advice for Dealing with Cl0p](security/2026-01-30-secpro-231-practical-advice-cl0p.md)
+- 2026-01-23 [Cl0p's IoCs](security/2026-01-23-secpro-cl0p-iocs.md)
+- 2026-01-23 [#230: Cl0pped Out](security/2026-01-23-secpro-230-cl0pped-out.md)
 - 2026-01-17 [#229: Speak to Me, Oh Oracle!](security/2026-01-17-secpro-229-speak-to-me-oh-oracle.md)
 - 2026-01-16 [Clip, Clop!](security/2026-01-16-secpro-clip-clop-oracle-ebs.md)
 
@@ -11818,6 +12378,7 @@
 - 2026-10-27 [Latency, Throughput, and Bandwidth in System Design: How They Connect](system-design/2026-10-27-designgurus-latency-throughput-bandwidth.md)
 - 2026-10-15 [Inside Apache Kafka: How Partitions, Brokers, and Consumers Work Together](kafka-messaging/2026-10-15-designgurus-inside-apache-kafka-partitions-brokers-consumers.md)
 - 2026-10-01 [Day 16: Batching & Throughput Optimization](kafka-messaging/2026-10-01-handsonkafka-day-16-batching-throughput.md)
+- 2026-01-31 [What a Supermarket Checkout Line Can Teach You About Message Queues](kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md)
 
 ## thundering-herd
 
@@ -11899,6 +12460,7 @@
 - 2026-12-12 [Claude Code cuts the fat](llm-usage/2026-12-12-thenewstack-550-claude-code-cuts-fat.md)
 - 2026-11-28 [How LLM Tokenization Actually Works](ml-fundamentals/2026-11-28-thecodinggopher-how-llm-tokenization-works.md)
 - 2026-11-27 [Should Models Manage Their Own Context?](llm-usage/2026-11-27-llmsresearch-should-models-manage-own-context.md)
+- 2026-01-26 [setup your 24/7 ai assistant](llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md)
 
 ## token-optimization
 
@@ -11915,6 +12477,7 @@
 - 2026-10-15 [Advanced NLP Interview #1 - The Innocent Checkpoint](ml-fundamentals/2026-10-15-aiinterviewprep-innocent-checkpoint.md)
 - 2026-10-07 [An Animated Guide to Large Language Models](ml-fundamentals/2026-10-07-mlpills-animated-guide-large-language-models.md)
 - 2026-09-29 [AI Agent Engineering Interview #10 - The Prompt Boundary Tokenizer Trap](ai-engineering/2026-09-29-aiinterviewprep-prompt-boundary-tokenizer-trap.md)
+- 2026-01-20 [How Uber Payment System Handles 30 Million Transactions Per Day](system-design/2026-01-20-systemdesignone-uber-payment-system-30m-transactions.md)
 
 ## tool-calling
 
@@ -11936,6 +12499,8 @@
 - 2026-09-24 [AI Agent Engineering Interview #5 - The History Corruption Trap](ai-engineering/2026-09-24-aiinterviewprep-agent-interview-5-history-corruption-trap.md)
 - 2026-09-23 [A desktop robot, AI cognitive atrophy, rethinking your tech identity, and more!](llm-usage/2026-09-23-devto-dev-digest-desktop-robot-cognitive-atrophy.md)
 - 2026-09-22 [AI Agent Engineering Interview #3 - The Tool-Call Trap](ai-engineering/2026-09-22-aiinterviewprep-agent-interview-3-tool-call-trap.md)
+- 2026-01-21 [Understanding AI Agents and Agentic AI; Unlocking the Power of Agentic RAG](ai-engineering/2026-01-21-codemag-understanding-ai-agents-smolagents.md)
+- 2026-01-20 [ChatGPT apps are about to be the next big distribution channel: Here's how to build one](ai-engineering/2026-01-20-lenny-chatgpt-apps-next-distribution-channel.md)
 - 2026-01-09 [Context Engineering for MCP Servers](ai-engineering/2026-01-09-avichawla-context-engineering-mcp-servers.md)
 - 2026-01-05 [What Makes an AI Agent Different From ChatGPT?](ai-engineering/2026-01-05-systemdesignone-ai-agents-explained-instructions-action.md)
 - 2026-01-04 [MCP vs Traditional API Architecture](ai-engineering/2026-01-04-avichawla-mcp-vs-traditional-api-architecture.md)
@@ -12063,6 +12628,10 @@
 
 - 2025-08-05 [Node Weekly #589: How JSON.stringify is about to get much faster](nodejs/2025-08-05-node-weekly-589-json-stringify-faster.md)
 
+## trusted-types
+
+- 2026-01-23 [Bytes: Nothing can kill jQuery](nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md)
+
 ## tsne
 
 - 2026-01-14 [SNE vs. tSNE Algorithm](ml-fundamentals/2026-01-14-avichawla-sne-vs-tsne-algorithm.md)
@@ -12154,6 +12723,8 @@
 - 2026-04-23 [Node Weekly #621: Playwright's exciting new page.screencast API](nodejs/2026-04-23-node-weekly-621-playwright-page-screencast-api.md)
 - 2026-03-26 [Node Weekly #617: How TypeScript 6.0 affects Node developers](nodejs/2026-03-26-node-weekly-617-typescript-6-node-developers.md)
 - 2026-02-12 [Node Weekly #611: An experimental Node environment in the browser](nodejs/2026-02-12-node-weekly-611-experimental-node-in-browser.md)
+- 2026-01-31 [I Quit Google to Build a $10k MRR SaaS](engineering-career/2026-01-31-thesweekly-quit-google-build-10k-mrr-saas.md)
+- 2026-01-28 [JavaScript Weekly #770: What's next for JavaScript frameworks in 2026](nodejs/2026-01-28-javascript-weekly-770-frameworks-2026-ts-to-rust.md)
 - 2026-01-07 [JavaScript Weekly #767: A new JavaScript engine from Fabrice Bellard](nodejs/2026-01-07-javascript-weekly-767-microquickjs-bellard.md)
 - 2026-01-07 [Bytes #452: The fate of React](nodejs/2026-01-07-bytes-452-fate-of-react.md)
 - 2025-12-09 [Node Weekly #604: How the Seattle Times is using pnpm](nodejs/2025-12-09-node-weekly-604-seattle-times-pnpm.md)
@@ -12234,11 +12805,13 @@
 
 ## unicode
 
+- 2026-01-23 [Bytes: Nothing can kill jQuery](nodejs/2026-01-23-bytes-456-nothing-can-kill-jquery.md)
 - 2021-11-02 [ES.next News: Babel 7.16.0; Yarn 3.1; new and experimental in Node.js; programming language security; Unicode segmentation; async code tips](nodejs/2021-11-02-esnext-news-babel-yarn-3-1-node.md)
 
 ## unsloth
 
 - 2026-10-06 [Fine-tune Meta AI's Muse Glimmer 100% locally](ml-fundamentals/2026-10-06-avichawla-fine-tune-muse-glimmer-locally.md)
+- 2026-01-29 [Build Agents That Can Learn Like Humans](ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md)
 
 ## url-parsing
 
@@ -12330,6 +12903,7 @@
 
 - 2026-10-11 [An Animated Guide to Vector Stores (and How Similarity Search Really Works)](ml-fundamentals/2026-10-11-mlpills-animated-guide-vector-stores.md)
 - 2026-10-05 [The Agent Memory Layer: When Caching Becomes a Database](ai-engineering/2026-10-05-thebackenddevelopers-agent-memory-layer-caching-database.md)
+- 2026-01-30 [Why Similarity Isn't Enough for Memory](ai-engineering/2026-01-30-avichawla-why-similarity-isnt-enough-memory.md)
 - 2023-07-11 [Node Weekly #494: Simple tests for dark scenarios](nodejs/2023-07-11-node-weekly-494-simple-tests-dark-scenarios.md)
 
 ## vector-search
@@ -12354,6 +12928,8 @@
 - 2026-09-05 [5 Embedding Compression Techniques](ai-engineering/2026-09-05-avichawla-5-embedding-compression-techniques.md)
 - 2026-09-02 [Why Your RAG System Is Only as Good as Its Translator Model](ai-engineering/2026-09-02-bytebytego-rag-only-as-good-as-embedding-model.md)
 - 2026-09-01 [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md)
+- 2026-01-23 [Your RAG System Has a Hidden UX Problem](ai-engineering/2026-01-23-avichawla-rag-hidden-ux-problem-semantic-highlighting.md)
+- 2026-01-21 [How AWS S3 is built](cloud-aws/2026-01-21-pragmaticengineer-how-aws-s3-is-built.md)
 - 2024-02-20 [Node Weekly #521: To npm, or not to (include) npm?](nodejs/2024-02-20-node-weekly-521-to-npm-or-not.md)
 - 2024-02-06 [Node Weekly #520: An open SaaS boilerplate app](nodejs/2024-02-06-node-weekly-520-open-saas-boilerplate-app.md)
 
@@ -12398,16 +12974,21 @@
 
 - 2026-12-17 [What xQc's Vibe-Coding Stream Teaches About Building with AI Agents](llm-usage/2026-12-17-thecodinggopher-xqc-vibe-coding-ai-agents.md)
 - 2026-12-09 [Vibe Coding vs. Software Engineering: Where the Difference Really Matters](engineering-career/2026-12-09-dglearning-vibe-coding-vs-software-engineering.md)
+- 2026-01-29 [We're Creating a Knowledge Collapse and No One's Talking About It | DEV Digest](llm-usage/2026-01-29-devto-dev-digest-knowledge-collapse-vibe-coders.md)
+- 2026-01-25 [Master Google AI Studio for Prototyping in 40 Minutes | Logan Kilpatrick](llm-usage/2026-01-25-peteryang-google-ai-studio-prototyping.md)
+- 2026-01-21 [Build a Retro Game with Claude Code in 20 Minutes](llm-usage/2026-01-21-peteryang-build-retro-game-claude-code.md)
 - 2026-01-08 [Vibe coding a mobile app with Claude Opus 4.5](llm-usage/2026-01-08-aisupremacy-vibe-coding-mobile-app-opus-45.md)
 
 ## video-generation
 
+- 2026-01-21 [google flow instructions](ai-engineering/2026-01-21-stayingahead-google-flow-instructions.md)
 - 2026-01-06 [[AWARD] Video Gen 2025](ai-engineering/2026-01-06-stayingahead-award-video-gen-2025.md)
 
 ## video-streaming
 
 - 2026-11-15 [WebSockets are Costly, DON'T USE them](system-design/2026-11-15-systemdesignfromscratch-websockets-are-costly.md)
 - 2026-11-06 [System Design Interview: Design Live Streaming System](system-design/2026-11-06-systemdesignone-design-live-streaming-system.md)
+- 2026-01-29 [System Design Interview: Design YouTube](system-design/2026-01-29-systemdesignone-design-youtube-interview.md)
 - 2026-01-10 [EP197: 12 Architectural Concepts Developers Should Know](system-design/2026-01-10-bytebytego-ep197-12-architectural-concepts.md)
 
 ## viewstamped-replication
@@ -12464,6 +13045,9 @@
 - 2026-09-07 [KV Cache Engineering for LLM Serving](ai-engineering/2026-09-07-avichawla-kv-cache-engineering-llm-serving.md)
 - 2026-09-04 [Attention Mechanisms in LLMs, clearly explained](ml-fundamentals/2026-09-04-avichawla-attention-mechanisms-llms-explained.md)
 - 2026-09-02 [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md)
+- 2026-01-29 [Build Agents That Can Learn Like Humans](ai-engineering/2026-01-29-avichawla-build-agents-learn-like-humans-art.md)
+- 2026-01-28 [Meet Wafer: The YC Startup Making GPUs 5x More Efficient with AI](ai-engineering/2026-01-28-aimadesimple-wafer-gpu-kernels-5x-efficient.md)
+- 2026-01-25 [The Sequence Radar #795: The New Inference Kids](ai-engineering/2026-01-25-thesequence-radar-795-new-inference-kids.md)
 
 ## voice
 
@@ -12495,6 +13079,7 @@
 ## vscode-extensions
 
 - 2026-11-19 [DEV Community: I Tested 6 Best Web Scraping APIs So You Don't Waste Your Time | DEV Digest](backend-apis/2026-11-19-devto-dev-digest-web-scraping-apis-tested.md)
+- 2026-01-30 [#231: Practical Advice for Dealing with Cl0p](security/2026-01-30-secpro-231-practical-advice-cl0p.md)
 
 ## vulnerabilities
 
@@ -12521,6 +13106,10 @@
 - 2026-10-02 [#254: TeamCity, Ransomware and the New Value of Development Infrastructure](security/2026-10-02-secpro-teamcity-ransomware-dev-infrastructure.md)
 - 2026-09-26 [The junior developer problem ends in 2 years](llm-usage/2026-09-26-thenewstack-weekly-539-junior-developer-problem.md)
 - 2026-09-25 [#253: Why Ransomware Gangs Are Targeting TeamCity](security/2026-09-25-secpro-253-ransomware-targeting-teamcity.md)
+
+## vulnerability-research
+
+- 2026-01-19 [[PTLAB] When Code Is Cheap, What Happens to AppSec?](security/2026-01-19-pentesterlab-when-code-is-cheap-appsec.md)
 
 ## wal
 
@@ -12597,6 +13186,7 @@
 
 - 2026-04-16 [Node Weekly #620: Node moves toward Temporal by default](nodejs/2026-04-16-node-weekly-620-node-temporal-by-default.md)
 - 2026-03-19 [Node Weekly #616: Petition calls for ban on AI-generated code in Node.js core](nodejs/2026-03-19-node-weekly-616-petition-ban-ai-code.md)
+- 2026-01-30 [Week in Review: Open Source AI Takes on Weather](devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md)
 - 2026-01-09 [Week in Review: New Year, New Editor, New Stack](devops-observability/2026-01-09-thenewstack-weekly-502-new-year-new-editor.md)
 - 2024-11-05 [Node Weekly #554: Running WebAssembly apps inside Node.js](nodejs/2024-11-05-node-weekly-554-webassembly-apps-inside-node.md)
 - 2024-03-05 [Node Weekly #523: A new (small) Express.js release appears](nodejs/2024-03-05-node-weekly-523-new-small-express-release.md)
@@ -12627,6 +13217,7 @@
 
 ## webgpu
 
+- 2026-01-26 [Join the GitHub Copilot CLI Challenge! | DEV Digest](engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md)
 - 2023-05-09 [ES.next News: WebGPU in Chrome 113; ESLint v8.40.0; Node v20.1.0; npm package signatures; Nx 16](nodejs/2023-05-09-esnext-news-webgpu-node-20-1-npm-signatures.md)
 - 2022-03-15 [ES.next News: Type annotations; WebGPU; npm package `-`; console-based debugging; name clashes with proposed features](nodejs/2022-03-15-esnext-news-type-annotations-webgpu-npm.md)
 - 2020-05-14 [ES.next News: Node.js 14; compiling JS to native; WebGPU; Async Local Storage in Node.js; syntactic quirks; Deno 1.0; Deno handbook; Deno newsletter](nodejs/2020-05-14-esnext-news-node-14-deno-1-0.md)
@@ -12690,6 +13281,7 @@
 - 2026-10-07 [Day 76: The Thundering Herd - What Happens When 100,000 Clients Reconnect at Once](system-design/2026-10-07-javatsc-day-76-thundering-herd-reconnect.md)
 - 2026-09-24 [Real-Time Communication Patterns for System Design Interviews](backend-apis/2026-09-24-algomaster-real-time-communication-patterns.md)
 - 2026-06-25 [Node Weekly #630: Node.js 26.4 lands package maps](nodejs/2026-06-25-node-weekly-630-node-26-4-package-maps.md)
+- 2026-01-21 [Is an AI model actually software? Top 7 posts from last week, community wins, and more!](backend-apis/2026-01-21-devto-dev-top-7-ai-model-software.md)
 - 2026-01-15 [Websockets with Socket.IO | DEV Digest](nodejs/2026-01-15-devto-dev-digest-websockets-socketio.md)
 - 2023-11-28 [Node Weekly #512: Issue 2 to the power of 9](nodejs/2023-11-28-node-weekly-512-issue-2-power-9.md)
 - 2021-07-29 [Node Weekly #399: Using Google Drive as a CMS?](nodejs/2021-07-29-node-weekly-399-google-drive-as-cms.md)
@@ -12698,6 +13290,7 @@
 ## weekly-digest
 
 - 2026-10-10 [One-model loyalty is now dead.](ai-engineering/2026-10-10-thenewstack-weekly-541-one-model-loyalty-dead.md)
+- 2026-01-23 [Week in Review: AI Slop in Bug Bounties](security/2026-01-23-thenewstack-weekly-504-ai-slop-bug-bounties.md)
 - 2026-01-16 [Week in Review: BASH, Sigment, and 2026 AI Trends](devops-observability/2026-01-16-thenewstack-weekly-503-bash-sigment-ai-trends.md)
 - 2026-01-07 [JavaScript Weekly #767: A new JavaScript engine from Fabrice Bellard](nodejs/2026-01-07-javascript-weekly-767-microquickjs-bellard.md)
 - 2026-01-07 [Bytes #452: The fate of React](nodejs/2026-01-07-bytes-452-fate-of-react.md)
@@ -12733,6 +13326,10 @@
 
 - 2026-10-11 [The 4-Step Agentic Engineering Workflow I Use to Ship Real Apps | Micky Shimeles](llm-usage/2026-10-11-peteryang-4-step-agentic-engineering-workflow.md)
 
+## workflow-automation
+
+- 2026-01-22 [building automations 101](ai-engineering/2026-01-22-stayingahead-building-automations-101.md)
+
 ## workflow-orchestration
 
 - 2026-09-30 [After the State Machine: Why Orchestrators Are Becoming Compilers](architecture/2026-09-30-thebackenddevelopers-orchestrators-becoming-compilers.md)
@@ -12746,6 +13343,7 @@
 - 2026-11-25 [Durable execution for AI agents](ai-engineering/2026-11-25-refactoring-durable-execution-for-ai-agents.md)
 - 2026-10-27 [Issue #146 - Build Your First AI Workflow with Claude Code](llm-usage/2026-10-27-mlpills-first-ai-workflow-claude-code.md)
 - 2026-09-25 [AI Agent Engineering Interview #26 - The Benchmark Autonomy Trap](ai-engineering/2026-09-25-aiinterviewprep-benchmark-autonomy-trap.md)
+- 2026-01-28 [CSS optical illusions, community wins, hackathons, and more! | DEV Digest](llm-usage/2026-01-28-devto-dev-digest-css-illusions-66-percent-problem.md)
 - 2026-01-13 [8 months of Claude Code Lessons in 80 minutes, with Carl Vellotti](llm-usage/2026-01-13-aakashgupta-claude-code-lessons-carl-vellotti.md)
 
 ## workspaces
@@ -12756,6 +13354,8 @@
 
 - 2026-12-04 [What Is a World Model, and Why Is Everyone Suddenly Building One?](ml-fundamentals/2026-12-04-llmsresearch-what-is-a-world-model.md)
 - 2026-09-09 [The Sequence Learning Loop - Issue 929: Learn About Meta Muse Spark, World Labs' Atlas and Gemini 3.8 Flash](ai-engineering/2026-09-09-thesequence-learning-loop-929-muse-spark-atlas-gemini.md)
+- 2026-02-01 [The Sequence Radar #799: The Week AI Leveled Up: From Chatbots to World Builders](ai-engineering/2026-02-01-thesequence-radar-799-chatbots-to-world-builders.md)
+- 2026-01-20 [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md)
 - 2026-01-04 [The Sequence Radar #783: Softbank, DeepSeek, MiniMax and The Sequence 2026](ai-engineering/2026-01-04-thesequence-radar-783-softbank-deepseek-minimax.md)
 
 ## write-amplification
@@ -12771,6 +13371,10 @@
 ## write-through
 
 - 2026-01-14 [10 Cache Concepts for Software Engineers](system-design/2026-01-14-systemdesignone-10-cache-concepts.md)
+
+## writing
+
+- 2026-01-19 [This week on How I AI: Claude Code for product managers](llm-usage/2026-01-19-lenny-how-i-ai-claude-code-product-managers.md)
 
 ## yarn
 
@@ -12816,6 +13420,7 @@
 - 2026-11-20 [Leader Election Explained: Leases, Fencing Tokens and Split Brain](system-design/2026-11-20-thecodinggopher-leader-election-leases-fencing-tokens.md)
 - 2026-10-01 [How ZooKeeper Helps Solve Distributed ID Generation in Microservices](system-design/2026-10-01-pragmaticengineers-zookeeper-distributed-id-generation.md)
 - 2026-09-30 [Distributed Locking (ZooKeeper/etcd)](system-design/2026-09-30-systemdesignprimer-distributed-locking-zookeeper-etcd.md)
+- 2026-01-20 [How Pinterest Built An Async Compute Platform for Billions of Task Executions](system-design/2026-01-20-bytebytego-pinterest-pacer-async-compute.md)
 
 ## zx
 

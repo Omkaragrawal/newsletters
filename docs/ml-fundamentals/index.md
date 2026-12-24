@@ -1,6 +1,6 @@
 # ML fundamentals
 
-90 notes, newest first.
+95 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,11 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-01-30 | [Phases of ML Modeling](../ml-fundamentals/2026-01-30-avichawla-phases-of-ml-modeling.md) | Daily Dose of Data Science | `baselines` `mlops` `model-selection` `classical-ml` |
+| 2026-01-27 | [Introduction to Quantile regression](../ml-fundamentals/2026-01-27-avichawla-quantile-regression-pinball-loss.md) | Daily Dose of Data Science | `ml-basics` `statistics` `classical-ml` `regression` `loss-functions` |
+| 2026-01-20 | [The Sequence Knowledge #792: EVERYTHING you Need to Know About Synthetic Data Generation](../ml-fundamentals/2026-01-20-thesequence-knowledge-792-synthetic-data-recap.md) | TheSequence | `synthetic-data` `llm-training` `data-generation` `reinforcement-learning` `world-models` |
+| 2026-01-20 | [Build Portable ML Models with ONNX](../ml-fundamentals/2026-01-20-avichawla-portable-ml-models-onnx.md) | Daily Dose of Data Science | `onnx` `model-deployment` `mlops` `inference` `ollama` |
+| 2026-01-19 | [Why AI Needs GPUs and TPUs: The Hardware Behind LLMs](../ml-fundamentals/2026-01-19-bytebytego-why-ai-needs-gpus-tpus.md) | ByteByteGo | `gpu` `ai-hardware` `memory-bandwidth` `inference` `llm` |
 | 2026-01-17 | [Recursive Language Models](../ml-fundamentals/2026-01-17-avichawla-recursive-language-models.md) | Daily Dose of Data Science | `long-context` `context-engineering` `research-papers` `mcp` `subagents` |
 | 2026-01-17 | [AI is Hitting a Measurement Wall](../ml-fundamentals/2026-01-17-aimadesimple-ai-hitting-measurement-wall.md) | Artificial Intelligence Made Simple | `evaluation` `benchmarks` `quantization` `hardware` `research-papers` `agent-memory` |
 | 2026-01-16 | [Feature Discretization in Machine Learning](../ml-fundamentals/2026-01-16-avichawla-feature-discretization-machine-learning.md) | Daily Dose of Data Science | `classical-ml` `overfitting` `data-modeling` |

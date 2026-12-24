@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-43 notes, newest first.
+44 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -42,6 +42,7 @@
 | 2026-09-24 | [Spotify Doubled Its Engineering Output. The Bottleneck Just Moved.](../devops-observability/2026-09-24-bytesizeddesign-spotify-doubled-output-bottleneck-moved.md) | Byte-Sized Design | `ai-coding` `delivery-pipeline` `incidents` `capacity-planning` `queues` |
 | 2026-09-23 | [Week 9: Observability & Monitoring (Days 41–45)](../devops-observability/2026-09-23-javatsc-week-9-observable-task-scheduler.md) | Hands-on System Design with Java Spring Boot | `observability` `metrics-cardinality` `prometheus` `structured-logging` `job-scheduling` |
 | 2026-09-23 | [20 Essential Git Commands for Software Engineers: From Rookie to Pro](../devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md) | Pragmatic Engineers | `git` `version-control` `developer-tools` |
+| 2026-01-30 | [Week in Review: Open Source AI Takes on Weather](../devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md) | The New Stack | `open-models` `mcp` `prompt-injection` `webassembly` `rust` `ai-coding-agents` |
 | 2026-01-16 | [Week in Review: BASH, Sigment, and 2026 AI Trends](../devops-observability/2026-01-16-thenewstack-weekly-503-bash-sigment-ai-trends.md) | The New Stack | `ai-agents` `kubernetes` `api-design` `code-review` `weekly-digest` |
 | 2026-01-15 | [How Git Works Internally](../devops-observability/2026-01-15-algomaster-how-git-works-internally.md) | AlgoMaster (Ashish Pratap Singh) | `git` `version-control` `data-structures` `compression` |
 | 2026-01-13 | [The software practices teams didn't abandon in 2025 (and why they still matter)](../devops-observability/2026-01-13-github-branching-out-practices-teams-kept-2025.md) | GitHub (Branching Out, LinkedIn) | `mcp` `github-copilot` `open-source` `documentation` `developer-workflow` |

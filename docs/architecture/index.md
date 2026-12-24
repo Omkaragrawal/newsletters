@@ -1,6 +1,6 @@
 # Software architecture
 
-51 notes, newest first.
+52 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,6 +52,7 @@
 | 2026-09-16 | [20 Design Patterns Every Software Engineer Should Learn, in the Right Order](../architecture/2026-09-16-designgurus-20-design-patterns-right-order.md) | System Design Nuggets | `design-patterns` `object-oriented-design` `overengineering` `career-growth` |
 | 2026-09-14 | [Casey Muratori: Surprises In Computer History And Where Bad Code Comes From](../architecture/2026-09-14-ryanlpeterman-casey-muratori-where-bad-code-comes-from.md) | The Peterman Pod | `code-quality` `performance` `conways-law` `design-docs` `software-history` |
 | 2026-09-02 | [Reject Change, Sometimes](../architecture/2026-09-02-tidyfirst-reject-change-sometimes.md) | Software Design: Tidy First? | `decision-making` `trade-offs` `javascript` `engineering-leadership` |
+| 2026-01-28 | [How to Write High-Performance Code](../architecture/2026-01-28-bytebytego-how-to-write-high-performance-code.md) | ByteByteGo | `performance` `profiling` `cpu-cache` `memory-allocation` `data-structures` |
 | 2026-01-18 | [A Social Filesystem](../architecture/2026-01-18-overreacted-a-social-filesystem.md) | Overreacted (Dan Abramov) | `protocol-design` `data-modeling` `schema-evolution` `at-protocol` `event-driven` |
 | 2026-01-13 | [Design Systems for Software Engineers](../architecture/2026-01-13-pragmaticengineer-design-systems-for-software-engineers.md) | The Pragmatic Engineer | `design-systems` `frontend` `react` `component-libraries` `engineering-teams` |
 | 2026-01-04 | [The Importance of Unit Testing](../architecture/2026-01-04-thesweekly-importance-of-unit-testing.md) | The Software Engineer Weekly | `testing` `tdd` `refactoring` `code-quality` |

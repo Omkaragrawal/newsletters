@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-146 notes, newest first.
+161 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,6 +132,21 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-02-01 | [Why Open Source AI is Suddenly Raising Hundreds of Millions of Dollars](../engineering-career/2026-02-01-aimadesimple-open-source-ai-raising-millions.md) | Artificial Intelligence Made Simple | `open-source` `sglang` `kv-cache` `ai-industry` `strategy` |
+| 2026-01-31 | [The AI Product Success Metrics Interview: Your Complete Guide](../engineering-career/2026-01-31-aakashgupta-ai-product-success-metrics-interview.md) | Product Growth (Aakash Gupta) | `ai-pm` `interview-prep` `metrics` `ai-evals` `product-management` |
+| 2026-01-31 | [I Quit Google to Build a $10k MRR SaaS](../engineering-career/2026-01-31-thesweekly-quit-google-build-10k-mrr-saas.md) | The Software Engineer Weekly | `saas` `typescript` `postgres` `stripe` `career` |
+| 2026-01-29 | [Marc Andreessen: The real AI boom hasn't even started yet](../engineering-career/2026-01-29-lenny-marc-andreessen-real-ai-boom.md) | Lenny's Newsletter | `podcast` `career-growth` `ai-impact` `product-management` |
+| 2026-01-29 | [How to Build a Successful Engineer <> Manager Relationship](../engineering-career/2026-01-29-gregorojstersek-successful-engineer-manager-relationship.md) | Engineering Leadership (Gregor Ojstersek) | `managing-up` `career-growth` `communication` `engineering-management` |
+| 2026-01-28 | [The Intensity Dial: Knowing When to Escalate and When to Back Off](../engineering-career/2026-01-28-caringtechie-intensity-dial-escalate-back-off.md) | The Caring Techie (Irina Stanescu) | `communication` `feedback` `influence` `soft-skills` `technical-leadership` |
+| 2026-01-26 | [Specialists, AI docs, and neuroleadership](../engineering-career/2026-01-26-refactoring-specialists-ai-docs-neuroleadership.md) | Refactoring | `team-structure` `platform-engineering` `documentation` `adr` `engineering-management` `leadership` |
+| 2026-01-26 | [Join the GitHub Copilot CLI Challenge! | DEV Digest](../engineering-career/2026-01-26-devto-dev-digest-copilot-cli-chrome-tabs-git.md) | DEV Community Digest | `dev-digest` `community-digest` `git` `webgpu` `learning` `github-copilot` |
+| 2026-01-25 | [How to Nail Big Tech Behavioral Interviews as a Senior Software Engineer](../engineering-career/2026-01-25-gregorojstersek-big-tech-behavioral-interviews-senior.md) | Engineering Leadership (Gregor Ojstersek) | `behavioral-interviews` `interview-prep` `star-method` `staff-engineer` `soft-skills` `career-growth` |
+| 2026-01-25 | [3 Reasons to Ship Smaller Code Changes](../engineering-career/2026-01-25-thesweekly-ship-smaller-code-changes.md) | The Software Engineer Weekly | `code-review` `pull-requests` `deployment` `developer-productivity` |
+| 2026-01-22 | [Companies Should Hire Junior Engineers](../engineering-career/2026-01-22-gregorojstersek-companies-should-hire-junior-engineers.md) | Engineering Leadership | `hiring` `junior-engineers` `ai-impact` `career` |
+| 2026-01-20 | [Meme Monday | DEV Digest](../engineering-career/2026-01-20-devto-dev-digest-meme-monday-chatgpt-paid-for.md) | DEV Community | `digest` `ai-coding` `burnout` `cost-optimization` `git` |
+| 2026-01-20 | [DSA was HARD until I Learned these 20 Patterns](../engineering-career/2026-01-20-algomaster-20-dsa-patterns.md) | AlgoMaster | `dsa` `coding-interviews` `algorithms` `data-structures` `dynamic-programming` |
+| 2026-01-19 | [How Coinbase Scaled Their Hiring to 150 Engineers Per Month](../engineering-career/2026-01-19-gregorojstersek-coinbase-scaled-hiring-150-engineers.md) | Engineering Leadership | `hiring` `interviewing` `onboarding` `scaling-teams` `engineering-management` |
+| 2026-01-19 | [Context, capabilities, and tech hubs](../engineering-career/2026-01-19-refactoring-context-capabilities-tech-hubs.md) | Refactoring | `context-engineering` `devops` `continuous-delivery` `engineering-culture` `career` |
 | 2026-01-16 | [Bridges](../engineering-career/2026-01-16-tidyfirst-bridges-connection-collaboration.md) | Software Design: Tidy First? | `collaboration` `communication` `soft-skills` `design-review` |
 | 2026-01-15 | [Why AI Agents are Quietly Turning Senior Developers into Managers](../engineering-career/2026-01-15-newline-ai-agents-seniors-into-managers.md) | newline | `ai-assisted-engineering` `coding-agents` `evals` `junior-engineers` `hiring` |
 | 2026-01-15 | [Avoid the New Leader Syndrome as an Engineer](../engineering-career/2026-01-15-gregorojstersek-avoid-new-leader-syndrome.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `team-lead` `tech-lead` `delegation` `burnout` |

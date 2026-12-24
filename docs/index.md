@@ -14,10 +14,10 @@ hide:
 Short notes from every useful tech newsletter issue, filed by topic: Node.js and backend, Kafka, databases, system design, Kubernetes, cloud, and using LLMs well. Each note has a summary, the key takeaways, every linked article and the packages it mentions.
 
 <div class="nb-stats">
-<span class="nb-stat"><strong>1699</strong>notes</span>
+<span class="nb-stat"><strong>1792</strong>notes</span>
 <span class="nb-stat"><strong>15</strong>topics</span>
-<span class="nb-stat"><strong>101</strong>newsletters</span>
-<span class="nb-stat"><strong>3319</strong>packages and tools</span>
+<span class="nb-stat"><strong>108</strong>newsletters</span>
+<span class="nb-stat"><strong>3416</strong>packages and tools</span>
 <span class="nb-stat"><strong>2019-11-05</strong>first note</span>
 </div>
 
@@ -130,7 +130,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Releases, event loop and memory, npm supply chain, runtime tooling.
 
-    482 notes · latest 2026-12-22 · [concept page](concepts/nodejs.md)
+    486 notes · latest 2026-12-22 · [concept page](concepts/nodejs.md)
     {: .nb-meta }
 
 -   :material-api:{ .lg } **[Backend & APIs](backend-apis/index.md)**
@@ -139,7 +139,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     HTTP, gRPC, idempotency, resilience, webhooks and serialization.
 
-    71 notes · latest 2026-12-21 · [concept page](concepts/backend-apis.md)
+    77 notes · latest 2026-12-21 · [concept page](concepts/backend-apis.md)
     {: .nb-meta }
 
 -   :simple-apachekafka:{ .lg } **[Kafka & messaging](kafka-messaging/index.md)**
@@ -148,7 +148,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Log model, delivery guarantees, outbox, consumers and schemas.
 
-    48 notes · latest 2026-12-22 · [concept page](concepts/kafka-messaging.md)
+    49 notes · latest 2026-12-22 · [concept page](concepts/kafka-messaging.md)
     {: .nb-meta }
 
 -   :material-database-outline:{ .lg } **[Databases](databases/index.md)**
@@ -166,7 +166,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Estimates, caching, partitioning, consistency and case studies.
 
-    142 notes · latest 2026-12-22 · [concept page](concepts/system-design.md)
+    149 notes · latest 2026-12-22 · [concept page](concepts/system-design.md)
     {: .nb-meta }
 
 -   :material-vector-square:{ .lg } **[Architecture](architecture/index.md)**
@@ -175,7 +175,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Modular monoliths, boundaries, DDD, microservice costs and migrations.
 
-    51 notes · latest 2026-12-22 · [concept page](concepts/architecture.md)
+    52 notes · latest 2026-12-22 · [concept page](concepts/architecture.md)
     {: .nb-meta }
 
 -   :simple-kubernetes:{ .lg } **[Kubernetes](kubernetes/index.md)**
@@ -202,7 +202,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Compute choices, networking, cost and managed data services.
 
-    24 notes · latest 2026-12-21 · [concept page](concepts/cloud-aws.md)
+    25 notes · latest 2026-12-21 · [concept page](concepts/cloud-aws.md)
     {: .nb-meta }
 
 -   :material-pipe:{ .lg } **[DevOps & observability](devops-observability/index.md)**
@@ -211,7 +211,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Pipelines, deploys, infra as code, signals and incidents.
 
-    43 notes · latest 2026-12-21 · [concept page](concepts/devops-observability.md)
+    44 notes · latest 2026-12-21 · [concept page](concepts/devops-observability.md)
     {: .nb-meta }
 
 -   :material-shield-lock-outline:{ .lg } **[Security](security/index.md)**
@@ -220,7 +220,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Auth, tenant isolation, vulnerability classes, supply chain.
 
-    57 notes · latest 2026-12-22 · [concept page](concepts/security.md)
+    63 notes · latest 2026-12-22 · [concept page](concepts/security.md)
     {: .nb-meta }
 
 -   :material-chat-processing-outline:{ .lg } **[Using LLMs better](llm-usage/index.md)**
@@ -229,7 +229,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Prompting, context, coding agents and day-to-day workflows.
 
-    134 notes · latest 2026-12-22 · [concept page](concepts/llm-usage.md)
+    158 notes · latest 2026-12-22 · [concept page](concepts/llm-usage.md)
     {: .nb-meta }
 
 -   :material-robot-outline:{ .lg } **[AI engineering](ai-engineering/index.md)**
@@ -238,7 +238,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     RAG, agents, vector search, inference serving and evals.
 
-    346 notes · latest 2026-12-22 · [concept page](concepts/ai-engineering.md)
+    368 notes · latest 2026-12-22 · [concept page](concepts/ai-engineering.md)
     {: .nb-meta }
 
 -   :material-brain:{ .lg } **[ML fundamentals](ml-fundamentals/index.md)**
@@ -247,7 +247,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Models, training and research papers explained.
 
-    90 notes · latest 2026-12-22 · [concept page](concepts/ml-fundamentals.md)
+    95 notes · latest 2026-12-22 · [concept page](concepts/ml-fundamentals.md)
     {: .nb-meta }
 
 -   :material-account-group-outline:{ .lg } **[Career & leadership](engineering-career/index.md)**
@@ -256,7 +256,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Tech lead skills, management, interviews and career growth.
 
-    146 notes · latest 2026-12-22 · [concept page](concepts/engineering-career.md)
+    161 notes · latest 2026-12-22 · [concept page](concepts/engineering-career.md)
     {: .nb-meta }
 
 </div>
@@ -301,7 +301,7 @@ The newest 12 notes. See [all notes by date](by-date.md) or [browse by tag](tags
 
 -   :material-package-variant-closed:{ .lg } **[Packages & tools](packages/index.md)**
 
-    Every library and tool the notes mention (3319), grouped by area.
+    Every library and tool the notes mention (3416), grouped by area.
 
 -   :material-lightbulb-on-outline:{ .lg } **[Concept pages](concepts/index.md)**
 

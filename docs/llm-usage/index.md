@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-134 notes, newest first.
+158 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,6 +128,30 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-02-01 | [How OpenClaw's Creator Uses AI to Run His Life (Full Demo) | Peter Steinberger](../llm-usage/2026-02-01-peteryang-openclaw-creator-uses-ai-peter-steinberger.md) | Peter Yang (Behind the Craft) | `personal-agents` `coding-agents` `codex` `mcp` `cli` |
+| 2026-01-30 | [ux designer vs agent](../llm-usage/2026-01-30-stayingahead-ux-designer-vs-agent-variant.md) | Staying Ahead (Vaibhav Sisinty) | `generative-ui` `product-design` `browser-automation` `ai-news` |
+| 2026-01-30 | [AI Agent Browsers: Should you use one? | ChatGPT Atlas vs Perplexity Comet vs Arc Dia](../llm-usage/2026-01-30-aakashgupta-ai-agent-browsers-atlas-comet-dia.md) | Product Growth (Aakash Gupta) | `browser-ai` `browser-automation` `product-management` `data-privacy` `agent-security` |
+| 2026-01-29 | [We're Creating a Knowledge Collapse and No One's Talking About It | DEV Digest](../llm-usage/2026-01-29-devto-dev-digest-knowledge-collapse-vibe-coders.md) | DEV Community Digest | `dev-digest` `ai-impact` `vibe-coding` `career` `css` |
+| 2026-01-28 | [The creator of Clawd: "I ship code I don't read"](../llm-usage/2026-01-28-pragmaticengineer-creator-of-clawd-ship-code-dont-read.md) | The Pragmatic Engineer | `coding-agents` `ai-coding-agents` `developer-workflow` `personal-agents` `codex` `claude-code` |
+| 2026-01-28 | [How I AI: I gave Clawdbot (aka Moltbot) full access to my computer](../llm-usage/2026-01-28-lenny-how-i-ai-24-hours-clawdbot.md) | Lenny's Newsletter (How I AI) | `personal-agents` `agent-security` `prompt-injection` `agent-permissions` `ai-workflows` |
+| 2026-01-28 | [Full Tutorial: Set Up Your 24/7 AI Employee in 20 Minutes](../llm-usage/2026-01-28-peteryang-set-up-24-7-ai-employee-molt.md) | Peter Yang (Behind the Craft) | `personal-agents` `agent-security` `prompt-injection` `agent-permissions` `ai-workflows` |
+| 2026-01-28 | [CSS optical illusions, community wins, hackathons, and more! | DEV Digest](../llm-usage/2026-01-28-devto-dev-digest-css-illusions-66-percent-problem.md) | DEV Community | `ai-code-review` `ai-agents` `workflows` `digest` `frontend` |
+| 2026-01-27 | [jailbreaking claude](../llm-usage/2026-01-27-stayingahead-claude-constitution-refusals.md) | Staying Ahead | `prompting` `claude-api` `ai-safety` `ai-news` |
+| 2026-01-27 | [Inside one startup's crazy fast AI-first makeover](../llm-usage/2026-01-27-pragmaticengineer-craft-ai-first-makeover.md) | The Pragmatic Engineer | `ai-adoption` `claude-code` `ai-agents` `agent-skills` `case-study` `agent-permissions` |
+| 2026-01-27 | [How to Use NotebookLM with Claude Code](../llm-usage/2026-01-27-aisupremacy-notebooklm-with-claude-code.md) | AI Supremacy | `claude-code` `context-engineering` `documentation` `ai-coding` `notebooklm` |
+| 2026-01-26 | [setup your 24/7 ai assistant](../llm-usage/2026-01-26-stayingahead-setup-24-7-ai-assistant-clawdbot.md) | Staying Ahead (Vaibhav Sisinty) | `personal-agents` `agent-security` `sandboxing` `token-costs` `telegram` |
+| 2026-01-26 | [This week on How I AI: Advanced Claude Code and Cursor techniques for power users](../llm-usage/2026-01-26-lenny-how-i-ai-advanced-claude-code-cursor.md) | Lenny's Newsletter (How I AI) | `claude-code` `context-engineering` `hooks` `prototyping` `coding-agents` |
+| 2026-01-25 | [Master Google AI Studio for Prototyping in 40 Minutes | Logan Kilpatrick](../llm-usage/2026-01-25-peteryang-google-ai-studio-prototyping.md) | Peter Yang (Behind the Craft) | `prototyping` `vibe-coding` `gemini` `product-management` `frontend` |
+| 2026-01-24 | [Ralph Wiggum for Claude Code is Insane: AI Update #11](../llm-usage/2026-01-24-aakashgupta-ralph-wiggum-claude-code-ai-update-11.md) | Product Growth (Aakash Gupta) | `claude-code` `coding-agents` `agent-loop` `context-engineering` `ai-news` |
+| 2026-01-23 | [learn your way](../llm-usage/2026-01-23-stayingahead-learn-your-way-google.md) | Staying Ahead | `learning` `ai-product` `ai-news` `multimodal` |
+| 2026-01-21 | [Build a Retro Game with Claude Code in 20 Minutes](../llm-usage/2026-01-21-peteryang-build-retro-game-claude-code.md) | Peter Yang (Behind the Craft) | `claude-code` `vibe-coding` `spec-driven-development` `ai-assisted-coding` |
+| 2026-01-20 | [claude skills 101](../llm-usage/2026-01-20-stayingahead-claude-skills-101.md) | Staying Ahead | `agent-skills` `claude-code` `prompting` `ai-workflows` |
+| 2026-01-20 | [Taming the Genie: "Like Kent Beck"](../llm-usage/2026-01-20-tidyfirst-taming-genie-like-kent-beck.md) | Software Design: Tidy First? | `ai-coding` `prompting` `design-patterns` `tdd` `bitter-lesson` |
+| 2026-01-19 | [ai dependency test](../llm-usage/2026-01-19-stayingahead-ai-dependency-test.md) | Staying Ahead | `ai-impact` `deskilling` `prompting` `ai-productivity` `career-growth` |
+| 2026-01-19 | [This week on How I AI: Claude Code for product managers](../llm-usage/2026-01-19-lenny-how-i-ai-claude-code-product-managers.md) | Lenny's Newsletter (How I AI) | `claude-code` `context-engineering` `claude-md` `ai-workflow` `writing` |
+| 2026-01-18 | [Turn Claude Code into Your AI Analyst in 50 Min | Sumeet Marwaha](../llm-usage/2026-01-18-peteryang-claude-code-ai-data-analyst.md) | Peter Yang (Behind the Craft) | `claude-code` `data-analysis` `context-window` `mcp` `agent-skills` |
+| 2026-01-18 | [The non-technical PM's guide to building with Cursor | Zevi Arnovitz (Meta)](../llm-usage/2026-01-18-lenny-non-technical-pm-guide-cursor.md) | Lenny's Newsletter | `cursor` `ai-workflow` `ai-coding` `multi-model` `code-review` `product-management` |
+| 2026-01-18 | [Don't Outsource Knowledge](../llm-usage/2026-01-18-sweekly-dont-outsource-knowledge.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `ai-assisted-coding` `learning` `career-growth` `developer-productivity` |
 | 2026-01-16 | [meta manus details](../llm-usage/2026-01-16-stayingahead-meta-manus-details.md) | Staying Ahead (Vaibhav Sisinty) | `ai-agents` `computer-use` `ai-news` `ai-workflow` |
 | 2026-01-16 | [Your Guide to Claude Cowork: AI Update #10](../llm-usage/2026-01-16-aakashgupta-guide-claude-cowork-ai-update-10.md) | Product Growth (Aakash Gupta) | `claude-code` `ai-agents` `computer-use` `ai-news` `ai-workflow` |
 | 2026-01-14 | [Claude Skills, Clearly Explained in 15 Minutes](../llm-usage/2026-01-14-peteryang-claude-skills-clearly-explained.md) | Peter Yang (Behind the Craft) | `agent-skills` `claude-code` `prompting` `technical-writing` |

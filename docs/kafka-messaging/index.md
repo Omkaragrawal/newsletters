@@ -1,6 +1,6 @@
 # Kafka & messaging
 
-48 notes, newest first.
+49 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,3 +52,4 @@
 | 2026-09-25 | [Lesson 63: Local vs. Remote Queries — The In-Process Fast Path](../kafka-messaging/2026-09-25-handsonkafka-lesson-63-local-vs-remote-queries.md) | Hands On Kafka | `kafka-streams` `interactive-queries` `latency` `connection-pooling` |
 | 2026-09-22 | [Day 77: Adaptive Resource Allocation for Log Processing Pipelines](../kafka-messaging/2026-09-22-sdcourse-day-77-adaptive-resource-allocation-log-pipelines.md) | sdcourse (System Design Course with Java) | `kafka` `autoscaling` `consumer-lag` `backpressure` `control-loops` |
 | 2026-09-21 | [Message Queue vs. Event Bus vs. Broker: A System Design Interview Guide](../kafka-messaging/2026-09-21-designgurus-message-queue-vs-event-bus-vs-broker.md) | System Design Nuggets | `message-queues` `pub-sub` `dead-letter-queue` `delivery-semantics` `system-design-interview` |
+| 2026-01-31 | [What a Supermarket Checkout Line Can Teach You About Message Queues](../kafka-messaging/2026-01-31-systemdesignone-message-queues-supermarket-checkout.md) | System Design One | `message-queues` `queues` `throughput` `latency` `horizontal-scaling` |
