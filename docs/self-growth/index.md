@@ -1,9 +1,11 @@
 # Self-growth, philosophy & ideas
 
-8 notes, newest first.
+10 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-06-02 | [Japanese Grammar and Classical Physics](../self-growth/2026-06-02-overreacted-japanese-grammar-classical-physics.md) | Overreacted (Dan Abramov) | `mental-models` `learning` `physics` |
+| 2026-05-28 | [Open Tab: Kevin Kelly](../self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md) | On Substack (Open Tab) | `big-ideas` `optimism` `creator-economy` `technology-culture` |
 | 2026-04-26 | [therapy did not fix this. neither will the next book.](../self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md) | SELFLEDCLUB | `habits` `behavior-change` `deliberate-practice` `stress` |
 | 2026-04-19 | [the person who makes you stupid](../self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md) | SELFLEDCLUB | `stress` `communication` `wellbeing` `habits` |
 | 2026-04-16 | [Parkinson's](../self-growth/2026-04-16-tidyfirst-parkinsons-time-value-of-time.md) | Software Design: Tidy First? | `productivity` `career` |

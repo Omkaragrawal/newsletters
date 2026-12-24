@@ -1,9 +1,19 @@
 # Business, startups & the tech economy
 
-68 notes, newest first.
+78 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-06-04 | [Open Tab: Joanna Coles](../business-strategy/2026-06-04-onsubstack-open-tab-joanna-coles.md) | On Substack (Open Tab) | `media` `career` `creator-business` |
+| 2026-06-02 | [Midwifing the Next Species in a Datacenter](../business-strategy/2026-06-02-aisupremacy-midwifing-next-species-datacenter.md) | AI Supremacy | `data-centers` `ai-capex` `ai-industry` `ai-funding` `energy` |
+| 2026-06-01 | [Token Maxing: The AI Industry is Struggling with Measuring Value](../business-strategy/2026-06-01-aimadesimple-token-maxing-measuring-ai-value.md) | Artificial Intelligence Made Simple | `ai-industry` `benchmarks` `ai-pricing` `ai-spend` `goodharts-law` |
+| 2026-05-31 | [A rational conversation on where AI is actually going | Benedict Evans](../business-strategy/2026-05-31-lenny-benedict-evans-where-ai-is-going.md) | Lenny's Newsletter | `ai-industry` `ai-jobs` `distribution` `podcast` `ai-economics` |
+| 2026-05-29 | [The Founder's Tax](../business-strategy/2026-05-29-foundingjourney-founders-tax.md) | Founding Journey | `startups` `prioritization` `fundraising` `knowledge-sharing` |
+| 2026-05-28 | [What if there's only One Major AI Winner?](../business-strategy/2026-05-28-aisupremacy-only-one-major-ai-winner.md) | AI Supremacy | `ai-industry` `anthropic` `openai` `ipo` `claude-cowork` |
+| 2026-05-26 | [The Race to Recursive Self-improving AI and Exponential Tech](../business-strategy/2026-05-26-aisupremacy-race-recursive-self-improving-ai.md) | AI Supremacy (Michael Spencer) | `recursive-self-improvement` `ai-industry` `agi` `anthropic` |
+| 2026-05-24 | [The Biggest Opportunity in AI Right Now](../business-strategy/2026-05-24-aimadesimple-biggest-opportunity-in-ai.md) | Artificial Intelligence Made Simple | `ai-industry` `startups` `ai-security` `vendor-lock-in` `contrarian-investing` |
+| 2026-05-23 | [The Next Elon?](../business-strategy/2026-05-23-foundingjourney-the-next-elon.md) | Founding Journey | `founders` `startups` `fundraising` `burnout` `gen-z` |
+| 2026-05-21 | [Open Tab: Ashlee Vance](../business-strategy/2026-05-21-onsubstack-open-tab-ashlee-vance.md) | On Substack (Open Tab) | `creator-business` `media` `journalism` |
 | 2026-05-19 | [Tensions mount over AI Consequences on the Future](../business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md) | AI Supremacy | `ai-industry` `ipo` `ai-jobs` `anthropic` `venture-capital` |
 | 2026-05-19 | [Sell Less](../business-strategy/2026-05-19-foundingjourney-sell-less.md) | Founding Journey | `startups` `fundraising` `valuations` `founders` |
 | 2026-05-17 | [⛰️ AI For Normies](../business-strategy/2026-05-17-foundingjourney-ai-for-normies.md) | Founding Journey | `startups` `ai-adoption` `ai-native` `customer-support` `ai-industry` |

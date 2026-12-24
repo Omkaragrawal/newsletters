@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-99 notes, newest first.
+101 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,8 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-06-02 | [20 Networking Concepts Explained in 15 Minutes](../backend-apis/2026-06-02-algomaster-20-networking-concepts-explained.md) | AlgoMaster | `networking` `dns` `tls` `load-balancing` `cdn` `system-design-interview` |
+| 2026-05-21 | [A Guide to Async Patterns in API Design](../backend-apis/2026-05-21-bytebytego-guide-async-patterns-api-design.md) | ByteByteGo | `api-design` `async` `webhooks` `websockets` `server-sent-events` `polling` |
 | 2026-05-20 | [Why Rust is different, with Alice Ryhl](../backend-apis/2026-05-20-pragmaticengineer-why-rust-is-different-alice-ryhl.md) | The Pragmatic Engineer | `rust` `programming-languages` `memory-safety` `linux-kernel` `open-source` `coding-agents` |
 | 2026-05-20 | [Microsoft Build's Session Scheduler is live. Plus, .NET 11 Preview 4](../backend-apis/2026-05-20-microsoft-source-dotnet-11-preview-4-build.md) | Microsoft.Source | `dotnet` `github-copilot` `coding-agents` `mcp` `postgres` `digest` |
 | 2026-05-18 | [4 Tiny Mistakes That Secretly Destroy App Performance | DEV Digest](../backend-apis/2026-05-18-devto-dev-digest-tiny-mistakes-app-performance.md) | DEV Community Digest | `community-digest` `performance` `cors` `ai-agents` `architecture-decisions` |

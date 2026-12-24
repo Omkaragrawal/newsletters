@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-514 notes, newest first.
+532 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,24 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-06-04 | [The Evolution of Retrieval Layer](../ai-engineering/2026-06-04-avichawla-evolution-of-retrieval-layer.md) | Daily Dose of Data Science | `rag` `retrieval` `agentic-rag` `mcp` `hybrid-search` `vector-search` |
+| 2026-06-04 | [Design Knowledge Q&A System](../ai-engineering/2026-06-04-systemdesignone-design-knowledge-qa-system.md) | System Design One | `rag` `chunking` `embeddings` `vector-search` `hybrid-search` |
+| 2026-06-03 | [[Hands-on] Collapse CRM Pipelines into One Table](../ai-engineering/2026-06-03-avichawla-collapse-crm-pipelines-one-table.md) | Daily Dose of Data Science | `agentic-workflows` `data-enrichment` `workflow-automation` `self-hosting` `ocr` |
+| 2026-06-03 | [The Sequence AI of the Week #871: Inside the Loop with Claude Opus 4.8](../ai-engineering/2026-06-03-thesequence-aiotw-871-claude-opus-4-8.md) | TheSequence | `claude` `ai-agents` `model-releases` `agent-reliability` `subagents` |
+| 2026-06-03 | [How OpenAI Built Its Data Agent](../ai-engineering/2026-06-03-bytebytego-how-openai-built-data-agent.md) | ByteByteGo | `ai-agents` `text-to-sql` `context-engineering` `rag` `data-platform` `codex` |
+| 2026-05-31 | [weirdest i/o ever](../ai-engineering/2026-05-31-stayingahead-weirdest-google-io-agents.md) | Staying Ahead | `ai-agents` `gemini` `background-agents` `ai-news` `agent-platform` |
+| 2026-05-31 | [The Sequence Radar #869: Last Week in AI: The Token Becomes the Unit of Account](../ai-engineering/2026-05-31-thesequence-radar-869-token-unit-of-account.md) | TheSequence | `ai-news` `claude` `ai-industry` `research-papers` `inference` |
+| 2026-05-30 | [How DoorDash Built a Testing System to Evaluate LLMs](../ai-engineering/2026-05-30-bytebytego-how-doordash-built-llm-testing-system.md) | ByteByteGo | `llm-evals` `llm-as-judge` `hallucinations` `context-engineering` `customer-support` `case-study` |
+| 2026-05-29 | [Your Personalized Developer News from NVIDIA](../ai-engineering/2026-05-29-nvidia-dev-news-dynamo-snapshot-cuda-tile-agent-skills.md) | NVIDIA Developer News | `gpu` `inference` `cold-start` `kubernetes` `cuda` `agent-skills` |
+| 2026-05-29 | [Why Agent Crashes Are Nothing Like Database Crashes](../ai-engineering/2026-05-29-avichawla-agent-crashes-vs-database-crashes.md) | Daily Dose of Data Science | `agent-reliability` `checkpointing` `crash-recovery` `agent-memory` `google-adk` |
+| 2026-05-28 | [RAG vs. Graph RAG vs. Agentic RAG](../ai-engineering/2026-05-28-avichawla-rag-vs-graph-rag-vs-agentic-rag.md) | Daily Dose of Data Science | `rag` `graph-rag` `agentic-rag` `knowledge-graphs` `retrieval` |
+| 2026-05-26 | [The No. 1 Deep Researcher Beats Claude and ChatGPT Using a Counterintuitive Trick](../ai-engineering/2026-05-26-avichawla-no-1-deep-researcher-counterintuitive-trick.md) | Daily Dose of Data Science | `deep-research` `multi-agent` `ai-agents` `agent-architecture` |
+| 2026-05-24 | [The Sequence Radar #865: Last Week in AI: Karpathy, Google, Colossus, and the Coming IPO Wave](../ai-engineering/2026-05-24-thesequence-radar-865-karpathy-colossus-ipo-wave.md) | TheSequence | `ai-news` `ai-industry` `ai-research` `diffusion-llm` `ai-infrastructure` |
+| 2026-05-23 | [How to Run Evals in Claude Code with Aparna Dhinakaran, Founder and CPO of Arize](../ai-engineering/2026-05-23-aakashgupta-evals-claude-code-aparna-dhinakaran.md) | Product Growth (Aakash Gupta) | `evals` `claude-code` `agent-evals` `observability` `self-improving-agents` `ai-pm` |
+| 2026-05-23 | [EP216: RAGs vs Agents](../ai-engineering/2026-05-23-bytebytego-ep216-rags-vs-agents.md) | ByteByteGo | `rag` `agents` `claude-code` `context-compaction` `reverse-proxy` `api-gateway` |
+| 2026-05-23 | [Agent Memory Is Only as Good as Its Schema](../ai-engineering/2026-05-23-avichawla-agent-memory-schema.md) | Daily Dose of Data Science | `agent-memory` `knowledge-graphs` `pydantic` `multi-hop-reasoning` `temporal-data` |
+| 2026-05-22 | [Join the GitHub Finish-Up-A-Thon Challenge: $3,000 Prize Pool! | DEV Digest](../ai-engineering/2026-05-22-devto-dev-digest-ai-agents-toolkit-kubernetes-alternative.md) | DEV Community Digest | `community-digest` `agent-frameworks` `open-source` `kubernetes` `api-design` `burnout` |
+| 2026-05-21 | [The Sequence Opinion #864: Every AI Agent Needs a Computer](../ai-engineering/2026-05-21-thesequence-opinion-864-every-ai-agent-needs-computer.md) | TheSequence | `sandboxes` `agent-infrastructure` `computer-use` `ai-agents` |
 | 2026-05-21 | [The Anatomy of ~/.hermes Folder](../ai-engineering/2026-05-21-avichawla-anatomy-of-hermes-folder.md) | Daily Dose of Data Science | `agent-memory` `agent-skills` `agent-architecture` `mcp` `knowledge-graph` |
 | 2026-05-20 | [The top Hermes integrations](../ai-engineering/2026-05-20-avichawla-top-hermes-integrations.md) | Daily Dose of Data Science | `ai-agents` `agent-tools` `mcp` `knowledge-graphs` `hermes-agent` |
 | 2026-05-20 | [How Netflix is Using Multimodal AI to Power Video Search](../ai-engineering/2026-05-20-bytebytego-netflix-multimodal-ai-video-search.md) | ByteByteGo | `multimodal` `hybrid-search` `elasticsearch` `cassandra` `data-pipelines` `case-study` |

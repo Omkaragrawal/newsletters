@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-318 notes, newest first.
+336 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,6 +132,24 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-06-04 | [An Amazon Bar Raiser's Guide to Cracking Tech Interviews](../engineering-career/2026-06-04-algomaster-amazon-bar-raiser-tech-interviews.md) | AlgoMaster | `interviews` `interview-prep` `behavioral-interviews` `career-growth` |
+| 2026-06-03 | [Kubernetes and retiring at the top with Kelsey Hightower](../engineering-career/2026-06-03-pragmaticengineer-kelsey-hightower-kubernetes-retiring-top.md) | The Pragmatic Engineer | `career-growth` `kubernetes` `open-source` `compensation` `engineering-leadership` `ai-agents` |
+| 2026-06-02 | [Trust Factory](../engineering-career/2026-06-02-tidyfirst-trust-factory.md) | Software Design: Tidy First? | `extreme-programming` `trust` `ai-assisted-development` `engineering-culture` `team-dynamics` |
+| 2026-06-02 | [I Thought Coding Was The Job | DEV Digest](../engineering-career/2026-06-02-devto-dev-digest-coding-was-the-job.md) | DEV Community | `soft-skills` `ai-generated-code` `debugging` `websockets` `push-notifications` `digest` |
+| 2026-06-01 | [The Product Engineer Company: How Portkey Works and Builds Its Product](../engineering-career/2026-06-01-gregorojstersek-product-engineer-company-portkey.md) | Engineering Leadership | `product-engineering` `engineering-culture` `ai-gateway` `hiring` `case-study` |
+| 2026-06-01 | [AI leverage, bottom line up front, and great talks](../engineering-career/2026-06-01-refactoring-ai-leverage-bottom-line-up-front.md) | Refactoring | `ai-productivity` `communication` `engineering-leadership` `public-speaking` `context-engineering` |
+| 2026-05-29 | [The Future of Engineering — with James Stanier](../engineering-career/2026-05-29-refactoring-future-of-engineering-james-stanier.md) | Refactoring | `podcast` `engineering-management` `senior-engineers` `ai-adoption` `remote-work` |
+| 2026-05-29 | [How to Thrive in the Age of AI](../engineering-career/2026-05-29-aimadesimple-how-to-thrive-age-of-ai.md) | Artificial Intelligence Made Simple | `ai-era` `career-growth` `deep-learning` `defensibility` `ai-jobs` `learning` |
+| 2026-05-28 | [AI-Native Engineering Leadership](../engineering-career/2026-05-28-gregorojstersek-ai-native-engineering-leadership.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `engineering-management` `ai-adoption` `career` |
+| 2026-05-26 | [State of the software engineering job market in 2026](../engineering-career/2026-05-26-pragmaticengineer-state-of-job-market-2026.md) | The Pragmatic Engineer | `job-market` `hiring` `ai-jobs` `big-tech` `layoffs` |
+| 2026-05-26 | [Every Developer Is Lying About Something, And AI Won't Fix It | DEV Digest](../engineering-career/2026-05-26-devto-dev-digest-developer-lying-ai-wont-fix.md) | DEV Community | `dev-community` `burnout` `embeddings` `pgvector` `digest` |
+| 2026-05-26 | [Essential books for product builders—part 1](../engineering-career/2026-05-26-lenny-essential-books-product-builders-part-1.md) | Lenny's Newsletter | `books` `product-management` `leadership` `engineering-management` `strategy` |
+| 2026-05-25 | [3 Top Takeaways From Dropbox's Former Most Senior Engineer | James Cowling](../engineering-career/2026-05-25-ryanlpeterman-takeaways-dropbox-james-cowling.md) | The Developing Dev (Ryan Peterman) | `career-growth` `simplicity` `incentives` `dropbox` `mysql` |
+| 2026-05-24 | [Min-Max Employment](../engineering-career/2026-05-24-kevinnaughton-min-max-employment.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `layoffs` `career-growth` `work-life-balance` `job-security` |
+| 2026-05-24 | [How to Use Critical Chain Methodology in Engineering Teams](../engineering-career/2026-05-24-gregorojstersek-critical-chain-methodology-engineering-teams.md) | Engineering Leadership (Gregor Ojstersek) | `project-management` `estimation` `engineering-management` `delivery` |
+| 2026-05-22 | [You'll lose your job in 2027.](../engineering-career/2026-05-22-lenny-youll-lose-your-job-in-2027.md) | Lenny's Newsletter | `career` `ai-jobs` `ai-native` `career-growth` `prompting` |
+| 2026-05-21 | [The Pulse: Forward deployed engineering heats up again](../engineering-career/2026-05-21-pragmaticengineer-pulse-forward-deployed-engineering.md) | The Pragmatic Engineer | `forward-deployed-engineering` `ai-jobs` `career` `ai-industry` |
+| 2026-05-21 | [Scope Is The Steering Wheel](../engineering-career/2026-05-21-tidyfirst-scope-is-the-steering-wheel.md) | Software Design: Tidy First? | `scope` `estimation` `prioritization` `engineering-management` `incentives` |
 | 2026-05-21 | [How to Build Narrative Around Your Work](../engineering-career/2026-05-21-gregorojstersek-build-narrative-around-your-work.md) | Engineering Leadership (Gregor Ojstersek) | `visibility` `communication` `influence` `career-growth` `engineering-leadership` |
 | 2026-05-20 | [10 Job-Search Rules That Just Broke](../engineering-career/2026-05-20-lenny-10-job-search-rules-that-broke.md) | Lenny's Newsletter (The Skip with Nikhyl Singhal) | `job-search` `career-growth` `interviews` `ai-adoption` `remote-work` |
 | 2026-05-19 | [Claude Code for Non-Technical PMs, with Andre Albuquerque](../engineering-career/2026-05-19-aakashgupta-claude-code-non-technical-pms.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `claude-code` `claude-md` `multi-agent` `ai-prototyping` |

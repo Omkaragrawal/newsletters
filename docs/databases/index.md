@@ -1,6 +1,6 @@
 # Databases
 
-65 notes, newest first.
+66 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -55,6 +55,7 @@
 | 2026-09-18 | [Database Types - A Deep Dive](../databases/2026-09-18-systemdesignone-database-types-deep-dive.md) | System Design One (Neo Kim) | `databases` `nosql` `data-modeling` `key-value-store` `time-series` |
 | 2026-09-17 | [Migrations at Scale: Changing the Application Engine at 30,000 Feet](../databases/2026-09-17-bytebytego-migrations-at-scale.md) | ByteByteGo | `migrations` `zero-downtime` `legacy-migration` `data-migration` |
 | 2026-09-03 | [How Databases Keep Their Sanity with Concurrency Control](../databases/2026-09-03-bytebytego-databases-concurrency-control.md) | ByteByteGo | `concurrency` `mvcc` `isolation-anomalies` `transactions` `payments` |
+| 2026-05-25 | [How CockroachDB Built Vector Indexing at Scale](../databases/2026-05-25-bytebytego-cockroachdb-vector-indexing-at-scale.md) | ByteByteGo | `cockroachdb` `vector-search` `distributed-sql` `quantization` `multi-tenancy` |
 | 2026-05-05 | [Designing Data-Intensive Applications: The Cloud & Doing the Right Thing](../databases/2026-05-05-pragmaticengineer-ddia-cloud-doing-right-thing.md) | The Pragmatic Engineer | `self-hosting` `vendor-lock-in` `object-storage` `sre` `ai-ethics` `privacy` |
 | 2026-05-05 | [Adaptive Radix Tree](../databases/2026-05-05-tidyfirst-adaptive-radix-tree.md) | Software Design: Tidy First? | `data-structures` `database-internals` `indexing` `tries` `golang` |
 | 2026-04-25 | [EP212: Data Warehouse vs Data Lake vs Data Mesh](../databases/2026-04-25-bytebytego-ep212-data-warehouse-lake-mesh.md) | ByteByteGo | `data-engineering` `api-design` `webhooks` `server-sent-events` `slo` |

@@ -1,6 +1,6 @@
 # Cloud & AWS
 
-29 notes, newest first.
+30 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | 2026-09-24 | [The Pulse: a new trend of CPU shortages](../cloud-aws/2026-09-24-pragmaticengineer-pulse-cpu-shortages.md) | The Pragmatic Engineer | `cloud` `capacity-planning` `cpu` `spot-instances` `ai-agents` |
 | 2026-09-22 | [Direct Liquid Cooling (DLC) Constraints](../cloud-aws/2026-09-22-systemdesignprimer-direct-liquid-cooling-constraints.md) | System Design Primer | `data-centers` `hardware` `storage` `capacity-planning` |
 | 2026-09-05 | [The Monthly Build - Google Developer Program - September 2026](../cloud-aws/2026-09-05-googledev-monthly-build-september-2026.md) | Google Developer Program | `google-cloud` `llm-routing` `cost-optimization` `agent-security` `mcp` |
+| 2026-05-25 | [How Virtual Machines Work - A Deep Dive](../cloud-aws/2026-05-25-systemdesignone-how-virtual-machines-work.md) | The System Design Newsletter (Neo Kim) | `virtualization` `hypervisors` `numa` `cloud-infrastructure` |
 | 2026-04-14 | [How the US-Iran War is Breaking AWS, TSMC, and All Our Infra](../cloud-aws/2026-04-14-ipenewsletter-us-iran-war-aws-tsmc-infra.md) | Last Week in Plain English | `data-centers` `geopolitics` `supply-chain` `multi-region` `releases` |
 | 2026-03-17 | [Google Makes Its Biggest Deal Ever, NVIDIA Bets on Neoclouds](../cloud-aws/2026-03-17-ipenewsletter-google-wiz-nvidia-neoclouds.md) | Last Week in Plain English | `cloud` `ai-infrastructure` `temporal` `supply-chain` `ai-news` `build-tools` |
 | 2026-02-17 | [How Cloudflare Eliminates Cold Starts for Serverless Workers](../cloud-aws/2026-02-17-bytebytego-cloudflare-eliminates-cold-starts-workers.md) | ByteByteGo | `cloudflare-workers` `cold-start` `consistent-hashing` `load-shedding` `case-study` `serverless` |

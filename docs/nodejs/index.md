@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-520 notes, newest first.
+527 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -65,7 +65,14 @@
 | 2026-06-18 | [Node Weekly #629: Extending Node instead of replacing it](../nodejs/2026-06-18-node-weekly-629-extending-node-not-replacing.md) | Node Weekly | `node-weekly` `security-releases` `nub` `babel` `supply-chain-security` `linting` |
 | 2026-06-11 | [Node Weekly #628: npm install is (finally) getting safer](../nodejs/2026-06-11-node-weekly-628-npm-install-getting-safer.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `esm` `node-red` `release-schedule` |
 | 2026-06-04 | [Node Weekly #627: Find better alternatives to npm packages](../nodejs/2026-06-04-node-weekly-627-npm-package-alternatives.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `nodejs-releases` `redis` `typescript` |
+| 2026-06-03 | [JavaScript Weekly #788: How to vet an npm package in 2026](../nodejs/2026-06-03-javascript-weekly-788-vet-npm-package-2026.md) | JavaScript Weekly | `npm` `supply-chain-security` `dependency-management` `typescript` `node-releases` `digest` |
+| 2026-06-03 | [API calls as GIFs, silent Next.js bugs, lessons from building a bot, and more!](../nodejs/2026-06-03-devto-dev-newsletter-llm-gifs-nextjs-16-silent-bugs.md) | DEV Community Newsletter | `community-digest` `nextjs` `caching` `rag` `bun` |
+| 2026-05-29 | [Issue #647: Journey through web gaming history, dreamwave galaxy, and Bauhaus Builder](../nodejs/2026-05-29-gamedevjs-weekly-647-web-gaming-history-dreamwave.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` |
+| 2026-05-29 | [Bytes: Deno's biggest minor release ever](../nodejs/2026-05-29-bytes-491-deno-biggest-minor-release.md) | Bytes | `deno` `node-compatibility` `npm` `coding-agents` `git-hooks` |
 | 2026-05-28 | [Node Weekly #626: Deno hits 76% Node.js compatibility](../nodejs/2026-05-28-node-weekly-626-deno-node-compatibility.md) | Node Weekly | `node-weekly` `deno` `streams` `npm` `nodejs-releases` `ai-agents` |
+| 2026-05-26 | [JavaScript Weekly #787: npm and pnpm introduce staged publishing](../nodejs/2026-05-26-javascript-weekly-787-npm-pnpm-staged-publishing.md) | JavaScript Weekly | `npm` `supply-chain-security` `deno` `pnpm` `build-tooling` `javascript` |
+| 2026-05-22 | [Issue #646: Spears N' Coins, GMRT, and Dynamine](../nodejs/2026-05-22-gamedevjs-weekly-646-spears-n-coins-gmrt-dynamine.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgl` `typescript` |
+| 2026-05-22 | [Bytes: AI's Love Language](../nodejs/2026-05-22-bytes-489-ais-love-language.md) | Bytes | `digest` `programming-languages` `coding-agents` `agent-security` `npm` `supply-chain-security` |
 | 2026-05-21 | [Node Weekly #625: Should we rewrite Node.js in Rust?](../nodejs/2026-05-21-node-weekly-625-rewrite-node-in-rust.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `express` `orms` `nodejs-releases` |
 | 2026-05-20 | [JavaScript Weekly #786: Dr. Axel's blog is gone (for now)](../nodejs/2026-05-20-javascript-weekly-786-npm-install-scripts-opt-in.md) | JavaScript Weekly | `javascript` `npm` `supply-chain` `bun` `nodejs-internals` `coding-agents` |
 | 2026-05-16 | [Issue #645: Gamedev.js Jam 2026 winners announced, GemShell, and 8-Bit Tennis](../nodejs/2026-05-16-gamedevjs-weekly-645-jam-winners-gemshell-8-bit-tennis.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgl` |

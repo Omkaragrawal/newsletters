@@ -1,6 +1,6 @@
 # System design
 
-180 notes, newest first.
+184 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,10 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-06-03 | [Design the frontend of the Google drive](../system-design/2026-06-03-learnersbucket-frontend-design-google-drive.md) | Learnersbucket's Newsletter | `frontend-system-design` `system-design-interview` `websockets` `offline-first` `file-uploads` |
+| 2026-05-31 | [Redis Locks: Working, Failure Modes and Real-World Examples](../system-design/2026-05-31-engineeringatscale-redis-locks-failure-modes.md) | Engineering At Scale | `distributed-locks` `redis` `concurrency` `fencing-tokens` `idempotency` |
+| 2026-05-30 | [Most System Design Mistakes Hide Between the Boxes](../system-design/2026-05-30-systemdesignclassroom-mistakes-hide-between-boxes.md) | System Design Classroom | `outbox-pattern` `replication-lag` `fan-out` `backpressure` `schema-evolution` `idempotency` |
+| 2026-05-27 | [How Airtable Built the Search Layer Behind Their AI Features](../system-design/2026-05-27-bytebytego-airtable-search-layer-ai-features.md) | ByteByteGo | `vector-search` `multi-tenancy` `hnsw` `milvus` `case-study` `partitioning` |
 | 2026-05-19 | [How Snapchat Serves a Billion Predictions Per Second](../system-design/2026-05-19-bytebytego-snapchat-billion-predictions-per-second.md) | ByteByteGo | `ml-platform` `recommendation-systems` `feature-store` `case-study` `scalability` `latency` |
 | 2026-05-13 | [High Performance Rate Limiting at Databricks](../system-design/2026-05-13-bytebytego-high-performance-rate-limiting-databricks.md) | ByteByteGo | `rate-limiting` `token-bucket` `sharding` `tail-latency` `case-study` |
 | 2026-05-09 | [Bad Retries Can Break Good Systems](../system-design/2026-05-09-systemdesignclassroom-bad-retries-break-good-systems.md) | System Design Classroom | `retries` `backoff` `jitter` `idempotency` `circuit-breaker` `resilience` |

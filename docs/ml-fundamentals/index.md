@@ -1,6 +1,6 @@
 # ML fundamentals
 
-141 notes, newest first.
+146 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,11 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-06-01 | [Introduction to Deep RL and DQN](../ml-fundamentals/2026-06-01-avichawla-introduction-deep-rl-dqn.md) | Daily Dose of Data Science | `reinforcement-learning` `dqn` `deep-learning` `course` `pytorch` |
+| 2026-05-27 | [The Sequence AI of the Week #867: Thinking in Latents: Why Sapient's HRM-Text Is a Quiet Rebuke to Chain-of-Thought](../ml-fundamentals/2026-05-27-thesequence-ai-of-the-week-867-hrm-text-latent-reasoning.md) | TheSequence | `reasoning-models` `chain-of-thought` `latent-reasoning` `small-models` `llm-architecture` |
+| 2026-05-26 | [The Sequence Knowledge #866: Three Text Diffusion Models You Need To Know About](../ml-fundamentals/2026-05-26-thesequence-knowledge-866-three-text-diffusion-models.md) | TheSequence | `diffusion-models` `llm-architecture` `inference-speed` `ai-research` |
+| 2026-05-25 | [Function Approximation in RL](../ml-fundamentals/2026-05-25-avichawla-function-approximation-in-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `function-approximation` `ml-fundamentals` `course` |
+| 2026-05-22 | [Karpathy's Prediction About RL is Coming True Now!](../ml-fundamentals/2026-05-22-avichawla-karpathy-prediction-rl-coming-true.md) | Daily Dose of Data Science | `reinforcement-learning` `grpo` `reward-models` `llm-as-judge` `ai-agents` |
 | 2026-05-19 | [The Sequence Knowledge #862: Learning About Text Diffusion Models](../ml-fundamentals/2026-05-19-thesequence-knowledge-862-text-diffusion-models.md) | TheSequence | `diffusion-models` `llm-architecture` `autoregressive-models` `transformers` |
 | 2026-05-19 | [Implement Knowledge Distillation from Scratch](../ml-fundamentals/2026-05-19-avichawla-knowledge-distillation-from-scratch.md) | Daily Dose of Data Science | `distillation` `model-compression` `kl-divergence` `inference-latency` |
 | 2026-05-17 | [Model-Free Learning in RL](../ml-fundamentals/2026-05-17-avichawla-model-free-learning-in-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `q-learning` `ml-fundamentals` `course` |

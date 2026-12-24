@@ -1,6 +1,6 @@
 # Security
 
-97 notes, newest first.
+100 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,9 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-05-29 | [#246: Exposure Therapy for the Threat Landscape](../security/2026-05-29-secpro-246-continuous-exposure-management.md) | _secpro | `exposure-management` `attack-surface` `vulnerability-management` `iam` `cloud-security` `threat-intelligence` |
+| 2026-05-26 | [Google I/O 2026 Recap: Giving Agents the Keys to Everything](../security/2026-05-26-ipenewsletter-google-io-2026-agents-keys-everything.md) | Last Week in Plain English | `supply-chain-security` `webmcp` `secret-scanning` `ai-agents` `gemini` |
+| 2026-05-22 | [#245: Trust Under Pressure](../security/2026-05-22-secpro-245-trust-under-pressure.md) | SecPro | `phishing` `ai-security` `prompt-injection` `security-culture` `authentication` |
 | 2026-05-19 | [The Industry Is Normalizing Rushed, Unreviewable Code.](../security/2026-05-19-ipenewsletter-normalizing-rushed-unreviewable-code.md) | Last Week in Plain English | `supply-chain` `ci-security` `npm` `github-actions` `bun` `ai-coding` |
 | 2026-05-15 | [#244: Hopping over the FortiGate](../security/2026-05-15-secpro-244-hopping-over-the-fortigate.md) | SecPro | `incident-response` `ai-attacks` `threat-intelligence` `open-source-tools` `firewalls` |
 | 2026-05-12 | [The AI Coding Boom Is Turning Into a Security Disaster](../security/2026-05-12-ipenewsletter-ai-coding-boom-security-disaster.md) | Last Week in Plain English | `ai-security` `ai-generated-code` `coding-agents` `supply-chain` `claude-code` |
