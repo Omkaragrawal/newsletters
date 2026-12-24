@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-527 notes, newest first.
+533 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -62,8 +62,14 @@
 | 2026-07-09 | [Node Weekly #632: npm v12 and TypeScript 7 released](../nodejs/2026-07-09-node-weekly-632-npm-12-typescript-7.md) | Node Weekly | `node-weekly` `npm` `typescript` `nodejs-releases` `supply-chain-security` `linting` |
 | 2026-07-02 | [Node Weekly #631: 37 CLI best practices for Node devs](../nodejs/2026-07-02-node-weekly-631-cli-best-practices.md) | Node Weekly | `node-weekly` `cli` `open-source-contribution` `npm` `typescript` `electron` |
 | 2026-06-25 | [Node Weekly #630: Node.js 26.4 lands package maps](../nodejs/2026-06-25-node-weekly-630-node-26-4-package-maps.md) | Node Weekly | `node-weekly` `nodejs-releases` `package-maps` `npm` `typescript` `websockets` |
+| 2026-06-19 | [Issue #650: Fish pond, Rivalis, and In the Hall of the Gear Machines](../nodejs/2026-06-19-gamedevjs-weekly-650-fish-pond-rivalis-gear-machines.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` `websockets` |
 | 2026-06-18 | [Node Weekly #629: Extending Node instead of replacing it](../nodejs/2026-06-18-node-weekly-629-extending-node-not-replacing.md) | Node Weekly | `node-weekly` `security-releases` `nub` `babel` `supply-chain-security` `linting` |
+| 2026-06-16 | [Flow vs TypeScript in 2026](../nodejs/2026-06-16-javascript-weekly-790-flow-vs-typescript.md) | JavaScript Weekly | `javascript` `typescript` `npm` `supply-chain-security` `eslint` `testing` |
+| 2026-06-12 | [Issue #649: Web Games Industry Market Map, making graphics like it's 1993, and Kobots](../nodejs/2026-06-12-gamedevjs-weekly-649-web-games-market-map.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` |
+| 2026-06-12 | [Bytes: Claude Fable 5](../nodejs/2026-06-12-bytes-495-claude-fable-5.md) | Bytes | `npm` `supply-chain-security` `claude` `javascript` `containers` `digest` |
 | 2026-06-11 | [Node Weekly #628: npm install is (finally) getting safer](../nodejs/2026-06-11-node-weekly-628-npm-install-getting-safer.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `esm` `node-red` `release-schedule` |
+| 2026-06-09 | [JavaScript Weekly #789: VoidZero → Cloudflare, and Angular 22 lands](../nodejs/2026-06-09-javascript-weekly-789-voidzero-cloudflare-angular-22.md) | JavaScript Weekly | `javascript-weekly` `vite` `cloudflare` `angular` `bun` `deno` |
+| 2026-06-05 | [Issue #648: Bitmap Font Generator, fibi sphere, and Rage Against The Sapiens](../nodejs/2026-06-05-gamedevjs-weekly-648-bitmap-font-fibi-sphere.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `godot` |
 | 2026-06-04 | [Node Weekly #627: Find better alternatives to npm packages](../nodejs/2026-06-04-node-weekly-627-npm-package-alternatives.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `nodejs-releases` `redis` `typescript` |
 | 2026-06-03 | [JavaScript Weekly #788: How to vet an npm package in 2026](../nodejs/2026-06-03-javascript-weekly-788-vet-npm-package-2026.md) | JavaScript Weekly | `npm` `supply-chain-security` `dependency-management` `typescript` `node-releases` `digest` |
 | 2026-06-03 | [API calls as GIFs, silent Next.js bugs, lessons from building a bot, and more!](../nodejs/2026-06-03-devto-dev-newsletter-llm-gifs-nextjs-16-silent-bugs.md) | DEV Community Newsletter | `community-digest` `nextjs` `caching` `rag` `bun` |

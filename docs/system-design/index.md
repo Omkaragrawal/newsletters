@@ -1,6 +1,6 @@
 # System design
 
-184 notes, newest first.
+189 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,11 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-06-22 | [mobile system design was HARD until I learned these 53 concepts](../system-design/2026-06-22-systemdesignone-mobile-system-design-concepts-part-3.md) | System Design One | `mobile` `backend-for-frontend` `api-versioning` `feature-flags` `expand-contract` |
+| 2026-06-13 | [A Good System Design Tackles Down the Hot Path First](../system-design/2026-06-13-systemdesignclassroom-tackle-hot-path-first.md) | System Design Classroom | `scalability` `read-replicas` `cache-invalidation` `outbox-pattern` `replication-lag` `read-your-writes` |
+| 2026-06-10 | [Designing a Payment Backend with Stripe Integration](../system-design/2026-06-10-systemdesignone-payment-backend-stripe-integration.md) | System Design One | `payments` `stripe` `idempotency` `webhooks` `state-machines` `system-design` |
+| 2026-06-08 | [Cache Stampede Prevention: Distributed Locking, Pub/Sub, and Request Coalescing](../system-design/2026-06-08-engineeringatscale-cache-stampede-locking-pubsub-coalescing.md) | Engineering At Scale | `cache-stampede` `caching` `distributed-locks` `redis` `thundering-herd` |
+| 2026-06-06 | [EP217: Latency vs Throughput vs Bandwidth](../system-design/2026-06-06-bytebytego-ep217-latency-throughput-bandwidth.md) | ByteByteGo | `performance` `networking` `latency` `claude-code` `ai-hardware` |
 | 2026-06-03 | [Design the frontend of the Google drive](../system-design/2026-06-03-learnersbucket-frontend-design-google-drive.md) | Learnersbucket's Newsletter | `frontend-system-design` `system-design-interview` `websockets` `offline-first` `file-uploads` |
 | 2026-05-31 | [Redis Locks: Working, Failure Modes and Real-World Examples](../system-design/2026-05-31-engineeringatscale-redis-locks-failure-modes.md) | Engineering At Scale | `distributed-locks` `redis` `concurrency` `fencing-tokens` `idempotency` |
 | 2026-05-30 | [Most System Design Mistakes Hide Between the Boxes](../system-design/2026-05-30-systemdesignclassroom-mistakes-hide-between-boxes.md) | System Design Classroom | `outbox-pattern` `replication-lag` `fan-out` `backpressure` `schema-evolution` `idempotency` |

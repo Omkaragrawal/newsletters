@@ -1,9 +1,16 @@
 # Business, startups & the tech economy
 
-78 notes, newest first.
+85 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-06-18 | [The Mom-and-Pop SaaS era has arrived](../business-strategy/2026-06-18-lenny-mom-and-pop-saas-era.md) | Lenny's Newsletter | `saas` `founders` `vibe-coding` `business-models` `ai-impact` |
+| 2026-06-18 | [Open Tab: Hunter Harris](../business-strategy/2026-06-18-onsubstack-open-tab-hunter-harris.md) | On Substack (Open Tab) | `creator-economy` `creator-business` `media` |
+| 2026-06-17 | [Codex, Cursor and the Great Beyond](../business-strategy/2026-06-17-aisupremacy-codex-cursor-great-beyond.md) | AI Supremacy | `ai-industry` `openai` `codex` `cursor` `ai-market-share` `claude-code` |
+| 2026-06-14 | [The hidden pattern behind successful products | Mark Pincus (Founder of Zynga)](../business-strategy/2026-06-14-lenny-mark-pincus-hidden-pattern-successful-products.md) | Lenny's Newsletter | `product-management` `consumer` `founders` `podcast` |
+| 2026-06-11 | [The Mythos Fable-5 Let Down 2026](../business-strategy/2026-06-11-aisupremacy-mythos-fable-5-let-down.md) | AI Supremacy | `ai-industry` `frontier-models` `open-weight-models` `china` `data-centers` `ipo` |
+| 2026-06-11 | [Open Tab: Lachlan Cartwright](../business-strategy/2026-06-11-onsubstack-open-tab-lachlan-cartwright.md) | On Substack (Open Tab) | `media` `creator-business` `entrepreneurship` |
+| 2026-06-08 | [Path to an AI Mythology](../business-strategy/2026-06-08-aisupremacy-path-to-an-ai-mythology.md) | AI Supremacy | `ai-industry` `anthropic` `recursive-self-improvement` `ai-policy` `ipo` `ai-economics` |
 | 2026-06-04 | [Open Tab: Joanna Coles](../business-strategy/2026-06-04-onsubstack-open-tab-joanna-coles.md) | On Substack (Open Tab) | `media` `career` `creator-business` |
 | 2026-06-02 | [Midwifing the Next Species in a Datacenter](../business-strategy/2026-06-02-aisupremacy-midwifing-next-species-datacenter.md) | AI Supremacy | `data-centers` `ai-capex` `ai-industry` `ai-funding` `energy` |
 | 2026-06-01 | [Token Maxing: The AI Industry is Struggling with Measuring Value](../business-strategy/2026-06-01-aimadesimple-token-maxing-measuring-ai-value.md) | Artificial Intelligence Made Simple | `ai-industry` `benchmarks` `ai-pricing` `ai-spend` `goodharts-law` |

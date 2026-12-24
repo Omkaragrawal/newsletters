@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-389 notes, newest first.
+416 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,6 +128,33 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-06-22 | [How I AI: How to write AI agent loops in Claude Code and Codex + How Claude Mythos found a 15-year-old bug in Mozilla Firefox](../llm-usage/2026-06-22-lenny-how-i-ai-agent-loops-mozilla-mythos.md) | Lenny's Newsletter (How I AI) | `agent-loop` `claude-code` `codex` `subagents` `agent-harness` `appsec` |
+| 2026-06-21 | [How to use Agentic Coding Tools like Claude Code or Codex Effectively](../llm-usage/2026-06-21-aimadesimple-agentic-coding-tools-claude-code-effectively.md) | Artificial Intelligence Made Simple | `claude-code` `context-engineering` `claude-md` `coding-agents` `permissions` `subagents` |
+| 2026-06-21 | [Full Tutorial: Make Professional Launch Videos for Free with HyperFrames | Bin & Jake](../llm-usage/2026-06-21-peteryang-launch-videos-hyperframes.md) | Peter Yang (Behind the Craft) | `claude-code` `agent-skills` `video-generation` `llm-workflows` |
+| 2026-06-19 | [Turn Any Website Into a Custom API in Claude Code](../llm-usage/2026-06-19-avichawla-turn-website-into-custom-api.md) | Daily Dose of Data Science (Avi Chawla) | `claude-code` `web-scraping` `agent-skills` `reranking` `embeddings` `rag` |
+| 2026-06-17 | [How to Build an AI Advisor to Help You Achieve Your Life and Career Goals (Full Tutorial)](../llm-usage/2026-06-17-peteryang-build-ai-advisor-life-career-goals.md) | Behind the Craft (Peter Yang) | `agent-skills` `personal-os` `claude-code` `context-engineering` `decision-making` |
+| 2026-06-17 | [GitHub Copilot CLI skills, Governing Toolkit and Java modernisation](../llm-usage/2026-06-17-microsoft-source-copilot-cli-skills-governance-java.md) | Microsoft.Source | `github-copilot` `agent-skills` `agent-governance` `mcp` `dotnet` `java` |
+| 2026-06-17 | [30 Core Agentic Engineering Concepts, Explained Simply](../llm-usage/2026-06-17-systemdesignone-30-core-agentic-engineering-concepts.md) | System Design One (Neo Kim) | `agentic-engineering` `context-engineering` `agent-skills` `subagents` `sandboxing` `agent-observability` |
+| 2026-06-16 | [[Hands-on] Build a Real-Time Satellite Tracker with Claude Code](../llm-usage/2026-06-16-avichawla-satellite-tracker-claude-code.md) | Daily Dose of Data Science | `claude-code` `mcp` `time-series` `postgres` `open-weight-models` `agi` |
+| 2026-06-15 | [loop > prompt](../llm-usage/2026-06-15-stayingahead-loop-over-prompt.md) | Staying Ahead | `loop-engineering` `claude-code` `agent-skills` `coding-agents` `agent-loop` |
+| 2026-06-15 | [How I AI: Claude Fable 5 review & How Braintrust uses AI agents, evals, and CI to ship better software](../llm-usage/2026-06-15-lenny-how-i-ai-fable-5-review-braintrust-evals.md) | Lenny's Newsletter | `claude` `model-selection` `ai-evals` `ci` `coding-agents` `benchmarking` |
+| 2026-06-14 | [How This Non-Technical Founder Used AI Agents to Become an Open Source Legend | Matt Van Horn](../llm-usage/2026-06-14-peteryang-non-technical-founder-ai-agents-open-source.md) | Behind the Craft | `coding-agents` `compound-engineering` `agent-skills` `cli-tools` `mcp` `open-source` |
+| 2026-06-13 | [Model triage is the new AI skill](../llm-usage/2026-06-13-thenewstack-weekly-524-model-triage.md) | The New Stack | `model-routing` `ai-cost` `claude` `supply-chain-security` `junior-developers` `digest` |
+| 2026-06-13 | [/goal.](../llm-usage/2026-06-13-aibyaakash-goal-command-claude-code.md) | AI by Aakash | `claude-code` `codex` `agent-loop` `verification` `agent-workflows` |
+| 2026-06-12 | [Opus better than Fable?](../llm-usage/2026-06-12-stayingahead-opus-better-than-fable.md) | Staying Ahead (Vaibhav Sisinty) | `claude` `anthropic` `model-comparison` `ai-coding` |
+| 2026-06-11 | [build your info agent 101](../llm-usage/2026-06-11-stayingahead-build-info-agent-managed-agents.md) | Staying Ahead | `managed-agents` `personal-agents` `scheduled-agents` `claude-api` `cron` |
+| 2026-06-11 | [Congrats to the Google I/O 2026 Writing Challenge Winners! | DEV Digest](../llm-usage/2026-06-11-devto-dev-digest-google-io-writing-winners.md) | DEV Community | `ai-generated-code` `prompt-engineering` `typescript` `career` `digest` |
+| 2026-06-10 | [Loop Engineering: Design the System That Prompts Agents](../llm-usage/2026-06-10-avichawla-loop-engineering-system-prompts-agents.md) | Daily Dose of Data Science | `coding-agents` `claude-code` `agent-harness` `evals` `agent-memory` |
+| 2026-06-10 | [How a VP of Product Uses Claude Without Producing Slop | Matthew Wensing, Customer.io](../llm-usage/2026-06-10-aakashgupta-vp-product-claude-without-slop.md) | Product Growth (Aakash Gupta) | `claude` `prompting` `ai-workflows` `product-management` `podcast` |
+| 2026-06-09 | [gpt vs qwen / winner](../llm-usage/2026-06-09-stayingahead-gpt-55-vs-qwen-37-max-agent-test.md) | Staying Ahead | `coding-agents` `gpt-5` `qwen` `model-comparison` `benchmarks` `token-costs` |
+| 2026-06-09 | [Google Wants to Buy Your Private Repos for AI Training.](../llm-usage/2026-06-09-ipenewsletter-google-buys-private-repos-agents-md.md) | Last Week in Plain English | `agents-md` `coding-agents` `software-quality` `ai-security` `ai-news` |
+| 2026-06-08 | [rip veo?](../llm-usage/2026-06-08-stayingahead-gemini-omni-video-tests.md) | Staying Ahead | `video-generation` `gemini` `ai-tools` `ai-evals` `multimodal` |
+| 2026-06-08 | [How I AI: Gemini Omni: Clone yourself with AI in under 15 minutes & Shopping with Claude](../llm-usage/2026-06-08-lenny-how-i-ai-gemini-omni-clone-shopping-claude.md) | Lenny's Newsletter (How I AI) | `ai-video` `claude` `claude-cowork` `ai-workflows` `podcast` |
+| 2026-06-07 | [Agentic Engineering, Clearly Explained in 60 Min by an Ex-Meta L8 Engineer | Kun Chen](../llm-usage/2026-06-07-peteryang-agentic-engineering-kun-chen-40-prs.md) | Peter Yang (Behind the Craft) | `agentic-engineering` `coding-agents` `parallel-agents` `ai-code-review` `specs` `podcast` |
+| 2026-06-06 | [My PRs get a first-pass review before I open them](../llm-usage/2026-06-06-newline-prs-first-pass-review-agent.md) | newline | `ai-code-review` `code-review` `mcp` `github` `agent-permissions` |
+| 2026-06-06 | [Finally, Hermes Agent's Desktop App is Here!](../llm-usage/2026-06-06-avichawla-hermes-agent-desktop-app.md) | Daily Dose of Data Science | `hermes-agent` `agents` `mcp` `generative-ui` `ag-ui` |
+| 2026-06-05 | [worst context bug ever?](../llm-usage/2026-06-05-stayingahead-context-engineering-research-agent.md) | Staying Ahead | `context-engineering` `claude-code` `agents` `claude-md` `rag` |
+| 2026-06-05 | [My morning brief is about my stack, not my feed](../llm-usage/2026-06-05-newline-morning-brief-about-my-stack.md) | newline (fullstack.io) | `agents` `scheduled-agents` `claude-code` `dependency-management` `prompting` |
 | 2026-06-05 | [Join the June Solstice Game Jam: $1,000 in prizes! | DEV Digest](../llm-usage/2026-06-05-devto-dev-digest-webmcp-ai-verification.md) | DEV Community Digest | `community-digest` `webmcp` `ai-generated-code` `debugging` `mcp` |
 | 2026-06-04 | [I don't write boilerplate from a blank file](../llm-usage/2026-06-04-newline-dont-write-boilerplate-blank-file.md) | newline (fullstack.io) | `few-shot` `prompting` `ai-assisted-coding` `code-generation` |
 | 2026-06-04 | [I don't manually QA my own site](../llm-usage/2026-06-04-newline-dont-manually-qa-my-site.md) | newline (fullstack.io) | `playwright` `mcp` `browser-automation` `claude-code` `testing` |

@@ -1,6 +1,6 @@
 # ML fundamentals
 
-146 notes, newest first.
+153 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,13 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-06-23 | [RLHF: Aligning Language Models with Human Feedback](../ml-fundamentals/2026-06-23-avichawla-rlhf-aligning-language-models.md) | Daily Dose of Data Science | `reinforcement-learning` `rlhf` `alignment` `reward-modeling` `dpo` `course` |
+| 2026-06-16 | [The Sequence Knowledge #878: Beyond Transformer: What We Learned](../ml-fundamentals/2026-06-16-thesequence-knowledge-878-beyond-transformer-learned.md) | TheSequence | `transformers` `state-space-models` `diffusion-models` `attention` `kv-cache` `distillation` |
+| 2026-06-15 | [Proximal Policy Optimization in RL](../ml-fundamentals/2026-06-15-avichawla-proximal-policy-optimization-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `ppo` `rlhf` `alignment` |
+| 2026-06-11 | [How LLMs are Actually Trained](../ml-fundamentals/2026-06-11-algomaster-how-llms-are-actually-trained.md) | AlgoMaster | `llm-training` `pretraining` `post-training` `rlhf` `dpo` `reinforcement-learning` |
+| 2026-06-10 | [The Sequence AI of the Week #875: Why Your Language Model Needs a Nap](../ml-fundamentals/2026-06-10-thesequence-ai-of-the-week-875-language-models-need-sleep.md) | TheSequence | `continual-learning` `memory` `transformers` `research-papers` |
+| 2026-06-09 | [The Sequence Knowledge #874: Transformers or Not?](../ml-fundamentals/2026-06-09-thesequence-knowledge-874-transformers-or-not.md) | TheSequence | `transformers` `model-architecture` `state-space-models` `long-context` |
+| 2026-06-08 | [REINFORCE and Actor-critic Methods in RL](../ml-fundamentals/2026-06-08-avichawla-reinforce-actor-critic-methods-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `policy-gradients` `actor-critic` `rlhf` `course` |
 | 2026-06-01 | [Introduction to Deep RL and DQN](../ml-fundamentals/2026-06-01-avichawla-introduction-deep-rl-dqn.md) | Daily Dose of Data Science | `reinforcement-learning` `dqn` `deep-learning` `course` `pytorch` |
 | 2026-05-27 | [The Sequence AI of the Week #867: Thinking in Latents: Why Sapient's HRM-Text Is a Quiet Rebuke to Chain-of-Thought](../ml-fundamentals/2026-05-27-thesequence-ai-of-the-week-867-hrm-text-latent-reasoning.md) | TheSequence | `reasoning-models` `chain-of-thought` `latent-reasoning` `small-models` `llm-architecture` |
 | 2026-05-26 | [The Sequence Knowledge #866: Three Text Diffusion Models You Need To Know About](../ml-fundamentals/2026-05-26-thesequence-knowledge-866-three-text-diffusion-models.md) | TheSequence | `diffusion-models` `llm-architecture` `inference-speed` `ai-research` |
