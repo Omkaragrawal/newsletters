@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-427 notes, newest first.
+437 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,14 +132,24 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-08-18 | [The toughest job in tech? Junior developer.](../engineering-career/2026-08-18-github-branching-out-toughest-job-junior-developer.md) | GitHub (Branching Out, LinkedIn) | `junior-developers` `career-advice` `github-copilot` `open-source` `code-review` |
+| 2026-08-18 | [Headed for the Exit: the Great Engineering Leader Career Break](../engineering-career/2026-08-18-pragmaticengineer-great-engineering-leader-career-break.md) | The Pragmatic Engineer | `engineering-leadership` `cto` `equity` `startups` `team-size` `ai-adoption` |
+| 2026-08-17 | [Knowledge lifecycle, luck surface, and weekly readings](../engineering-career/2026-08-17-refactoring-knowledge-lifecycle-luck-surface.md) | Refactoring | `knowledge-management` `career-growth` `visibility` `middle-management` `ai-and-jobs` |
+| 2026-08-17 | [How to Tell if Your Manager is Actually Good?](../engineering-career/2026-08-17-gregorojstersek-how-tell-manager-actually-good.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-management` `feedback` `coaching` `conways-law` |
 | 2026-08-16 | [OpenAI's Head of Design: This is the best time in history to be a designer | Ian Silber](../engineering-career/2026-08-16-lenny-openai-head-of-design-ian-silber.md) | Lenny's Newsletter | `product-design` `ai-product` `podcast` `hiring` `career-growth` |
 | 2026-08-16 | [Inside OpenAI's Forward Deployed Engineer Role](../engineering-career/2026-08-16-gregorojstersek-inside-openai-forward-deployed-engineer.md) | Engineering Leadership (Gregor Ojstersek) | `forward-deployed-engineer` `career-growth` `customer-facing-engineering` `openai` `interview` |
 | 2026-08-12 | [The Case for Hiring Junior Engineers](../engineering-career/2026-08-12-refactoring-case-for-hiring-junior-engineers.md) | Refactoring | `hiring` `junior-engineers` `team-building` `ai-and-jobs` `mentoring` |
+| 2026-08-11 | [Software engineering at a proprietary trading company: Optiver](../engineering-career/2026-08-11-pragmaticengineer-software-engineering-optiver-trading.md) | The Pragmatic Engineer | `engineering-culture` `platform-engineering` `low-latency` `ownership` `postgres` `case-study` |
 | 2026-08-10 | [Starting vs finishing, product engineering, and weekly readings! 💡](../engineering-career/2026-08-10-refactoring-starting-vs-finishing-product-engineering.md) | Refactoring | `ai-productivity` `product-engineering` `flow-metrics` `ai-assisted-development` `weekly-digest` |
 | 2026-08-09 | [The playbook for building high talent density teams | Adam Ward, Head of Talent at Cursor](../engineering-career/2026-08-09-lenny-high-talent-density-teams-adam-ward.md) | Lenny's Newsletter | `hiring` `talent-density` `forward-deployed-engineer` `podcast` `startups` |
 | 2026-08-08 | [How to Have Great 1:1 Meetings](../engineering-career/2026-08-08-gregorojstersek-how-to-have-great-1-1-meetings.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-management` `one-on-ones` `leadership` `team-lead` |
 | 2026-08-07 | [3x CPO Oji Udezue on the Essential Claude Skills for PMs](../engineering-career/2026-08-07-aakashgupta-oji-udezue-claude-skills-pms.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `claude-code` `agent-skills` |
+| 2026-08-06 | [Stop Calling Everything Impostor Syndrome: The Myth of "Just Push Harder" | DEV Digest](../engineering-career/2026-08-06-devto-dev-digest-impostor-syndrome-typescript-7.md) | DEV Community Digest | `dev-digest` `career-advice` `typescript-go` `authentication` `react` `networking` |
+| 2026-08-04 | [What if you're not supposed to have a long-term plan?](../engineering-career/2026-08-04-lenny-not-supposed-long-term-plan-emergence.md) | Lenny's Newsletter | `career-growth` `career-advice` `decision-making` `self-awareness` |
 | 2026-08-04 | [The developer career ladder is being rewritten. Here's how to stand out.](../engineering-career/2026-08-04-github-branching-out-career-ladder-rewritten.md) | GitHub (Branching Out, LinkedIn) | `junior-developers` `career-advice` `ai-assisted-development` `code-review` |
+| 2026-08-03 | [How to Become an Engineering Multiplier Using AI](../engineering-career/2026-08-03-gregorojstersek-engineering-multiplier-using-ai.md) | Engineering Leadership (Gregor Ojstersek) | `force-multiplier` `engineering-leadership` `ai-productivity` `career-growth` |
+| 2026-08-03 | [Creator of Lua: Scripting, Programming Languages, Predictions | Roberto Ierusalimschy](../engineering-career/2026-08-03-ryanlpeterman-creator-of-lua-roberto-ierusalimschy.md) | The Peterman Pod | `programming-languages` `compilers` `language-design` `lua` `jit` |
+| 2026-08-03 | [Bugs, feature requests, career stories, and weekly readings](../engineering-career/2026-08-03-refactoring-bugs-feature-requests-career-stories.md) | Refactoring | `bug-triage` `behavioral-interviews` `ai-productivity` `junior-engineers` `open-source-maintenance` |
 | 2026-08-02 | [This CPO regrets that product management exists | Tom Verrilli (CPO of Whatnot)](../engineering-career/2026-08-02-lenny-cpo-regrets-product-management-exists.md) | Lenny's Newsletter | `product-management` `ai-pm` `hiring` `org-design` `senior-ic` |
 | 2026-07-30 | [Vibe Coding Interviews for PMs: Complete Guide](../engineering-career/2026-07-30-aakashgupta-vibe-coding-interviews-pms-guide.md) | Product Growth (Aakash Gupta) | `vibe-coding` `interview-prep` `ai-pm` `product-management` `ai-prototyping` |
 | 2026-07-30 | [Canon 3X: Explore/Expand/Extract](../engineering-career/2026-07-30-tidyfirst-canon-3x-explore-expand-extract.md) | Software Design: Tidy First? | `explore-expand-extract` `product-strategy` `growth` `feedback-loops` `engineering-leadership` |

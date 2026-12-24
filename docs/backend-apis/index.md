@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-108 notes, newest first.
+111 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -75,6 +75,9 @@
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
 | 2026-08-15 | [EP222: What is Google's TPU?](../backend-apis/2026-08-15-bytebytego-ep222-google-tpu-api-testing-proxies.md) | ByteByteGo | `tpu` `api-testing` `reverse-proxy` `api-gateway` `agent-guardrails` |
 | 2026-08-13 | [GraphQL Weekly - Issue 421](../backend-apis/2026-08-13-graphql-weekly-421-hive-websocket-multiplexing-scim.md) | GraphQL Weekly | `graphql` `graphql-federation` `websockets` `persisted-queries` `digest` |
+| 2026-08-13 | [A Detailed Guide to API Composition Techniques](../backend-apis/2026-08-13-bytebytego-guide-api-composition-techniques.md) | ByteByteGo | `api-design` `api-gateway` `graphql` `microservices` `latency` |
+| 2026-08-10 | [Creator of Lean: Handwritten Math Will Change Dramatically | Leonardo de Moura](../backend-apis/2026-08-10-ryanlpeterman-creator-of-lean-leonardo-de-moura.md) | The Peterman Pod | `formal-verification` `lean` `property-based-testing` `ai-generated-code` `podcast` `interviews` |
+| 2026-08-06 | [GraphQL Weekly - Issue 420](../backend-apis/2026-08-06-graphql-weekly-420-fusion-apollo-hive-alerts.md) | GraphQL Weekly | `graphql` `graphql-federation` `observability` `api-security` `governance` |
 | 2026-07-29 | [What You Need to Master (And Avoid) to Build Fast, Reliable, and Scalable APIs](../backend-apis/2026-07-29-systemdesignone-high-performance-apis.md) | The System Design Newsletter | `performance` `caching` `compression` `load-balancing` `autoscaling` `background-jobs` |
 | 2026-07-20 | [Creator of OCaml: Functional Programming, Formal Verification, Programming Languages | Xavier Leroy](../backend-apis/2026-07-20-ryanlpeterman-creator-of-ocaml-xavier-leroy.md) | The Peterman Pod | `ocaml` `formal-verification` `functional-programming` `garbage-collection` `programming-languages` `ai-generated-code` |
 | 2026-07-02 | [GraphQL Weekly - Issue 418](../backend-apis/2026-07-02-graphql-weekly-418-fragments-constellation-agents.md) | GraphQL Weekly | `graphql` `graphql-federation` `hasura` `ai-agents` `design-systems` |

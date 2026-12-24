@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-470 notes, newest first.
+475 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,10 +128,13 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-08-19 | [Grok Bot Masterclass](../llm-usage/2026-08-19-avichawla-grok-bot-masterclass.md) | Daily Dose of Data Science (Avi Chawla) | `computer-use` `agent-memory` `agent-security` `context-engineering` `llm-latency` |
+| 2026-08-17 | [How I AI: How a solo founder used Codex and ChatGPT to launch a fashion brand without engineers](../llm-usage/2026-08-17-lenny-how-i-ai-solo-founder-codex-fashion-brand.md) | Lenny's Newsletter (How I AI) | `codex` `chatgpt` `solo-founder` `agent-workflows` `specs` `image-generation` |
 | 2026-08-16 | [How I Run My 1.5M+ Follower Content Business With Codex | Riley Brown](../llm-usage/2026-08-16-peteryang-content-business-codex-riley-brown.md) | Behind the Craft (Peter Yang) | `codex` `mcp` `ai-workflows` `creator-economy` `podcast` |
 | 2026-08-15 | [Grok Bot.](../llm-usage/2026-08-15-aibyaakash-grok-bot.md) | AI by Aakash | `ai-agents` `computer-use` `multi-agent` `agent-skills` `ai-news` |
 | 2026-08-14 | [Prompt Engineering - A Deep Dive](../llm-usage/2026-08-14-systemdesignone-prompt-engineering-deep-dive.md) | System Design One | `prompt-engineering` `context-engineering` `chain-of-thought` `react` `tool-calling` |
 | 2026-08-12 | [Stop being skeptical about AI for development with Charity Majors](../llm-usage/2026-08-12-pragmaticengineer-stop-skeptical-ai-charity-majors.md) | The Pragmatic Engineer | `ai-assisted-development` `code-review` `observability` `verification` `career-advice` `podcast` |
+| 2026-08-12 | [Professional Grade AI-Assisted Coding: Context Is Everything with BMAD and Spec Kit](../llm-usage/2026-08-12-codemag-context-engineering-bmad-spec-kit.md) | CODE Magazine | `context-engineering` `spec-driven-development` `claude-code` `claude-md` `sub-agents` |
 | 2026-08-12 | [How We Use Computers Is About to Change Forever](../llm-usage/2026-08-12-peteryang-how-we-use-computers-change-forever.md) | Peter Yang (Creator Economy) | `voice-ai` `cloud-agents` `agent-first` `saas` `trust` |
 | 2026-08-12 | [GitHub vs Vercel vs Replit: What Dev Platforms Do When AI Code Is Cheap](../llm-usage/2026-08-12-bytebytego-github-vercel-replit-ai-code-cheap.md) | ByteByteGo | `coding-agents` `sandboxing` `mcp` `verification` `developer-platforms` |
 | 2026-08-11 | [I Recreated Management With AI: 9 Things I Do Differently | DEV Digest](../llm-usage/2026-08-11-devto-dev-digest-recreated-management-with-ai.md) | DEV Community Digest | `dev-digest` `coding-agents` `ai-workflows` `career-advice` `cloud-infrastructure` |
@@ -139,7 +142,9 @@
 | 2026-08-10 | [Claude Code 5.](../llm-usage/2026-08-10-aibyaakash-claude-code-5-setup.md) | AI by Aakash | `claude-code` `claude-md` `context-engineering` `system-prompts` `ai-news` |
 | 2026-08-08 | [Shipping without review, and forcing a platform rethink](../llm-usage/2026-08-08-thenewstack-weekly-532-shipping-without-review.md) | The New Stack | `ai-generated-code` `code-review` `platform-engineering` `api-design` `mcp` `ai-sre` |
 | 2026-08-05 | [Use My /Human-Review Skill to Edit HTML and Markdown Files Visually](../llm-usage/2026-08-05-peteryang-human-review-skill-visual-editing.md) | Peter Yang (Creator Economy) | `agent-skills` `claude-code` `human-in-the-loop` `ai-slop` `markdown` |
+| 2026-08-05 | [Summer AI Coding Updates ☀️](../llm-usage/2026-08-05-refactoring-summer-ai-coding-updates-tolaria.md) | Refactoring | `ai-coding` `agent-workflows` `quality-gates` `code-quality` `open-source` |
 | 2026-08-04 | [CODE CONNECTIONS: Technical Debt Just Got Cheaper to Fix](../llm-usage/2026-08-04-codemag-connections-technical-debt-cheaper-fabric-cicd.md) | CODE Magazine | `technical-debt` `ai-assisted-development` `vertical-slices` `ci-cd` `agent-instructions` |
+| 2026-08-03 | [How I AI: ChatGPT Codex Voice + browser + Sites: an expert's AI workflow | Nick Baumann (OpenAI)](../llm-usage/2026-08-03-lenny-how-i-ai-chatgpt-codex-voice-browser-sites.md) | How I AI (Lenny's Podcast Network) | `codex` `voice-agents` `ai-workflows` `chatgpt` `background-agents` |
 | 2026-07-31 | [Why 86% of Claude Code Bill Has Nothing to Do With Your Prompts](../llm-usage/2026-07-31-avichawla-claude-code-bill-not-prompts.md) | Daily Dose of Data Science | `claude-code` `agent-costs` `token-costs` `prompt-caching` `mcp` `claude-md` |
 | 2026-07-29 | [Full Tutorial: From Idea to App with Claude Design and Claude Code in 25 Minutes](../llm-usage/2026-07-29-peteryang-idea-to-app-claude-design-claude-code.md) | Peter Yang (Behind the Craft) | `claude-code` `ai-prototyping` `design-systems` `specs` `agent-skills` `ai-design-tools` |
 | 2026-07-27 | [How to Do Spec-Driven Development](../llm-usage/2026-07-27-gregorojstersek-how-to-do-spec-driven-development.md) | Engineering Leadership (Gregor Ojstersek) | `spec-driven-development` `coding-agents` `ai-workflow` `test-planning` `prompting` |

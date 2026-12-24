@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-544 notes, newest first.
+551 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -54,10 +54,17 @@
 | 2026-09-03 | [Node Weekly #639: Bun now passes 80.5% of Node's test suite](../nodejs/2026-09-03-node-weekly-639-bun-passes-node-test-suite.md) | Node Weekly | `node-weekly` `bun` `nestjs` `ffi` `supply-chain-security` `http-clients` |
 | 2026-09-02 | [How to fit Minesweeper into 247 bytes](../nodejs/2026-09-02-javascript-weekly-800-minesweeper-pnpm-12-rust.md) | JavaScript Weekly | `javascript-weekly` `pnpm` `data-validation` `nodejs-releases` `web-frameworks` |
 | 2026-08-27 | [Node Weekly #638: Node 26.8 reads and writes ZIP files](../nodejs/2026-08-27-node-weekly-638-node-26-8-zip-files.md) | Node Weekly | `node-weekly` `nodejs-releases` `zip` `ai-policy` `pnpm` `postgres` |
+| 2026-08-18 | [Why Node.js Creator Ryan Dahl Is Making Cloudflare Angry](../nodejs/2026-08-18-ipenewsletter-ryan-dahl-celld-cloudflare.md) | Last Week in Plain English | `cloudflare-workers` `self-hosting` `vendor-lock-in` `sqlite` `race-conditions` `data-centers` |
+| 2026-08-17 | [Creator of TypeScript: 10x Faster Typescript, Why AI Won't Replace SWEs | Anders Hejlsberg](../nodejs/2026-08-17-ryanlpeterman-creator-typescript-10x-faster-hejlsberg.md) | The Peterman Pod (Ryan Peterman) | `typescript` `typescript-go` `compilers` `concurrency` `ai-and-jobs` `podcast` |
+| 2026-08-14 | [Issue #658: Shipping Three.js into an iframe, js13kGames 2026 started, and BroMetal](../nodejs/2026-08-14-gamedevjs-weekly-658-threejs-iframe-brometal.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgl` `webgpu` |
 | 2026-08-13 | [Node Weekly #637: Building terminal UIs with HTML and CSS](../nodejs/2026-08-13-node-weekly-637-terminal-uis-html-css.md) | Node Weekly | `node-weekly` `terminal-ui` `fastify` `nodejs-releases` `deprecations` `ai-agents` |
+| 2026-08-13 | [I Built a Notebook for Sharing Notes That Doesn't Ask You to Sign Up First | DEV Digest](../nodejs/2026-08-13-devto-dev-digest-sharepad-notebook-pi-agent.md) | DEV Community Digest | `dev-digest` `coding-agents` `typescript` `algorithms` `nextjs` `authentication` |
+| 2026-08-12 | [JavaScript Weekly #798: Shipping less JavaScript with Baseline](../nodejs/2026-08-12-javascript-weekly-798-shipping-less-js-baseline.md) | JavaScript Weekly | `javascript` `typescript` `migrations` `nodejs-releases` `durable-objects` `mcp` |
 | 2026-08-07 | [Issue #657: LittleJS13k, help improve Gamedev.js Survey, and Retro Raid](../nodejs/2026-08-07-gamedevjs-weekly-657-littlejs13k-survey-retro-raid.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `web-monetization` |
 | 2026-08-06 | [Node Weekly #636: Node.js 26.7, vlt 1.0, and Shai-Hulud Returns](../nodejs/2026-08-06-node-weekly-636-node-26-7-vlt-shai-hulud.md) | Node Weekly | `node-weekly` `nodejs-releases` `supply-chain-security` `package-managers` `redis` `debugging` |
 | 2026-08-04 | [JavaScript Weekly #797: Reimplementing htmx from scratch](../nodejs/2026-08-04-javascript-weekly-797-htmx-scratch-npm-security.md) | JavaScript Weekly | `javascript-weekly` `npm` `supply-chain-security` `htmx` `nextjs` `typescript` |
+| 2026-08-03 | [TypeScript 7 Went Native: What Actually Changes And What Doesn't | DEV Digest](../nodejs/2026-08-03-devto-dev-digest-typescript-7-native.md) | DEV Community Digest | `typescript` `typescript-go` `ai-agent-testing` `dependency-upgrades` `privacy` |
+| 2026-07-31 | [Bytes #508: The Atoning for Sins of React](../nodejs/2026-07-31-bytes-508-atoning-for-sins-of-react.md) | Bytes | `react` `compilers` `frontend` `ai-agents` `weekly-digest` |
 | 2026-07-30 | [Node Weekly #635: npm to scan packages for malware at publish time](../nodejs/2026-07-30-node-weekly-635-npm-publish-malware-scanning.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `security-releases` `documentation` `testing` |
 | 2026-07-28 | [Anders Hejlsberg demos TypeScript 7's 10x speedup](../nodejs/2026-07-28-javascript-weekly-796-typescript-7-rust-eating-js.md) | JavaScript Weekly | `typescript` `rust` `prototype-pollution` `tc39` `build-tooling` `digest` |
 | 2026-07-23 | [Node Weekly #634: Domenic Denicola's modern dev setup](../nodejs/2026-07-23-node-weekly-634-domenic-denicola-dev-setup.md) | Node Weekly | `node-weekly` `prototype-pollution` `supply-chain-security` `sqlite` `ai-agents` `security-releases` |

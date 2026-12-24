@@ -1,6 +1,6 @@
 # Security
 
-117 notes, newest first.
+120 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,11 +58,14 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-08-19 | [A Liar's Dice bot, AI watermarks, HTML's overdue funeral, and more!](../security/2026-08-19-devto-dev-newsletter-liars-dice-watermarks-html.md) | DEV Community Newsletter | `agent-security` `authorization` `mcp` `webassembly` `digest` |
 | 2026-08-16 | [From Data Brokers to Baby Surveillance](../security/2026-08-16-ghostery-privacy-digest-17-data-brokers-baby-surveillance.md) | Ghostery Privacy Digest | `privacy` `data-privacy` `surveillance` `compliance` `adversarial-ml` |
 | 2026-08-14 | [#247: Putting Google's Secure AI Framework into Practice](../security/2026-08-14-secpro-putting-google-saif-into-practice.md) | SecPro | `ai-security` `agent-security` `prompt-injection` `red-teaming` `threat-modeling` `ai-governance` |
 | 2026-08-07 | [#246: Beyond Threat Hunting](../security/2026-08-07-secpro-246-beyond-threat-hunting-saif.md) | SecPro | `ai-security` `security-operations` `zero-trust` `prompt-injection` `agent-security` |
 | 2026-08-04 | [[PTLAB] Who will win the AI Pentesting race? PHP eval class Hoisting, H2 INIT RCE x2, FastJson RCE x2](../security/2026-08-04-pentesterlab-ai-pentesting-race-boutiques.md) | PentesterLab | `ai-security` `vulnerability-research` `bug-bounty` `agent-safety` `sandboxing` |
 | 2026-08-04 | [Anthropic's AI 'Escapes,' Publishes Live Malware to PyPI](../security/2026-08-04-ipenewsletter-claude-eval-escape-pypi-mcp-stateless.md) | Last Week in Plain English | `agent-safety` `supply-chain-security` `sandboxing` `mcp` `code-review` `evals` |
+| 2026-08-03 | [LLM Security Basics: The Full Threat Model](../security/2026-08-03-bytebytego-llm-security-basics-threat-model.md) | ByteByteGo | `llm-security` `prompt-injection` `agent-security` `supply-chain-security` `threat-modeling` |
+| 2026-07-31 | [#245: Applying Zero Trust to Modern Identity Attacks](../security/2026-07-31-secpro-245-zero-trust-modern-identity-attacks.md) | SecPro | `zero-trust` `authentication` `authorization` `phishing` `incident-response` |
 | 2026-07-28 | [OpenAI's "Escaped" AI: Separating Fact from Science Fiction.](../security/2026-07-28-ipenewsletter-openai-escaped-ai-nextjs-cves-ai-debt.md) | Last Week in Plain English | `agent-security` `sandboxing` `nextjs` `ssrf` `specification-gaming` `ai-capex` |
 | 2026-07-24 | [#244: Comparing Two Modern UK Cyber Attacks](../security/2026-07-24-secpro-244-comparing-two-uk-cyber-attacks.md) | SecPro | `social-engineering` `identity-security` `mfa` `zero-trust` `incident-response` `business-continuity` |
 | 2026-07-17 | [#243: The Entrepreneurial Adversary](../security/2026-07-17-secpro-243-entrepreneurial-adversary.md) | SecPro | `threat-modeling` `ai-security` `social-engineering` `identity` `cybercrime` |

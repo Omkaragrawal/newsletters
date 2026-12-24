@@ -1,6 +1,6 @@
 # ML fundamentals
 
-176 notes, newest first.
+180 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,10 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-08-18 | [The Sequence Knowledge - Issue 916: From Thinking Longer to Learning Better](../ml-fundamentals/2026-08-18-thesequence-knowledge-916-thinking-longer-learning-better.md) | TheSequence | `distillation` `test-time-compute` `reasoning-models` `llm-cost` |
+| 2026-08-18 | [The New American AI Model Designed to be Customized](../ml-fundamentals/2026-08-18-bytebytego-inkling-american-ai-model-customized.md) | ByteByteGo | `mixture-of-experts` `long-context` `positional-encoding` `open-weights` `multimodal` `attention` |
+| 2026-08-18 | [How a GPU Actually Works](../ml-fundamentals/2026-08-18-avichawla-how-a-gpu-actually-works.md) | Daily Dose of Data Science (Avi Chawla) | `gpu` `memory-bandwidth` `inference` `kv-cache` `prompt-caching` `llm-testing` |
+| 2026-08-17 | [Waymo vs Tesla: Two Ways to Build Self-Driving Cars](../ml-fundamentals/2026-08-17-bytebytego-waymo-vs-tesla-self-driving.md) | ByteByteGo | `autonomous-driving` `computer-vision` `distillation` `simulation` `scaling-laws` `case-study` |
 | 2026-08-14 | [Baking a Model](../ml-fundamentals/2026-08-14-tidyfirst-baking-a-model.md) | Software Design: Tidy First? | `pre-training` `post-training` `llm-training` `mental-models` |
 | 2026-08-12 | [Issue #139 - Bayesian Models: How Sure Are You?](../ml-fundamentals/2026-08-12-mlpills-139-bayesian-models-how-sure.md) | Machine Learning Pills | `bayesian-inference` `ab-testing` `uncertainty` `statistics` `python` |
 | 2026-08-05 | [How Big Models Teach Small Models to Be Smart](../ml-fundamentals/2026-08-05-bytebytego-knowledge-distillation-big-teach-small.md) | ByteByteGo | `knowledge-distillation` `small-models` `synthetic-data` `model-compression` `llm-training` |

@@ -1,9 +1,10 @@
 # Self-growth, philosophy & ideas
 
-12 notes, newest first.
+13 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-08-14 | [10 Unmistakable Habits of Utterly Authentic People](../self-growth/2026-08-14-travisbradberry-10-habits-authentic-people.md) | The New Emotional Intelligence (Travis Bradberry) | `emotional-intelligence` `habits` `self-improvement` `accountability` |
 | 2026-08-07 | [8 Powerful Ways To Mold Your Children Into Leaders](../self-growth/2026-08-07-travisbradberry-mold-children-into-leaders.md) | The New Emotional Intelligence (Travis Bradberry) | `parenting` `leadership` `emotional-intelligence` `resilience` |
 | 2026-07-21 | [Why a sabbatical can change everything](../self-growth/2026-07-21-lenny-why-sabbatical-can-change-everything.md) | Lenny's Newsletter | `sabbatical` `burnout` `career-transition` `books` |
 | 2026-06-02 | [Japanese Grammar and Classical Physics](../self-growth/2026-06-02-overreacted-japanese-grammar-classical-physics.md) | Overreacted (Dan Abramov) | `mental-models` `learning` `physics` |

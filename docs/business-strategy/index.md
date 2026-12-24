@@ -1,11 +1,16 @@
 # Business, startups & the tech economy
 
-105 notes, newest first.
+110 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-08-17 | [Google is at War with Itself](../business-strategy/2026-08-17-aimadesimple-google-at-war-with-itself.md) | Artificial Intelligence Made Simple | `google` `gemini` `org-design` `incentives` `benchmarks` `tpu` |
+| 2026-08-13 | [Visions of AI: Personal Intelligence](../business-strategy/2026-08-13-aisupremacy-visions-of-ai-personal-intelligence.md) | AI Supremacy | `startups` `open-weight-models` `fine-tuning` `ai-funding` `data-sovereignty` |
 | 2026-08-11 | [How to make people care about your startup](../business-strategy/2026-08-11-lenny-make-people-care-about-your-startup.md) | Lenny's Newsletter | `startups` `marketing` `storytelling` `founders` |
 | 2026-08-11 | [AI Things, Bits and Bites](../business-strategy/2026-08-11-aisupremacy-ai-things-bits-and-bites.md) | AI Supremacy | `ai-industry` `autonomous-vehicles` `ai-capex` `open-weights` `ai-news` |
+| 2026-08-10 | [The Prompt That Supercharges Your LinkedIn Growth](../business-strategy/2026-08-10-bagelbots-prompt-supercharges-linkedin-growth.md) | Bagel Bots | `ai-industry` `data-centers` `ai-slop` `social-engineering` `prompt-engineering` |
+| 2026-08-10 | [How AI's Demand for Compute could Disrupt America](../business-strategy/2026-08-10-aisupremacy-ai-demand-compute-disrupt-america.md) | AI Supremacy | `ai-bubble` `ai-capex` `macroeconomics` `labor-market` `inequality` `valuations` |
+| 2026-08-06 | [The Year AI Science and the Physical AI Industry Came Alive](../business-strategy/2026-08-06-aisupremacy-ai-science-physical-ai-came-alive.md) | AI Supremacy | `physical-ai` `robotics` `ai-industry` `ipo` `google` |
 | 2026-08-05 | [The Prompt That Reclaims Your Time](../business-strategy/2026-08-05-bagelbots-prompt-reclaims-your-time.md) | Bagel Bots | `ai-industry` `ai-pricing` `china` `prompt-engineering` `productivity` |
 | 2026-08-03 | [The Prompt That Finds Your Best Digital Product](../business-strategy/2026-08-03-bagelbots-prompt-finds-best-digital-product.md) | Bagel Bots | `ai-industry` `ai-news` `ai-adoption` `prompting` |
 | 2026-07-31 | [The Prompt That Makes Content Creation Ridiculously Easy](../business-strategy/2026-07-31-bagelbots-prompt-content-creation-easy.md) | Bagel Bots | `ai-news` `data-centers` `hiring` `prompting` `agent-costs` |

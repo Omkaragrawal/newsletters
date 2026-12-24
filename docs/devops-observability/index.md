@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-56 notes, newest first.
+57 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -43,6 +43,7 @@
 | 2026-09-23 | [Week 9: Observability & Monitoring (Days 41–45)](../devops-observability/2026-09-23-javatsc-week-9-observable-task-scheduler.md) | Hands-on System Design with Java Spring Boot | `observability` `metrics-cardinality` `prometheus` `structured-logging` `job-scheduling` |
 | 2026-09-23 | [20 Essential Git Commands for Software Engineers: From Rookie to Pro](../devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md) | Pragmatic Engineers | `git` `version-control` `developer-tools` |
 | 2026-08-10 | [How I Cut Observability Costs by 60% in 2 Days](../devops-observability/2026-08-10-gregorojstersek-cut-observability-costs-60-percent.md) | Engineering Leadership (Gregor Ojstersek) | `observability` `logging` `cost-optimization` `metrics` `cardinality` |
+| 2026-08-06 | [CODE Magazine - Advanced Operations Using .NET Aspire](../devops-observability/2026-08-06-codemag-advanced-operations-dotnet-aspire.md) | CODE Magazine | `dotnet` `observability` `opentelemetry` `integration-testing` `distributed-systems` |
 | 2026-07-30 | [The Pulse: Quitting Spotify Podcasts over reliability](../devops-observability/2026-07-30-pragmaticengineer-pulse-quitting-spotify-podcasts-reliability.md) | The Pragmatic Engineer | `reliability` `incidents` `postmortems` `ai-adoption` `status-pages` |
 | 2026-07-14 | [GitHub Is Falling Apart Before Our Very Eyes.](../devops-observability/2026-07-14-ipenewsletter-github-falling-apart-gitlost-outages.md) | Last Week in Plain English | `github-actions` `prompt-injection` `incidents` `ci-cd` `supply-chain` `reliability` |
 | 2026-06-26 | [Too cheap to be good? Think again. | DEV Digest](../devops-observability/2026-06-26-devto-dev-digest-too-cheap-to-be-good.md) | DEV Community Digest | `caddy` `self-hosting` `cloud-cost` `polling` `ai-generated-code` `javascript` |
