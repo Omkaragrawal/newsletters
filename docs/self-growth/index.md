@@ -1,6 +1,6 @@
 # Self-growth, philosophy & ideas
 
-149 notes, newest first.
+168 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -12,13 +12,28 @@
 | 2026-07-21 | [Why a sabbatical can change everything](../self-growth/2026-07-21-lenny-why-sabbatical-can-change-everything.md) | Lenny's Newsletter | `sabbatical` `burnout` `career-transition` `books` |
 | 2026-06-02 | [Japanese Grammar and Classical Physics](../self-growth/2026-06-02-overreacted-japanese-grammar-classical-physics.md) | Overreacted (Dan Abramov) | `mental-models` `learning` `physics` |
 | 2026-05-28 | [Open Tab: Kevin Kelly](../self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md) | On Substack (Open Tab) | `big-ideas` `optimism` `creator-economy` `technology-culture` |
+| 2026-04-29 | [The Mental Health Tricks That Actually Work (From Someone Who's Tried Everything)](../self-growth/2026-04-29-nextbigideaclub-mental-health-tricks-that-work.md) | Book of the Day (Next Big Idea Club) | `books` `mental-health` `anxiety` `wellbeing` |
+| 2026-04-28 | [Face the Fear Directly](../self-growth/2026-04-28-stoicwisdoms-face-the-fear-directly.md) | Stoic Wisdoms | `stoicism` `fear` `avoidance` `mindset` |
+| 2026-04-27 | [The Science of Tiny Habits: How Little by Little Becomes a Lot](../self-growth/2026-04-27-nextbigideaclub-science-of-tiny-habits.md) | Book of the Day (Next Big Idea Club) | `habits` `behaviour-change` `books` `mindset` |
 | 2026-04-26 | [therapy did not fix this. neither will the next book.](../self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md) | SELFLEDCLUB | `habits` `behavior-change` `deliberate-practice` `stress` |
+| 2026-04-26 | [How to overcome petty feelings](../self-growth/2026-04-26-improvementletter-overcome-petty-feelings.md) | The Improvement Letter | `mindset` `self-improvement` `responsibility` `envy` |
+| 2026-04-25 | [The Roundup: Creative teams need skeptics, sitting with the note you hate, and knowing when to break the rules](../self-growth/2026-04-25-designbetter-roundup-creative-teams-need-skeptics.md) | Design Better | `creativity` `collaboration` `team-dynamics` `feedback` |
+| 2026-04-24 | [The difference between a full life and a busy one.](../self-growth/2026-04-24-pathsofstoicism-full-life-vs-busy-one.md) | Paths of Stoicism | `stoicism` `time-management` `priorities` `meaning` |
+| 2026-04-24 | [Apple in the Post-Tim Cook Era](../self-growth/2026-04-24-nextbigideaclub-apple-post-tim-cook-era.md) | Next Big Idea Club | `books` `apple` `mental-health` `healthcare` |
+| 2026-04-23 | [You Are What You Attend To](../self-growth/2026-04-23-stoicwisdoms-you-are-what-you-attend-to.md) | Stoic Wisdoms | `stoicism` `attention` `identity` `habits` |
+| 2026-04-23 | [Why Your Life Feels Empty (And the Neuroscience Fix You Haven't Tried)](../self-growth/2026-04-23-nextbigideaclub-why-your-life-feels-empty.md) | Next Big Idea Club | `meaning` `happiness` `digital-habits` `books` |
+| 2026-04-22 | [Why Your Doctor Gets It Wrong—and a Simple Shift That Would Fix It](../self-growth/2026-04-22-nextbigideaclub-why-your-doctor-gets-it-wrong.md) | Book of the Day from Next Big Idea Club | `books` `healthcare` `decision-making` `diagnosis` |
+| 2026-04-21 | [Your Brain Wants You to Be Happy.](../self-growth/2026-04-21-nextbigideaclub-your-brain-wants-you-happy.md) | Book of the Day from Next Big Idea Club | `books` `well-being` `mindfulness` `habits` `neuroscience` |
+| 2026-04-21 | [I am an idiot](../self-growth/2026-04-21-lookingglass-i-am-an-idiot.md) | The Looking Glass (Julie Zhuo) | `mindset` `fear` `self-awareness` `ai-and-society` |
+| 2026-04-20 | [You Decide What Matters](../self-growth/2026-04-20-stoicwisdoms-you-decide-what-matters.md) | Stoic Wisdoms | `stoicism` `values` `mindset` `self-awareness` |
+| 2026-04-20 | [Secrets of the Starving Artist](../self-growth/2026-04-20-nextbigideaclub-secrets-of-the-starving-artist.md) | Book of the Day from Next Big Idea Club | `books` `creativity` `money` `constraints` `careers` |
 | 2026-04-19 | [the person who makes you stupid](../self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md) | SELFLEDCLUB | `stress` `communication` `wellbeing` `habits` |
 | 2026-04-19 | [Inspired by Artemis II? Start With These Unforgettable Space Reads](../self-growth/2026-04-19-nextbigideaclub-space-reads-after-artemis-ii.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `space` |
 | 2026-04-18 | [The 12 Most Anticipated Nonfiction Books of Spring 2026](../self-growth/2026-04-18-nextbigideaclub-most-anticipated-nonfiction-spring-2026.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `time-management` `purpose` |
 | 2026-04-17 | [Why do you care so much?](../self-growth/2026-04-17-pathsofstoicism-why-do-you-care-so-much.md) | Paths of Stoicism | `stoicism` `dichotomy-of-control` `approval-seeking` `mindset` |
 | 2026-04-17 | [Patrick Radden Keefe on a Mysterious Death in London](../self-growth/2026-04-17-nextbigideaclub-patrick-radden-keefe-london-falling.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `podcast` |
 | 2026-04-16 | [Parkinson's](../self-growth/2026-04-16-tidyfirst-parkinsons-time-value-of-time.md) | Software Design: Tidy First? | `productivity` `career` |
+| 2026-04-16 | [Pain Isn't Just Physical. Here's the Neuroscience That Proves It.](../self-growth/2026-04-16-nextbigideaclub-pain-isnt-just-physical.md) | Next Big Idea Club (Book of the Day) | `books` `big-ideas` `neuroscience` `health` `wellbeing` |
 | 2026-04-15 | [Tessa Forshaw and Rich Braden: "Innovation-ish" and why most innovation doesn't have to be a moonshot](../self-growth/2026-04-15-designbetter-innovation-ish-not-a-moonshot.md) | Design Better | `creativity` `innovation` `design-thinking` `psychology` `podcast` |
 | 2026-04-15 | [Critical Thinking Is Harder Than You Think](../self-growth/2026-04-15-stoicwisdoms-critical-thinking-harder-than-you-think.md) | Stoic Wisdoms | `stoicism` `critical-thinking` `confirmation-bias` `mindset` |
 | 2026-04-15 | [AI Is Coming for Your Tasks, Not Your Job. Here's What to Do About It.](../self-growth/2026-04-15-nextbigideaclub-ai-coming-for-your-tasks-not-job.md) | Next Big Idea Club (Book of the Day) | `books` `big-ideas` `ai-jobs` `career-growth` `future-of-work` |
@@ -38,6 +53,7 @@
 | 2026-04-04 | [April's Must-Read Nonfiction Books](../self-growth/2026-04-04-nextbigideaclub-april-must-read-nonfiction.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `economics` `science` |
 | 2026-04-02 | [Your Attention is Worth More Than Money](../self-growth/2026-04-02-stoicwisdoms-attention-worth-more-than-money.md) | Stoic Wisdoms | `stoicism` `attention` `focus` `digital-habits` |
 | 2026-04-02 | [Why It's Dangerous to Be Right Too Soon](../self-growth/2026-04-02-nextbigideaclub-dangerous-to-be-right-too-soon.md) | Next Big Idea Club | `books` `science` `history` `open-mindedness` |
+| 2026-04-02 | [The Science of Overcoming Limits: A Conversation with Nir Eyal](../self-growth/2026-04-02-nextbigideaclub-science-of-overcoming-limits-nir-eyal.md) | Book of the Day (Next Big Idea Club) | `beliefs` `mindset` `motivation` `habits` `books` |
 | 2026-04-01 | [You Don't Have Opinions You Have Downloads](../self-growth/2026-04-01-godtierdating-you-dont-have-opinions-downloads.md) | GodTier Dating (Kieren Brown) | `critical-thinking` `media` `psychology` `mindset` `self-awareness` |
 | 2026-04-01 | [Sweat More, Live Longer? The Case for Heat](../self-growth/2026-04-01-nextbigideaclub-sweat-more-live-longer-heat.md) | Book of the Day from Next Big Idea Club | `books` `health` `longevity` `habits` `wellbeing` |
 | 2026-03-31 | [You Decide Who You Want To Be](../self-growth/2026-03-31-stoicwisdoms-you-decide-who-you-want-to-be.md) | Stoic Wisdoms | `stoicism` `self-awareness` `habits` `mindset` `self-improvement` |
@@ -51,6 +67,9 @@
 | 2026-03-25 | [Don't Point Fingers](../self-growth/2026-03-25-stoicwisdoms-dont-point-fingers.md) | Stoic Wisdoms | `stoicism` `agency` `accountability` `mindset` |
 | 2026-03-24 | [The 5 Habits That Keep Your Brain Young](../self-growth/2026-03-24-nextbigideaclub-5-habits-keep-brain-young.md) | Next Big Idea Club (Book of the Day) | `books` `brain-health` `habits` `health` `aging` |
 | 2026-03-23 | [We're Living Through a Storytelling Revolution](../self-growth/2026-03-23-nextbigideaclub-living-through-storytelling-revolution.md) | Next Big Idea Club (Book of the Day) | `books` `big-ideas` `storytelling` `critical-thinking` `media` |
+| 2026-03-22 | [7 ways people are being stupid without realizing it](../self-growth/2026-03-22-improvementletter-7-ways-people-being-stupid.md) | The Improvement Letter | `self-awareness` `ego` `listening` `learning` |
+| 2026-03-20 | [The Stories That Shape Us (And How to Rewrite Them)](../self-growth/2026-03-20-nextbigideaclub-stories-that-shape-us.md) | Next Big Idea Club | `books` `storytelling` `beliefs` `creativity` `habits` |
+| 2026-03-20 | [The Roundup: Specialists Are the Most Exposed to AI. Here's What to Do About It.](../self-growth/2026-03-20-designbetter-roundup-specialists-exposed-to-ai.md) | Design Better (The Curiosity Department) | `generalists` `creativity` `ai-and-work` `career` |
 | 2026-03-19 | [The Science of Defiance (and Why You Need It)](../self-growth/2026-03-19-nextbigideaclub-science-of-defiance.md) | Next Big Idea Club | `books` `psychology` `decision-making` `self-trust` |
 | 2026-03-19 | [The Point Where Everyone Quits](../self-growth/2026-03-19-stoicwisdoms-point-where-everyone-quits.md) | Stoic Wisdoms | `stoicism` `resilience` `mindset` `learning` |
 | 2026-03-18 | [Can a Text Message Reduce Crime?](../self-growth/2026-03-18-nextbigideaclub-can-text-message-reduce-crime.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `decision-making` `behavior-change` |

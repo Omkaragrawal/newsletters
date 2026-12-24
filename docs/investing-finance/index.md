@@ -1,6 +1,6 @@
 # Investing, markets & fintech
 
-62 notes, newest first.
+75 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -8,13 +8,26 @@
 | 2026-07-31 | [The Genius of Leopold Aschenbrenner](../investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md) | AI Supremacy | `hedge-funds` `leverage` `ai-bubble` `semiconductors` `concentration-risk` |
 | 2026-07-02 | [How Big Banks (and their Friends) Fund the Climate Crisis](../investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md) | Artificial Intelligence Made Simple | `climate` `banking` `lobbying` `greenwashing` `incentives` |
 | 2026-06-11 | [How Elon Musk Found is about to Steal from Your 401(k)](../investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md) | Artificial Intelligence Made Simple | `ipo` `index-funds` `passive-investing` `governance` `spacex` |
+| 2026-04-30 | [Adding To Our Portfolio](../investing-finance/2026-04-30-qualitycompounding-adding-to-our-portfolio.md) | Compounding Quality | `quality-investing` `berkshire-hathaway` `fairfax` `portfolio` |
+| 2026-04-28 | [How to Get Rich: Take the Long View](../investing-finance/2026-04-28-nextbigideaclub-how-to-get-rich-long-view.md) | Book of the Day (Next Big Idea Club) | `books` `personal-finance` `financial-history` `retirement` |
+| 2026-04-28 | [How We're Going Forward](../investing-finance/2026-04-28-qualitycompounding-how-were-going-forward.md) | Compounding Quality | `quality-investing` `portfolio` `stocks` `long-term-investing` |
+| 2026-04-26 | [The $100B+ Missing Connectivity Layer](../investing-finance/2026-04-26-fintechbusinessweekly-missing-merchant-connectivity-layer.md) | Fintech Business Weekly | `fintech` `payments` `agentic-commerce` `synapse` `banking-as-a-service` |
+| 2026-04-26 | [Our Shopping List: Part 3](../investing-finance/2026-04-26-qualitycompounding-our-shopping-list-part-3.md) | Compounding Quality | `quality-investing` `holding-companies` `serial-acquirers` `valuation` `watchlist` |
+| 2026-04-23 | [Our Shopping List (Part II)](../investing-finance/2026-04-23-qualitycompounding-our-shopping-list-part-2.md) | Compounding Quality | `quality-investing` `valuation` `watchlist` `insurance` `compounding` |
+| 2026-04-21 | [Our Shopping List](../investing-finance/2026-04-21-qualitycompounding-our-shopping-list.md) | Compounding Quality | `quality-investing` `valuation` `stock-analysis` `watchlist` |
 | 2026-04-19 | [TomoCredit v. Mikula: Motion to Dismiss](../investing-finance/2026-04-19-fintechbusinessweekly-tomocredit-v-mikula-motion-to-dismiss.md) | Fintech Business Weekly | `fintech` `regulation` `defamation-law` `journalism` `anti-slapp` |
 | 2026-04-13 | [Data to start your week: The jet fuel inflection point](../investing-finance/2026-04-13-exponentialview-jet-fuel-inflection-point.md) | Exponential View (Azeem Azhar) | `energy` `economics` `aviation` `climate-tech` `oil-prices` |
 | 2026-04-12 | [Revisiting the Explosive Growth of Buy Now, Pay Later](../investing-finance/2026-04-12-fintechbusinessweekly-revisiting-bnpl-growth.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `consumer-credit` `bnpl` `regulation` `lending` |
 | 2026-04-12 | [13 Interesting Holding Companies](../investing-finance/2026-04-12-qualitycompounding-13-interesting-holding-companies.md) | Compounding Quality | `holding-companies` `capital-allocation` `quality-investing` `compounding` `valuation` |
 | 2026-04-09 | [Is L'Oréal an interesting stock?](../investing-finance/2026-04-09-qualitycompounding-is-loreal-interesting-stock.md) | Compounding Quality | `stock-analysis` `valuation` `stocks` `consumer` |
+| 2026-04-05 | [Bolt Bloodbath: One-Third of Staff Fired As Company, Once Worth $11Bn, Struggles To Pay Its Bills](../investing-finance/2026-04-05-fintechbusinessweekly-bolt-bloodbath-staff-fired.md) | Fintech Business Weekly | `fintech` `startup-failure` `layoffs` `banking-as-a-service` `data-breach` |
+| 2026-04-01 | [Fintech Recap: Bilt's Rocky Transition](../investing-finance/2026-04-01-fintechbusinessweekly-fintech-recap-bilt-rocky-transition.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `banking-as-a-service` `regulation` `podcast` |
+| 2026-03-29 | [ETF Portfolio Update: Just Buy The haystack](../investing-finance/2026-03-29-qualitycompounding-etf-portfolio-just-buy-haystack.md) | Compounding Quality | `etfs` `passive-investing` `diversification` `global-markets` |
+| 2026-03-29 | [Did Stripe Subsidiary Bridge Ship 12 Mitsubishi Trucks to Venezuela?](../investing-finance/2026-03-29-fintechbusinessweekly-bridge-trucks-venezuela.md) | Fintech Business Weekly | `fintech` `sanctions` `stablecoins` `compliance` `kyc-aml` |
 | 2026-03-26 | [TransDigm: Mini-Monopolies at 30,000 Feet](../investing-finance/2026-03-26-qualitycompounding-transdigm-mini-monopolies.md) | Compounding Quality | `quality-investing` `stock-analysis` `moats` `serial-acquirers` `valuation` |
+| 2026-03-25 | [Interview: Tyler Allen, Unit21's Chief Operating Officer](../investing-finance/2026-03-25-fintechbusinessweekly-interview-tyler-allen-unit21.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `compliance` `kyc-aml` `ai-agents` `podcast` |
 | 2026-03-24 | [The Psychology of Investing](../investing-finance/2026-03-24-qualitycompounding-psychology-of-investing.md) | Compounding Quality | `investing` `behavioral-finance` `quality-investing` `long-term-thinking` |
+| 2026-03-22 | [CinCin: Cheers to Money Laundering](../investing-finance/2026-03-22-fintechbusinessweekly-cincin-money-laundering.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `kyc` `aml` `open-banking` `crypto` `regulation` |
 | 2026-03-19 | [Update Buy-Hold-Sell List: March 2026](../investing-finance/2026-03-19-qualitycompounding-buy-hold-sell-list-march.md) | Compounding Quality | `quality-investing` `valuation` `markets` `stock-picking` |
 | 2026-03-19 | [Should you buy Microsoft after the decline?](../investing-finance/2026-03-19-qualitycompounding-should-you-buy-microsoft.md) | Compounding Quality | `quality-investing` `valuation` `stock-analysis` `big-tech` |
 | 2026-03-17 | [Kaplan's Pain Index](../investing-finance/2026-03-17-qualitycompounding-kaplans-pain-index.md) | Compounding Quality | `dollar-cost-averaging` `market-crashes` `long-term-investing` `investor-psychology` |

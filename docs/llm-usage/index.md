@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-492 notes, newest first.
+493 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -314,6 +314,7 @@
 | 2026-04-22 | [Introducing Tolaria](../llm-usage/2026-04-22-refactoring-introducing-tolaria.md) | Refactoring | `knowledge-management` `ai-coding` `markdown` `adr` `coding-agents` |
 | 2026-04-22 | [How to Build for AI Agents and a Claude Code Second Brain in 25 Min | Ryan Wiggins](../llm-usage/2026-04-22-peteryang-claude-code-second-brain-ryan-wiggins.md) | Behind the Craft (Peter Yang) | `claude-code` `knowledge-management` `mcp` `hooks` `personal-os` |
 | 2026-04-21 | [claude design 101](../llm-usage/2026-04-21-stayingahead-claude-design-101.md) | Staying Ahead | `claude` `ai-prototyping` `design-systems` `ai-tools` `ai-news` |
+| 2026-04-21 | [The Roundup: Our first impressions of Claude Design](../llm-usage/2026-04-21-designbetter-first-impressions-claude-design.md) | Design Better (The Curiosity Department) | `claude` `ai-tools` `design-systems` `prototyping` `usage-limits` |
 | 2026-04-21 | [How We Cut Our Claude Code Token Usage 2.8x!](../llm-usage/2026-04-21-avichawla-cut-claude-code-token-usage.md) | Daily Dose of Data Science | `claude-code` `context-engineering` `mcp` `agent-costs` `agent-skills` `supabase` |
 | 2026-04-20 | [[GUIDE] /ultrareview](../llm-usage/2026-04-20-stayingahead-guide-ultrareview.md) | Staying Ahead | `claude-code` `ai-code-review` `subagents` `mcp` |
 | 2026-04-20 | [This week on How I AI: How Intercom 2x'd their engineering velocity with Claude Code](../llm-usage/2026-04-20-lenny-intercom-2x-engineering-velocity-claude-code.md) | How I AI (Lenny's Podcast Network) | `claude-code` `agent-skills` `developer-productivity` `ai-adoption` `engineering-leadership` |

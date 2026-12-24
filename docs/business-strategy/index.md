@@ -1,6 +1,6 @@
 # Business, startups & the tech economy
 
-280 notes, newest first.
+307 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -70,17 +70,35 @@
 | 2026-05-04 | [What AI Infographics say about the future of AI?](../business-strategy/2026-05-04-aisupremacy-ai-infographics-future-of-ai.md) | AI Supremacy | `ai-industry` `ai-capex` `jevons-paradox` `ai-jobs` `ai-policy` |
 | 2026-05-02 | [⛰️ How To Be Contrarian And Right](../business-strategy/2026-05-02-foundingjourney-how-to-be-contrarian-and-right.md) | Founding Journey | `startups` `business-models` `incentive-alignment` `defensibility` `llm-products` |
 | 2026-04-30 | [The Landowners of AI](../business-strategy/2026-04-30-aisupremacy-the-landowners-of-ai.md) | AI Supremacy | `ai-industry` `big-tech` `ai-infrastructure` `data-centers` |
+| 2026-04-30 | [Salary Trends 2026 results are here](../business-strategy/2026-04-30-handpickedberlin-salary-trends-2026-results.md) | Handpicked Berlin | `salaries` `tech-careers` `berlin` `remote-work` `ai-adoption` |
 | 2026-04-30 | [AI-First Teams](../business-strategy/2026-04-30-foundingjourney-ai-first-teams.md) | Founding Journey (Michael Houck) | `startups` `ai-native-teams` `hiring` `venture-capital` |
+| 2026-04-29 | [The new Razr Ultra costs $200 more. Here's what that gets you](../business-strategy/2026-04-29-theshortcut-razr-ultra-2026-hands-on.md) | The Shortcut | `consumer-tech` `smartphones` `hardware` `gadgets` |
+| 2026-04-29 | [Etinosa Agbonlahor: Behavioral economist on why pricing belongs in the design process](../business-strategy/2026-04-29-designbetter-etinosa-agbonlahor-pricing-in-design.md) | Design Better | `pricing` `behavioural-economics` `product-design` `podcast` |
 | 2026-04-29 | [7 Attributes of AI-Native Startups](../business-strategy/2026-04-29-foundingjourney-7-attributes-ai-native-startups.md) | Founding Journey | `ai-native` `startups` `org-design` `ai-agents` |
+| 2026-04-28 | [The New Media Landscape](../business-strategy/2026-04-28-neweconomies-new-media-landscape.md) | New Economies | `creator-economy` `media` `startup-funding` `venture-capital` `ai-industry` |
 | 2026-04-28 | [Summary of the AI Index Report 2026, Part II](../business-strategy/2026-04-28-aisupremacy-ai-index-report-2026-part-2.md) | AI Supremacy | `ai-industry` `ai-adoption` `labor-market` `gen-z` `ai-research` |
+| 2026-04-28 | [CEO Activism Polarizes the Demand It Intended to Build](../business-strategy/2026-04-28-executiveresilience-ceo-activism-polarizes-demand.md) | Executive Resilience Insider | `leadership` `branding` `ai-adoption` `organisational-design` |
 | 2026-04-26 | [You Are The Pitch](../business-strategy/2026-04-26-foundingjourney-you-are-the-pitch.md) | Founding Journey | `startups` `fundraising` `context-engineering` `gtm` |
 | 2026-04-26 | [We speak with an AI tech lead!](../business-strategy/2026-04-26-mindstream-interview-kolin-koehl-hubspot.md) | Mindstream | `ai-industry` `ai-adoption` `ai-agents` `ai-news` |
 | 2026-04-26 | [Snapchat CEO: Why distribution has become the most important moat | Evan Spiegel](../business-strategy/2026-04-26-lenny-snapchat-ceo-distribution-moat.md) | Lenny's Newsletter | `distribution` `moats` `consumer-ai` `product-design` `startups` |
 | 2026-04-26 | [How This Solo Founder Bootstrapped 5 AI Products to 1M+ / Month | Tibo Louis-Lucas](../business-strategy/2026-04-26-peteryang-solo-founder-5-ai-products-1m-month.md) | Peter Yang (Behind the Craft) | `solo-founder` `bootstrapping` `ai-product` `pricing` `seo` |
+| 2026-04-26 | [Exponential View #571: DeepSeek shows the future, again; drones on a learning curve; solar goes up](../business-strategy/2026-04-26-exponentialview-ev-571-deepseek-drones-solar.md) | Exponential View | `ai-industry` `inference-economics` `future-of-work` `solar` `learning-curves` |
+| 2026-04-24 | [When Better Tools Widen the Gap They Were Built to Close](../business-strategy/2026-04-24-executiveresilience-better-tools-widen-the-gap.md) | Executive Resilience Insider | `leadership` `ai-adoption` `change-management` `corporate-governance` `ceo-succession` |
+| 2026-04-24 | [Weekly Dose of Optimism #190](../business-strategy/2026-04-24-notboring-weekly-dose-of-optimism-190.md) | Not Boring | `optimism` `biotech` `ai-industry` `geothermal` `autonomy` `lab-automation` |
 | 2026-04-24 | [Massive Layoffs, Meta Surveillance, DeepSeek-V4 in AI News](../business-strategy/2026-04-24-aisupremacy-layoffs-meta-surveillance-deepseek-v4.md) | AI Supremacy | `ai-industry` `ai-news` `open-models` `layoffs` `ai-security` |
+| 2026-04-24 | [How Ukraine solved the hardest problem in defense](../business-strategy/2026-04-24-exponentialview-ukraine-seven-day-drone-advantage.md) | Exponential View | `defense-tech` `feedback-loops` `modularity` `manufacturing` `organizational-design` |
+| 2026-04-24 | [Clouded Judgement 4.24.26 - The AI-Driven Employment Explosion](../business-strategy/2026-04-24-cloudedjudgement-ai-driven-employment-explosion.md) | Clouded Judgement | `ai-industry` `future-of-work` `jevons-paradox` `saas-valuations` |
+| 2026-04-23 | [The Great Blue Frontier](../business-strategy/2026-04-23-notboring-the-great-blue-frontier.md) | Not Boring | `ocean-economy` `frontier-tech` `autonomy` `vertical-integration` `defense-tech` `infrastructure` |
+| 2026-04-23 | [Inside Lena Dunham's Substack press tour](../business-strategy/2026-04-23-onsubstack-lena-dunham-substack-press-tour.md) | On Substack | `creator-business` `book-marketing` `media` `creator-economy` |
 | 2026-04-22 | [Why Cursor is the Enterprise AI Darkhorse of Generative AI](../business-strategy/2026-04-22-aisupremacy-cursor-enterprise-ai-darkhorse.md) | AI Supremacy | `ai-industry` `cursor` `coding-agents` `ai-funding` |
+| 2026-04-22 | [Why A16Z Is Still Betting Big On Crypto](../business-strategy/2026-04-22-neweconomies-a16z-still-betting-big-on-crypto.md) | New Economies | `venture-capital` `crypto` `ai-agents` `podcasts` |
+| 2026-04-21 | [Why Retreat Options Guarantee Defeat Under Pressure](../business-strategy/2026-04-21-executiveresilience-retreat-options-guarantee-defeat.md) | Executive Resilience Insider | `strategy` `decision-making` `competition` `negotiation` `leadership` |
 | 2026-04-21 | [Seven Days in Costa Rica (Mastermind Recap)](../business-strategy/2026-04-21-foundingjourney-seven-days-costa-rica-mastermind.md) | Founding Journey | `founders` `startups` `sales` `pivots` `custom-software` |
+| 2026-04-21 | [Hands-on: TCL's 2026 TVs are picking a fight with OLED – and its own RGB TV](../business-strategy/2026-04-21-theshortcut-tcl-2026-tvs-fight-oled.md) | The Shortcut | `consumer-tech` `product-reviews` `product-positioning` `pricing` |
+| 2026-04-21 | [Apple's AI bet got a CEO](../business-strategy/2026-04-21-exponentialview-apples-ai-bet-got-a-ceo.md) | Exponential View | `apple` `edge-ai` `ai-economics` `leadership` |
+| 2026-04-20 | [This Week In Technology: The Clipping Economy, Plata's $5B Bank, Sequoia's $7B AI Fund](../business-strategy/2026-04-20-neweconomies-weekly-digest-clipping-economy.md) | NEW ECONOMIES | `startups` `venture-capital` `ai-funding` `acquisitions` `creator-economy` `fintech` |
 | 2026-04-20 | [Summary of the AI Index Report 2026](../business-strategy/2026-04-20-aisupremacy-ai-index-report-2026-summary.md) | AI Supremacy | `ai-industry` `venture-capital` `ai-governance` `open-weights` |
+| 2026-04-20 | [Data to start your week: Inside the AI boom – jobs, jargon & jittery uptime](../business-strategy/2026-04-20-exponentialview-inside-the-ai-boom.md) | Exponential View | `ai-economics` `ai-adoption` `future-of-work` `ai-infrastructure` |
 | 2026-04-20 | [#195: does Berlin have a trash problem?](../business-strategy/2026-04-20-handpickedberlin-does-berlin-have-trash-problem.md) | Handpicked Berlin | `berlin` `germany` `startups` `business-news` `purchasing-power` |
 | 2026-04-19 | [This Halal Beauty Company Boss Has Big Ambitions](../business-strategy/2026-04-19-timeleadershipbrief-halal-beauty-paragon-ambitions.md) | TIME Leadership Brief | `leadership` `emerging-markets` `consumer-brands` `global-expansion` |
 | 2026-04-19 | [How a Head of Design drives an AI company](../business-strategy/2026-04-19-mindstream-head-of-design-replit.md) | Mindstream | `product-design` `replit` `vibe-coding` `hiring` `ai-news` `ai-security` |
@@ -89,6 +107,7 @@
 | 2026-04-17 | [Weekly Dose of Optimism #189](../business-strategy/2026-04-17-notboring-weekly-dose-of-optimism-189.md) | Not Boring | `optimism` `energy` `geothermal` `brain-computer-interface` `deep-tech` |
 | 2026-04-17 | [Clouded Judgement 4.17.26 - Rising Tide, Hidden Risk](../business-strategy/2026-04-17-cloudedjudgement-rising-tide-hidden-risk.md) | Clouded Judgement (Jamin Ball) | `ai-industry` `saas` `valuation` `ai-spend` `startups` |
 | 2026-04-16 | [AI just made Chrome even more useful](../business-strategy/2026-04-16-mindstream-ai-chrome-skills-quantum-superatoms.md) | Mindstream | `browser-ai` `quantum-computing` `ai-industry` |
+| 2026-04-16 | [#07: is the tech job bust real?](../business-strategy/2026-04-16-handpickedberlin-is-tech-job-bust-real.md) | Handpicked Berlin | `tech-job-market` `layoffs` `ai-and-jobs` `germany` `funding` |
 | 2026-04-15 | [The classified frontier](../business-strategy/2026-04-15-exponentialview-the-classified-frontier.md) | Exponential View (Azeem Azhar) | `ai-governance` `ai-industry` `model-weights` `distillation` `geopolitics` |
 | 2026-04-15 | [AI Is Replacing School Teachers](../business-strategy/2026-04-15-neweconomies-ai-replacing-school-teachers.md) | NEW ECONOMIES | `startups` `edtech` `ai-industry` `china` `podcast` |
 | 2026-04-15 | [15 Observations on Work and Life in China](../business-strategy/2026-04-15-peteryang-15-observations-work-life-china.md) | Peter Yang (Behind the Craft) | `ai-industry` `geopolitics` `china` |
@@ -118,15 +137,19 @@
 | 2026-04-03 | [Weekly Dose of Optimism #187](../business-strategy/2026-04-03-notboring-weekly-dose-of-optimism-187.md) | Not Boring | `deep-tech` `space` `open-models` `energy` `venture-capital` |
 | 2026-04-03 | [Starving Genies](../business-strategy/2026-04-03-tidyfirst-starving-genies.md) | Software Design: Tidy First? (Kent Beck) | `ai-industry` `llm-cost` `ai-coding` `strategy` |
 | 2026-04-02 | [Bad Analogies](../business-strategy/2026-04-02-notboring-bad-analogies.md) | Not Boring | `ai-industry` `unit-economics` `mental-models` `venture-capital` |
+| 2026-04-01 | [Longevity: Can Ageing Be Reversed?](../business-strategy/2026-04-01-neweconomies-longevity-can-ageing-be-reversed.md) | NEW ECONOMIES | `longevity` `healthcare` `startups` `wearables` `market-map` |
 | 2026-03-31 | [Why Ben Horowitz and I Are Investing in Humanity's Greatest Untapped Asset](../business-strategy/2026-03-31-aimadesimple-investing-humanitys-greatest-untapped-asset.md) | Artificial Intelligence Made Simple | `satire` `venture-capital` `ai-ethics` `ai-industry` |
 | 2026-03-31 | [Why 70% of Transformations Fail Before Strategy Gets Tested](../business-strategy/2026-03-31-executiveresilience-why-transformations-fail.md) | Executive Resilience Insider | `leadership` `change-management` `trust` `decision-making` `psychology` |
 | 2026-03-31 | [Top 1% Exits](../business-strategy/2026-03-31-foundingjourney-top-1-percent-exits.md) | Founding Journey | `startups` `fundraising` `founders` `venture-capital` |
 | 2026-03-30 | [Weekly Tech Digest](../business-strategy/2026-03-30-neweconomies-weekly-digest-yc-w26-revolut.md) | New Economies | `startups` `venture-capital` `ai-funding` `fintech` `ai-industry` |
 | 2026-03-30 | [Data to start your week: The AI buildout](../business-strategy/2026-03-30-exponentialview-data-ai-buildout-data-centers.md) | Exponential View | `data-centers` `ai-infrastructure` `energy` `ai-capex` `regulation` |
 | 2026-03-30 | [Apple reinvents Siri AGAIN](../business-strategy/2026-03-30-mindstream-apple-reinvents-siri-again.md) | Mindstream | `ai-news` `ai-industry` `ai-agents` `agentic-commerce` |
+| 2026-03-30 | [#192: does the Görli fence make sense?](../business-strategy/2026-03-30-handpickedberlin-does-gorli-fence-make-sense.md) | Handpicked Berlin | `berlin` `germany` `startups` `business-news` `public-policy` |
 | 2026-03-29 | [Why Some Startups Are Easy to Copy While Others Aren’t](../business-strategy/2026-03-29-aimadesimple-why-startups-easy-to-copy.md) | Artificial Intelligence Made Simple | `startups` `ai-industry` `conways-law` `ai-coding` `legal-ai` `moats` |
 | 2026-03-29 | [We interview a Director of Product (10 Questions for AI leaders: Scott Judson)](../business-strategy/2026-03-29-mindstream-interview-director-of-product-scott-judson.md) | Mindstream | `ai-adoption` `ai-industry` `ai-news` `ai-product` `human-in-the-loop` |
+| 2026-03-29 | [Gwynne Shotwell on SpaceX’s Merger With xAI and Its Ambitions on the Moon](../business-strategy/2026-03-29-timeleadershipbrief-shotwell-spacex-xai-moon.md) | TIME Leadership Brief | `interviews` `leadership` `space` `ai-industry` `data-centers` |
 | 2026-03-29 | [Exponential View #567: The rewiring of work; Development 2.0; Texas storage, AI microdrama, Hollywood++](../business-strategy/2026-03-29-exponentialview-567-rewiring-of-work.md) | Exponential View | `ai-industry` `ai-adoption` `ai-agents` `future-of-work` `ai-for-science` `industrial-policy` |
+| 2026-03-27 | [Weekly Dose of Optimism #186](../business-strategy/2026-03-27-notboring-weekly-dose-of-optimism-186.md) | Not Boring | `space` `energy` `biotech` `startups` `deep-tech` |
 | 2026-03-27 | [Stable Headcount Destroys Trust Faster Than Layoffs](../business-strategy/2026-03-27-executiveresilience-stable-headcount-destroys-trust.md) | Executive Resilience Insider | `leadership` `trust` `layoffs` `workplace-culture` |
 | 2026-03-27 | [Founder Leverage Test](../business-strategy/2026-03-27-foundingjourney-founder-leverage-test.md) | Founding Journey | `startups` `founders` `fundraising` `distribution` `mobile-apps` |
 | 2026-03-27 | [Clouded Judgement 3.26.26 - Per Token Pricing](../business-strategy/2026-03-27-cloudedjudgement-per-token-pricing.md) | Clouded Judgement | `ai-economics` `pricing` `saas` `inference` `gpu` |
@@ -138,7 +161,11 @@
 | 2026-03-23 | [The Problem with AI Anxiety in 2026](../business-strategy/2026-03-23-aisupremacy-problem-with-ai-anxiety-2026.md) | AI Supremacy | `ai-industry` `labor-market` `layoffs` `personal-agents` `computer-use` |
 | 2026-03-23 | [Data to start your week — Helium special](../business-strategy/2026-03-23-exponentialview-data-to-start-week-helium-special.md) | Exponential View | `semiconductors` `supply-chain` `geopolitics` `ai-industry` |
 | 2026-03-23 | [#191: how to bring rents down?](../business-strategy/2026-03-23-handpickedberlin-how-to-bring-rents-down.md) | Handpicked Berlin | `berlin` `germany` `housing` `startups` `business-news` |
+| 2026-03-22 | [The Startup AI Tech Stack](../business-strategy/2026-03-22-neweconomies-startup-ai-tech-stack.md) | New Economies | `startups` `ai-tools` `go-to-market` `saas` |
+| 2026-03-22 | [Exponential View #566: A solar shield; AI agents; human judgment; China's robots++](../business-strategy/2026-03-22-exponentialview-ev-566-solar-shield-human-judgment.md) | Exponential View (Azeem Azhar) | `ai-industry` `energy` `solar` `ai-and-work` `inference` |
 | 2026-03-22 | [Altman may have made a big mistake](../business-strategy/2026-03-22-mindstream-altman-metered-intelligence-mistake.md) | Mindstream | `ai-industry` `inference-economics` `on-device-ai` `local-llms` |
+| 2026-03-22 | [AT&T CEO John Stankey on AI, Return-to-Office Mandates, and Surveillance Law](../business-strategy/2026-03-22-timeleadershipbrief-att-stankey-ai-rto-surveillance.md) | TIME Leadership Brief | `leadership` `ai-industry` `telecom` `return-to-office` `surveillance` `infrastructure` |
+| 2026-03-21 | [Jensen's OpenClaw thesis](../business-strategy/2026-03-21-exponentialview-jensens-openclaw-thesis.md) | Exponential View (Azeem Azhar) | `ai-industry` `inference` `ai-agents` `nvidia` `tokens` |
 | 2026-03-20 | [Weekly Dose of Optimism #185](../business-strategy/2026-03-20-notboring-weekly-dose-of-optimism-185.md) | Not Boring | `robotics` `startups` `manufacturing` `biotech` `meditation` |
 | 2026-03-20 | [Forest Thinning](../business-strategy/2026-03-20-tidyfirst-forest-thinning.md) | Software Design: Tidy First? (Kent Beck) | `incentives` `systems-thinking` `feedback-loops` |
 | 2026-03-20 | [Clouded Judgement 3.20.26 - Digital Twins](../business-strategy/2026-03-20-cloudedjudgement-digital-twins.md) | Clouded Judgement (Jamin Ball) | `ai-industry` `ai-agents` `saas` `valuation` `knowledge-management` |

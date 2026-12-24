@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-465 notes, newest first.
+467 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -307,6 +307,7 @@
 | 2026-04-23 | [The Pulse: 'Tokenmaxxing' as a weird new trend](../engineering-career/2026-04-23-pragmaticengineer-pulse-tokenmaxxing.md) | The Pragmatic Engineer | `ai-adoption` `llm-cost` `developer-productivity` `engineering-culture` `metrics` |
 | 2026-04-23 | [The Differences Between US and EU Tech Companies](../engineering-career/2026-04-23-gregorojstersek-us-vs-eu-tech-companies.md) | Engineering Leadership (Gregor Ojstersek) | `company-culture` `engineering-culture` `startups` `career-growth` |
 | 2026-04-23 | [How Anthropic's product team moves faster than anyone else | Cat Wu (Head of Product, Claude Code)](../engineering-career/2026-04-23-lenny-anthropic-product-team-cat-wu.md) | Lenny's Newsletter | `product-management` `ai-pm` `claude-code` `podcast` `shipping-velocity` |
+| 2026-04-23 | [#8: it's not just a subject line, it's...](../engineering-career/2026-04-23-handpickedberlin-careers-8-not-just-subject-line.md) | Handpicked Berlin (Careers) | `career-growth` `berlin` `startups` `ai-writing` `procrastination` |
 | 2026-04-21 | [Join the OpenClaw Challenge: $1,200 Prize Pool! | DEV Digest](../engineering-career/2026-04-21-devto-dev-digest-openclaw-challenge-defluffer-webgpu.md) | DEV Community Digest | `dev-digest` `prompt-compression` `webassembly` `webgpu` `performance` |
 | 2026-04-21 | [How to Become a "Builder PM" with n8n, Claude Code, and OpenClaw | Mahesh Yadav](../engineering-career/2026-04-21-aakashgupta-become-builder-pm-n8n-claude-code-openclaw.md) | Product Growth (Aakash Gupta) | `ai-pm` `ai-agents` `claude-code` `n8n` `openclaw` `agent-memory` |
 | 2026-04-21 | [Extreme Time Value of Money: Late-stage Career Planning](../engineering-career/2026-04-21-tidyfirst-extreme-time-value-money-late-career.md) | Tidy First? (Kent Beck) | `career` `time-value-of-money` `compensation` `equity` `personal-finance` |
@@ -338,6 +339,7 @@
 | 2026-04-03 | [The Roundup: How AI Is F*ing Up the Creative Process — and What We Should Do About It](../engineering-career/2026-04-03-designbetter-roundup-ai-creative-process.md) | Design Better | `ai-adoption` `collaboration` `design` `team-dynamics` |
 | 2026-04-02 | [Would I Still Go The Engineering Manager Route in 2026?](../engineering-career/2026-04-02-gregorojstersek-engineering-manager-route-2026.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-management` `career-growth` `ic-vs-manager` `middle-management` |
 | 2026-04-02 | [Join our April Fools Challenge for a chance at TEA-RRIFIC prizes!!! | DEV Digest](../engineering-career/2026-04-02-devto-dev-digest-april-fools-claude-code-leak.md) | DEV Community Digest | `community-digest` `claude-code` `supply-chain-security` `web-platform` `developer-wellbeing` |
+| 2026-04-02 | [#5: which jobs pay surprisingly well?](../engineering-career/2026-04-02-handpickedberlin-careers-5-jobs-pay-surprisingly-well.md) | Handpicked Berlin (Careers) | `career-advice` `ai-jobs` `labour-market` `berlin` `startups` |
 | 2026-04-01 | [The PM's Complete Guide to Bolt.new](../engineering-career/2026-04-01-aakashgupta-pm-complete-guide-bolt-new.md) | Product Growth (Aakash Gupta) | `ai-prototyping` `ai-app-builders` `ai-pm` `prompting` `vibe-coding` |
 | 2026-04-01 | [How AI exposes bad developer habits, a Raspberry Pi weather station, solving age verification, and more!](../engineering-career/2026-04-01-devto-dev-newsletter-ai-exposes-habits-top-7.md) | DEV Community | `dev-digest` `ai-adoption` `company-culture` `benchmarks` `agent-memory` |
 | 2026-04-01 | [David Shim and Rachana Rele: Read AI CEO and VP of Product Design for AI-native products at Adobe on amplifying creativity](../engineering-career/2026-04-01-designbetter-david-shim-rachana-rele-ai-amplify.md) | Design Better (The Curiosity Department) | `podcast` `ai-adoption` `product-design` `ai-agents` `future-of-work` |

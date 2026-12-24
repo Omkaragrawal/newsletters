@@ -1,10 +1,19 @@
 # Relationships & dating
 
-33 notes, newest first.
+42 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
 | 2026-05-12 | [Open Tab: Esther Perel](../relationships/2026-05-12-onsubstack-open-tab-esther-perel.md) | On Substack (Open Tab) | `relationships` `therapy` `ai-tools` `leadership` `meaning` |
+| 2026-04-29 | [Men Don't Actually Want Sex, Here's What They Really Want](../relationships/2026-04-29-godtierdating-men-dont-actually-want-sex.md) | GodTier Dating (Kieren Brown) | `dating` `self-worth` `vulnerability` `psychology` |
+| 2026-04-28 | [You text different than you talk](../relationships/2026-04-28-limo-you-text-different-than-you-talk.md) | Limo Guide | `dating` `texting` `overthinking` `communication` |
+| 2026-04-26 | [Why Leonardo DiCaprio Date Women Half His Age](../relationships/2026-04-26-godtierdating-why-dicaprio-dates-younger-women.md) | GodTier Dating (Kieren Brown) | `dating` `attraction` `evolutionary-psychology` `hypergamy` |
+| 2026-04-25 | [The One Thing Men & Women Can Agree On](../relationships/2026-04-25-godtierdating-one-thing-men-women-agree-on.md) | The Man Manual by Kieren Brown | `dating` `social-proof` `attraction` `mindset` |
+| 2026-04-24 | [You're Not Getting Matches, Here's the Real Reason (No One Tells You)](../relationships/2026-04-24-godtierdating-youre-not-getting-matches.md) | The Man Manual by Kieren Brown | `dating` `dating-apps` `online-dating` `social-proof` |
+| 2026-04-23 | [Men's Dating Coach Confronts Women With 7 Hard Truths](../relationships/2026-04-23-godtierdating-dating-coach-7-hard-truths.md) | The Man Manual by Kieren Brown | `dating` `dating-apps` `confidence` `rejection` |
+| 2026-04-21 | [She chose him and you know why](../relationships/2026-04-21-limo-she-chose-him-and-you-know-why.md) | Limo Guide | `relationships` `dating` `attraction` |
+| 2026-04-21 | [How to Win in Interracial Dating Without Playing Yourself](../relationships/2026-04-21-godtierdating-win-interracial-dating.md) | GodTier Dating (Kieren Brown) | `dating` `culture` `social-proof` `interracial-dating` |
+| 2026-04-20 | [How to date outside your race](../relationships/2026-04-20-godtierdating-how-to-date-outside-your-race.md) | GodTier Dating (Kieren Brown) | `dating` `culture` `social-proof` `interracial-dating` |
 | 2026-04-16 | [How I Approach Beautiful Women Anywhere (Without Being Creepy)](../relationships/2026-04-16-godtierdating-how-i-approach-women-anywhere.md) | GodTier Dating (Kieren Brown) | `relationships` `dating` `confidence` `conversation` |
 | 2026-04-15 | [Women Don't Want You They Want To Want You](../relationships/2026-04-15-godtierdating-women-want-to-want-you.md) | GodTier Dating (Kieren Brown) | `relationships` `dating` `attraction` `confidence` `neediness` |
 | 2026-04-15 | [The Bridge: Too Far](../relationships/2026-04-15-tidyfirst-bridge-too-far.md) | Software Design: Tidy First? | `relationships` `boundaries` |

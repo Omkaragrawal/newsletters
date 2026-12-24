@@ -14,10 +14,10 @@ hide:
 Short notes from every useful tech newsletter issue, filed by topic: Node.js and backend, Kafka, databases, system design, Kubernetes, cloud, and using LLMs well. Each note has a summary, the key takeaways, every linked article and the packages it mentions.
 
 <div class="nb-stats">
-<span class="nb-stat"><strong>3641</strong>notes</span>
+<span class="nb-stat"><strong>3712</strong>notes</span>
 <span class="nb-stat"><strong>19</strong>topics</span>
-<span class="nb-stat"><strong>188</strong>newsletters</span>
-<span class="nb-stat"><strong>4588</strong>packages and tools</span>
+<span class="nb-stat"><strong>190</strong>newsletters</span>
+<span class="nb-stat"><strong>4597</strong>packages and tools</span>
 <span class="nb-stat"><strong>2019-11-05</strong>first note</span>
 </div>
 
@@ -229,7 +229,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Prompting, context, coding agents and day-to-day workflows.
 
-    492 notes · latest 2026-12-22 · [concept page](concepts/llm-usage.md)
+    493 notes · latest 2026-12-22 · [concept page](concepts/llm-usage.md)
     {: .nb-meta }
 
 -   :material-robot-outline:{ .lg } **[AI engineering](ai-engineering/index.md)**
@@ -256,7 +256,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Tech lead skills, management, interviews and career growth.
 
-    465 notes · latest 2026-12-22 · [concept page](concepts/engineering-career.md)
+    467 notes · latest 2026-12-22 · [concept page](concepts/engineering-career.md)
     {: .nb-meta }
 
 </div>
@@ -274,7 +274,7 @@ Notes from the non-technology newsletters: investing, business, self-growth and 
 
     Investing, markets, fintech business and money.
 
-    62 notes · latest 2026-08-20
+    75 notes · latest 2026-08-20
     {: .nb-meta }
 
 -   :material-briefcase-outline:{ .lg } **[Business & startups](business-strategy/index.md)**
@@ -283,7 +283,7 @@ Notes from the non-technology newsletters: investing, business, self-growth and 
 
     Startups, strategy and the economics of tech.
 
-    280 notes · latest 2026-08-31
+    307 notes · latest 2026-08-31
     {: .nb-meta }
 
 -   :material-sprout-outline:{ .lg } **[Self-growth & ideas](self-growth/index.md)**
@@ -292,7 +292,7 @@ Notes from the non-technology newsletters: investing, business, self-growth and 
 
     Philosophy, habits, books and big ideas.
 
-    149 notes · latest 2026-08-28
+    168 notes · latest 2026-08-28
     {: .nb-meta }
 
 -   :material-heart-outline:{ .lg } **[Relationships](relationships/index.md)**
@@ -301,7 +301,7 @@ Notes from the non-technology newsletters: investing, business, self-growth and 
 
     Dating and relationships.
 
-    33 notes · latest 2026-05-12
+    42 notes · latest 2026-05-12
     {: .nb-meta }
 
 </div>
@@ -346,7 +346,7 @@ The newest 12 notes. See [all notes by date](by-date.md) or [browse by tag](tags
 
 -   :material-package-variant-closed:{ .lg } **[Packages & tools](packages/index.md)**
 
-    Every library and tool the notes mention (4588), grouped by area.
+    Every library and tool the notes mention (4597), grouped by area.
 
 -   :material-lightbulb-on-outline:{ .lg } **[Concept pages](concepts/index.md)**
 
