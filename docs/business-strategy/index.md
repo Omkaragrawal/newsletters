@@ -1,9 +1,14 @@
 # Business, startups & the tech economy
 
-100 notes, newest first.
+105 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-08-11 | [How to make people care about your startup](../business-strategy/2026-08-11-lenny-make-people-care-about-your-startup.md) | Lenny's Newsletter | `startups` `marketing` `storytelling` `founders` |
+| 2026-08-11 | [AI Things, Bits and Bites](../business-strategy/2026-08-11-aisupremacy-ai-things-bits-and-bites.md) | AI Supremacy | `ai-industry` `autonomous-vehicles` `ai-capex` `open-weights` `ai-news` |
+| 2026-08-05 | [The Prompt That Reclaims Your Time](../business-strategy/2026-08-05-bagelbots-prompt-reclaims-your-time.md) | Bagel Bots | `ai-industry` `ai-pricing` `china` `prompt-engineering` `productivity` |
+| 2026-08-03 | [The Prompt That Finds Your Best Digital Product](../business-strategy/2026-08-03-bagelbots-prompt-finds-best-digital-product.md) | Bagel Bots | `ai-industry` `ai-news` `ai-adoption` `prompting` |
+| 2026-07-31 | [The Prompt That Makes Content Creation Ridiculously Easy](../business-strategy/2026-07-31-bagelbots-prompt-content-creation-easy.md) | Bagel Bots | `ai-news` `data-centers` `hiring` `prompting` `agent-costs` |
 | 2026-07-30 | [AI & Robotics enters Escalating U.S. Protectionism Phase](../business-strategy/2026-07-30-aisupremacy-ai-robotics-us-protectionism.md) | AI Supremacy | `ai-policy` `china` `geopolitics` `robotics` `open-weights` |
 | 2026-07-28 | [The Great AI Disappointment](../business-strategy/2026-07-28-aisupremacy-great-ai-disappointment.md) | AI Supremacy | `ai-bubble` `ai-capex` `circular-financing` `ai-skepticism` `ai-and-jobs` |
 | 2026-07-26 | [Founders went bankrupt: Autobahn Rent A Car](../business-strategy/2026-07-26-therunway-autobahn-rent-a-car-collapse.md) | The Runway Ventures | `startups` `founders` `startup-failure` `debt-financing` `unit-economics` |

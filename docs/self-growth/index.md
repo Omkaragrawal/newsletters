@@ -1,9 +1,10 @@
 # Self-growth, philosophy & ideas
 
-11 notes, newest first.
+12 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-08-07 | [8 Powerful Ways To Mold Your Children Into Leaders](../self-growth/2026-08-07-travisbradberry-mold-children-into-leaders.md) | The New Emotional Intelligence (Travis Bradberry) | `parenting` `leadership` `emotional-intelligence` `resilience` |
 | 2026-07-21 | [Why a sabbatical can change everything](../self-growth/2026-07-21-lenny-why-sabbatical-can-change-everything.md) | Lenny's Newsletter | `sabbatical` `burnout` `career-transition` `books` |
 | 2026-06-02 | [Japanese Grammar and Classical Physics](../self-growth/2026-06-02-overreacted-japanese-grammar-classical-physics.md) | Overreacted (Dan Abramov) | `mental-models` `learning` `physics` |
 | 2026-05-28 | [Open Tab: Kevin Kelly](../self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md) | On Substack (Open Tab) | `big-ideas` `optimism` `creator-economy` `technology-culture` |

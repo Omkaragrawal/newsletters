@@ -1,6 +1,6 @@
 # Software architecture
 
-62 notes, newest first.
+64 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -52,6 +52,8 @@
 | 2026-09-16 | [20 Design Patterns Every Software Engineer Should Learn, in the Right Order](../architecture/2026-09-16-designgurus-20-design-patterns-right-order.md) | System Design Nuggets | `design-patterns` `object-oriented-design` `overengineering` `career-growth` |
 | 2026-09-14 | [Casey Muratori: Surprises In Computer History And Where Bad Code Comes From](../architecture/2026-09-14-ryanlpeterman-casey-muratori-where-bad-code-comes-from.md) | The Peterman Pod | `code-quality` `performance` `conways-law` `design-docs` `software-history` |
 | 2026-09-02 | [Reject Change, Sometimes](../architecture/2026-09-02-tidyfirst-reject-change-sometimes.md) | Software Design: Tidy First? | `decision-making` `trade-offs` `javascript` `engineering-leadership` |
+| 2026-08-09 | [How to Learn Low-Level Design from ZERO in 2026](../architecture/2026-08-09-algomaster-learn-low-level-design-from-zero.md) | AlgoMaster (Ashish Pratap Singh) | `low-level-design` `oop` `design-patterns` `solid` `interview-prep` |
+| 2026-07-30 | [SOLID Principles Cheat Sheet | DEV Digest](../architecture/2026-07-30-devto-dev-digest-solid-principles-cheat-sheet.md) | DEV Community Digest | `design-patterns` `passkeys` `vibe-coding` `junior-developers` `open-source` `dev-digest` |
 | 2026-07-29 | [Formal methods with Hillel Wayne](../architecture/2026-07-29-pragmaticengineer-formal-methods-hillel-wayne.md) | The Pragmatic Engineer | `formal-methods` `property-based-testing` `distributed-systems` `concurrency` `podcast` |
 | 2026-07-23 | [I struggled with "microservices" until I learned these 22 patterns](../architecture/2026-07-23-systemdesignone-microservices-22-patterns.md) | The System Design Newsletter | `microservices` `design-patterns` `api-gateway` `circuit-breaker` `retries` `bounded-contexts` |
 | 2026-06-25 | [The Cost YAGNI Was Never About](../architecture/2026-06-25-tidyfirst-cost-yagni-was-never-about.md) | Software Design: Tidy First? | `yagni` `software-design` `ai-generated-code` `ai-coding` |

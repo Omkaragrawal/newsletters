@@ -1,6 +1,6 @@
 # System design
 
-194 notes, newest first.
+197 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,9 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-08-10 | [How to Fight Clickbait: Meta, LinkedIn & YouTube Case Studies](../system-design/2026-08-10-bytebytego-fight-clickbait-meta-linkedin-youtube.md) | ByteByteGo | `recommendation-systems` `embeddings` `ranking` `cold-start` `case-study` |
+| 2026-08-05 | [10 System Design Solutions Explained in 15 Minutes](../system-design/2026-08-05-systemdesignone-10-system-design-patterns.md) | The System Design Newsletter | `caching` `read-replicas` `sharding` `message-queues` `scalability` |
+| 2026-07-30 | [A Detailed Guide to Idempotency, Delivery Semantics, and Deduplication](../system-design/2026-07-30-bytebytego-guide-idempotency-delivery-semantics-deduplication.md) | ByteByteGo | `idempotency` `delivery-semantics` `deduplication` `exactly-once` `retries` |
 | 2026-07-23 | [A Beginner's Guide to Clocks, Causality, and Ordering in Distributed Systems](../system-design/2026-07-23-bytebytego-guide-clocks-causality-ordering.md) | ByteByteGo | `distributed-systems` `clock-skew` `causal-ordering` `vector-clocks` `spanner` |
 | 2026-07-21 | [Pushing software engineering limits with "napkin math"](../system-design/2026-07-21-pragmaticengineer-napkin-math-engineering-limits.md) | The Pragmatic Engineer | `estimation` `benchmarking` `vector-search` `object-storage` `fault-injection` `venture-capital` |
 | 2026-07-16 | [A Guide to Multi-Tenancy: Benefits and Challenges](../system-design/2026-07-16-bytebytego-guide-multi-tenancy-benefits-challenges.md) | ByteByteGo | `multi-tenancy` `saas` `isolation` `scalability` |

@@ -1,6 +1,6 @@
 # Databases
 
-67 notes, newest first.
+69 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -55,6 +55,8 @@
 | 2026-09-18 | [Database Types - A Deep Dive](../databases/2026-09-18-systemdesignone-database-types-deep-dive.md) | System Design One (Neo Kim) | `databases` `nosql` `data-modeling` `key-value-store` `time-series` |
 | 2026-09-17 | [Migrations at Scale: Changing the Application Engine at 30,000 Feet](../databases/2026-09-17-bytebytego-migrations-at-scale.md) | ByteByteGo | `migrations` `zero-downtime` `legacy-migration` `data-migration` |
 | 2026-09-03 | [How Databases Keep Their Sanity with Concurrency Control](../databases/2026-09-03-bytebytego-databases-concurrency-control.md) | ByteByteGo | `concurrency` `mvcc` `isolation-anomalies` `transactions` `payments` |
+| 2026-08-10 | [How to Query Billion+ Rows on Postgres Without the Overhead](../databases/2026-08-10-avichawla-query-billion-rows-postgres.md) | Daily Dose of Data Science | `postgres` `time-series` `kv-cache` `prompt-caching` `llm-inference` |
+| 2026-08-08 | [[Hands-on] Build Semantic Search Inside Your Database Without an Embedding Pipeline](../databases/2026-08-08-avichawla-semantic-search-database-no-embedding-pipeline.md) | Daily Dose of Data Science | `vector-search` `mongodb` `embeddings` `quantization` `agent-memory` |
 | 2026-07-25 | [Safe Database Rollback Starts Before Deployment](../databases/2026-07-25-systemdesignclassroom-safe-database-rollback-before-deployment.md) | System Design Classroom | `migrations` `expand-contract` `zero-downtime` `feature-flags` `backfill` |
 | 2026-05-25 | [How CockroachDB Built Vector Indexing at Scale](../databases/2026-05-25-bytebytego-cockroachdb-vector-indexing-at-scale.md) | ByteByteGo | `cockroachdb` `vector-search` `distributed-sql` `quantization` `multi-tenancy` |
 | 2026-05-05 | [Designing Data-Intensive Applications: The Cloud & Doing the Right Thing](../databases/2026-05-05-pragmaticengineer-ddia-cloud-doing-right-thing.md) | The Pragmatic Engineer | `self-hosting` `vendor-lock-in` `object-storage` `sre` `ai-ethics` `privacy` |

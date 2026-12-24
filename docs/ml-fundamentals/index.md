@@ -1,6 +1,6 @@
 # ML fundamentals
 
-172 notes, newest first.
+176 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,10 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-08-14 | [Baking a Model](../ml-fundamentals/2026-08-14-tidyfirst-baking-a-model.md) | Software Design: Tidy First? | `pre-training` `post-training` `llm-training` `mental-models` |
+| 2026-08-12 | [Issue #139 - Bayesian Models: How Sure Are You?](../ml-fundamentals/2026-08-12-mlpills-139-bayesian-models-how-sure.md) | Machine Learning Pills | `bayesian-inference` `ab-testing` `uncertainty` `statistics` `python` |
+| 2026-08-05 | [How Big Models Teach Small Models to Be Smart](../ml-fundamentals/2026-08-05-bytebytego-knowledge-distillation-big-teach-small.md) | ByteByteGo | `knowledge-distillation` `small-models` `synthetic-data` `model-compression` `llm-training` |
+| 2026-07-31 | [The Sequence Robotics #905: Who Builds the Robot Brain?](../ml-fundamentals/2026-07-31-thesequence-robotics-905-who-builds-robot-brain.md) | TheSequence | `robotics` `physical-ai` `ai-industry` `nvidia` |
 | 2026-07-30 | [Transformers: The one idea behind every LLM](../ml-fundamentals/2026-07-30-newline-transformers-one-idea-behind-every-llm.md) | newline | `transformers` `attention` `llm-fundamentals` `pytorch` |
 | 2026-07-29 | [The Sequence AI of the Week #903: Laguna, the 118 Billion Parameters that Walks Into a Trillion-Parameter Bar](../ml-fundamentals/2026-07-29-thesequence-ai-of-week-903-laguna.md) | TheSequence | `code-models` `open-weights` `benchmarks` `model-releases` `coding-agents` |
 | 2026-07-27 | [Turing Award Winner: Early AI, LLM Predictions, Causality | Judea Pearl](../ml-fundamentals/2026-07-27-ryanlpeterman-judea-pearl-causality-llms.md) | The Peterman Pod | `causality` `bayesian-networks` `llm-limitations` `ai-history` `podcast` |

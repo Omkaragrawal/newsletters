@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-417 notes, newest first.
+427 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,7 +132,17 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-08-16 | [OpenAI's Head of Design: This is the best time in history to be a designer | Ian Silber](../engineering-career/2026-08-16-lenny-openai-head-of-design-ian-silber.md) | Lenny's Newsletter | `product-design` `ai-product` `podcast` `hiring` `career-growth` |
+| 2026-08-16 | [Inside OpenAI's Forward Deployed Engineer Role](../engineering-career/2026-08-16-gregorojstersek-inside-openai-forward-deployed-engineer.md) | Engineering Leadership (Gregor Ojstersek) | `forward-deployed-engineer` `career-growth` `customer-facing-engineering` `openai` `interview` |
+| 2026-08-12 | [The Case for Hiring Junior Engineers](../engineering-career/2026-08-12-refactoring-case-for-hiring-junior-engineers.md) | Refactoring | `hiring` `junior-engineers` `team-building` `ai-and-jobs` `mentoring` |
+| 2026-08-10 | [Starting vs finishing, product engineering, and weekly readings! 💡](../engineering-career/2026-08-10-refactoring-starting-vs-finishing-product-engineering.md) | Refactoring | `ai-productivity` `product-engineering` `flow-metrics` `ai-assisted-development` `weekly-digest` |
+| 2026-08-09 | [The playbook for building high talent density teams | Adam Ward, Head of Talent at Cursor](../engineering-career/2026-08-09-lenny-high-talent-density-teams-adam-ward.md) | Lenny's Newsletter | `hiring` `talent-density` `forward-deployed-engineer` `podcast` `startups` |
+| 2026-08-08 | [How to Have Great 1:1 Meetings](../engineering-career/2026-08-08-gregorojstersek-how-to-have-great-1-1-meetings.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-management` `one-on-ones` `leadership` `team-lead` |
+| 2026-08-07 | [3x CPO Oji Udezue on the Essential Claude Skills for PMs](../engineering-career/2026-08-07-aakashgupta-oji-udezue-claude-skills-pms.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `claude-code` `agent-skills` |
+| 2026-08-04 | [The developer career ladder is being rewritten. Here's how to stand out.](../engineering-career/2026-08-04-github-branching-out-career-ladder-rewritten.md) | GitHub (Branching Out, LinkedIn) | `junior-developers` `career-advice` `ai-assisted-development` `code-review` |
+| 2026-08-02 | [This CPO regrets that product management exists | Tom Verrilli (CPO of Whatnot)](../engineering-career/2026-08-02-lenny-cpo-regrets-product-management-exists.md) | Lenny's Newsletter | `product-management` `ai-pm` `hiring` `org-design` `senior-ic` |
 | 2026-07-30 | [Vibe Coding Interviews for PMs: Complete Guide](../engineering-career/2026-07-30-aakashgupta-vibe-coding-interviews-pms-guide.md) | Product Growth (Aakash Gupta) | `vibe-coding` `interview-prep` `ai-pm` `product-management` `ai-prototyping` |
+| 2026-07-30 | [Canon 3X: Explore/Expand/Extract](../engineering-career/2026-07-30-tidyfirst-canon-3x-explore-expand-extract.md) | Software Design: Tidy First? | `explore-expand-extract` `product-strategy` `growth` `feedback-loops` `engineering-leadership` |
 | 2026-07-29 | [A snake across 576 browser windows, who owns AI code, why we need friction in the learning process, and more!](../engineering-career/2026-07-29-devto-newsletter-snake-576-windows-ai-code-ownership.md) | DEV Community Newsletter | `community-digest` `ai-generated-code` `accountability` `agent-security` `context-window` `kubernetes` |
 | 2026-07-29 | [A Case Study in AI Product Development](../engineering-career/2026-07-29-refactoring-case-study-ai-product-development.md) | Refactoring | `ai-native-teams` `agent-harness` `product-development` `case-study` `code-review` |
 | 2026-07-28 | [How building software is changing at Anthropic](../engineering-career/2026-07-28-pragmaticengineer-how-building-software-changing-anthropic.md) | The Pragmatic Engineer | `ai-native-teams` `coding-agents` `code-review` `rewrites` `verification` `case-study` |

@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-542 notes, newest first.
+544 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -55,7 +55,9 @@
 | 2026-09-02 | [How to fit Minesweeper into 247 bytes](../nodejs/2026-09-02-javascript-weekly-800-minesweeper-pnpm-12-rust.md) | JavaScript Weekly | `javascript-weekly` `pnpm` `data-validation` `nodejs-releases` `web-frameworks` |
 | 2026-08-27 | [Node Weekly #638: Node 26.8 reads and writes ZIP files](../nodejs/2026-08-27-node-weekly-638-node-26-8-zip-files.md) | Node Weekly | `node-weekly` `nodejs-releases` `zip` `ai-policy` `pnpm` `postgres` |
 | 2026-08-13 | [Node Weekly #637: Building terminal UIs with HTML and CSS](../nodejs/2026-08-13-node-weekly-637-terminal-uis-html-css.md) | Node Weekly | `node-weekly` `terminal-ui` `fastify` `nodejs-releases` `deprecations` `ai-agents` |
+| 2026-08-07 | [Issue #657: LittleJS13k, help improve Gamedev.js Survey, and Retro Raid](../nodejs/2026-08-07-gamedevjs-weekly-657-littlejs13k-survey-retro-raid.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `web-monetization` |
 | 2026-08-06 | [Node Weekly #636: Node.js 26.7, vlt 1.0, and Shai-Hulud Returns](../nodejs/2026-08-06-node-weekly-636-node-26-7-vlt-shai-hulud.md) | Node Weekly | `node-weekly` `nodejs-releases` `supply-chain-security` `package-managers` `redis` `debugging` |
+| 2026-08-04 | [JavaScript Weekly #797: Reimplementing htmx from scratch](../nodejs/2026-08-04-javascript-weekly-797-htmx-scratch-npm-security.md) | JavaScript Weekly | `javascript-weekly` `npm` `supply-chain-security` `htmx` `nextjs` `typescript` |
 | 2026-07-30 | [Node Weekly #635: npm to scan packages for malware at publish time](../nodejs/2026-07-30-node-weekly-635-npm-publish-malware-scanning.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `security-releases` `documentation` `testing` |
 | 2026-07-28 | [Anders Hejlsberg demos TypeScript 7's 10x speedup](../nodejs/2026-07-28-javascript-weekly-796-typescript-7-rust-eating-js.md) | JavaScript Weekly | `typescript` `rust` `prototype-pollution` `tc39` `build-tooling` `digest` |
 | 2026-07-23 | [Node Weekly #634: Domenic Denicola's modern dev setup](../nodejs/2026-07-23-node-weekly-634-domenic-denicola-dev-setup.md) | Node Weekly | `node-weekly` `prototype-pollution` `supply-chain-security` `sqlite` `ai-agents` `security-releases` |
