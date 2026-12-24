@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-455 notes, newest first.
+456 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -404,6 +404,7 @@
 | 2026-02-16 | [AI teams, adoption, and public reading](../engineering-career/2026-02-16-refactoring-ai-teams-adoption-public-reading.md) | Refactoring | `ai-adoption` `engineering-leadership` `ai-teams` `learning-habits` `team-structure` |
 | 2026-02-13 | [How to Do AI-Powered Discovery (Step-by-Step with Live Demo) | Caitlin Sullivan](../engineering-career/2026-02-13-aakashgupta-ai-powered-discovery-caitlin-sullivan.md) | Product Growth (Aakash Gupta) | `product-management` `ai-pm` `prompt-engineering` `claude-code` `ai-workflows` |
 | 2026-02-12 | [The Tension Between Technical and Less-Technical People Because of AI](../engineering-career/2026-02-12-gregorojstersek-tension-technical-less-technical-ai.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `ai-adoption` `estimation` `communication` `product-management` |
+| 2026-02-12 | [Nate Koechley and Matthew Darby: YouTube's UX Director and Director of PM on redesigning one of the world's most-used apps](../engineering-career/2026-02-12-designbetter-youtube-redesign-koechley-darby.md) | Design Better | `product-management` `design` `metrics` `recommendation-systems` |
 | 2026-02-12 | [Behavioral Interview Playbook for Software Engineers](../engineering-career/2026-02-12-systemdesignone-behavioral-interview-playbook-engineers.md) | The System Design Newsletter (Neo Kim) | `behavioral-interviews` `interview-prep` `star-method` `career-growth` `leveling` |
 | 2026-02-11 | [Why Silicon Valley Got Industrials Wrong [Livestreams]](../engineering-career/2026-02-11-aimadesimple-why-silicon-valley-got-industrials-wrong.md) | Artificial Intelligence Made Simple | `applied-ai` `forward-deployed-engineering` `computer-use` `ai-adoption` `strategy` |
 | 2026-02-10 | [Building AI product sense, part 2](../engineering-career/2026-02-10-lenny-building-ai-product-sense-part-2.md) | Lenny's Newsletter | `ai-product` `guardrails` `hallucinations` `llm-cost` `product-management` |

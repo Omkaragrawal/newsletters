@@ -1,6 +1,6 @@
 # Investing, markets & fintech
 
-30 notes, newest first.
+37 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -8,7 +8,14 @@
 | 2026-07-31 | [The Genius of Leopold Aschenbrenner](../investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md) | AI Supremacy | `hedge-funds` `leverage` `ai-bubble` `semiconductors` `concentration-risk` |
 | 2026-07-02 | [How Big Banks (and their Friends) Fund the Climate Crisis](../investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md) | Artificial Intelligence Made Simple | `climate` `banking` `lobbying` `greenwashing` `incentives` |
 | 2026-06-11 | [How Elon Musk Found is about to Steal from Your 401(k)](../investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md) | Artificial Intelligence Made Simple | `ipo` `index-funds` `passive-investing` `governance` `spacex` |
+| 2026-03-12 | [Challenging Times](../investing-finance/2026-03-12-qualitycompounding-challenging-times.md) | Compounding Quality | `quality-investing` `compounding` `valuation` `free-cash-flow` `portfolio` |
+| 2026-03-08 | [Portfolio Update March 2026](../investing-finance/2026-03-08-qualitycompounding-portfolio-update-march-2026.md) | Compounding Quality | `portfolio` `quality-investing` `valuation` `markets` |
+| 2026-03-08 | [Bilt Users Revolt Over Rocky Transition](../investing-finance/2026-03-08-fintechbusinessweekly-bilt-users-revolt-rocky-transition.md) | Fintech Business Weekly | `fintech` `banking` `credit-cards` `banking-as-a-service` `regulation` |
+| 2026-03-04 | [Fintech Recap: Cash App Plans To Sell Proprietary Credit Scores To Others](../investing-finance/2026-03-04-fintechbusinessweekly-fintech-recap-cash-app-credit-scores.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `credit` `crypto` `regulation` `podcast` |
 | 2026-03-03 | [Citadel's 2026 Global Intelligence Crisis Response to Citrini Research](../investing-finance/2026-03-03-aisupremacy-citadel-2026-global-intelligence-crisis.md) | AI Supremacy | `macroeconomics` `ai-impact` `labor-market` `ai-adoption` |
+| 2026-02-24 | [The Power Of Incentives](../investing-finance/2026-02-24-qualitycompounding-the-power-of-incentives.md) | Compounding Quality | `quality-investing` `incentives` `management` `stocks` |
+| 2026-02-20 | [Wolters Kluwer: Oversold?](../investing-finance/2026-02-20-qualitycompounding-wolters-kluwer-oversold.md) | Compounding Quality | `stock-analysis` `dividends` `moats` `valuation` |
+| 2026-02-12 | [The 30-Year Buying Opportunity](../investing-finance/2026-02-12-qualitycompounding-30-year-buying-opportunity.md) | Compounding Quality | `quality-investing` `valuations` `markets` `personal-finance` |
 | 2026-02-08 | [The IMF’s Kristalina Georgieva on the AI ‘Tsunami’ Hitting Jobs](../investing-finance/2026-02-08-timeleadershipbrief-imf-georgieva-ai-tsunami-jobs.md) | TIME Leadership Brief | `macroeconomics` `ai-jobs` `labor-market` `geopolitics` `china` |
 | 2026-02-08 | [Best Buys February 2026](../investing-finance/2026-02-08-qualitycompounding-best-buys-february-2026.md) | Compounding Quality | `quality-investing` `saas` `valuations` `buybacks` `markets` |
 | 2026-02-08 | ["No KYC" Crypto Cards Tap Corporate Issuing Loopholes](../investing-finance/2026-02-08-fintechbusinessweekly-no-kyc-crypto-cards-corporate-loopholes.md) | Fintech Business Weekly | `fintech` `kyc-aml` `compliance` `crypto` `banking` |

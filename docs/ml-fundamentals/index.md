@@ -1,6 +1,6 @@
 # ML fundamentals
 
-188 notes, newest first.
+189 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -167,6 +167,7 @@
 | 2026-03-02 | [The Architecture Behind Open-Source LLMs](../ml-fundamentals/2026-03-02-bytebytego-architecture-behind-open-source-llms.md) | ByteByteGo | `mixture-of-experts` `open-weight-models` `attention` `kv-cache` `post-training` |
 | 2026-03-01 | [The Sequence Radar #816: Last Week in AI: $110B Bets, Nano Banana 2, and the New Economic Reality](../ml-fundamentals/2026-03-01-thesequence-radar-816-110b-bets-nano-banana-2.md) | TheSequence | `ai-news` `ai-research` `ai-agents` `agent-safety` `ai-infrastructure` `open-weight-models` |
 | 2026-02-26 | [The Sequence Chat #814: Z.ai's Zixuan Li Talks About GLM](../ml-fundamentals/2026-02-26-thesequence-chat-zai-zixuan-li-glm.md) | TheSequence | `open-weight-models` `mixture-of-experts` `model-architecture` `ai-industry` `interview` |
+| 2026-02-24 | [What AI Can Teach You About Your Brain](../ml-fundamentals/2026-02-24-nextbigideaclub-what-ai-can-teach-you-about-your-brain.md) | Next Big Idea Club | `books` `neural-networks` `cognitive-science` `ai-history` |
 | 2026-02-24 | [The Sequence Knowledge #812: The Sora Moment: When Video Models Became Physics Engines](../ml-fundamentals/2026-02-24-thesequence-knowledge-812-sora-physics-engines.md) | TheSequence | `world-models` `video-generation` `diffusion-models` `ai-research` |
 | 2026-02-24 | [Fine-tune Ultralytics YOLO26 Object Detection Model](../ml-fundamentals/2026-02-24-avichawla-fine-tune-yolo26-object-detection.md) | Daily Dose of Data Science | `computer-vision` `object-detection` `fine-tuning` `experiment-tracking` |
 | 2026-02-23 | [Most Important AI Updates of the week. Feb 16th 2026-Feb 22 2026 [Livestreams]](../ml-fundamentals/2026-02-23-aimadesimple-ai-updates-feb-16-22-2026.md) | Artificial Intelligence Made Simple | `ai-news` `multi-agent` `benchmarks` `reinforcement-learning` `ai-hardware` `context-window` |

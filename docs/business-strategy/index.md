@@ -1,6 +1,6 @@
 # Business, startups & the tech economy
 
-177 notes, newest first.
+197 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -106,22 +106,42 @@
 | 2026-03-15 | [Our biggest interview yet! (10 Questions for AI leaders: Duncan Lennox)](../business-strategy/2026-03-15-mindstream-10-questions-duncan-lennox-hubspot.md) | Mindstream | `ai-adoption` `ai-industry` `ai-news` `decision-making` `privacy` |
 | 2026-03-13 | [Sora might be coming to ChatGPT!](../business-strategy/2026-03-13-mindstream-sora-coming-to-chatgpt.md) | Mindstream | `ai-news` `ai-industry` `openai` `generative-media` |
 | 2026-03-13 | [Ambient Computing via Voice AI is about to Enter its Golden Age in 2027](../business-strategy/2026-03-13-aisupremacy-ambient-computing-voice-ai.md) | AI Supremacy | `voice-ai` `ai-wearables` `consumer-ai` `ai-industry` `ai-news` |
+| 2026-03-12 | [The case for radical solar optimism](../business-strategy/2026-03-12-exponentialview-case-for-radical-solar-optimism.md) | Exponential View | `energy` `learning-curves` `solar` `geopolitics` `energy-transition` |
 | 2026-03-12 | [How I built a 1M+ subscriber newsletter and top 10 tech podcast | Lenny Rachitsky](../business-strategy/2026-03-12-lenny-built-1m-subscriber-newsletter-podcast.md) | Lenny's Newsletter | `creator-business` `newsletters` `solo-business` `podcast` |
+| 2026-03-12 | [#2: how does AI impact the labour market?](../business-strategy/2026-03-12-handpickedberlin-how-ai-impacts-labour-market.md) | Handpicked Berlin | `ai-and-jobs` `labor-market` `layoffs` `tech-job-market` `germany` `promotions` |
 | 2026-03-11 | [What is Advanced Machine Intelligence or AMI Labs?](../business-strategy/2026-03-11-aisupremacy-what-is-ami-labs.md) | AI Supremacy | `ai-industry` `world-models` `physical-ai` `startups` `ai-research` |
 | 2026-03-11 | [Agents Are Eating SaaS](../business-strategy/2026-03-11-foundingjourney-agents-are-eating-saas.md) | Founding Journey | `startups` `saas` `ai-agents` `pricing` `raci` |
 | 2026-03-10 | [A guide to advanced B2B positioning](../business-strategy/2026-03-10-lenny-guide-advanced-b2b-positioning.md) | Lenny's Newsletter | `positioning` `product-marketing` `b2b` `go-to-market` `partial` |
 | 2026-03-09 | [The U.S. Labor Market and its AI problem](../business-strategy/2026-03-09-aisupremacy-us-labor-market-ai-problem.md) | AI Supremacy | `labor-market` `ai-impact` `ai-industry` `anthropic` |
 | 2026-03-08 | [The most successful AI company you've never heard of | Qasar Younis](../business-strategy/2026-03-08-lenny-qasar-younis-applied-intuition.md) | Lenny's Newsletter | `podcast` `founders` `physical-ai` `company-culture` `autonomous-vehicles` |
+| 2026-03-08 | [Moms First CEO Reshma Saujani on Why Childcare Is an Economic Issue](../business-strategy/2026-03-08-timeleadershipbrief-reshma-saujani-childcare-economic-issue.md) | TIME Leadership Brief | `leadership` `gender-gap` `childcare` `ai-jobs` `economics` |
+| 2026-03-06 | [When Competence Becomes Your Competitive Liability](../business-strategy/2026-03-06-executiveresilience-competence-competitive-liability.md) | Executive Resilience Insider | `leadership` `alignment` `decision-making` `team-communication` |
+| 2026-03-06 | [6G will be like 'FaceTime on steroids' says Qualcomm's CMO – someone can literally look through your eyes](../business-strategy/2026-03-06-theshortcut-qualcomm-cmo-6g-ai-glasses.md) | The Shortcut | `consumer-tech` `wearables` `on-device-ai` `hardware` |
+| 2026-03-05 | [Costless Sacrifice](../business-strategy/2026-03-05-notboring-costless-sacrifice.md) | Not Boring | `ai-economics` `job-market` `signaling` `writing` |
 | 2026-03-04 | [What Rivian's AI & Autonomy Growth Signals](../business-strategy/2026-03-04-aisupremacy-rivian-ai-autonomy-growth-signals.md) | AI Supremacy (guest post by Daniel Abreu Marques) | `ai-industry` `autonomous-vehicles` `physical-ai` `ai-hardware` `robotics` |
 | 2026-03-04 | [The Software Petrostate](../business-strategy/2026-03-04-dbromberg-the-software-petrostate.md) | Next Wave by David Bromberg | `ai-industry` `macroeconomics` `startups` `geopolitics` |
+| 2026-03-03 | [Why Rapid Feedback Implementation Destroys Leadership Credibility](../business-strategy/2026-03-03-executiveresilience-rapid-feedback-implementation-credibility.md) | Executive Resilience Insider | `leadership` `feedback` `trust` `change-management` |
 | 2026-03-03 | [The United States calls Anthropic a National Security Threat](../business-strategy/2026-03-03-ipenewsletter-us-calls-anthropic-national-security-threat.md) | Last Week in Plain English | `ai-policy` `ai-industry` `data-sovereignty` `open-weight-models` `releases` |
 | 2026-03-03 | [The Messy Middle](../business-strategy/2026-03-03-dbromberg-the-messy-middle.md) | Internet Money (David Bromberg) | `geopolitics` `strategy` `decision-making` |
 | 2026-03-03 | [Just Build It](../business-strategy/2026-03-03-foundingjourney-just-build-it.md) | Founding Journey | `startups` `delegation` `leadership` `ai-agents` `career` |
 | 2026-03-02 | [Why We Must All Support Anthropic AI's Stand Against AI-Surveillance and Weapons Systems](../business-strategy/2026-03-02-aimadesimple-support-anthropic-ai-surveillance-weapons.md) | Artificial Intelligence Made Simple | `ai-policy` `ai-safety` `ai-industry` `surveillance` |
+| 2026-02-27 | [Why Executive Listening Protocols Slow Strategic Decisions](../business-strategy/2026-02-27-executiveresilience-listening-protocols-slow-decisions.md) | Executive Resilience Insider | `leadership` `decision-making` `communication` `management` |
+| 2026-02-27 | [Weekly Dose of Optimism #182](../business-strategy/2026-02-27-notboring-weekly-dose-of-optimism-182.md) | Not Boring | `energy` `fusion` `biotech` `payments` `stablecoins` |
+| 2026-02-27 | [Clouded Judgement 2.27.26 - The Poison of Inertia](../business-strategy/2026-02-27-cloudedjudgement-poison-of-inertia.md) | Clouded Judgement | `saas` `ai-industry` `layoffs` `valuation` `innovators-dilemma` |
 | 2026-02-25 | [The Case for Dystopian AI](../business-strategy/2026-02-25-aisupremacy-case-for-dystopian-ai.md) | AI Supremacy | `ai-industry` `ai-impact` `labor-market` `inequality` `markets` |
+| 2026-02-24 | [Weekly Digest: World Labs Hits $5B, Temporal's $300M Bet on Agents, and Palmer Luckey's New Bank](../business-strategy/2026-02-24-neweconomies-weekly-digest-world-labs-temporal-erebor.md) | New Economies | `startups` `venture-capital` `fundraising` `ai-agents` `acquisitions` |
+| 2026-02-24 | [Rigorous Due Diligence Destroys the Value It Was Built to Protect](../business-strategy/2026-02-24-executiveresilience-rigorous-due-diligence-destroys-value.md) | Executive Resilience Insider | `leadership` `acquisitions` `strategy` `culture` |
 | 2026-02-23 | [Quantum Computing will Augment Artificial Intelligence](../business-strategy/2026-02-23-aisupremacy-quantum-computing-augment-ai.md) | AI Supremacy | `quantum-computing` `ai-hardware` `ai-industry` `deep-tech` |
+| 2026-02-23 | [Data to start your week](../business-strategy/2026-02-23-exponentialview-data-to-start-your-week.md) | Exponential View | `ai-economics` `ai-capex` `autonomous-vehicles` `ai-hardware` `venture-capital` |
+| 2026-02-20 | [Why Unlearning Outperforms Upskilling Under Pressure](../business-strategy/2026-02-20-executiveresilience-unlearning-outperforms-upskilling.md) | Executive Resilience Insider | `leadership` `decision-making` `uncertainty` `unlearning` |
+| 2026-02-20 | [Clouded Judgement 2.20.26 - The SSD / Memory Reckoning](../business-strategy/2026-02-20-cloudedjudgement-ssd-memory-reckoning.md) | Clouded Judgement (Jamin Ball) | `ai-infrastructure` `memory` `storage` `valuations` `saas` |
 | 2026-02-20 | [Anthropic vs. OpenAI, the Pre IPO Days](../business-strategy/2026-02-20-aisupremacy-anthropic-vs-openai-pre-ipo.md) | AI Supremacy | `ai-industry` `anthropic` `openai` `enterprise-ai` `ipo` |
+| 2026-02-16 | [will AI replace all of us?](../business-strategy/2026-02-16-handpickedberlin-will-ai-replace-all-of-us.md) | Handpicked Berlin | `ai-jobs` `future-of-work` `berlin` `germany` `startups` |
+| 2026-02-16 | [Weekly Digest: Anthropic Hits $380B, OpenAI Nabs OpenClaw, and the $70M Domain Flip](../business-strategy/2026-02-16-neweconomies-weekly-digest-anthropic-380b-openclaw.md) | New Economies | `venture-capital` `startups` `ai-funding` `acquisitions` `ai-industry` |
+| 2026-02-13 | [Weekly Dose of Optimism #180](../business-strategy/2026-02-13-notboring-weekly-dose-of-optimism-180.md) | Not Boring | `ai-industry` `ai-news` `biotech` `defense-tech` `education` |
+| 2026-02-10 | [Weekly Digest: SpaceX Consolidates AI, Voice Tech Hits $11B, and MrBeast Buys a Bank](../business-strategy/2026-02-10-neweconomies-weekly-digest-spacex-elevenlabs-mrbeast.md) | NEW ECONOMIES | `startups` `venture-capital` `fundraising` `creator-economy` `ai-funding` |
 | 2026-02-09 | [should part-time work be reformed?](../business-strategy/2026-02-09-handpickedberlin-should-part-time-work-be-reformed.md) | Handpicked Berlin | `startups` `labor-market` `fintech` `regulation` `germany` |
+| 2026-02-09 | [You Can Build a $10B+ Company Fully Remotely](../business-strategy/2026-02-09-neweconomies-build-10b-company-fully-remotely.md) | NEW ECONOMIES | `remote-work` `hiring` `okrs` `leadership` `startups` |
 | 2026-02-08 | [The Mistake That Cost a Founder $1.7B](../business-strategy/2026-02-08-neweconomies-colin-angle-irobot-amazon-deal.md) | New Economies | `founders` `robotics` `podcast` `startups` |
 | 2026-02-08 | [Exponential View #560: The $1 trillion panic; my favorite AI analysis tool; intention economy, CAR-T therapy & …](../business-strategy/2026-02-08-exponentialview-ev-560-trillion-panic.md) | Exponential View | `ai-industry` `ai-capex` `ai-economics` `ai-agents` `anthropic` `openai` |
 | 2026-02-06 | [Weekly Dose of Optimism #179](../business-strategy/2026-02-06-notboring-weekly-dose-of-optimism-179.md) | Not Boring | `ai-industry` `ai-news` `ai-capex` `autonomous-vehicles` `robotics` |

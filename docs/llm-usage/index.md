@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-486 notes, newest first.
+487 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -420,6 +420,7 @@
 | 2026-02-23 | [How Notion's design team uses Claude Code to design](../llm-usage/2026-02-23-lenny-how-i-ai-notion-design-claude-code.md) | Lenny's Newsletter (How I AI) | `claude-code` `ai-prototyping` `agent-skills` `slash-commands` `design-engineering` |
 | 2026-02-22 | [Full Tutorial: Use OpenClaw to Build a Business That Runs Itself | Nat Eliason](../llm-usage/2026-02-22-peteryang-openclaw-business-runs-itself.md) | Behind the Craft (Peter Yang) | `openclaw` `agent-memory` `ai-agents` `prompt-injection` `automation` |
 | 2026-02-20 | [Why AI coding agents failed (at first)](../llm-usage/2026-02-20-thenewstack-508-why-ai-coding-agents-failed.md) | The New Stack | `coding-agents` `context-engineering` `knowledge-management` `vibe-coding` `developer-tools` |
+| 2026-02-20 | [Entering the trillion-agent economy](../llm-usage/2026-02-20-exponentialview-entering-trillion-agent-economy.md) | Exponential View | `personal-agents` `openclaw` `agent-economy` `ai-writing` `prompt-injection` |
 | 2026-02-19 | [Head of Claude Code: What happens after coding is solved | Boris Cherny](../llm-usage/2026-02-19-lenny-head-of-claude-code-boris-cherny.md) | Lenny's Newsletter | `claude-code` `coding-agents` `ai-prototyping` `career` |
 | 2026-02-19 | [Gemini 3.1 + New AI Studio Is Here: Full Prototyping Tutorial in 18 Minutes](../llm-usage/2026-02-19-peteryang-gemini-3-1-ai-studio-prototyping-tutorial.md) | Peter Yang (Behind the Craft) | `ai-prototyping` `gemini` `prototyping` `prompting` |
 | 2026-02-17 | [You Should Be Using Claude Cowork: Complete Guide](../llm-usage/2026-02-17-aakashgupta-claude-cowork-complete-guide.md) | Product Growth (Aakash Gupta) | `claude` `computer-use` `browser-automation` `agent-skills` `ai-workflows` `ai-news` |
