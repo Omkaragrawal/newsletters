@@ -1,6 +1,6 @@
 # Self-growth, philosophy & ideas
 
-29 notes, newest first.
+67 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -20,6 +20,44 @@
 | 2026-03-14 | [Who's Killing It?](../self-growth/2026-03-14-foundingjourney-whos-killing-it.md) | Founding Journey | `entrepreneurship` `motivation` `startups` `career` |
 | 2026-02-28 | [advice i’d give as your slightly unhinged behavioral coach if i wasn’t afraid to hurt your feelings](../self-growth/2026-02-28-selfledclub-advice-unhinged-behavioral-coach.md) | SELFLEDCLUB | `boundaries` `stress` `habits` `wellbeing` `self-improvement` |
 | 2026-02-17 | [nervous system regulation is trending. but your body isn't a trend.](../self-growth/2026-02-17-selfledclub-nervous-system-regulation-not-a-trend.md) | SELFLEDCLUB | `stress` `boundaries` `attention` `habits` `wellbeing` |
+| 2026-02-09 | [Discomfort as Teacher](../self-growth/2026-02-09-stoicwisdoms-discomfort-as-teacher.md) | Stoic Wisdoms | `stoicism` `mindset` `self-awareness` `behavior-change` |
+| 2026-02-08 | [What a Flourishing Group Feels Like](../self-growth/2026-02-08-nextbigideaclub-what-a-flourishing-group-feels-like.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `wellbeing` `relationships` `attention` |
+| 2026-02-08 | [How not to waste your 20's](../self-growth/2026-02-08-improvementletter-how-not-to-waste-your-20s.md) | The Improvement Letter | `self-improvement` `habits` `personal-finance` `mindset` |
+| 2026-02-06 | [the social survival guide: 11 things i'm never doing again.](../self-growth/2026-02-06-selfledclub-social-survival-guide-11-things.md) | SELFLEDCLUB | `boundaries` `people-pleasing` `habits` `social-energy` |
+| 2026-02-06 | [How to Be Excellent](../self-growth/2026-02-06-nextbigideaclub-how-to-be-excellent.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `self-improvement` `podcast` |
+| 2026-02-05 | [Anger as Identity](../self-growth/2026-02-05-stoicwisdoms-anger-as-identity.md) | Stoic Wisdoms | `stoicism` `anger` `emotional-intelligence` `mindset` |
+| 2026-02-04 | [the cost of a polite dinner](../self-growth/2026-02-04-selfledclub-the-cost-of-a-polite-dinner.md) | SELFLEDCLUB | `boundaries` `social-energy` `nervous-system` `authenticity` |
+| 2026-02-04 | [Bill Burnett: How to Live a Meaningful Life](../self-growth/2026-02-04-designbetter-bill-burnett-meaningful-life.md) | Design Better (The Curiosity Department) | `meaning` `design-thinking` `books` `podcast` `wellbeing` |
+| 2026-02-04 | [Art Is Not a Luxury. It's Medicine.](../self-growth/2026-02-04-nextbigideaclub-art-not-luxury-its-medicine.md) | Book of the Day from Next Big Idea Club | `books` `wellbeing` `habits` `health` |
+| 2026-02-03 | [Five Simple Ways to Build a Flourishing Life](../self-growth/2026-02-03-nextbigideaclub-five-ways-flourishing-life.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `attention` `team-culture` |
+| 2026-02-02 | [How Great Ideas Happen](../self-growth/2026-02-02-nextbigideaclub-how-great-ideas-happen.md) | Book of the Day from Next Big Idea Club | `creativity` `books` `big-ideas` `problem-solving` |
+| 2026-01-31 | [Our February Must-Read Titles](../self-growth/2026-01-31-nextbigideaclub-february-2026-must-read-titles.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `productivity` `meetings` |
+| 2026-01-30 | [How to Build a Life That Really Matters](../self-growth/2026-01-30-nextbigideaclub-build-a-life-that-really-matters.md) | Book of the Day (Next Big Idea Club) | `books` `meaning` `flourishing` `excellence` |
+| 2026-01-29 | [Why You’ll Never Rise Above Your Self-Image](../self-growth/2026-01-29-nextbigideaclub-never-rise-above-your-self-image.md) | Book of the Day (Next Big Idea Club) | `books` `self-trust` `confidence` `mindset` `habits` |
+| 2026-01-28 | [Do You Feel Like You Matter?](../self-growth/2026-01-28-nextbigideaclub-do-you-feel-like-you-matter.md) | Next Big Idea Club | `books` `meaning` `wellbeing` `psychology` |
+| 2026-01-28 | [Austin Kleon: Author of "Steal Like an Artist" on building a sustainable creative practice](../self-growth/2026-01-28-designbetter-austin-kleon-sustainable-creative-practice.md) | Design Better (The Curiosity Department) | `creativity` `habits` `books` `focus` |
+| 2026-01-26 | [Excellence Starts With Curiosity](../self-growth/2026-01-26-nextbigideaclub-excellence-starts-with-curiosity.md) | Next Big Idea Club | `books` `big-ideas` `discipline` `self-improvement` |
+| 2026-01-26 | [Bored People Blame the World](../self-growth/2026-01-26-stoicwisdoms-bored-people-blame-the-world.md) | Stoic Wisdoms | `stoicism` `attention` `meaning` `self-awareness` |
+| 2026-01-25 | [If you want to overcome your addictions, read this](../self-growth/2026-01-25-improvementletter-overcome-your-addictions.md) | The Improvement Letter (Everyday Improvement) | `habits` `behavior-change` `self-improvement` `mindset` |
+| 2026-01-23 | [The Superpower You Didn't Know You Had](../self-growth/2026-01-23-nextbigideaclub-superpower-you-didnt-know-you-had.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `relationships` `psychology` |
+| 2026-01-22 | [We're Teaching American History All Wrong](../self-growth/2026-01-22-nextbigideaclub-teaching-american-history-all-wrong.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `history` `education` |
+| 2026-01-22 | [The Magic You're Looking For Is in the Work You're Avoiding](../self-growth/2026-01-22-caringtechie-magic-in-work-youre-avoiding.md) | The Caring Techie | `procrastination` `motivation` `self-awareness` `behavior-change` |
+| 2026-01-21 | [How to Actually Change](../self-growth/2026-01-21-stoicwisdoms-how-to-actually-change.md) | Stoic Wisdoms | `stoicism` `behavior-change` `habits` `discipline` |
+| 2026-01-21 | [How Not to Die (According to an ER Doctor)](../self-growth/2026-01-21-nextbigideaclub-how-not-to-die-er-doctor.md) | Next Big Idea Club | `books` `big-ideas` `health` `safety` |
+| 2026-01-20 | [Life Changes You. The Question Is How.](../self-growth/2026-01-20-nextbigideaclub-life-changes-you-question-is-how.md) | Next Big Idea Club | `books` `big-ideas` `resilience` `identity` `change-management` |
+| 2026-01-19 | [You Don't Hate It (You Hate Your Experience of It)](../self-growth/2026-01-19-stoicwisdoms-you-dont-hate-it.md) | Stoic Wisdoms | `stoicism` `psychology` `behavior-change` `mindset` |
+| 2026-01-19 | [Why the Five-Day Workweek No Longer Makes Sense](../self-growth/2026-01-19-nextbigideaclub-five-day-workweek-no-longer-makes-sense.md) | Book of the Day from Next Big Idea Club | `future-of-work` `productivity` `work-life-balance` `books` |
+| 2026-01-18 | [16 Lessons on Selling (and Life) from My 5-Year-Old](../self-growth/2026-01-18-notboring-16-lessons-selling-from-5-year-old.md) | Not Boring | `sales` `parenting` `startups` `customer-feedback` |
+| 2026-01-16 | [Why Feeling Seen Shapes Who We Become](../self-growth/2026-01-16-nextbigideaclub-why-feeling-seen-shapes-us.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `psychology` `ai-agents` |
+| 2026-01-15 | [Your Self-Discipline Isn't the Problem](../self-growth/2026-01-15-nextbigideaclub-self-discipline-isnt-the-problem.md) | Book of the Day from Next Big Idea Club | `productivity` `goal-setting` `habits` `psychology` `books` |
+| 2026-01-15 | [How to show up in any room with a low heart rate: Silicon Valley's missing etiquette playbook | Sam Lessin](../self-growth/2026-01-15-lenny-silicon-valley-missing-etiquette-playbook.md) | Lenny's Newsletter | `etiquette` `communication` `trust` `founders` |
+| 2026-01-14 | [What If Laughing More Made You Better at Everything?](../self-growth/2026-01-14-nextbigideaclub-laughing-more-better-at-everything.md) | Book of the Day (Next Big Idea Club) | `books` `humor` `creativity` `leadership` |
+| 2026-01-13 | [The One Human Need That Explains (Almost) Everything](../self-growth/2026-01-13-nextbigideaclub-one-human-need-explains-everything.md) | Book of the Day (Next Big Idea Club) | `books` `philosophy` `meaning` `psychology` |
+| 2026-01-12 | [Eat Your Ice Cream](../self-growth/2026-01-12-nextbigideaclub-eat-your-ice-cream.md) | Book of the Day (Next Big Idea Club) | `books` `health` `longevity` `habits` `wellbeing` |
+| 2026-01-12 | [Check Yourself](../self-growth/2026-01-12-stoicwisdoms-check-yourself.md) | Stoic Wisdoms | `stoicism` `mindset` `self-awareness` `habits` |
+| 2026-01-11 | [9 Can't-Miss Books to Start Off 2026](../self-growth/2026-01-11-nextbigideaclub-9-cant-miss-books-2026.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `wellbeing` `relationships` |
+| 2026-01-10 | [How to Start Reading Books if Your Attention Span is Gone](../self-growth/2026-01-10-improvementletter-start-reading-books-attention-span.md) | The Improvement Letter (Everyday Improvement) | `books` `habits` `reading` `self-improvement` |
+| 2026-01-10 | [2025 Was the Year When AI Stopped Feeling Like the Future](../self-growth/2026-01-10-nextbigideaclub-2025-year-ai-stopped-feeling-future.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `ai-impact` |
 | 2026-01-08 | [Why We Drink Too Much](../self-growth/2026-01-08-nextbigideaclub-why-we-drink-too-much.md) | Book of the Day (Next Big Idea Club) | `books` `health` `habits` `behavior-change` |
 | 2026-01-07 | [Forget Self-Improvement. Try This Instead in 2026.](../self-growth/2026-01-07-nextbigideaclub-forget-self-improvement-try-this.md) | Book of the Day (Next Big Idea Club) | `books` `big-ideas` `mindset` `self-improvement` |
 | 2026-01-07 | [95% think they're self-aware](../self-growth/2026-01-07-executiveresilience-95-percent-think-theyre-self-aware.md) | Executive Resilience Insider | `self-awareness` `leadership` `behavior-change` `mindset` |
