@@ -1,6 +1,6 @@
 # ML fundamentals
 
-180 notes, newest first.
+188 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,14 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-08-31 | [Why KV Cache Stores K and V Vectors But Never Q?](../ml-fundamentals/2026-08-31-avichawla-why-kv-cache-never-stores-q.md) | Daily Dose of Data Science | `kv-cache` `attention` `transformers` `inference` `document-parsing` |
+| 2026-08-29 | [Kimi K3: How an Open Weights Model Made Claude Fable Level Intelligence Cheap](../ml-fundamentals/2026-08-29-aimadesimple-kimi-k3-open-weights-architecture.md) | Artificial Intelligence Made Simple | `model-architecture` `attention` `mixture-of-experts` `long-context` `open-weights` `post-training` |
+| 2026-08-29 | [Implementing a Siamese Network with Contrastive Learning](../ml-fundamentals/2026-08-29-avichawla-siamese-network-contrastive-learning.md) | Daily Dose of Data Science | `contrastive-learning` `embeddings` `pytorch` `self-supervised-learning` |
+| 2026-08-27 | [Members-only Supervised fine-tuning session, open for 24 hours](../ml-fundamentals/2026-08-27-newline-supervised-fine-tuning-human-writing.md) | newline (fullstack.io) | `fine-tuning` `lora` `evals` `llm-training` |
+| 2026-08-25 | [The Sequence Knowledge #920: The Physics of Teaching: Distillation Scaling Laws](../ml-fundamentals/2026-08-25-thesequence-knowledge-920-distillation-scaling-laws.md) | TheSequence | `distillation` `scaling-laws` `llm-training` `small-models` |
+| 2026-08-24 | [Sergey Levine: Current State of Humanoid Robotics, China & Future Predictions](../ml-fundamentals/2026-08-24-ryanlpeterman-sergey-levine-humanoid-robotics.md) | The Developing Dev (Ryan Peterman) | `robotics` `physical-ai` `reinforcement-learning` `podcast` |
+| 2026-08-20 | [Issue #138 - From Average Effects to Personalised Decisions](../ml-fundamentals/2026-08-20-mlpills-138-average-effects-personalised-decisions.md) | Machine Learning Pills | `causal-inference` `uplift-modelling` `meta-learners` `double-machine-learning` `causal-forests` |
+| 2026-08-20 | [A word in an LLM doesn't keep its own meaning](../ml-fundamentals/2026-08-20-newline-word-llm-doesnt-keep-meaning.md) | newline (fullstack.io) | `attention` `transformers` `llm-fundamentals` `embeddings` |
 | 2026-08-18 | [The Sequence Knowledge - Issue 916: From Thinking Longer to Learning Better](../ml-fundamentals/2026-08-18-thesequence-knowledge-916-thinking-longer-learning-better.md) | TheSequence | `distillation` `test-time-compute` `reasoning-models` `llm-cost` |
 | 2026-08-18 | [The New American AI Model Designed to be Customized](../ml-fundamentals/2026-08-18-bytebytego-inkling-american-ai-model-customized.md) | ByteByteGo | `mixture-of-experts` `long-context` `positional-encoding` `open-weights` `multimodal` `attention` |
 | 2026-08-18 | [How a GPU Actually Works](../ml-fundamentals/2026-08-18-avichawla-how-a-gpu-actually-works.md) | Daily Dose of Data Science (Avi Chawla) | `gpu` `memory-bandwidth` `inference` `kv-cache` `prompt-caching` `llm-testing` |

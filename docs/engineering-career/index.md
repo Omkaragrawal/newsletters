@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-437 notes, newest first.
+453 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,6 +132,22 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-08-31 | [The "Player-Coach" Role is Becoming Increasingly Harder](../engineering-career/2026-08-31-gregorojstersek-player-coach-role-harder.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-leadership` `technical-leadership` `code-review` `ai-slop` `time-management` |
+| 2026-08-31 | [Onbarding roulette, "Aha" AI meetings, and weekly readings](../engineering-career/2026-08-31-refactoring-onboarding-roulette-aha-ai-meetings.md) | Refactoring | `onboarding` `dogfooding` `engineering-culture` `ai-adoption` `postgres` |
+| 2026-08-30 | [AI's third era: the rise of persistent AI coworkers | Tara Seshan (OpenAI's product lead)](../engineering-career/2026-08-30-lenny-ais-third-era-persistent-ai-coworkers.md) | Lenny's Newsletter | `product-management` `ai-native-teams` `codex` `career-growth` `writing` |
+| 2026-08-28 | [How to Become an AI PM (without AI PM experience)](../engineering-career/2026-08-28-aakashgupta-ai-pm-synthetic-experience.md) | Product Growth (Aakash Gupta) | `ai-pm` `career-transition` `job-market` `portfolio` `product-management` |
+| 2026-08-28 | [Community updates: taking time off, AI club, and next events](../engineering-career/2026-08-28-refactoring-time-off-ai-club-recap.md) | Refactoring | `engineering-leadership` `delegation` `developer-wellbeing` `coding-agents` `documentation` |
+| 2026-08-27 | [Product Sense: a skill that helps you survive in the AI wave.](../engineering-career/2026-08-27-learnersbucket-product-sense-survive-ai-wave.md) | Learnersbucket's Newsletter | `product-thinking` `product-engineering` `career-growth` `future-of-software-engineering` |
+| 2026-08-27 | [How Redis Builds AI-Native Engineering Teams](../engineering-career/2026-08-27-gregorojstersek-how-redis-builds-ai-native-teams.md) | Engineering Leadership | `ai-native` `team-structure` `engineering-management` `generalists` `hiring` |
+| 2026-08-25 | [How to figure out your next career move](../engineering-career/2026-08-25-lenny-how-to-figure-out-next-career-move.md) | Lenny's Newsletter | `career` `career-growth` `career-transition` `jobs-to-be-done` `job-search` |
+| 2026-08-25 | [How Srini Raghavan helped $3.4B SaaS Giant Freshworks Embrace the AI PDLC](../engineering-career/2026-08-25-aakashgupta-srini-raghavan-freshworks-ai-pdlc.md) | Product Growth (Aakash Gupta) | `ai-native` `product-management` `agent-harness` `cursor` `ai-productivity` `ai-native-teams` |
+| 2026-08-24 | [Protecting reasoning, getting your hands dirty, and weekly readings](../engineering-career/2026-08-24-refactoring-protecting-reasoning-hands-dirty.md) | Refactoring | `ai-adoption` `engineering-leadership` `learning` `developer-productivity` |
+| 2026-08-24 | [Good Culture is the Biggest Productivity Hack, Not AI](../engineering-career/2026-08-24-gregorojstersek-good-culture-productivity-hack.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-culture` `ai-adoption` `engineering-leadership` `psychological-safety` |
+| 2026-08-21 | [To Invent Waymo, They Had to Reinvent PM](../engineering-career/2026-08-21-lenny-to-invent-waymo-reinvent-pm.md) | Lenny's Newsletter (The Skip with Nikhyl Singhal) | `product-management` `ai-evals` `engineering-leadership` `autonomous-vehicles` `career-growth` |
+| 2026-08-21 | [Burnout is a System Issue 🪫 — with Dominika Rogala](../engineering-career/2026-08-21-refactoring-burnout-system-issue-dominika-rogala.md) | Refactoring | `podcast` `burnout` `engineering-management` `developer-wellbeing` `ai-adoption` |
+| 2026-08-20 | [The Pulse: Meta’s self-inflicted resignation-wave](../engineering-career/2026-08-20-pragmaticengineer-pulse-meta-self-inflicted-resignation-wave.md) | The Pragmatic Engineer | `meta` `layoffs` `compensation` `big-tech` `engineering-culture` `job-market` |
+| 2026-08-20 | [How Shutterstock Builds AI-Native Engineering Teams](../engineering-career/2026-08-20-gregorojstersek-shutterstock-ai-native-engineering-teams.md) | Engineering Leadership (Gregor Ojstersek) | `ai-native-teams` `team-structure` `engineering-leadership` `engineering-culture` |
+| 2026-08-19 | [From Chrome DevTools to AI Engineering, with Addy Osmani](../engineering-career/2026-08-19-pragmaticengineer-chrome-devtools-ai-engineering-addy-osmani.md) | The Pragmatic Engineer | `career-advice` `engineering-leadership` `ai-assisted-development` `engineering-culture` `google` `agent-loops` |
 | 2026-08-18 | [The toughest job in tech? Junior developer.](../engineering-career/2026-08-18-github-branching-out-toughest-job-junior-developer.md) | GitHub (Branching Out, LinkedIn) | `junior-developers` `career-advice` `github-copilot` `open-source` `code-review` |
 | 2026-08-18 | [Headed for the Exit: the Great Engineering Leader Career Break](../engineering-career/2026-08-18-pragmaticengineer-great-engineering-leader-career-break.md) | The Pragmatic Engineer | `engineering-leadership` `cto` `equity` `startups` `team-size` `ai-adoption` |
 | 2026-08-17 | [Knowledge lifecycle, luck surface, and weekly readings](../engineering-career/2026-08-17-refactoring-knowledge-lifecycle-luck-surface.md) | Refactoring | `knowledge-management` `career-growth` `visibility` `middle-management` `ai-and-jobs` |

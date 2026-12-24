@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-111 notes, newest first.
+114 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,9 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-08-31 | [I struggled with "API testing" until I learned these 53 techniques](../backend-apis/2026-08-31-systemdesignone-api-testing-53-techniques-part-1.md) | System Design One (Neo Kim) | `api-testing` `testing` `integration-testing` `regression-testing` `ci-cd` |
+| 2026-08-31 | [Creator of Scala: Comparing Languages And How AI Will Impact Them | Martin Odersky](../backend-apis/2026-08-31-ryanlpeterman-creator-of-scala-martin-odersky.md) | The Peterman Pod (Ryan Peterman) | `programming-languages` `functional-programming` `language-design` `memory-safety` `agent-safety` `podcast` |
+| 2026-08-27 | [GraphQL Weekly - Issue 422](../backend-apis/2026-08-27-graphql-weekly-422-hive-merge-queue-breadth-first.md) | GraphQL Weekly | `graphql` `schema-registry` `persisted-queries` `performance` `digest` |
 | 2026-08-15 | [EP222: What is Google's TPU?](../backend-apis/2026-08-15-bytebytego-ep222-google-tpu-api-testing-proxies.md) | ByteByteGo | `tpu` `api-testing` `reverse-proxy` `api-gateway` `agent-guardrails` |
 | 2026-08-13 | [GraphQL Weekly - Issue 421](../backend-apis/2026-08-13-graphql-weekly-421-hive-websocket-multiplexing-scim.md) | GraphQL Weekly | `graphql` `graphql-federation` `websockets` `persisted-queries` `digest` |
 | 2026-08-13 | [A Detailed Guide to API Composition Techniques](../backend-apis/2026-08-13-bytebytego-guide-api-composition-techniques.md) | ByteByteGo | `api-design` `api-gateway` `graphql` `microservices` `latency` |

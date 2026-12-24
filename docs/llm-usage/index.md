@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-475 notes, newest first.
+486 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,6 +128,17 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-08-31 | [How I AI: How this PM uses Claude to handle 70% to 80% of his workday](../llm-usage/2026-08-31-lenny-pm-uses-claude-70-80-percent-workday.md) | Lenny's Newsletter (How I AI) | `claude-cowork` `self-improving-agents` `context-engineering` `ai-workflows` `product-management` `podcast` |
+| 2026-08-30 | [How Non-Coders Are Vibe Coding $100K+ Businesses With AI | Amol Jain](../llm-usage/2026-08-30-peteryang-non-coders-vibe-coding-100k-businesses.md) | Peter Yang (Behind the Craft) | `vibe-coding` `replit` `ai-prototyping` `founders` `internal-tools` |
+| 2026-08-29 | [How to build a Company Operating System with Hermes and OpenClaw](../llm-usage/2026-08-29-aakashgupta-company-os-hermes-openclaw.md) | Product Growth (Aakash Gupta) | `agent-memory` `openclaw` `ai-pm` `context-engineering` `agent-guardrails` |
+| 2026-08-27 | [The Pulse: We need to talk about migrations with AI](../llm-usage/2026-08-27-pragmaticengineer-pulse-migrations-with-ai.md) | The Pragmatic Engineer | `migrations` `ai-assisted-coding` `testing` `codemods` `react` |
+| 2026-08-26 | [Giving agents dynamic autonomy](../llm-usage/2026-08-26-refactoring-giving-agents-dynamic-autonomy.md) | Refactoring | `coding-agents` `human-in-the-loop` `autonomy` `code-review` `incidents` |
+| 2026-08-26 | [ChatGPT vs. Claude vs. Grok vs. Gemini: The Best AI Across 10 Real Use Cases](../llm-usage/2026-08-26-peteryang-chatgpt-claude-grok-gemini-10-use-cases.md) | Peter Yang (Creator Economy) | `model-comparison` `chatgpt` `claude` `gemini` `ai-tools` |
+| 2026-08-25 | [Why Ramp built its own in-house coding agent, Inspect](../llm-usage/2026-08-25-pragmaticengineer-why-ramp-built-inspect.md) | The Pragmatic Engineer | `background-agents` `coding-agents` `agent-sandboxes` `agent-platform` `developer-productivity` `opencode` |
+| 2026-08-24 | [Why Code Verification Matters More Than Ever in the Age of AI](../llm-usage/2026-08-24-bytebytego-why-code-verification-matters-ai.md) | ByteByteGo | `code-review` `ai-generated-code` `testing` `static-analysis` `ai-code-review` `secrets-management` |
+| 2026-08-24 | [How I AI: Grok Bot + Grok 4.6 & Lessons from spending $20,000 on Devin](../llm-usage/2026-08-24-lenny-how-i-ai-grok-bot-devin-20000.md) | Lenny's Newsletter (How I AI) | `coding-agents` `ai-workflows` `model-comparison` `devin` `codex` `podcast` |
+| 2026-08-22 | [Members-only HyperFrames session, open for 24 hours](../llm-usage/2026-08-22-newline-hyperframes-promo-videos-html.md) | newline (fullstack.io) | `video-generation` `coding-agents` `determinism` `agent-skills` |
+| 2026-08-22 | [How Semantic Code Navigation Cuts Agent Token Costs by up to 36%](../llm-usage/2026-08-22-avichawla-semantic-code-navigation-agent-token-costs.md) | Daily Dose of Data Science | `coding-agents` `token-costs` `code-search` `kv-cache` `inference-optimization` |
 | 2026-08-19 | [Grok Bot Masterclass](../llm-usage/2026-08-19-avichawla-grok-bot-masterclass.md) | Daily Dose of Data Science (Avi Chawla) | `computer-use` `agent-memory` `agent-security` `context-engineering` `llm-latency` |
 | 2026-08-17 | [How I AI: How a solo founder used Codex and ChatGPT to launch a fashion brand without engineers](../llm-usage/2026-08-17-lenny-how-i-ai-solo-founder-codex-fashion-brand.md) | Lenny's Newsletter (How I AI) | `codex` `chatgpt` `solo-founder` `agent-workflows` `specs` `image-generation` |
 | 2026-08-16 | [How I Run My 1.5M+ Follower Content Business With Codex | Riley Brown](../llm-usage/2026-08-16-peteryang-content-business-codex-riley-brown.md) | Behind the Craft (Peter Yang) | `codex` `mcp` `ai-workflows` `creator-economy` `podcast` |

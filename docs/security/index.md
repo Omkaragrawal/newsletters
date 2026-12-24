@@ -1,6 +1,6 @@
 # Security
 
-120 notes, newest first.
+124 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,10 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-08-30 | [Your Data Has An Afterlife](../security/2026-08-30-ghostery-privacy-digest-18-data-afterlife.md) | Ghostery Privacy Digest | `privacy` `data-privacy` `browser-fingerprinting` `encryption` `ai-training-data` |
+| 2026-08-28 | [#249: Building an AI-Ready SOC, part II](../security/2026-08-28-secpro-249-building-ai-ready-soc-part-2.md) | SecPro | `security-operations` `ai-security` `agent-permissions` `rag` `governance` `least-privilege` |
+| 2026-08-25 | [How to Steal an AI Model’s Private Thoughts](../security/2026-08-25-bytebytego-steal-ai-model-private-thoughts.md) | ByteByteGo | `ai-security` `reasoning-traces` `encryption` `replay-attacks` `prompt-injection` `secrets-leakage` |
+| 2026-08-21 | [#248: Building an AI-Ready SOC, part 1](../security/2026-08-21-secpro-248-building-ai-ready-soc-part-1.md) | SecPro | `security-operations` `siem` `ai-security` `least-privilege` `rag` `agent-identity` |
 | 2026-08-19 | [A Liar's Dice bot, AI watermarks, HTML's overdue funeral, and more!](../security/2026-08-19-devto-dev-newsletter-liars-dice-watermarks-html.md) | DEV Community Newsletter | `agent-security` `authorization` `mcp` `webassembly` `digest` |
 | 2026-08-16 | [From Data Brokers to Baby Surveillance](../security/2026-08-16-ghostery-privacy-digest-17-data-brokers-baby-surveillance.md) | Ghostery Privacy Digest | `privacy` `data-privacy` `surveillance` `compliance` `adversarial-ml` |
 | 2026-08-14 | [#247: Putting Google's Secure AI Framework into Practice](../security/2026-08-14-secpro-putting-google-saif-into-practice.md) | SecPro | `ai-security` `agent-security` `prompt-injection` `red-teaming` `threat-modeling` `ai-governance` |

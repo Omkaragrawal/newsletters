@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-551 notes, newest first.
+555 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -53,7 +53,11 @@
 | 2026-09-08 | [When 8 chunks weigh more than 355](../nodejs/2026-09-08-javascript-weekly-801-turbopack-chunks-vitest-5.md) | JavaScript Weekly | `javascript` `build-tools` `testing` `bun` `supply-chain` |
 | 2026-09-03 | [Node Weekly #639: Bun now passes 80.5% of Node's test suite](../nodejs/2026-09-03-node-weekly-639-bun-passes-node-test-suite.md) | Node Weekly | `node-weekly` `bun` `nestjs` `ffi` `supply-chain-security` `http-clients` |
 | 2026-09-02 | [How to fit Minesweeper into 247 bytes](../nodejs/2026-09-02-javascript-weekly-800-minesweeper-pnpm-12-rust.md) | JavaScript Weekly | `javascript-weekly` `pnpm` `data-validation` `nodejs-releases` `web-frameworks` |
+| 2026-08-28 | [Issue #660: Procedural geometry, ZzFX Studio, and air hockey](../nodejs/2026-08-28-gamedevjs-weekly-660-procedural-geometry-zzfx-studio.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgpu` |
+| 2026-08-28 | [Bytes: CSS-in-JS is back](../nodejs/2026-08-28-bytes-516-css-in-js-is-back.md) | Bytes | `bytes` `css` `coding-agents` `pnpm` `javascript-ecosystem` |
 | 2026-08-27 | [Node Weekly #638: Node 26.8 reads and writes ZIP files](../nodejs/2026-08-27-node-weekly-638-node-26-8-zip-files.md) | Node Weekly | `node-weekly` `nodejs-releases` `zip` `ai-policy` `pnpm` `postgres` |
+| 2026-08-26 | [JavaScript Weekly #799: Bun 1.4 is (finally) fresh out of the oven](../nodejs/2026-08-26-javascript-weekly-799-bun-1-4-electron-44.md) | JavaScript Weekly | `bun` `javascript` `esm` `commonjs` `nodejs-releases` `typescript` |
+| 2026-08-22 | [Issue #659: Gamedev.js Survey open, verity engine, and LittleJS Arcade](../nodejs/2026-08-22-gamedevjs-weekly-659-survey-verity-littlejs-arcade.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgpu` |
 | 2026-08-18 | [Why Node.js Creator Ryan Dahl Is Making Cloudflare Angry](../nodejs/2026-08-18-ipenewsletter-ryan-dahl-celld-cloudflare.md) | Last Week in Plain English | `cloudflare-workers` `self-hosting` `vendor-lock-in` `sqlite` `race-conditions` `data-centers` |
 | 2026-08-17 | [Creator of TypeScript: 10x Faster Typescript, Why AI Won't Replace SWEs | Anders Hejlsberg](../nodejs/2026-08-17-ryanlpeterman-creator-typescript-10x-faster-hejlsberg.md) | The Peterman Pod (Ryan Peterman) | `typescript` `typescript-go` `compilers` `concurrency` `ai-and-jobs` `podcast` |
 | 2026-08-14 | [Issue #658: Shipping Three.js into an iframe, js13kGames 2026 started, and BroMetal](../nodejs/2026-08-14-gamedevjs-weekly-658-threejs-iframe-brometal.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgl` `webgpu` |

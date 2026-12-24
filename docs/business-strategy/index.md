@@ -1,9 +1,16 @@
 # Business, startups & the tech economy
 
-110 notes, newest first.
+120 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-08-31 | [The Prompt That Builds Your Notion Project Manager](../business-strategy/2026-08-31-bagelbots-prompt-builds-notion-project-manager.md) | Bagel Bots | `ai-news` `data-centers` `prompting` `supply-chain-security` `energy` |
+| 2026-08-29 | [The Prompt That Builds a Faceless YouTube Channel](../business-strategy/2026-08-29-bagelbots-prompt-builds-faceless-youtube-channel.md) | Bagel Bots | `ai-news` `robotics` `prompting` `data-centers` `open-models` |
+| 2026-08-26 | [Visions of AI: the advent of world models](../business-strategy/2026-08-26-aisupremacy-visions-of-ai-world-models.md) | AI Supremacy | `world-models` `physical-ai` `robotics` `ai-funding` `ai-industry` |
+| 2026-08-26 | [The AI Backlash is Accelerating](../business-strategy/2026-08-26-aisupremacy-ai-backlash-accelerating.md) | AI Supremacy | `ai-industry` `data-centers` `ai-policy` `nvidia` |
+| 2026-08-24 | [The Prompt That Turns Your Skills Into a Business](../business-strategy/2026-08-24-bagelbots-prompt-turns-skills-into-business.md) | Bagel Bots | `ai-news` `data-centers` `prompting` `privacy` |
+| 2026-08-23 | [How to close $100K+ enterprise deals, step by step | Jen Abel](../business-strategy/2026-08-23-lenny-close-100k-enterprise-deals-jen-abel.md) | Lenny's Newsletter | `enterprise-sales` `startups` `founders` `podcast` |
+| 2026-08-20 | [Visions of AI: Automating repetitive grunt Coding tasks](../business-strategy/2026-08-20-aisupremacy-visions-of-ai-devin-grunt-coding.md) | AI Supremacy | `ai-industry` `coding-agents` `ai-funding` `enterprise-ai` |
 | 2026-08-17 | [Google is at War with Itself](../business-strategy/2026-08-17-aimadesimple-google-at-war-with-itself.md) | Artificial Intelligence Made Simple | `google` `gemini` `org-design` `incentives` `benchmarks` `tpu` |
 | 2026-08-13 | [Visions of AI: Personal Intelligence](../business-strategy/2026-08-13-aisupremacy-visions-of-ai-personal-intelligence.md) | AI Supremacy | `startups` `open-weight-models` `fine-tuning` `ai-funding` `data-sovereignty` |
 | 2026-08-11 | [How to make people care about your startup](../business-strategy/2026-08-11-lenny-make-people-care-about-your-startup.md) | Lenny's Newsletter | `startups` `marketing` `storytelling` `founders` |
@@ -114,3 +121,6 @@
 | 2026-02-25 | [The Case for Dystopian AI](../business-strategy/2026-02-25-aisupremacy-case-for-dystopian-ai.md) | AI Supremacy | `ai-industry` `ai-impact` `labor-market` `inequality` `markets` |
 | 2026-02-23 | [Quantum Computing will Augment Artificial Intelligence](../business-strategy/2026-02-23-aisupremacy-quantum-computing-augment-ai.md) | AI Supremacy | `quantum-computing` `ai-hardware` `ai-industry` `deep-tech` |
 | 2026-02-20 | [Anthropic vs. OpenAI, the Pre IPO Days](../business-strategy/2026-02-20-aisupremacy-anthropic-vs-openai-pre-ipo.md) | AI Supremacy | `ai-industry` `anthropic` `openai` `enterprise-ai` `ipo` |
+| 2026-01-06 | [welcome to not boring world](../business-strategy/2026-01-06-notboring-welcome-to-not-boring-world.md) | Not Boring (Packy McCormick) | `creator-economy` `business-models` `writing` `big-ideas` |
+| 2026-01-05 | [Data to start your week](../business-strategy/2026-01-05-exponentialview-data-to-start-your-week.md) | Exponential View | `ai-economics` `macroeconomics` `energy` `gpus` `valuations` |
+| 2026-01-02 | [Clouded Judgement 1.2.26 - Authority Is the AI Bottleneck](../business-strategy/2026-01-02-cloudedjudgement-authority-is-ai-bottleneck.md) | Clouded Judgement (Jamin Ball) | `enterprise-ai` `saas` `valuations` `ai-adoption` |
