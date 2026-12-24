@@ -43,6 +43,8 @@ GROUPS = [
      ["ai-engineering"]),
     ("5. Leadership, career and ML fundamentals",
      ["engineering-career", "ml-fundamentals"]),
+    ("6. Beyond tech: investing, business, self-growth, relationships",
+     ["investing-finance", "business-strategy", "self-growth", "relationships"]),
 ]
 TOPIC_GROUP = {t: i for i, (_, topics) in enumerate(GROUPS) for t in topics}
 TOPIC_LABEL = {

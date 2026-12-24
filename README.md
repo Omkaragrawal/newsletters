@@ -34,6 +34,10 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 | [Using LLMs & coding agents better](docs/llm-usage/index.md) | 187 | 2026-12-22 |
 | [ML fundamentals](docs/ml-fundamentals/index.md) | 101 | 2026-12-22 |
 | [Engineering leadership & career](docs/engineering-career/index.md) | 185 | 2026-12-22 |
+| [Investing, markets & fintech](docs/investing-finance/index.md) | 0 | - |
+| [Business, startups & the tech economy](docs/business-strategy/index.md) | 0 | - |
+| [Self-growth, philosophy & ideas](docs/self-growth/index.md) | 0 | - |
+| [Relationships & dating](docs/relationships/index.md) | 0 | - |
 
 ## Latest 15 notes
 

@@ -16,7 +16,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_index import TOPICS, load_notes  # noqa: E402
+from build_index import BEYOND_TECH, TOPICS, load_notes  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -43,6 +43,10 @@ CARDS = {
     "ai-engineering": (":material-robot-outline:", "AI engineering", "RAG, agents, vector search, inference serving and evals."),
     "ml-fundamentals": (":material-brain:", "ML fundamentals", "Models, training and research papers explained."),
     "engineering-career": (":material-account-group-outline:", "Career & leadership", "Tech lead skills, management, interviews and career growth."),
+    "investing-finance": (":material-finance:", "Investing & markets", "Investing, markets, fintech business and money."),
+    "business-strategy": (":material-briefcase-outline:", "Business & startups", "Startups, strategy and the economics of tech."),
+    "self-growth": (":material-sprout-outline:", "Self-growth & ideas", "Philosophy, habits, books and big ideas."),
+    "relationships": (":material-heart-outline:", "Relationships", "Dating and relationships."),
 }
 # Topics shown first on the home page (his stack), then the rest in TOPICS order.
 ORDER = ["nodejs", "backend-apis", "kafka-messaging", "databases", "system-design", "architecture",
@@ -87,10 +91,11 @@ def esc(text: str) -> str:
     return text.replace("[", "(").replace("]", ")").replace("|", "/")
 
 
-def card_topics(by_topic):
+def card_topics(by_topic, beyond=False):
     out = ['<div class="grid cards" markdown>', ""]
-    for t in ORDER + [t for t in TOPICS if t not in ORDER]:
-        if t not in TOPICS:
+    wanted = BEYOND_TECH if beyond else ORDER + [t for t in TOPICS if t not in ORDER and t not in BEYOND_TECH]
+    for t in wanted:
+        if t not in TOPICS or (beyond and not by_topic.get(t)):
             continue
         icon, name, blurb = CARDS.get(t, (":material-folder-outline:", TOPICS[t], ""))
         items = by_topic.get(t, [])
@@ -174,6 +179,10 @@ def main():
     home += ["## :material-shape-outline: Topics { #topics }", "",
              "Each topic has its notes, newest first, and a concept page that pulls the ideas together.",
              "{: .nb-section-lead }", "", *card_topics(by_topic), ""]
+    if any(by_topic.get(t) for t in BEYOND_TECH):
+        home += ["## :material-compass-outline: Beyond tech { #beyond-tech }", "",
+                 "Notes from the non-technology newsletters: investing, business, self-growth and relationships.",
+                 "{: .nb-section-lead }", "", *card_topics(by_topic, beyond=True), ""]
     home += ["## :material-new-box: Latest notes { #latest }", "",
              f"The newest {min(LATEST_SITE, len(notes))} notes. See [all notes by date](by-date.md) "
              "or [browse by tag](tags.md).", "{: .nb-section-lead }", "", '<div class="nb-latest" markdown>', ""]

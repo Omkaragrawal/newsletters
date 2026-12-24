@@ -62,6 +62,16 @@ Pick the single best folder for each note. Use tags for everything else.
 | `ml-fundamentals` | ML/DL concepts and research explained (models, training, papers) |
 | `engineering-career` | Leadership, engineering management, career growth, how teams work |
 
+Beyond tech (non-technology newsletters, their own site section; no concept pages;
+ranked last in READING.md):
+
+| Folder | What goes there |
+|---|---|
+| `investing-finance` | Investing, markets, personal finance, fintech business, economics |
+| `business-strategy` | Startups, business strategy, business news, the economics of tech and AI as an industry |
+| `self-growth` | Self-help, stoicism and philosophy, habits, productivity, books and big ideas, curiosity pieces |
+| `relationships` | Dating and relationships |
+
 Add a new folder only when several notes clearly don't fit any of these.
 If you add one, add it to `TOPICS` in `scripts/build_index.py` and to this table.
 
@@ -185,10 +195,13 @@ File: issues with real technical substance on backend engineering, the topics
 above, and using or building with LLMs. Engineering leadership and career
 pieces from engineering newsletters also count.
 
+File non-technology newsletters (investing, business, self-help, philosophy,
+dating) too, in the Beyond tech folders (the reader asked for them on 2026-12-24).
+
 Skip: event, webinar and hackathon promos, course or product marketing,
 job alerts, sponsored-only mails, generic news roundups (for example TechGig),
-investing, finance, business news, self-help, dating, and anything not about
-technology. Skip duplicates of an issue already filed.
+paid stubs with only a teaser, and system mails. Skip duplicates of an issue
+already filed.
 
 ## Safety and privacy
 

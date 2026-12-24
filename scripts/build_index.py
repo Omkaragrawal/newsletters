@@ -35,7 +35,14 @@ TOPICS = {
     "llm-usage": "Using LLMs & coding agents better",
     "ml-fundamentals": "ML fundamentals",
     "engineering-career": "Engineering leadership & career",
+    # Beyond tech: non-technology newsletters, kept in their own site section.
+    "investing-finance": "Investing, markets & fintech",
+    "business-strategy": "Business, startups & the tech economy",
+    "self-growth": "Self-growth, philosophy & ideas",
+    "relationships": "Relationships & dating",
 }
+# Topics in the "Beyond tech" section (no concept pages, ranked last in READING.md).
+BEYOND_TECH = ["investing-finance", "business-strategy", "self-growth", "relationships"]
 
 NOTE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md$")
 FM_RE = re.compile(r"^---\n(.*?)\n---\n", re.S)

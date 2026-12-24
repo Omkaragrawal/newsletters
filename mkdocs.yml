@@ -74,6 +74,10 @@ extra:
     llm-usage: Using LLMs better
     ml-fundamentals: ML fundamentals
     engineering-career: Career & leadership
+    investing-finance: Investing & markets
+    business-strategy: Business & startups
+    self-growth: Self-growth & ideas
+    relationships: Relationships
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/Omkaragrawal/newsletters
@@ -122,6 +126,11 @@ nav:
       - AI engineering: ai-engineering/index.md
       - ML fundamentals: ml-fundamentals/index.md
       - Career & leadership: engineering-career/index.md
+  - Beyond tech:
+      - Investing & markets: investing-finance/index.md
+      - Business & startups: business-strategy/index.md
+      - Self-growth & ideas: self-growth/index.md
+      - Relationships: relationships/index.md
   - Concepts:
       - concepts/index.md
       - Node.js: concepts/nodejs.md
