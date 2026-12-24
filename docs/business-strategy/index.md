@@ -1,9 +1,23 @@
 # Business, startups & the tech economy
 
-54 notes, newest first.
+68 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-05-19 | [Tensions mount over AI Consequences on the Future](../business-strategy/2026-05-19-aisupremacy-tensions-mount-ai-consequences.md) | AI Supremacy | `ai-industry` `ipo` `ai-jobs` `anthropic` `venture-capital` |
+| 2026-05-19 | [Sell Less](../business-strategy/2026-05-19-foundingjourney-sell-less.md) | Founding Journey | `startups` `fundraising` `valuations` `founders` |
+| 2026-05-17 | [⛰️ AI For Normies](../business-strategy/2026-05-17-foundingjourney-ai-for-normies.md) | Founding Journey | `startups` `ai-adoption` `ai-native` `customer-support` `ai-industry` |
+| 2026-05-17 | [Why we're at the beginning of the AI hardware boom | Caitlin Kalinowski (ex-OpenAI, Meta, Apple)](../business-strategy/2026-05-17-lenny-beginning-ai-hardware-boom-caitlin-kalinowski.md) | Lenny's Newsletter | `ai-hardware` `robotics` `supply-chain` `ai-industry` `podcast` |
+| 2026-05-16 | [⛰️ Turning Relationships Into Revenue](../business-strategy/2026-05-16-foundingjourney-turning-relationships-into-revenue.md) | Founding Journey | `startups` `go-to-market` `networking` `ai-slop` |
+| 2026-05-14 | [Thinking Machines Just Announced More Human Like AI](../business-strategy/2026-05-14-aisupremacy-thinking-machines-interaction-models.md) | AI Supremacy | `ai-industry` `voice-ai` `multimodal` `ai-funding` |
+| 2026-05-12 | [OpenAI's Momentum is Spiraling Down](../business-strategy/2026-05-12-aisupremacy-openai-momentum-spiraling-down.md) | AI Supremacy | `ai-industry` `openai` `anthropic` `ipo` `ai-compute` |
+| 2026-05-11 | [Claude has teamed up with Elon and no one expected it](../business-strategy/2026-05-11-mindstream-claude-teams-up-with-elon.md) | Mindstream | `ai-news` `ai-industry` `anthropic` `ai-compute` |
+| 2026-05-10 | [How to build a company that withstands any era | Eric Ries, Lean Startup author](../business-strategy/2026-05-10-lenny-eric-ries-company-withstands-any-era.md) | Lenny's Newsletter | `governance` `startups` `founders` `ipo` `company-culture` |
+| 2026-05-09 | [⛰️ 13 Years Bootstrapped, Then $22M](../business-strategy/2026-05-09-foundingjourney-13-years-bootstrapped-then-22m.md) | Founding Journey | `bootstrapping` `fundraising` `startups` `company-culture` `observability` |
+| 2026-05-07 | [Open Tab: Emily Sundberg](../business-strategy/2026-05-07-substack-open-tab-emily-sundberg.md) | Substack (Open Tab) | `creator-business` `media` `newsletters` `bootstrapping` `independent-business` |
+| 2026-05-07 | [Is Generative AI creating more Jobs?](../business-strategy/2026-05-07-aisupremacy-is-generative-ai-creating-jobs.md) | AI Supremacy | `ai-impact` `jobs` `layoffs` `jevons-paradox` `product-management` |
+| 2026-05-07 | [4 Roles of a Founder](../business-strategy/2026-05-07-foundingjourney-4-roles-of-a-founder.md) | Founding Journey | `startups` `ai-native` `agent-security` `founders` |
+| 2026-05-06 | [What JFK can teach us about AI job loss](../business-strategy/2026-05-06-aisupremacy-jfk-ai-job-loss.md) | AI Supremacy (guest post by Jeremy Ney) | `ai-impact` `jobs` `policy` `inequality` `automation` |
 | 2026-05-04 | [What AI Infographics say about the future of AI?](../business-strategy/2026-05-04-aisupremacy-ai-infographics-future-of-ai.md) | AI Supremacy | `ai-industry` `ai-capex` `jevons-paradox` `ai-jobs` `ai-policy` |
 | 2026-05-02 | [⛰️ How To Be Contrarian And Right](../business-strategy/2026-05-02-foundingjourney-how-to-be-contrarian-and-right.md) | Founding Journey | `startups` `business-models` `incentive-alignment` `defensibility` `llm-products` |
 | 2026-04-30 | [The Landowners of AI](../business-strategy/2026-04-30-aisupremacy-the-landowners-of-ai.md) | AI Supremacy | `ai-industry` `big-tech` `ai-infrastructure` `data-centers` |

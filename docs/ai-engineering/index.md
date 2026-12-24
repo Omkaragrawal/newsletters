@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-490 notes, newest first.
+514 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,30 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-05-21 | [The Anatomy of ~/.hermes Folder](../ai-engineering/2026-05-21-avichawla-anatomy-of-hermes-folder.md) | Daily Dose of Data Science | `agent-memory` `agent-skills` `agent-architecture` `mcp` `knowledge-graph` |
+| 2026-05-20 | [The top Hermes integrations](../ai-engineering/2026-05-20-avichawla-top-hermes-integrations.md) | Daily Dose of Data Science | `ai-agents` `agent-tools` `mcp` `knowledge-graphs` `hermes-agent` |
+| 2026-05-20 | [How Netflix is Using Multimodal AI to Power Video Search](../ai-engineering/2026-05-20-bytebytego-netflix-multimodal-ai-video-search.md) | ByteByteGo | `multimodal` `hybrid-search` `elasticsearch` `cassandra` `data-pipelines` `case-study` |
+| 2026-05-19 | [Cerebras: The $56.4 Billion IPO Challenging NVIDIA's Memory Wall](../ai-engineering/2026-05-19-aimadesimple-cerebras-ipo-memory-wall.md) | Artificial Intelligence Made Simple | `ai-hardware` `inference` `memory-bandwidth` `gpus` `ai-economics` |
+| 2026-05-18 | [How Grab is Using AI Agents to Boost Team Productivity](../ai-engineering/2026-05-18-bytebytego-grab-ai-agents-team-productivity.md) | ByteByteGo | `multi-agent` `case-study` `agent-guardrails` `context-management` `langgraph` `data-engineering` |
+| 2026-05-17 | [The Sequence Radar #861: Last Week in AI: IPOs, Interactive Models, and Recursive Dreams](../ai-engineering/2026-05-17-thesequence-radar-861-ipos-interactive-models-recursive.md) | TheSequence | `ai-news` `agent-memory` `ai-research` `ai-industry` `ai-hardware` |
+| 2026-05-17 | [AI Agents: State, Memory, Consistency - A Deep Dive](../ai-engineering/2026-05-17-systemdesignone-ai-agents-state-memory-consistency.md) | System Design One | `ai-agents` `agent-memory` `context-engineering` `checkpointing` `langgraph` |
+| 2026-05-16 | [[Hands-on] Building Custom Tools for AI Agents](../ai-engineering/2026-05-16-avichawla-building-custom-tools-for-ai-agents.md) | Daily Dose of Data Science (Avi Chawla) | `ai-agents` `tool-calling` `crewai` `agent-evals` `pydantic` |
+| 2026-05-16 | [EP215: The Anatomy of an AI Agent](../ai-engineering/2026-05-16-bytebytego-ep215-anatomy-of-an-ai-agent.md) | ByteByteGo | `ai-agents` `context-engineering` `api-design` `grpc` `graphql` `git` |
+| 2026-05-15 | [Your Personalized Developer News from NVIDIA](../ai-engineering/2026-05-15-nvidia-dev-news-vera-rubin-dynamo-bash-decoding.md) | NVIDIA Developer News | `gpu` `inference` `ai-agents` `ai-infrastructure` `observability` `quantization` |
+| 2026-05-15 | [The Monthly Build - Google Developer Program - May 2026](../ai-engineering/2026-05-15-googledev-monthly-build-may-2026.md) | Google Developer Program | `gemma` `gemini` `agents` `cloud-run` `firestore` `google-cloud` |
+| 2026-05-14 | [The Sequence Opinion #860: Every Company's Last eXam: Some Reflection About Practical AI Evals](../ai-engineering/2026-05-14-thesequence-opinion-860-every-companys-last-exam.md) | TheSequence | `ai-evals` `evals` `agent-evals` `benchmarks` |
+| 2026-05-14 | [Hermes Agent Masterclass](../ai-engineering/2026-05-14-avichawla-hermes-agent-masterclass.md) | Daily Dose of Data Science | `agent-memory` `agent-skills` `self-improving-agents` `gepa` `agent-architecture` |
+| 2026-05-12 | [Speculative Decoding in LLMs](../ai-engineering/2026-05-12-avichawla-speculative-decoding-in-llms.md) | Daily Dose of Data Science | `speculative-decoding` `llm-inference` `inference-optimization` `vllm` `mcp` |
+| 2026-05-11 | [What was your win this week?? | DEV Digest](../ai-engineering/2026-05-11-devto-dev-digest-openclaw-winners-ai-router.md) | DEV Community Digest | `dev-community` `llm-cost` `model-routing` `javascript` `go` |
+| 2026-05-11 | [How Pinterest Built a Production MCP Ecosystem](../ai-engineering/2026-05-11-bytebytego-pinterest-production-mcp-ecosystem.md) | ByteByteGo | `mcp` `ai-agents` `authorization` `case-study` `platform-engineering` |
+| 2026-05-10 | [The Sequence Radar #857: Last Week in AI: Inside the Machine, Outside the Text Box](../ai-engineering/2026-05-10-thesequence-radar-857-inside-machine-outside-text-box.md) | TheSequence | `ai-news` `interpretability` `long-context` `speculative-decoding` `voice-ai` `ai-funding` |
+| 2026-05-09 | [EP214: Claude Code vs. OpenClaw: 5 Design Dimensions](../ai-engineering/2026-05-09-bytebytego-ep214-claude-code-vs-openclaw.md) | ByteByteGo | `agent-architecture` `claude-code` `openclaw` `llm-evals` `diffusion-models` `git` |
+| 2026-05-09 | [Anthropic and Elon Musk cornered Sam Altman this week](../ai-engineering/2026-05-09-thenewstack-weekly-519-anthropic-musk-cornered-altman.md) | The New Stack | `ai-industry` `ai-infrastructure` `claude-code` `context-window` `kubernetes` `weekly-digest` |
+| 2026-05-08 | [Delve into Quantum Computing in the CODE Magazine 2026 - May/June Issue!](../ai-engineering/2026-05-08-codemag-may-jun-issue-qday-mcp-gemini.md) | CODE Magazine | `mcp` `post-quantum-cryptography` `gemini-cli` `dotnet` `agent-frameworks` `python` |
+| 2026-05-08 | [Build Your Own 100% Local AI Second Brain](../ai-engineering/2026-05-08-avichawla-local-ai-second-brain-knowledge-graph.md) | Daily Dose of Data Science | `rag` `knowledge-graphs` `retrieval` `agent-memory` `local-llm` `benchmarks` |
+| 2026-05-07 | [The Sequence Opinion #856: The Salesforce of agents won't be Salesforce, The Google of agents won't be Google](../ai-engineering/2026-05-07-thesequence-opinion-856-salesforce-of-agents.md) | TheSequence | `ai-agents` `agent-economy` `ai-industry` |
+| 2026-05-07 | [Build a Deep Researcher That Beats OpenAI, Gemini, and Perplexity](../ai-engineering/2026-05-07-avichawla-deep-researcher-open-source-stack.md) | Daily Dose of Data Science | `deep-research` `rag` `multi-agent` `hybrid-search` `self-hosting` |
+| 2026-05-06 | [Why Legal AI Hallucinations Are Three Different Problems, And Most Tools Only Catch One](../ai-engineering/2026-05-06-aimadesimple-legal-ai-hallucinations-three-problems.md) | Artificial Intelligence Made Simple | `rag` `knowledge-graphs` `hallucinations` `legal-ai` `ai-product` |
 | 2026-05-04 | [Design a personal AI chat assistant](../ai-engineering/2026-05-04-systemdesignone-design-personal-ai-chat-assistant.md) | System Design One | `genai-system-design` `tokenization` `kv-cache` `model-routing` `prompt-caching` `rlhf` |
 | 2026-05-04 | [Connecting LLMs to the Real World: Tool Use, Function Calling, and MCP](../ai-engineering/2026-05-04-bytebytego-llm-tool-use-function-calling-mcp.md) | ByteByteGo | `tool-calling` `mcp` `agent-loop` `llm-security` `supply-chain-security` |
 | 2026-05-03 | [The Sequence Radar #853: Last Week in AI: The Great AI Fundraising Wars and a New Frontier Lab](../ai-engineering/2026-05-03-thesequence-radar-853-ai-fundraising-wars.md) | TheSequence | `ai-news` `ai-research` `multi-agent` `ai-infrastructure` `legal-ai` |

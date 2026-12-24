@@ -1,6 +1,6 @@
 # ML fundamentals
 
-132 notes, newest first.
+141 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,7 +89,16 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-05-19 | [The Sequence Knowledge #862: Learning About Text Diffusion Models](../ml-fundamentals/2026-05-19-thesequence-knowledge-862-text-diffusion-models.md) | TheSequence | `diffusion-models` `llm-architecture` `autoregressive-models` `transformers` |
+| 2026-05-19 | [Implement Knowledge Distillation from Scratch](../ml-fundamentals/2026-05-19-avichawla-knowledge-distillation-from-scratch.md) | Daily Dose of Data Science | `distillation` `model-compression` `kl-divergence` `inference-latency` |
+| 2026-05-17 | [Model-Free Learning in RL](../ml-fundamentals/2026-05-17-avichawla-model-free-learning-in-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `q-learning` `ml-fundamentals` `course` |
+| 2026-05-14 | [A deep dive into the Transformer architecture](../ml-fundamentals/2026-05-14-algomaster-transformer-architecture-deep-dive.md) | AlgoMaster | `transformers` `attention` `llm-architecture` `deep-learning` |
+| 2026-05-12 | [The Sequence Knowledge #858: How State Space Models Went from Curiosity to Serious Transformer Competitor](../ml-fundamentals/2026-05-12-thesequence-knowledge-858-state-space-models.md) | TheSequence | `state-space-models` `transformers` `long-context` `model-architecture` `inference` |
+| 2026-05-12 | [How ML Systems Actually Work: From Data to Deployment](../ml-fundamentals/2026-05-12-systemdesignone-how-ml-systems-work.md) | The System Design Newsletter | `ml-system-design` `feature-engineering` `embeddings` `data-pipelines` `interview-prep` |
+| 2026-05-11 | [Bellman Equations and Dynamic Programming in RL](../ml-fundamentals/2026-05-11-avichawla-bellman-equations-dynamic-programming-rl.md) | Daily Dose of Data Science | `reinforcement-learning` `bellman-equations` `dynamic-programming` `value-functions` |
+| 2026-05-08 | [How to control your AI Outputs (better than Finetuning)](../ml-fundamentals/2026-05-08-aimadesimple-dual-steering-softmax-geometry.md) | Artificial Intelligence Made Simple | `activation-steering` `interpretability` `softmax` `kl-divergence` `fine-tuning` `ai-research` |
 | 2026-05-06 | [Train Classical ML Models on Large Datasets](../ml-fundamentals/2026-05-06-avichawla-train-classical-ml-large-datasets.md) | Daily Dose of Data Science | `classical-ml` `decision-trees` `random-forest` `bagging` `generative-ui` |
+| 2026-05-06 | [The Sequence AI of the Week #855: Inside Nemotron Omni: NVIDIA's New Multimodal Brain for Agents](../ml-fundamentals/2026-05-06-thesequence-opinion-855-nemotron-omni.md) | TheSequence | `multimodal` `open-models` `ai-agents` `nvidia` |
 | 2026-05-03 | [Markov Decision Processes and Value Functions in RL](../ml-fundamentals/2026-05-03-avichawla-markov-decision-processes-value-functions.md) | Daily Dose of Data Science | `reinforcement-learning` `markov-decision-process` `value-functions` `rlhf` |
 | 2026-05-02 | [How to Beat GRPO Without Touching Model Weights](../ml-fundamentals/2026-05-02-avichawla-beat-grpo-without-touching-weights.md) | Daily Dose of Data Science | `gepa` `grpo` `prompt-optimization` `dspy` `reinforcement-learning` `knowledge-distillation` |
 | 2026-04-28 | [How Top AI Labs Are Building RL Agents in 2026](../ml-fundamentals/2026-04-28-avichawla-rl-agents-ruler-grpo-rewards.md) | Daily Dose of Data Science | `reinforcement-learning` `grpo` `llm-as-judge` `reward-models` `fine-tuning` |

@@ -1,6 +1,6 @@
 # Security
 
-93 notes, newest first.
+97 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,10 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-05-19 | [The Industry Is Normalizing Rushed, Unreviewable Code.](../security/2026-05-19-ipenewsletter-normalizing-rushed-unreviewable-code.md) | Last Week in Plain English | `supply-chain` `ci-security` `npm` `github-actions` `bun` `ai-coding` |
+| 2026-05-15 | [#244: Hopping over the FortiGate](../security/2026-05-15-secpro-244-hopping-over-the-fortigate.md) | SecPro | `incident-response` `ai-attacks` `threat-intelligence` `open-source-tools` `firewalls` |
+| 2026-05-12 | [The AI Coding Boom Is Turning Into a Security Disaster](../security/2026-05-12-ipenewsletter-ai-coding-boom-security-disaster.md) | Last Week in Plain English | `ai-security` `ai-generated-code` `coding-agents` `supply-chain` `claude-code` |
+| 2026-05-08 | [#243: Suricata in Modern Network Defence](../security/2026-05-08-secpro-243-suricata-modern-network-defence.md) | SecPro | `network-security` `intrusion-detection` `ransomware` `threat-detection` `data-exfiltration` |
 | 2026-05-05 | [5 Practical Defenses for Prompt Injection in LLMs](../security/2026-05-05-avichawla-practical-defenses-prompt-injection.md) | Daily Dose of Data Science | `prompt-injection` `agent-security` `least-privilege` `human-in-the-loop` `owasp` |
 | 2026-05-04 | [[GUIDE] MCP Audit](../security/2026-05-04-stayingahead-guide-mcp-audit.md) | Staying Ahead | `mcp` `supply-chain-security` `npm-security` `prompt-injection` `agent-security` |
 | 2026-05-01 | [#242: Using Wazuh, Learning from 2025](../security/2026-05-01-secpro-242-using-wazuh-learning-2025.md) | SecPro (Packt) | `wazuh` `siem` `detection-engineering` `prompt-injection` `vibe-coding` `file-integrity-monitoring` |

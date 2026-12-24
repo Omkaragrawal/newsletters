@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-516 notes, newest first.
+520 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -67,7 +67,11 @@
 | 2026-06-04 | [Node Weekly #627: Find better alternatives to npm packages](../nodejs/2026-06-04-node-weekly-627-npm-package-alternatives.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `nodejs-releases` `redis` `typescript` |
 | 2026-05-28 | [Node Weekly #626: Deno hits 76% Node.js compatibility](../nodejs/2026-05-28-node-weekly-626-deno-node-compatibility.md) | Node Weekly | `node-weekly` `deno` `streams` `npm` `nodejs-releases` `ai-agents` |
 | 2026-05-21 | [Node Weekly #625: Should we rewrite Node.js in Rust?](../nodejs/2026-05-21-node-weekly-625-rewrite-node-in-rust.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `express` `orms` `nodejs-releases` |
+| 2026-05-20 | [JavaScript Weekly #786: Dr. Axel's blog is gone (for now)](../nodejs/2026-05-20-javascript-weekly-786-npm-install-scripts-opt-in.md) | JavaScript Weekly | `javascript` `npm` `supply-chain` `bun` `nodejs-internals` `coding-agents` |
+| 2026-05-16 | [Issue #645: Gamedev.js Jam 2026 winners announced, GemShell, and 8-Bit Tennis](../nodejs/2026-05-16-gamedevjs-weekly-645-jam-winners-gemshell-8-bit-tennis.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `webgl` |
 | 2026-05-14 | [Node Weekly #624: Let's go deep into Node's internals](../nodejs/2026-05-14-node-weekly-624-deep-into-node-internals.md) | Node Weekly | `node-weekly` `nodejs-internals` `observability` `bun` `http3` `monorepo-tooling` |
+| 2026-05-13 | [TypeScript, C# and Turbo Pascal with Anders Hejlsberg](../nodejs/2026-05-13-pragmaticengineer-typescript-csharp-turbo-pascal-anders-hejlsberg.md) | The Pragmatic Engineer | `typescript` `programming-languages` `compilers` `async-await` `ai-assisted-coding` `podcast` |
+| 2026-05-12 | [Cryptographically valid malware hits npm](../nodejs/2026-05-12-javascript-weekly-785-tanstack-npm-compromise-rolldown.md) | JavaScript Weekly | `supply-chain-security` `npm` `github-actions` `bundlers` `javascript-weekly` |
 | 2026-05-07 | [Node Weekly #623: Node 26.0 ships Temporal; Node 26.1 brings FFI](../nodejs/2026-05-07-node-weekly-623-node-26-temporal-ffi.md) | Node Weekly | `node-weekly` `nodejs-releases` `temporal-api` `ffi` `bundlers` `data-validation` |
 | 2026-05-05 | [Remix 3 drops React](../nodejs/2026-05-05-javascript-weekly-784-remix-3-drops-react.md) | JavaScript Weekly | `javascript-weekly` `nodejs-releases` `remix` `temporal-api` `bun` `digest` |
 | 2026-05-02 | [Bytes: Zed's not dead](../nodejs/2026-05-02-bytes-483-zeds-not-dead.md) | Bytes | `digest` `code-editors` `coding-agents` `supply-chain-security` `javascript` |

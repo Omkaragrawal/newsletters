@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-326 notes, newest first.
+349 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,6 +128,29 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-05-21 | [Your Cursor Is Now an AI Agent](../llm-usage/2026-05-21-aibyaakash-your-cursor-is-now-an-ai-agent.md) | AI by Aakash | `ai-tools` `computer-use` `claude-code` `ai-news` `ai-workflow` |
+| 2026-05-20 | [Introducing Portent](../llm-usage/2026-05-20-refactoring-introducing-portent.md) | Refactoring | `knowledge-base` `knowledge-management` `data-modeling` `ai-workflow` |
+| 2026-05-20 | [Introducing Behind the Craft: My Personal AI Operating System for Busy People](../llm-usage/2026-05-20-peteryang-behind-the-craft-ai-skills.md) | Behind the Craft (Peter Yang) | `agent-skills` `skill-design` `evals` `personal-os` |
+| 2026-05-20 | [A powerful Linux setup, dispelling prompt magic, "the most interesting hacker device alive," and more! | DEV Digest](../llm-usage/2026-05-20-devto-dev-digest-offline-linux-prompt-control.md) | DEV Community | `local-llm` `claude-code` `agent-memory` `prompt-engineering` `documentation` `digest` |
+| 2026-05-18 | [How I AI: HTML is the new Markdown: How Anthropic engineers are building with Claude Code](../llm-usage/2026-05-18-lenny-how-i-ai-html-new-markdown-claude-code.md) | Lenny's Newsletter (How I AI) | `claude-code` `spec-driven-development` `ai-workflows` `prompting` `context-engineering` |
+| 2026-05-17 | [Inside How Anthropic Is Building the Next Claude | Alex Albert](../llm-usage/2026-05-17-peteryang-inside-anthropic-building-next-claude.md) | Peter Yang (Behind the Craft) | `claude` `anthropic` `agent-harness` `ai-evals` `ai-product` |
+| 2026-05-17 | [How to Avoid AI Code Slop](../llm-usage/2026-05-17-gregorojstersek-how-to-avoid-ai-code-slop.md) | Engineering Leadership (Gregor Ojstersek) | `ai-code-review` `spec-driven-development` `code-quality` `ai-assisted-coding` `claude-code` |
+| 2026-05-17 | [Does GPT-5.5 dethrone Claude?](../llm-usage/2026-05-17-mindstream-does-gpt-55-dethrone-claude.md) | Mindstream | `chatgpt` `claude` `model-comparison` `ai-news` `agentic-workflows` |
+| 2026-05-15 | [PM's Guide to Claude - When to use Chat vs Cowork vs Code, with Pawel Huryn](../llm-usage/2026-05-15-aakashgupta-pm-guide-claude-chat-cowork-code.md) | Product Growth (Aakash Gupta) | `claude-code` `claude-cowork` `claude-md` `agent-skills` `context-engineering` `n8n` |
+| 2026-05-15 | [Claude Code's /goal Command](../llm-usage/2026-05-15-avichawla-claude-code-goal-command.md) | Daily Dose of Data Science | `claude-code` `coding-agents` `agent-loop` `ai-coding` |
+| 2026-05-14 | [The Pulse: Did capacity shortages turn Anthropic hostile to devs?](../llm-usage/2026-05-14-pragmaticengineer-pulse-anthropic-capacity-shortages.md) | The Pragmatic Engineer | `claude-code` `anthropic` `rate-limits` `ai-industry` `ai-infrastructure` |
+| 2026-05-12 | [love lov(e)able](../llm-usage/2026-05-12-stayingahead-lovable-aesthetics-vs-claude-design-variant.md) | Staying Ahead | `ai-design-tools` `vibe-coding` `tool-comparison` `frontend` |
+| 2026-05-12 | [I Ran 75 Tests on Claude Skills. Here's What Broke.](../llm-usage/2026-05-12-aibyaakash-75-tests-claude-skills-7-laws.md) | AI by Aakash | `agent-skills` `claude-code` `prompting` `ai-evals` `claude` |
+| 2026-05-12 | [Claude Code's Architecture, explained visually!](../llm-usage/2026-05-12-avichawla-claude-code-architecture-explained.md) | Daily Dose of Data Science | `claude-code` `agent-harness` `coding-agents` `multi-agent` `context-engineering` |
+| 2026-05-11 | [context maxxxingg](../llm-usage/2026-05-11-stayingahead-context-maxxing-save-tokens.md) | Staying Ahead | `claude-code` `context-window` `prompt-caching` `llm-cost` `context-management` `mcp` |
+| 2026-05-11 | [How I AI: Quests, token leaderboards, and the elite AI adoption playbook & Notion's spec-driven development](../llm-usage/2026-05-11-lenny-how-i-ai-quests-token-leaderboards-notion-specs.md) | Lenny's Newsletter (How I AI) | `ai-adoption` `spec-driven-development` `coding-agents` `ci-cd` `engineering-management` |
+| 2026-05-10 | [How to Use AI to Onboard Into a Codebase Faster](../llm-usage/2026-05-10-gregorojstersek-use-ai-onboard-codebase-faster.md) | Engineering Leadership (Gregor Ojstersek) | `claude-code` `onboarding` `prompting` `plan-mode` `claude-md` |
+| 2026-05-10 | [Build a Claude Code Personal OS Step by Step in 40 Minutes | Moritz Kremb](../llm-usage/2026-05-10-peteryang-claude-code-personal-os-moritz-kremb.md) | Peter Yang (Behind the Craft) | `claude-code` `personal-os` `agent-skills` `agent-memory` `openclaw` |
+| 2026-05-09 | [I've spent the last week building you a Team OS in Claude Code](../llm-usage/2026-05-09-aakashgupta-team-os-claude-code.md) | Product Growth (Aakash Gupta) | `claude-code` `knowledge-management` `context-engineering` `onboarding` `personal-os` |
+| 2026-05-09 | [A Smarter Claude Model Burns More Tokens, Not Fewer!](../llm-usage/2026-05-09-avichawla-smarter-claude-burns-more-tokens.md) | Daily Dose of Data Science | `context-engineering` `coding-agents` `mcp` `token-usage` `checkpointing` `crewai` |
+| 2026-05-08 | [claude vs copilot?](../llm-usage/2026-05-08-stayingahead-claude-for-excel-101.md) | Staying Ahead | `claude` `spreadsheets` `ai-tools` `data-cleaning` `ai-news` |
+| 2026-05-06 | [The Race to Build a Personal AI Agent (And Why Nobody Has Won Yet)](../llm-usage/2026-05-06-peteryang-race-to-build-personal-ai-agent.md) | Peter Yang (Behind the Craft) | `personal-agents` `openclaw` `claude-code` `codex` `ai-tools` |
+| 2026-05-06 | [How I Run the Tolaria Project](../llm-usage/2026-05-06-refactoring-how-i-run-tolaria-project.md) | Refactoring | `open-source` `coding-agents` `bug-triage` `developer-productivity` `workflows` |
 | 2026-05-05 | [deepseek again?](../llm-usage/2026-05-05-stayingahead-deepseek-v4-retested.md) | Staying Ahead | `deepseek` `model-comparison` `long-context` `open-weights` `llm-cost` |
 | 2026-05-05 | [The IDE Era Is Over. The Agent Orchestration Era is Now.](../llm-usage/2026-05-05-ipenewsletter-ide-era-over-agent-orchestration.md) | Last Week in Plain English | `agent-orchestration` `coding-agents` `cursor` `codex` `ai-pricing` `vendor-lock-in` |
 | 2026-05-04 | [This week on How I AI: The internal AI tool that's transforming how Stripe designs products](../llm-usage/2026-05-04-lenny-how-i-ai-stripe-protodash-prototyping.md) | Lenny's Newsletter (How I AI) | `ai-prototyping` `design-systems` `cursor` `mcp` `context-management` |

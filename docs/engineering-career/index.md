@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-297 notes, newest first.
+318 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,6 +132,27 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-05-21 | [How to Build Narrative Around Your Work](../engineering-career/2026-05-21-gregorojstersek-build-narrative-around-your-work.md) | Engineering Leadership (Gregor Ojstersek) | `visibility` `communication` `influence` `career-growth` `engineering-leadership` |
+| 2026-05-20 | [10 Job-Search Rules That Just Broke](../engineering-career/2026-05-20-lenny-10-job-search-rules-that-broke.md) | Lenny's Newsletter (The Skip with Nikhyl Singhal) | `job-search` `career-growth` `interviews` `ai-adoption` `remote-work` |
+| 2026-05-19 | [Claude Code for Non-Technical PMs, with Andre Albuquerque](../engineering-career/2026-05-19-aakashgupta-claude-code-non-technical-pms.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `claude-code` `claude-md` `multi-agent` `ai-prototyping` |
+| 2026-05-19 | [AI's impact on software engineers in 2026: key trends, Part 2](../engineering-career/2026-05-19-pragmaticengineer-ai-impact-software-engineers-part-2.md) | The Pragmatic Engineer | `ai-adoption` `code-quality` `junior-engineers` `code-review` `engineering-culture` `survey` |
+| 2026-05-18 | [Takeaways from Bjarne Stroustrup (Creator of C++)](../engineering-career/2026-05-18-ryanlpeterman-takeaways-bjarne-stroustrup.md) | The Peterman Pod | `cpp` `programming-languages` `research-culture` `abstraction` `podcast` |
+| 2026-05-18 | [Questions to rate your team, business impact on unhealthy code, and weekly readings 💡](../engineering-career/2026-05-18-refactoring-rate-your-team-unhealthy-code.md) | Refactoring | `engineering-management` `developer-experience` `code-health` `technical-debt` `career` |
+| 2026-05-16 | [This is AI's hottest job.](../engineering-career/2026-05-16-thenewstack-weekly-520-forward-deployed-engineer.md) | The New Stack | `forward-deployed-engineer` `career-growth` `ai-agents` `coding-agents` `mcp` |
+| 2026-05-16 | [I faced off the AI prototyping tools, and added the winner to my bundle](../engineering-career/2026-05-16-aakashgupta-ai-prototyping-tools-bakeoff-2026.md) | Product Growth (Aakash Gupta) | `ai-prototyping` `vibe-coding` `product-management` `ai-coding` |
+| 2026-05-15 | [The State of Product Development — with Doug Peete](../engineering-career/2026-05-15-refactoring-state-of-product-development-doug-peete.md) | Refactoring | `podcast` `requirements` `ai-adoption` `knowledge-sharing` `product-development` |
+| 2026-05-15 | [IC work is the new career flex](../engineering-career/2026-05-15-lenny-ic-work-new-career-flex.md) | Lenny's Newsletter | `career-growth` `org-design` `ai-native-teams` `engineering-management` |
+| 2026-05-15 | [Hey, N00b, We Didn't Hire You to Complete Tasks](../engineering-career/2026-05-15-tidyfirst-hey-n00b-didnt-hire-you-complete-tasks.md) | Software Design: Tidy First? | `career-growth` `junior-engineers` `mentoring` `code-review` |
+| 2026-05-14 | [My GitHub Graveyard has 27 dead projects. Here is the brutal truth about why. | DEV Digest](../engineering-career/2026-05-14-devto-dev-digest-github-graveyard-dead-projects.md) | DEV Community | `side-projects` `web-performance` `htmx` `burnout` `digest` |
+| 2026-05-14 | [How to Manage Your Time as a First-Time Lead](../engineering-career/2026-05-14-gregorojstersek-manage-time-first-time-lead.md) | Engineering Leadership | `tech-lead` `engineering-management` `productivity` `delegation` `prioritization` |
+| 2026-05-13 | [Enough With the "AI Made Us Do It" Layoff Memo](../engineering-career/2026-05-13-peteryang-ai-made-us-do-it-layoff-memo.md) | Behind the Craft (Peter Yang) | `layoffs` `ai-impact` `career` `org-design` `ai-productivity` |
+| 2026-05-12 | [Revisiting “No Silver Bullets” in the age of AI](../engineering-career/2026-05-12-pragmaticengineer-revisiting-no-silver-bullets-ai.md) | The Pragmatic Engineer | `engineering-productivity` `sre` `ai-coding` `open-source` `software-delivery` `reliability` |
+| 2026-05-12 | [Programming an AI in 6502 assembly, deleting code gracefully, Open Source or bust, and more!](../engineering-career/2026-05-12-devto-dev-newsletter-6502-ai-deletable-code-open-source.md) | DEV Community | `dev-community` `coding-agents` `code-review` `software-design` `open-source` |
+| 2026-05-11 | [Thinkie: Wider Scope](../engineering-career/2026-05-11-tidyfirst-thinkie-wider-scope.md) | Thinkies by Kent Beck | `thinking-tools` `problem-solving` `systems-thinking` |
+| 2026-05-11 | [Takeaways from Harvard CS Professor David J Malan](../engineering-career/2026-05-11-ryanlpeterman-takeaways-harvard-david-malan.md) | Developing Dev | `learning` `junior-engineers` `hiring` `ai-impact` |
+| 2026-05-11 | [Blank pages, decisions, and weekly readings! 💡](../engineering-career/2026-05-11-refactoring-blank-pages-decisions-weekly-readings.md) | Refactoring | `decision-making` `writing` `knowledge-management` `leadership` `open-source` |
+| 2026-05-07 | [Join the Gemma 4 Challenge: $3,000 prize pool for TEN winners! | DEV Digest](../engineering-career/2026-05-07-devto-dev-digest-tailwind-lonely-ai-archetypes.md) | DEV Community | `developer-experience` `ai-assisted-coding` `career` `linux` `css` `digest` |
+| 2026-05-07 | [Companies Should Allow AI Usage in Tech Interviews](../engineering-career/2026-05-07-gregorojstersek-allow-ai-in-tech-interviews.md) | Engineering Leadership | `hiring` `interviews` `ai-assisted-coding` `engineering-leadership` |
 | 2026-05-06 | [Building a LAN speaker, Tailwind hot takes, AI at the wrong scale, and more!](../engineering-career/2026-05-06-devto-weekly-lan-speaker-tailwind-ai-scale.md) | DEV Community | `ai-impact` `small-models` `websockets` `testing` `community-digest` |
 | 2026-05-05 | [Why SaaS freemium playbooks don’t work in AI, and what to do instead](../engineering-career/2026-05-05-lenny-saas-freemium-playbooks-dont-work-ai.md) | Lenny's Newsletter | `ai-pricing` `ai-product` `unit-economics` `growth` `monetization` |
 | 2026-05-04 | [Takeaways from PyTorch Eng Director at MSL](../engineering-career/2026-05-04-ryanlpeterman-pytorch-eng-director-msl-takeaways.md) | The Peterman Pod | `career-growth` `promotions` `big-tech` `engineering-culture` |
