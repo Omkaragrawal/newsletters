@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-538 notes, newest first.
+542 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -57,8 +57,12 @@
 | 2026-08-13 | [Node Weekly #637: Building terminal UIs with HTML and CSS](../nodejs/2026-08-13-node-weekly-637-terminal-uis-html-css.md) | Node Weekly | `node-weekly` `terminal-ui` `fastify` `nodejs-releases` `deprecations` `ai-agents` |
 | 2026-08-06 | [Node Weekly #636: Node.js 26.7, vlt 1.0, and Shai-Hulud Returns](../nodejs/2026-08-06-node-weekly-636-node-26-7-vlt-shai-hulud.md) | Node Weekly | `node-weekly` `nodejs-releases` `supply-chain-security` `package-managers` `redis` `debugging` |
 | 2026-07-30 | [Node Weekly #635: npm to scan packages for malware at publish time](../nodejs/2026-07-30-node-weekly-635-npm-publish-malware-scanning.md) | Node Weekly | `node-weekly` `npm` `supply-chain-security` `security-releases` `documentation` `testing` |
+| 2026-07-28 | [Anders Hejlsberg demos TypeScript 7's 10x speedup](../nodejs/2026-07-28-javascript-weekly-796-typescript-7-rust-eating-js.md) | JavaScript Weekly | `typescript` `rust` `prototype-pollution` `tc39` `build-tooling` `digest` |
 | 2026-07-23 | [Node Weekly #634: Domenic Denicola's modern dev setup](../nodejs/2026-07-23-node-weekly-634-domenic-denicola-dev-setup.md) | Node Weekly | `node-weekly` `prototype-pollution` `supply-chain-security` `sqlite` `ai-agents` `security-releases` |
+| 2026-07-21 | [JavaScript Weekly #795: The coding challenge you don't want to pass](../nodejs/2026-07-21-javascript-weekly-795-coding-challenge-you-dont-want.md) | JavaScript Weekly | `javascript` `malware` `social-engineering` `frontend-frameworks` `parsers` `web-apis` |
+| 2026-07-16 | [The Pulse: What can we learn from Bun's rapid Rust rewrite with AI?](../nodejs/2026-07-16-pragmaticengineer-pulse-bun-rapid-rust-rewrite-ai.md) | The Pragmatic Engineer | `bun` `rust` `zig` `rewrites` `ai-assisted-coding` `migrations` |
 | 2026-07-16 | [Node Weekly #633: The life of a ~200ms HTTP request to a Node app](../nodejs/2026-07-16-node-weekly-633-life-of-http-request.md) | Node Weekly | `node-weekly` `event-loop` `fetch` `github-actions` `pdf-parsing` `javascript-runtimes` |
+| 2026-07-14 | [JavaScript Weekly #794: npm 12, TypeScript 7, and Bun in Rust](../nodejs/2026-07-14-javascript-weekly-794-npm-12-typescript-7-bun-rust.md) | JavaScript Weekly | `npm` `typescript` `bun` `supply-chain` `javascript-runtimes` `tc39` |
 | 2026-07-09 | [Node Weekly #632: npm v12 and TypeScript 7 released](../nodejs/2026-07-09-node-weekly-632-npm-12-typescript-7.md) | Node Weekly | `node-weekly` `npm` `typescript` `nodejs-releases` `supply-chain-security` `linting` |
 | 2026-07-07 | [What's new in ECMAScript 2026 (and usable today)](../nodejs/2026-07-07-javascript-weekly-793-ecmascript-2026-vite-plus.md) | JavaScript Weekly | `javascript` `ecmascript` `vite` `build-tooling` `typescript` `mcp` |
 | 2026-07-02 | [Node Weekly #631: 37 CLI best practices for Node devs](../nodejs/2026-07-02-node-weekly-631-cli-best-practices.md) | Node Weekly | `node-weekly` `cli` `open-source-contribution` `npm` `typescript` `electron` |

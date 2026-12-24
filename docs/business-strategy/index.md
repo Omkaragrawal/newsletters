@@ -1,9 +1,19 @@
 # Business, startups & the tech economy
 
-90 notes, newest first.
+100 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-07-30 | [AI & Robotics enters Escalating U.S. Protectionism Phase](../business-strategy/2026-07-30-aisupremacy-ai-robotics-us-protectionism.md) | AI Supremacy | `ai-policy` `china` `geopolitics` `robotics` `open-weights` |
+| 2026-07-28 | [The Great AI Disappointment](../business-strategy/2026-07-28-aisupremacy-great-ai-disappointment.md) | AI Supremacy | `ai-bubble` `ai-capex` `circular-financing` `ai-skepticism` `ai-and-jobs` |
+| 2026-07-26 | [Founders went bankrupt: Autobahn Rent A Car](../business-strategy/2026-07-26-therunway-autobahn-rent-a-car-collapse.md) | The Runway Ventures | `startups` `founders` `startup-failure` `debt-financing` `unit-economics` |
+| 2026-07-23 | [The Sequence Opinion #900: Beyond the GPU: Is Google the Only Full-Stack Rival to NVIDIA?](../business-strategy/2026-07-23-thesequence-opinion-900-google-full-stack-rival-nvidia.md) | TheSequence | `nvidia` `google` `tpu` `ai-hardware` `ai-industry` |
+| 2026-07-23 | [Datacenter Capex is Spilling over into a ChatGPT of Robotics Moment set for 2027 and this decade.](../business-strategy/2026-07-23-aisupremacy-datacenter-capex-robotics-moment.md) | AI Supremacy | `ai-capex` `robotics` `physical-ai` `geopolitics` `ai-bubble` |
+| 2026-07-21 | [The PM's Guide to Governance with Eric Ries, author of The Lean Startup](../business-strategy/2026-07-21-aakashgupta-pm-guide-governance-eric-ries.md) | Product Growth (Aakash Gupta) | `governance` `founders` `startups` `ai-writing` `lean-startup` |
+| 2026-07-21 | [The Open Source AI China Problem Just got Worse](../business-strategy/2026-07-21-aisupremacy-open-source-ai-china-problem-worse.md) | AI Supremacy | `open-weights` `china` `ai-industry` `geopolitics` `ai-capex` `token-costs` |
+| 2026-07-16 | [The Sequence Opinion #896: Spark, Compute, and the Two Metas](../business-strategy/2026-07-16-thesequence-opinion-896-spark-compute-two-metas.md) | TheSequence | `meta` `ai-industry` `ai-pricing` `open-weights` |
+| 2026-07-16 | [The AI Industry is Going Through a Massive Correction](../business-strategy/2026-07-16-aimadesimple-ai-industry-massive-correction.md) | Artificial Intelligence Made Simple | `ai-industry` `ai-regulation` `ipo` `ai-capex` `open-weights` `ai-pricing` |
+| 2026-07-13 | [OpenAI just lost the AI wearables Race](../business-strategy/2026-07-13-aisupremacy-openai-lost-ai-wearables-race.md) | AI Supremacy | `openai` `ai-industry` `ai-wearables` `ai-and-jobs` `ai-capex` |
 | 2026-07-06 | [The Token Apocalypse](../business-strategy/2026-07-06-aisupremacy-token-apocalypse.md) | AI Supremacy | `ai-industry` `llm-cost` `open-weight-models` `neoclouds` `ai-bubble` `opinion` |
 | 2026-07-04 | [Will AI Destroy Your Jobs [Livestreams]](../business-strategy/2026-07-04-aimadesimple-martin-ford-jobs-consolidation.md) | Artificial Intelligence Made Simple | `ai-impact` `future-of-work` `automation` `economics` `livestream` |
 | 2026-07-01 | [18 Hot Takes On Where AI is Headed Next](../business-strategy/2026-07-01-peteryang-18-hot-takes-where-ai-headed.md) | Behind the Craft (Peter Yang) | `ai-industry` `ai-costs` `open-models` `cloud-agents` `agent-first` `saas` |

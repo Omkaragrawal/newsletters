@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-437 notes, newest first.
+457 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,6 +128,26 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-07-29 | [Full Tutorial: From Idea to App with Claude Design and Claude Code in 25 Minutes](../llm-usage/2026-07-29-peteryang-idea-to-app-claude-design-claude-code.md) | Peter Yang (Behind the Craft) | `claude-code` `ai-prototyping` `design-systems` `specs` `agent-skills` `ai-design-tools` |
+| 2026-07-27 | [How to Do Spec-Driven Development](../llm-usage/2026-07-27-gregorojstersek-how-to-do-spec-driven-development.md) | Engineering Leadership (Gregor Ojstersek) | `spec-driven-development` `coding-agents` `ai-workflow` `test-planning` `prompting` |
+| 2026-07-27 | [How I AI: Claude Opus 5 Review + Browser use in Codex + How Cursor and a Raspberry Pi makes AI fun](../llm-usage/2026-07-27-lenny-how-i-ai-opus-5-codex-browser-raspberry-pi.md) | Lenny's Newsletter (How I AI) | `computer-use` `browser-automation` `ai-testing` `model-comparison` `codex` `cursor` |
+| 2026-07-26 | [How to Use Codex for Work: My Complete System at OpenAI | Jason Liu](../llm-usage/2026-07-26-peteryang-codex-for-work-system-jason-liu.md) | Peter Yang (Behind the Craft) | `codex` `coding-agents` `ai-workflow` `agent-skills` `automation` `podcast` |
+| 2026-07-24 | [ChatGPT Work.](../llm-usage/2026-07-24-aibyaakash-chatgpt-work-guide.md) | AI by Aakash | `chatgpt` `computer-use` `ai-workflows` `ai-slop` `ai-news` |
+| 2026-07-22 | [Use My /No-AI-Slop Skill to Remove 20+ Patterns of AI Slop From Your Writing](../llm-usage/2026-07-22-peteryang-no-ai-slop-skill-writing.md) | Peter Yang (Creator Economy) | `ai-writing` `agent-skills` `writing` `claude-code` |
+| 2026-07-22 | [GitHub Universe, Frontier Week, and .NET Day](../llm-usage/2026-07-22-microsoft-source-copilot-tokens-developer-changelog.md) | Microsoft.Source | `github-copilot` `token-costs` `prompt-caching` `vscode` `mongodb` |
+| 2026-07-22 | [Garden debugging, AI code debt, a runaway Claude, and more!](../llm-usage/2026-07-22-devto-dev-newsletter-garden-debugging-ai-code-debt.md) | DEV Community Newsletter | `coding-agents` `ai-testing` `tech-debt` `claude-code` `career-growth` |
+| 2026-07-21 | [AI made code easy. Trust is now the bottleneck.](../llm-usage/2026-07-21-github-branching-out-ai-code-trust-bottleneck.md) | Branching Out (GitHub) | `ai-code-review` `code-review` `github-copilot` `testing` |
+| 2026-07-20 | [What Happens When Your Coding Agent Actually Knows Your Architecture?](../llm-usage/2026-07-20-systemdesignone-notebooklm-coding-agent-architecture.md) | The System Design Newsletter | `notebooklm` `grounding` `adr` `claude-code` `code-review` `context-engineering` |
+| 2026-07-20 | [How I AI: How the founder of Morning Brew built a Claude content machine that never runs out of ideas](../llm-usage/2026-07-20-lenny-how-i-ai-morning-brew-claude-content-machine.md) | Lenny's Newsletter (How I AI) | `claude` `ai-workflows` `ai-writing` `feedback-loops` `ai-slop` `how-i-ai` |
+| 2026-07-19 | [How I Plan, Build, and Run Loops with Claude Code in 40 Minutes | Thariq Shihipar](../llm-usage/2026-07-19-peteryang-plan-build-run-loops-claude-code-thariq.md) | Peter Yang (Behind the Craft) | `claude-code` `agent-loops` `planning` `prompting` `sub-agents` |
+| 2026-07-17 | [OpenAI Has the Best Model (Again)](../llm-usage/2026-07-17-aibyaakash-gpt-5-6-setup-guide.md) | AI by Aakash | `gpt-5-6` `prompting` `chatgpt` `codex` `model-selection` `token-cost` |
+| 2026-07-15 | [What LLM should you use for AI coding?](../llm-usage/2026-07-15-refactoring-what-llm-for-ai-coding.md) | Refactoring | `model-selection` `model-routing` `llm-costs` `evals` `coding-agents` |
+| 2026-07-15 | [How I Use ChatGPT Work and GPT-5.6 for (Almost) Everything](../llm-usage/2026-07-15-peteryang-chatgpt-work-gpt-5-6-everything.md) | Behind the Craft (Peter Yang) | `chatgpt` `gpt-5` `codex` `custom-instructions` `ai-workflows` |
+| 2026-07-15 | [Context engineering with Dex Horthy](../llm-usage/2026-07-15-pragmaticengineer-context-engineering-dex-horthy.md) | The Pragmatic Engineer | `context-engineering` `compaction` `loop-engineering` `agent-harness` `coding-agents` |
+| 2026-07-14 | [What is "loop engineering?"](../llm-usage/2026-07-14-pragmaticengineer-what-is-loop-engineering.md) | The Pragmatic Engineer | `loop-engineering` `ralph-loop` `coding-agents` `claude-code` `codex` `automation` |
+| 2026-07-14 | [Claude PM Masterclass from Former FAANG AI PM Jyothi Nookula](../llm-usage/2026-07-14-aakashgupta-claude-pm-masterclass-jyothi-nookula.md) | Product Growth (Aakash Gupta) | `claude` `claude-skills` `mcp` `ai-automation` `product-management` `agents` |
+| 2026-07-13 | [How I AI: GPT-5.6 review, How a solo builder runs 24/7 local AI, and What an agent harness is and how to build one](../llm-usage/2026-07-13-lenny-how-i-ai-gpt-56-local-ai-agent-harness.md) | Lenny's Newsletter (How I AI) | `agent-harness` `local-llms` `claude-agent-sdk` `model-selection` `coding-agents` `bug-triage` |
+| 2026-07-12 | [The Correct Way to Build and Manage AI Agents | Jared Zoneraich](../llm-usage/2026-07-12-peteryang-correct-way-build-manage-ai-agents.md) | Peter Yang (Behind the Craft) | `coding-agents` `cloud-agents` `agent-orchestration` `agent-evals` `podcast` |
 | 2026-07-11 | [Pi: a coding agent you can actually modify](../llm-usage/2026-07-11-newline-pi-coding-agent-you-can-modify.md) | newline | `coding-agents` `agent-harness` `context-window` `typescript` `agent-tools` |
 | 2026-07-10 | [The PM's Guide to AI Design that isn't Slop](../llm-usage/2026-07-10-aakashgupta-pm-guide-ai-design-not-slop.md) | Product Growth (Aakash Gupta) | `codex` `ai-design-tools` `context-engineering` `agent-skills` `ai-slop` `ai-pm` |
 | 2026-07-09 | [The Pulse: Interesting AI coding stats from Cursor](../llm-usage/2026-07-09-pragmaticengineer-pulse-cursor-ai-coding-stats.md) | The Pragmatic Engineer | `cursor` `ai-coding` `token-costs` `prompt-caching` `code-review` `ai-productivity` |

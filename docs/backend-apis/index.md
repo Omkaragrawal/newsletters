@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-104 notes, newest first.
+106 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,8 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-07-29 | [What You Need to Master (And Avoid) to Build Fast, Reliable, and Scalable APIs](../backend-apis/2026-07-29-systemdesignone-high-performance-apis.md) | The System Design Newsletter | `performance` `caching` `compression` `load-balancing` `autoscaling` `background-jobs` |
+| 2026-07-20 | [Creator of OCaml: Functional Programming, Formal Verification, Programming Languages | Xavier Leroy](../backend-apis/2026-07-20-ryanlpeterman-creator-of-ocaml-xavier-leroy.md) | The Peterman Pod | `ocaml` `formal-verification` `functional-programming` `garbage-collection` `programming-languages` `ai-generated-code` |
 | 2026-07-02 | [GraphQL Weekly - Issue 418](../backend-apis/2026-07-02-graphql-weekly-418-fragments-constellation-agents.md) | GraphQL Weekly | `graphql` `graphql-federation` `hasura` `ai-agents` `design-systems` |
 | 2026-06-19 | [Why I'm not excited about Mastodon](../backend-apis/2026-06-19-overreacted-why-not-excited-about-mastodon.md) | Overreacted (Dan Abramov) | `at-protocol` `federation` `protocol-design` `distributed-systems` |
 | 2026-06-19 | [GraphQL Weekly - Issue 417](../backend-apis/2026-06-19-graphql-weekly-417-graphql-js-v17-demand-control.md) | GraphQL Weekly | `graphql` `graphql-federation` `api-gateway` `openapi` `rest` |

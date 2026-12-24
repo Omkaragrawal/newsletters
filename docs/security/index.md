@@ -1,6 +1,6 @@
 # Security
 
-109 notes, newest first.
+112 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,9 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-07-28 | [OpenAI's "Escaped" AI: Separating Fact from Science Fiction.](../security/2026-07-28-ipenewsletter-openai-escaped-ai-nextjs-cves-ai-debt.md) | Last Week in Plain English | `agent-security` `sandboxing` `nextjs` `ssrf` `specification-gaming` `ai-capex` |
+| 2026-07-24 | [#244: Comparing Two Modern UK Cyber Attacks](../security/2026-07-24-secpro-244-comparing-two-uk-cyber-attacks.md) | SecPro | `social-engineering` `identity-security` `mfa` `zero-trust` `incident-response` `business-continuity` |
+| 2026-07-17 | [#243: The Entrepreneurial Adversary](../security/2026-07-17-secpro-243-entrepreneurial-adversary.md) | SecPro | `threat-modeling` `ai-security` `social-engineering` `identity` `cybercrime` |
 | 2026-07-10 | [From Defending Systems to Governing Autonomous Enterprises](../security/2026-07-10-secpro-defending-systems-governing-autonomous-enterprises.md) | Packt SecPro | `ai-governance` `agent-identity` `security-operations` `policy-as-code` |
 | 2026-07-07 | [How FIFA Flunked Web Security 101 During the World Cup](../security/2026-07-07-ipenewsletter-fifa-flunked-web-security-101.md) | Last Week in Plain English | `authorization` `appsec` `privacy` `llm-evals` `mcp` `context-window` |
 | 2026-07-06 | [Turing Award Winner: NSA, Public Key Cryptography, Crypto Wars | Martin Hellman](../security/2026-07-06-ryanlpeterman-martin-hellman-public-key-crypto-wars.md) | The Peterman Pod | `cryptography` `public-key-cryptography` `diffie-hellman` `history` `podcast` |

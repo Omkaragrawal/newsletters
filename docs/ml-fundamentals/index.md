@@ -1,6 +1,6 @@
 # ML fundamentals
 
-159 notes, newest first.
+172 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,19 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-07-30 | [Transformers: The one idea behind every LLM](../ml-fundamentals/2026-07-30-newline-transformers-one-idea-behind-every-llm.md) | newline | `transformers` `attention` `llm-fundamentals` `pytorch` |
+| 2026-07-29 | [The Sequence AI of the Week #903: Laguna, the 118 Billion Parameters that Walks Into a Trillion-Parameter Bar](../ml-fundamentals/2026-07-29-thesequence-ai-of-week-903-laguna.md) | TheSequence | `code-models` `open-weights` `benchmarks` `model-releases` `coding-agents` |
+| 2026-07-27 | [Turing Award Winner: Early AI, LLM Predictions, Causality | Judea Pearl](../ml-fundamentals/2026-07-27-ryanlpeterman-judea-pearl-causality-llms.md) | The Peterman Pod | `causality` `bayesian-networks` `llm-limitations` `ai-history` `podcast` |
+| 2026-07-27 | [How NVIDIA Builds Open Models for the Age of AI](../ml-fundamentals/2026-07-27-bytebytego-how-nvidia-builds-open-models.md) | ByteByteGo | `open-models` `mamba` `mixture-of-experts` `quantization` `reinforcement-learning` `nvidia` |
+| 2026-07-26 | [The Cheapest Way to Make Open Weight AI Models Better](../ml-fundamentals/2026-07-26-aimadesimple-random-embedding-perturbation-small-models.md) | Artificial Intelligence Made Simple | `small-models` `open-weight-models` `inference` `reasoning` `latent-space` `inference-cost` |
+| 2026-07-22 | [How Rubric-Based Rewards Could Push AI Beyond Math and Code [Guest]](../ml-fundamentals/2026-07-22-aimadesimple-rubric-based-rewards-beyond-math-code.md) | Artificial Intelligence Made Simple | `reward-models` `evaluation-rubrics` `reinforcement-learning` `llm-as-judge` `reward-hacking` `post-training` |
+| 2026-07-22 | [5 LLM Quantization Techniques](../ml-fundamentals/2026-07-22-avichawla-5-llm-quantization-techniques.md) | Daily Dose of Data Science | `quantization` `llm-inference` `gpu-memory` `inference-optimization` |
+| 2026-07-21 | [How do AI teams use RL in production?](../ml-fundamentals/2026-07-21-avichawla-how-ai-teams-use-rl-production.md) | Daily Dose of Data Science | `reinforcement-learning` `reward-hacking` `llm-routing` `mixture-of-agents` `course` |
+| 2026-07-20 | [The Hidden Geometry Behind AI Reasoning](../ml-fundamentals/2026-07-20-aimadesimple-hidden-geometry-ai-reasoning.md) | Artificial Intelligence Made Simple | `chain-of-thought` `reasoning-models` `ai-research` `representation-learning` `training-data` |
+| 2026-07-18 | [RLHF vs. DPO vs. GRPO in RL](../ml-fundamentals/2026-07-18-avichawla-rlhf-vs-dpo-vs-grpo.md) | Daily Dose of Data Science | `reinforcement-learning` `rlhf` `dpo` `grpo` `paged-attention` `kv-cache` |
+| 2026-07-14 | [How LLMs Learn to Be Helpful (RLHF vs DPO)](../ml-fundamentals/2026-07-14-bytebytego-how-llms-learn-helpful-rlhf-dpo.md) | ByteByteGo | `rlhf` `dpo` `reward-modeling` `alignment` `sycophancy` `grpo` |
+| 2026-07-14 | [Agentic RL: Environments, Trajectories, and the Training Loop](../ml-fundamentals/2026-07-14-avichawla-agentic-rl-environments-trajectories.md) | Daily Dose of Data Science | `reinforcement-learning` `agents` `llm-as-judge` `grpo` `course` `agent-skills` |
+| 2026-07-13 | [Turing Award Winner: TPUs vs GPUs vs CPUs, Computer Architecture, RISC vs CISC | David Patterson](../ml-fundamentals/2026-07-13-ryanlpeterman-patterson-tpu-gpu-cpu-risc-cisc.md) | The Peterman Pod | `ai-hardware` `computer-architecture` `tpu` `gpu` `moores-law` `career-advice` |
 | 2026-07-09 | [How to Build an RL Environment](../ml-fundamentals/2026-07-09-avichawla-how-to-build-rl-environment.md) | Daily Dose of Data Science | `reinforcement-learning` `rl-environments` `grpo` `reward-design` `verifiers` |
 | 2026-07-07 | [ChatGPT vs Gemini vs Claude: How They Differ](../ml-fundamentals/2026-07-07-bytebytego-chatgpt-gemini-claude-how-differ.md) | ByteByteGo | `llm-architecture` `mixture-of-experts` `multimodal` `reasoning-models` `alignment` `context-window` |
 | 2026-07-06 | [The Reward Signal Problem for Agents](../ml-fundamentals/2026-07-06-avichawla-reward-signal-problem-agents.md) | Daily Dose of Data Science | `reinforcement-learning` `grpo` `llm-as-judge` `reward-modeling` `agents` `course` |

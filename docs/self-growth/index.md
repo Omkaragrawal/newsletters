@@ -1,9 +1,10 @@
 # Self-growth, philosophy & ideas
 
-10 notes, newest first.
+11 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-07-21 | [Why a sabbatical can change everything](../self-growth/2026-07-21-lenny-why-sabbatical-can-change-everything.md) | Lenny's Newsletter | `sabbatical` `burnout` `career-transition` `books` |
 | 2026-06-02 | [Japanese Grammar and Classical Physics](../self-growth/2026-06-02-overreacted-japanese-grammar-classical-physics.md) | Overreacted (Dan Abramov) | `mental-models` `learning` `physics` |
 | 2026-05-28 | [Open Tab: Kevin Kelly](../self-growth/2026-05-28-onsubstack-open-tab-kevin-kelly.md) | On Substack (Open Tab) | `big-ideas` `optimism` `creator-economy` `technology-culture` |
 | 2026-04-26 | [therapy did not fix this. neither will the next book.](../self-growth/2026-04-26-selfledclub-therapy-did-not-fix-this.md) | SELFLEDCLUB | `habits` `behavior-change` `deliberate-practice` `stress` |
