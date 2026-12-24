@@ -1,9 +1,20 @@
 # Business, startups & the tech economy
 
-19 notes, newest first.
+30 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-04-03 | [Starving Genies](../business-strategy/2026-04-03-tidyfirst-starving-genies.md) | Software Design: Tidy First? (Kent Beck) | `ai-industry` `llm-cost` `ai-coding` `strategy` |
+| 2026-03-31 | [Why Ben Horowitz and I Are Investing in Humanity's Greatest Untapped Asset](../business-strategy/2026-03-31-aimadesimple-investing-humanitys-greatest-untapped-asset.md) | Artificial Intelligence Made Simple | `satire` `venture-capital` `ai-ethics` `ai-industry` |
+| 2026-03-31 | [Top 1% Exits](../business-strategy/2026-03-31-foundingjourney-top-1-percent-exits.md) | Founding Journey | `startups` `fundraising` `founders` `venture-capital` |
+| 2026-03-30 | [Apple reinvents Siri AGAIN](../business-strategy/2026-03-30-mindstream-apple-reinvents-siri-again.md) | Mindstream | `ai-news` `ai-industry` `ai-agents` `agentic-commerce` |
+| 2026-03-29 | [Why Some Startups Are Easy to Copy While Others Aren’t](../business-strategy/2026-03-29-aimadesimple-why-startups-easy-to-copy.md) | Artificial Intelligence Made Simple | `startups` `ai-industry` `conways-law` `ai-coding` `legal-ai` `moats` |
+| 2026-03-29 | [We interview a Director of Product (10 Questions for AI leaders: Scott Judson)](../business-strategy/2026-03-29-mindstream-interview-director-of-product-scott-judson.md) | Mindstream | `ai-adoption` `ai-industry` `ai-news` `ai-product` `human-in-the-loop` |
+| 2026-03-27 | [Founder Leverage Test](../business-strategy/2026-03-27-foundingjourney-founder-leverage-test.md) | Founding Journey | `startups` `founders` `fundraising` `distribution` `mobile-apps` |
+| 2026-03-25 | [The Geopolitical Chokepoints of Artificial Intelligence](../business-strategy/2026-03-25-aisupremacy-geopolitical-chokepoints-ai.md) | AI Supremacy | `geopolitics` `ai-infrastructure` `data-centers` `ai-hardware` `ai-industry` |
+| 2026-03-23 | [The Problem with AI Anxiety in 2026](../business-strategy/2026-03-23-aisupremacy-problem-with-ai-anxiety-2026.md) | AI Supremacy | `ai-industry` `labor-market` `layoffs` `personal-agents` `computer-use` |
+| 2026-03-22 | [Altman may have made a big mistake](../business-strategy/2026-03-22-mindstream-altman-metered-intelligence-mistake.md) | Mindstream | `ai-industry` `inference-economics` `on-device-ai` `local-llms` |
+| 2026-03-20 | [Forest Thinning](../business-strategy/2026-03-20-tidyfirst-forest-thinning.md) | Software Design: Tidy First? (Kent Beck) | `incentives` `systems-thinking` `feedback-loops` |
 | 2026-03-18 | [Don't Worry About Being Hated](../business-strategy/2026-03-18-foundingjourney-dont-worry-about-being-hated.md) | Founding Journey | `startups` `automation` `fundraising` `tech-employment` `founders` |
 | 2026-03-15 | [Our biggest interview yet! (10 Questions for AI leaders: Duncan Lennox)](../business-strategy/2026-03-15-mindstream-10-questions-duncan-lennox-hubspot.md) | Mindstream | `ai-adoption` `ai-industry` `ai-news` `decision-making` `privacy` |
 | 2026-03-13 | [Sora might be coming to ChatGPT!](../business-strategy/2026-03-13-mindstream-sora-coming-to-chatgpt.md) | Mindstream | `ai-news` `ai-industry` `openai` `generative-media` |

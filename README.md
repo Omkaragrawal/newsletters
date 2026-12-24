@@ -7,7 +7,7 @@
 
 Personal knowledge base built from tech newsletters: one short note per useful issue, filed by topic. Focus: Node.js backend, Kafka, Kubernetes, Docker, cloud, system design, and using LLMs well.
 
-**2114 notes** from 131 newsletters, covering 2019-11-05 to 2026-12-22, plus 3724 packages and tools.
+**2224 notes** from 136 newsletters, covering 2019-11-05 to 2026-12-22, plus 3812 packages and tools.
 
 Start here: [reading queue](READING.md) (what to read next, ranked) · [concept pages](docs/concepts/index.md) (one synthesis page per topic) · [packages and tools](docs/packages/index.md)
 
@@ -19,23 +19,23 @@ Search: the site's search box, GitHub's repo search (press `/` and choose "in th
 
 | Topic | Notes | Latest |
 |---|---|---|
-| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 500 | 2026-12-22 |
-| [Kafka & messaging](docs/kafka-messaging/index.md) | 52 | 2026-12-22 |
+| [Node.js & JavaScript runtime](docs/nodejs/index.md) | 505 | 2026-12-22 |
+| [Kafka & messaging](docs/kafka-messaging/index.md) | 53 | 2026-12-22 |
 | [Kubernetes](docs/kubernetes/index.md) | 6 | 2026-12-13 |
 | [Docker & containers](docs/docker-containers/index.md) | 4 | 2026-11-21 |
 | [Cloud & AWS](docs/cloud-aws/index.md) | 28 | 2026-12-21 |
-| [DevOps, CI/CD & observability](docs/devops-observability/index.md) | 46 | 2026-12-21 |
-| [System design](docs/system-design/index.md) | 163 | 2026-12-22 |
-| [Software architecture](docs/architecture/index.md) | 53 | 2026-12-22 |
-| [Databases](docs/databases/index.md) | 58 | 2026-12-22 |
+| [DevOps, CI/CD & observability](docs/devops-observability/index.md) | 47 | 2026-12-21 |
+| [System design](docs/system-design/index.md) | 169 | 2026-12-22 |
+| [Software architecture](docs/architecture/index.md) | 55 | 2026-12-22 |
+| [Databases](docs/databases/index.md) | 60 | 2026-12-22 |
 | [Backend, APIs & networking](docs/backend-apis/index.md) | 90 | 2026-12-21 |
-| [Security](docs/security/index.md) | 77 | 2026-12-22 |
-| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 421 | 2026-12-22 |
-| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 244 | 2026-12-22 |
-| [ML fundamentals](docs/ml-fundamentals/index.md) | 117 | 2026-12-22 |
-| [Engineering leadership & career](docs/engineering-career/index.md) | 232 | 2026-12-22 |
+| [Security](docs/security/index.md) | 81 | 2026-12-22 |
+| [AI engineering (building with LLMs)](docs/ai-engineering/index.md) | 445 | 2026-12-22 |
+| [Using LLMs & coding agents better](docs/llm-usage/index.md) | 276 | 2026-12-22 |
+| [ML fundamentals](docs/ml-fundamentals/index.md) | 120 | 2026-12-22 |
+| [Engineering leadership & career](docs/engineering-career/index.md) | 251 | 2026-12-22 |
 | [Investing, markets & fintech](docs/investing-finance/index.md) | 1 | 2026-03-03 |
-| [Business, startups & the tech economy](docs/business-strategy/index.md) | 19 | 2026-03-18 |
+| [Business, startups & the tech economy](docs/business-strategy/index.md) | 30 | 2026-04-03 |
 | [Self-growth, philosophy & ideas](docs/self-growth/index.md) | 3 | 2026-03-14 |
 | [Relationships & dating](docs/relationships/index.md) | 0 | - |
 

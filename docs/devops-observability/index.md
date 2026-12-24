@@ -1,6 +1,6 @@
 # DevOps, CI/CD & observability
 
-46 notes, newest first.
+47 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -42,6 +42,7 @@
 | 2026-09-24 | [Spotify Doubled Its Engineering Output. The Bottleneck Just Moved.](../devops-observability/2026-09-24-bytesizeddesign-spotify-doubled-output-bottleneck-moved.md) | Byte-Sized Design | `ai-coding` `delivery-pipeline` `incidents` `capacity-planning` `queues` |
 | 2026-09-23 | [Week 9: Observability & Monitoring (Days 41–45)](../devops-observability/2026-09-23-javatsc-week-9-observable-task-scheduler.md) | Hands-on System Design with Java Spring Boot | `observability` `metrics-cardinality` `prometheus` `structured-logging` `job-scheduling` |
 | 2026-09-23 | [20 Essential Git Commands for Software Engineers: From Rookie to Pro](../devops-observability/2026-09-23-pragmaticengineers-20-essential-git-commands.md) | Pragmatic Engineers | `git` `version-control` `developer-tools` |
+| 2026-03-31 | [How Meta Turned Debugging Into a Product](../devops-observability/2026-03-31-bytebytego-how-meta-turned-debugging-into-product.md) | ByteByteGo | `incident-response` `root-cause-analysis` `on-call` `observability` `case-study` |
 | 2026-03-14 | [EP206: Git Workflow: Essential Commands](../devops-observability/2026-03-14-bytebytego-ep206-git-workflow-essential-commands.md) | ByteByteGo | `git` `version-control` `caching` `thundering-herd` `xss` `diffusion-models` |
 | 2026-03-13 | [How to Diagnose Failures in Large AI Training Clusters](../devops-observability/2026-03-13-aimadesimple-diagnose-failures-ai-training-clusters.md) | Artificial Intelligence Made Simple | `observability` `prometheus` `debugging` `agent-skills` `ai-infrastructure` `case-study` |
 | 2026-01-30 | [Week in Review: Open Source AI Takes on Weather](../devops-observability/2026-01-30-thenewstack-weekly-505-open-source-ai-weather.md) | The New Stack | `open-models` `mcp` `prompt-injection` `webassembly` `rust` `ai-coding-agents` |

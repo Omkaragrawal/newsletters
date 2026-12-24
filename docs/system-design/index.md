@@ -1,6 +1,6 @@
 # System design
 
-163 notes, newest first.
+169 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,12 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-04-01 | [System Design Interview Question: Design Amazon S3](../system-design/2026-04-01-systemdesignone-design-amazon-s3.md) | The System Design Newsletter | `object-storage` `s3` `system-design-interview` `capacity-estimation` `durability` |
+| 2026-03-28 | [EP208: Load Balancer vs API Gateway](../system-design/2026-03-28-bytebytego-ep208-load-balancer-vs-api-gateway.md) | ByteByteGo | `load-balancing` `api-gateway` `grpc` `jwt` `mcp` `linux` |
+| 2026-03-25 | [The 53 Concepts for Highly Effective Mobile System Design](../system-design/2026-03-25-systemdesignone-53-concepts-mobile-system-design.md) | System Design One | `mobile` `offline-first` `idempotency` `http-caching` `cache-invalidation` `retries` |
+| 2026-03-24 | [The Mobile Engineer's Guide to System Design Interviews](../system-design/2026-03-24-systemdesignone-mobile-system-design-interviews.md) | System Design One | `system-design-interview` `mobile` `interview-prep` |
+| 2026-03-24 | [How Netflix Live Streams to 100 Million Devices in 60 Seconds](../system-design/2026-03-24-bytebytego-netflix-live-origin-streaming.md) | ByteByteGo | `video-streaming` `cdn` `cassandra` `caching` `rate-limiting` `load-shedding` |
+| 2026-03-22 | [How Distributed Systems Store Files: Databases, Object Storage, and the Trade-offs](../system-design/2026-03-22-engineeringatscale-store-files-database-vs-object-storage.md) | Engineering at Scale (Animesh) | `object-storage` `s3` `postgresql` `system-design-fundamentals` |
 | 2026-03-10 | [I struggled with system design until I learned these 114 concepts (part 3)](../system-design/2026-03-10-systemdesignone-114-concepts-part-3.md) | The System Design Newsletter | `webhooks` `cqrs` `event-sourcing` `circuit-breaker` `service-discovery` `partial` |
 | 2026-03-10 | [How Airbnb Rolled Out 20+ Local Payment Methods in 360 Days](../system-design/2026-03-10-bytebytego-airbnb-20-local-payment-methods.md) | ByteByteGo | `payments` `case-study` `webhooks` `config-driven` `observability` `ddd` |
 | 2026-03-07 | [I Struggled With System Design Interview Until I Learned This Framework](../system-design/2026-03-07-systemdesignone-system-design-interview-framework.md) | The System Design Newsletter | `system-design-interview` `interview-prep` `requirements` `observability` `trade-offs` |

@@ -1,6 +1,6 @@
 # ML fundamentals
 
-117 notes, newest first.
+120 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,9 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-03-27 | [CPU vs GPU vs TPU vs NPU vs LPU](../ml-fundamentals/2026-03-27-avichawla-cpu-gpu-tpu-npu-lpu.md) | Daily Dose of Data Science | `ai-hardware` `gpu` `tpu` `inference` `hardware` |
+| 2026-03-25 | [How Anthropic's Claude Thinks](../ml-fundamentals/2026-03-25-bytebytego-how-anthropics-claude-thinks.md) | ByteByteGo | `interpretability` `claude` `hallucinations` `chain-of-thought` `ai-safety` |
+| 2026-03-24 | [The Future of On-Device AI](../ml-fundamentals/2026-03-24-aimadesimple-future-of-on-device-ai.md) | Artificial Intelligence Made Simple | `on-device-ai` `kv-cache` `memory-bandwidth` `small-models` `distillation` `llm-inference` |
 | 2026-03-18 | [A New Way to Handle Residual Connections in Transformers](../ml-fundamentals/2026-03-18-avichawla-attention-residuals-transformers.md) | Daily Dose of Data Science | `transformers` `attention` `model-architecture` `llm-training` `research-papers` |
 | 2026-03-14 | [How to Actually Use Train, Validation, and Test Sets in ML](../ml-fundamentals/2026-03-14-avichawla-train-validation-test-sets.md) | Daily Dose of Data Science | `cross-validation` `data-leakage` `model-evaluation` `reinforcement-learning` |
 | 2026-03-14 | [21 Reinforcement Learning (RL) Concepts Explained Simply](../ml-fundamentals/2026-03-14-systemdesignone-21-reinforcement-learning-concepts.md) | The System Design Newsletter (Neo Kim) | `reinforcement-learning` `ml-basics` `llm-training` `agents` |

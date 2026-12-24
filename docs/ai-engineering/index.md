@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-421 notes, newest first.
+445 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,30 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-04-03 | [omma vs blender guru](../ai-engineering/2026-04-03-stayingahead-omma-donut-test.md) | Staying Ahead (Vaibhav Sisinty) | `ai-tools` `ai-app-builders` `open-weights` `ai-news` |
+| 2026-04-03 | [The Monthly Build - Google Developer Program - April 2026](../ai-engineering/2026-04-03-googledev-monthly-build-april-2026.md) | Google Developer Program | `gemini` `mcp` `cloud-run` `ai-coding` `google-cloud` `agent-security` |
+| 2026-04-03 | [Microsoft debuts a clever AI strategy](../ai-engineering/2026-04-03-thenewstack-weekly-514-microsoft-clever-ai-strategy.md) | The New Stack | `digest` `kubernetes` `multi-tenancy` `coding-agents` `career` |
+| 2026-04-02 | [The Sequence Chat #835: Illia Polosukhin on NEAR AI, Authoring the Transformer Paper and Decentralized and Private AI](../ai-engineering/2026-04-02-thesequence-chat-835-illia-polosukhin-near-ai.md) | TheSequence | `confidential-ai` `tee` `agent-harness` `agentic-commerce` `transformers` `interview` |
+| 2026-04-01 | [MiniMax M2.7: The self-refactoring Agent architecture](../ai-engineering/2026-04-01-avichawla-minimax-m27-self-refactoring-agent.md) | Daily Dose of Data Science | `agent-harness` `agents` `agent-memory` `self-improvement` `agent-evals` |
+| 2026-03-31 | [What is inference engineering? Deepdive](../ai-engineering/2026-03-31-pragmaticengineer-what-is-inference-engineering.md) | The Pragmatic Engineer | `inference` `quantization` `speculative-decoding` `kv-cache` `autoscaling` `open-models` |
+| 2026-03-31 | [Google Wins with TurboQuant, OpenAI & Meta Face Consequences](../ai-engineering/2026-03-31-ipenewsletter-turboquant-sora-meta-consequences.md) | Last Week in Plain English | `kv-cache` `quantization` `inference-serving` `ai-cost` `data-quality` `sycophancy` |
+| 2026-03-30 | [How Roblox Uses AI to Translate 16 Languages in 100 Milliseconds](../ai-engineering/2026-03-30-bytebytego-roblox-ai-translate-16-languages.md) | ByteByteGo | `inference-serving` `mixture-of-experts` `knowledge-distillation` `caching` `batching` `case-study` |
+| 2026-03-29 | [The Sequence Radar #832: Last Week in AI: Compression, Voice, and Why It All Matters](../ai-engineering/2026-03-29-thesequence-radar-832-compression-voice.md) | TheSequence | `ai-news` `kv-cache` `quantization` `voice-ai` `llm-inference` `mcp` |
+| 2026-03-27 | [Claude continues to evolve at a rapid clip](../ai-engineering/2026-03-27-thenewstack-weekly-513-claude-evolves-rapid-clip.md) | The New Stack | `digest` `claude` `infrastructure-as-code` `llm-inference` `kubernetes` `open-models` |
+| 2026-03-26 | [We started a YouTube channel! (AI Deep Dive #01: Document Processing, ETL, OCR and DeepSeek-OCR)](../ai-engineering/2026-03-26-newline-document-processing-ocr-deepseek-ocr.md) | newline | `ocr` `document-parsing` `deepseek` `multimodal` `rag` |
+| 2026-03-26 | [A Disaster-free Way to Run OpenClaw on Your Real Data/Apps!](../ai-engineering/2026-03-26-avichawla-disaster-free-openclaw-proxy-filters.md) | Daily Dose of Data Science | `agent-guardrails` `agent-security` `llm-gateway` `compaction` `pii` `proxy` |
+| 2026-03-25 | [How to Build an OS for Your AI Workforce?](../ai-engineering/2026-03-25-avichawla-os-for-ai-workforce.md) | Daily Dose of Data Science | `agent-platform` `agent-orchestration` `ai-governance` `agent-observability` `retrieval` |
+| 2026-03-25 | [An AI agent with an identity, open source as infrastructure, "golden handcuffs," and more!](../ai-engineering/2026-03-25-devto-dev-newsletter-agent-identity-golden-handcuffs.md) | DEV Community | `dev-digest` `agent-memory` `claude-code` `open-source` `vibe-coding` `career` |
+| 2026-03-24 | [The Legal and Ethical State of AI in 2026](../ai-engineering/2026-03-24-ipenewsletter-legal-ethical-state-of-ai-2026.md) | Last Week in Plain English | `open-source` `python-tooling` `coding-agents` `typescript` `bun` `nextjs` |
+| 2026-03-23 | [RAG - A Deep Dive](../ai-engineering/2026-03-23-systemdesignone-rag-deep-dive.md) | System Design One | `rag` `embeddings` `vector-search` `retrieval` `agentic-rag` |
+| 2026-03-23 | [How Agentic RAG Works?](../ai-engineering/2026-03-23-bytebytego-how-agentic-rag-works.md) | ByteByteGo | `agentic-rag` `rag` `ai-agents` `retrieval` |
+| 2026-03-22 | [The Sequence Radar #828: NVIDIA’s GTC Releases, Bezos’s $100B Bet, Xiaomi’s Ambush](../ai-engineering/2026-03-22-thesequence-radar-828-nvidia-gtc-bezos-xiaomi.md) | TheSequence | `ai-news` `ai-research` `ai-agents` `open-weight-models` `ai-industry` |
+| 2026-03-21 | [Evals are the new PRD. Here is the playbook with Ankur Goyal](../ai-engineering/2026-03-21-aakashgupta-evals-new-prd-ankur-goyal.md) | Product Growth (Aakash Gupta) | `ai-evals` `prd` `ai-pm` `mcp` `production-monitoring` |
+| 2026-03-21 | [EP207: Top 12 GitHub AI Repositories](../ai-engineering/2026-03-21-bytebytego-ep207-top-12-github-ai-repositories.md) | ByteByteGo | `open-source` `ai-agents` `testing` `sso` `authentication` |
+| 2026-03-20 | [Your Personalized Developer News from NVIDIA GTC 2026](../ai-engineering/2026-03-20-nvidia-dev-news-gtc-openshell-dynamo-vera-rubin.md) | NVIDIA Developer News | `inference-serving` `ai-infrastructure` `agent-security` `gpu` `ai-agents` |
+| 2026-03-20 | [Multi-turn Evals for LLM Apps](../ai-engineering/2026-03-20-avichawla-multi-turn-evals-llm-apps.md) | Daily Dose of Data Science | `llm-evals` `ai-evals` `generative-ui` `human-in-the-loop` `crewai` |
+| 2026-03-20 | [50 experiments, 0 humans, 1 wild week](../ai-engineering/2026-03-20-thenewstack-weekly-512-50-experiments-0-humans.md) | The New Stack | `digest` `mcp` `context-window` `coding-agents` `openclaw` |
+| 2026-03-19 | [The Sequence Opinion #827: Taming the Agentic Lobster: Learning from OpenClaw](../ai-engineering/2026-03-19-thesequence-opinion-827-taming-agentic-lobster-openclaw.md) | TheSequence | `openclaw` `ai-agents` `agent-memory` `agent-design` |
 | 2026-03-19 | [Context Engineering for Agents](../ai-engineering/2026-03-19-avichawla-context-engineering-for-agents.md) | Daily Dose of Data Science | `context-engineering` `ai-agents` `agent-memory` `ocr` `document-parsing` |
 | 2026-03-18 | [I struggled with AI agents until I built an incident response agent](../ai-engineering/2026-03-18-systemdesignone-incident-response-ai-agent.md) | System Design One | `ai-agents` `incident-response` `mcp` `agent-skills` `agents-md` `human-in-the-loop` |
 | 2026-03-18 | [How OpenAI Codex Works](../ai-engineering/2026-03-18-bytebytego-how-openai-codex-works.md) | ByteByteGo | `codex` `agent-harness` `agent-loop` `prompt-caching` `context-compaction` `json-rpc` |

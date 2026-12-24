@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-232 notes, newest first.
+251 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -132,6 +132,25 @@
 | 2026-09-03 | [The Pulse: Meta wanted to reduce teams by 60% because of AI](../engineering-career/2026-09-03-pragmaticengineer-pulse-meta-reduce-teams-60-percent-ai.md) | The Pragmatic Engineer | `ai-adoption` `engineering-management` `engineering-culture` `incident-response` |
 | 2026-09-02 | [Mental marathoners 🏃‍♂️](../engineering-career/2026-09-02-refactoring-mental-marathoners.md) | Refactoring | `career-growth` `deliberate-practice` `ai-adoption` `learning` |
 | 2026-09-01 | [The Pragmatic Engineer: Five years](../engineering-career/2026-09-01-pragmaticengineer-five-years.md) | The Pragmatic Engineer | `ai-adoption` `engineering-culture` `career-growth` `ai-assisted-development` |
+| 2026-04-02 | [Would I Still Go The Engineering Manager Route in 2026?](../engineering-career/2026-04-02-gregorojstersek-engineering-manager-route-2026.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-management` `career-growth` `ic-vs-manager` `middle-management` |
+| 2026-04-02 | [Join our April Fools Challenge for a chance at TEA-RRIFIC prizes!!! | DEV Digest](../engineering-career/2026-04-02-devto-dev-digest-april-fools-claude-code-leak.md) | DEV Community Digest | `community-digest` `claude-code` `supply-chain-security` `web-platform` `developer-wellbeing` |
+| 2026-04-01 | [The PM's Complete Guide to Bolt.new](../engineering-career/2026-04-01-aakashgupta-pm-complete-guide-bolt-new.md) | Product Growth (Aakash Gupta) | `ai-prototyping` `ai-app-builders` `ai-pm` `prompting` `vibe-coding` |
+| 2026-04-01 | [How AI exposes bad developer habits, a Raspberry Pi weather station, solving age verification, and more!](../engineering-career/2026-04-01-devto-dev-newsletter-ai-exposes-habits-top-7.md) | DEV Community | `dev-digest` `ai-adoption` `company-culture` `benchmarks` `agent-memory` |
+| 2026-03-30 | [Leadership archetypes, perfect teams, and weekly readings](../engineering-career/2026-03-30-refactoring-leadership-archetypes-perfect-teams.md) | Refactoring | `engineering-leadership` `cto` `team-building` `adr` `simplicity` `career-growth` |
+| 2026-03-30 | [How I Almost Burned Out Doing Everything "Right" - DEV Digest](../engineering-career/2026-03-30-devto-dev-digest-burned-out-doing-everything-right.md) | DEV Community Digest | `dev-digest` `burnout` `coding-agents` `token-usage` `developer-wellbeing` |
+| 2026-03-29 | [How to Evaluate AI Fluency in Technical Interviews](../engineering-career/2026-03-29-gregorojstersek-evaluate-ai-fluency-technical-interviews.md) | Engineering Leadership (Gregor Ojstersek) | `hiring` `interviews` `ai-interview` `ai-assisted-coding` `engineering-management` |
+| 2026-03-29 | [3 Things I'm Unlearning from Big Tech](../engineering-career/2026-03-29-kevinnaughton-3-things-unlearning-big-tech.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `big-tech` `career` `career-growth` `self-employment` |
+| 2026-03-27 | [The Ultimate Job Finding-Management Tool | DEV Digest](../engineering-career/2026-03-27-devto-dev-digest-ultimate-job-finding-tool.md) | DEV Community Digest | `dev-digest` `career-growth` `developer-wellbeing` `coding-agents` `hiring` |
+| 2026-03-27 | [Is the FDE role becoming less desirable?](../engineering-career/2026-03-27-pragmaticengineer-pulse-fde-role-less-desirable.md) | The Pragmatic Engineer | `forward-deployed-engineering` `career-growth` `job-market` `hiring` |
+| 2026-03-26 | [Good Judgment is the New Important Skill for Engineers](../engineering-career/2026-03-26-gregorojstersek-good-judgment-new-skill-engineers.md) | Engineering Leadership | `decision-making` `pragmatism` `career-growth` `ai-era` `monolith` |
+| 2026-03-24 | [State of the product job market in early 2026](../engineering-career/2026-03-24-lenny-state-of-product-job-market-early-2026.md) | Lenny's Newsletter | `job-market` `hiring` `ai-industry` `career-growth` |
+| 2026-03-24 | [Get Started on Dev.to! A Beginner's Guide to Engage with the Community! | DEV Digest](../engineering-career/2026-03-24-devto-dev-digest-beginners-guide-career-lesson.md) | DEV Community | `dev-digest` `career` `ai-security` `vibe-coding` `community-digest` |
+| 2026-03-24 | [AI PM at Netflix, Amazon and Meta - Here's How to Become an AI PM (Fundamentals + Job Search)](../engineering-career/2026-03-24-aakashgupta-how-to-become-ai-pm.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `rag` `context-engineering` `career-growth` |
+| 2026-03-23 | [Slave software, polarities, and weekly readings](../engineering-career/2026-03-23-refactoring-slave-software-polarities-readings.md) | Refactoring | `personal-agents` `automation` `leadership` `prioritization` `open-source` |
+| 2026-03-22 | [The art of influence: The single most important skill that AI can’t replace | Jessica Fain (Webflow, ex-Slack)](../engineering-career/2026-03-22-lenny-art-of-influence-jessica-fain.md) | Lenny's Newsletter | `influence` `managing-up` `stakeholder-communication` `decision-making` |
+| 2026-03-20 | [I Think a Lot of Developers Are Quietly Grieving the Old Internet - DEV Digest](../engineering-career/2026-03-20-devto-dev-digest-grieving-old-internet.md) | DEV Community Digest | `dev-digest` `technical-debt` `ai-coding` `spec-driven-development` `agent-skills` |
+| 2026-03-20 | [How to Build a $1k MRR SaaS Without Getting Lucky](../engineering-career/2026-03-20-kevinnaughton-1k-mrr-saas-without-luck.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `saas` `product-thinking` `career` |
+| 2026-03-19 | [The “Spotlight Effect” Is Holding You Back as an Engineer or Engineering Leader](../engineering-career/2026-03-19-gregorojstersek-spotlight-effect-holding-you-back.md) | Engineering Leadership (Gregor Ojstersek) | `career-growth` `engineering-leadership` `career` |
 | 2026-03-18 | [Building WhatsApp with Jean Lee](../engineering-career/2026-03-18-pragmaticengineer-building-whatsapp-jean-lee.md) | The Pragmatic Engineer | `small-teams` `engineering-culture` `erlang` `performance-reviews` `engineering-management` `podcast` |
 | 2026-03-17 | [What was your win this week?! - DEV Digest](../engineering-career/2026-03-17-devto-dev-digest-90-percent-ai-code-webgpu.md) | DEV Community Digest | `ai-coding` `career` `webgpu` `react` `community-digest` |
 | 2026-03-16 | [Layoffs, normal engineers, and second brains](../engineering-career/2026-03-16-refactoring-layoffs-normal-engineers-second-brains.md) | Refactoring | `layoffs` `job-market` `engineering-culture` `claude-code` `knowledge-management` |

@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-500 notes, newest first.
+505 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -74,7 +74,12 @@
 | 2026-04-16 | [Node Weekly #620: Node moves toward Temporal by default](../nodejs/2026-04-16-node-weekly-620-node-temporal-by-default.md) | Node Weekly | `node-weekly` `temporal-api` `nodejs-releases` `npm-security` `webassembly` `aws-lambda` |
 | 2026-04-09 | [Node Weekly #619: Social engineering attacks target high-impact Node.js maintainers](../nodejs/2026-04-09-node-weekly-619-social-engineering-nodejs-maintainers.md) | Node Weekly | `node-weekly` `supply-chain-security` `npm-security` `http-clients` `audio` `cli-tools` |
 | 2026-04-02 | [Node Weekly #618: Node.js 25.9 brings --max-heap-size and better, iterable streams](../nodejs/2026-04-02-node-weekly-618-node-25-9-max-heap-size.md) | Node Weekly | `node-weekly` `nodejs-releases` `streams` `supply-chain-security` `npm` `ai-llm` |
+| 2026-04-02 | [Create a UI for queued chat like ChatGPT and Claude](../nodejs/2026-04-02-learnersbucket-queued-chat-ui-chatgpt-claude.md) | Learnersbucket (Prashant Yadav) | `promises` `abortcontroller` `async` `coding-interview` `queues` |
+| 2026-03-31 | [A new, major npm supply chain attack via Axios](../nodejs/2026-03-31-javascript-weekly-779-axios-supply-chain-attack.md) | JavaScript Weekly | `supply-chain` `npm` `security` `dependency-management` `webgpu` |
+| 2026-03-27 | [Issue #638: Wonderland Engine 1.6, Phaser 4 RC 7, and TypeScript 6.0](../nodejs/2026-03-27-gamedevjs-weekly-638-wonderland-phaser-typescript-6.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` `typescript` |
 | 2026-03-26 | [Node Weekly #617: How TypeScript 6.0 affects Node developers](../nodejs/2026-03-26-node-weekly-617-typescript-6-node-developers.md) | Node Weekly | `node-weekly` `typescript` `security-releases` `nodejs-releases` `dependency-bloat` `databases` |
+| 2026-03-25 | [JavaScript Weekly #778: TypeScript 6.0, Next.js 16.2, and a new Node.js runtime](../nodejs/2026-03-25-javascript-weekly-778-typescript-6-nextjs-edgejs.md) | JavaScript Weekly | `javascript-weekly` `typescript` `nodejs-releases` `security-releases` `dependency-bloat` `webassembly` |
+| 2026-03-20 | [Issue #637: Hill Climb Racing, RetroZone, and box flow system](../nodejs/2026-03-20-gamedevjs-weekly-637-hill-climb-retrozone.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` `webgpu` |
 | 2026-03-19 | [Node Weekly #616: Petition calls for ban on AI-generated code in Node.js core](../nodejs/2026-03-19-node-weekly-616-petition-ban-ai-code.md) | Node Weekly | `node-weekly` `ai-assisted-development` `virtual-file-system` `worker-threads` `webassembly` `tc39` |
 | 2026-03-18 | [JavaScript Weekly #777: It’s about time: Temporal advances, Vite accelerates](../nodejs/2026-03-18-javascript-weekly-777-temporal-advances-vite-8.md) | JavaScript Weekly | `javascript` `temporal` `tc39` `vite` `build-tools` `source-maps` |
 | 2026-03-13 | [Issue #636: Tactical RPG, new Flash, and SN@KELIKE](../nodejs/2026-03-13-gamedevjs-weekly-636-tactical-rpg-new-flash.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` `css` |

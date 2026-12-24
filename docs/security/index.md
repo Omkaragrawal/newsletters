@@ -1,6 +1,6 @@
 # Security
 
-77 notes, newest first.
+81 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,10 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-04-01 | [[PTLAB] Defenders Finally Have an Edge! Another JWT Lab and 9 Code Review challenges!](../security/2026-04-01-pentesterlab-defenders-finally-have-edge.md) | PentesterLab | `appsec` `ai-security` `jwt` `code-review` `vulnerability-research` |
+| 2026-03-27 | [#238: Whose Tools? Which Application?](../security/2026-03-27-secpro-238-whose-tools-which-application.md) | SecPro | `ai-security` `threat-landscape` `security-tools` `adversarial-ml` `agent-skills` |
+| 2026-03-20 | [On Flashpoint's "2026 Global Threat Intelligence Report"](../security/2026-03-20-secpro-flashpoint-2026-global-threat-report.md) | _secpro (Packt) | `threat-intelligence` `ransomware` `vulnerability-management` `agent-security` `security-news` |
+| 2026-03-20 | [#237: Taking Stock with Flashpoint](../security/2026-03-20-secpro-237-taking-stock-with-flashpoint.md) | _secpro (Packt) | `security-news` `security-operations` `queueing-theory` `apt` `kubernetes-security` `prompt-injection` |
 | 2026-03-13 | [Who is MuddyWater?](../security/2026-03-13-secpro-who-is-muddywater.md) | SecPro | `threat-landscape` `malware` `phishing` `mitre-attack` `telegram` |
 | 2026-03-13 | [Set Up a Secure OpenClaw Deployment!](../security/2026-03-13-avichawla-secure-openclaw-deployment.md) | Daily Dose of Data Science | `agent-security` `openclaw` `vps` `tailscale` `firewall` `ai-agents` |
 | 2026-03-10 | [Gemini, Cline & Claude Prove Our Security Model Is Broken](../security/2026-03-10-ipenewsletter-gemini-cline-claude-security-model-broken.md) | Last Week in Plain English | `ai-security` `prompt-injection` `supply-chain-security` `browser-security` `github-actions` `vulnerability-research` |
