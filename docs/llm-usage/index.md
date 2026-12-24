@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-491 notes, newest first.
+492 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -343,6 +343,7 @@
 | 2026-04-03 | [How to Use Reasoning Models Properly](../llm-usage/2026-04-03-aimadesimple-how-to-use-reasoning-models-properly.md) | Artificial Intelligence Made Simple | `reasoning-models` `prompting` `chain-of-thought` `system-prompts` `llm-cost` |
 | 2026-04-02 | [How to Vibe Code: A Developer's Playbook](../llm-usage/2026-04-02-avichawla-how-to-vibe-code-developers-playbook.md) | Daily Dose of Data Science (Avi Chawla) | `ai-assisted-development` `context-engineering` `spec-driven-development` `subagents` `agent-skills` `ai-security` |
 | 2026-04-02 | [CODE Connections 20: Summer training dates + Fabric events (Chicago/Houston)](../llm-usage/2026-04-02-codemag-connections-20-vertical-slices-copilot-ads.md) | CODE Magazine | `ai-assisted-development` `vertical-slices` `github-copilot` `llm-security` `post-quantum-cryptography` |
+| 2026-04-02 | [Autoresearch and the experimental society](../llm-usage/2026-04-02-exponentialview-autoresearch-experimental-society.md) | Exponential View | `autoresearch` `agent-loops` `llm-as-judge` `experimentation` |
 | 2026-04-02 | [An AI state of the union: We've passed the inflection point, dark factories are coming, and automation timelines | Simon Willison](../llm-usage/2026-04-02-lenny-ai-state-of-union-simon-willison.md) | Lenny's Newsletter | `agentic-engineering` `coding-agents` `prompt-injection` `tdd` `ai-security` `podcast` |
 | 2026-04-01 | [Our Deep Dive is live again! (Deep Dive #02: Context Engineering)](../llm-usage/2026-04-01-newline-deep-dive-02-context-engineering.md) | newline | `context-engineering` `context-window` `agent-memory` `tool-calling` `agent-design` |
 | 2026-04-01 | [Genie Sessions: TCR Skill](../llm-usage/2026-04-01-tidyfirst-genie-sessions-tcr-skill.md) | Software Design: Tidy First? (Kent Beck) | `tdd` `agent-skills` `coding-agents` `ai-assisted-coding` |

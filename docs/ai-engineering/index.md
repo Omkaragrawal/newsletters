@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-677 notes, newest first.
+678 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -560,6 +560,7 @@
 | 2026-03-30 | [How Roblox Uses AI to Translate 16 Languages in 100 Milliseconds](../ai-engineering/2026-03-30-bytebytego-roblox-ai-translate-16-languages.md) | ByteByteGo | `inference-serving` `mixture-of-experts` `knowledge-distillation` `caching` `batching` `case-study` |
 | 2026-03-29 | [The Sequence Radar #832: Last Week in AI: Compression, Voice, and Why It All Matters](../ai-engineering/2026-03-29-thesequence-radar-832-compression-voice.md) | TheSequence | `ai-news` `kv-cache` `quantization` `voice-ai` `llm-inference` `mcp` |
 | 2026-03-27 | [Claude continues to evolve at a rapid clip](../ai-engineering/2026-03-27-thenewstack-weekly-513-claude-evolves-rapid-clip.md) | The New Stack | `digest` `claude` `infrastructure-as-code` `llm-inference` `kubernetes` `open-models` |
+| 2026-03-26 | [What It Actually Takes to Trust AI With Your Data](../ai-engineering/2026-03-26-lookingglass-trust-ai-with-your-data.md) | The Looking Glass (Julie Zhuo) | `analytics` `ai-agents` `context-engineering` `evals` `semantic-layer` |
 | 2026-03-26 | [We started a YouTube channel! (AI Deep Dive #01: Document Processing, ETL, OCR and DeepSeek-OCR)](../ai-engineering/2026-03-26-newline-document-processing-ocr-deepseek-ocr.md) | newline | `ocr` `document-parsing` `deepseek` `multimodal` `rag` |
 | 2026-03-26 | [A Disaster-free Way to Run OpenClaw on Your Real Data/Apps!](../ai-engineering/2026-03-26-avichawla-disaster-free-openclaw-proxy-filters.md) | Daily Dose of Data Science | `agent-guardrails` `agent-security` `llm-gateway` `compaction` `pii` `proxy` |
 | 2026-03-25 | [How to Build an OS for Your AI Workforce?](../ai-engineering/2026-03-25-avichawla-os-for-ai-workforce.md) | Daily Dose of Data Science | `agent-platform` `agent-orchestration` `ai-governance` `agent-observability` `retrieval` |

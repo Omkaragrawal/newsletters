@@ -1,6 +1,6 @@
 # Security
 
-124 notes, newest first.
+125 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -101,6 +101,7 @@
 | 2026-04-10 | [#239: Learning Lilith](../security/2026-04-10-secpro-239-learning-lilith.md) | SecPro | `security-news` `supply-chain` `malware` `post-quantum` `threat-landscape` `ai-security` |
 | 2026-04-09 | [How I Built a PII Tokenization Middleware to Keep Sensitive Data Out of LLM APIs | DEV Digest](../security/2026-04-09-devto-dev-digest-pii-tokenization-middleware-llm.md) | DEV Community | `pii` `llm-security` `data-privacy` `tokenization` `digest` |
 | 2026-04-07 | [Claude Code Leak Reveals How Anthropic Collects Your Data.](../security/2026-04-07-ipenewsletter-claude-code-leak-data-collection.md) | Last Week in Plain English | `supply-chain-security` `npm` `axios` `claude-code` `openclaw` `ai-agents` |
+| 2026-04-03 | [Clouded Judgement 4.3.26 - Zero Knowledge, Maximum Trust](../security/2026-04-03-cloudedjudgement-zero-knowledge-maximum-trust.md) | Clouded Judgement | `supply-chain-security` `zero-knowledge-proofs` `ai-agents` `saas-valuations` |
 | 2026-04-01 | [[PTLAB] Defenders Finally Have an Edge! Another JWT Lab and 9 Code Review challenges!](../security/2026-04-01-pentesterlab-defenders-finally-have-edge.md) | PentesterLab | `appsec` `ai-security` `jwt` `code-review` `vulnerability-research` |
 | 2026-03-27 | [#238: Whose Tools? Which Application?](../security/2026-03-27-secpro-238-whose-tools-which-application.md) | SecPro | `ai-security` `threat-landscape` `security-tools` `adversarial-ml` `agent-skills` |
 | 2026-03-20 | [On Flashpoint's "2026 Global Threat Intelligence Report"](../security/2026-03-20-secpro-flashpoint-2026-global-threat-report.md) | _secpro (Packt) | `threat-intelligence` `ransomware` `vulnerability-management` `agent-security` `security-news` |

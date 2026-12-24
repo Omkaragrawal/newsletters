@@ -1,6 +1,6 @@
 # Engineering leadership & career
 
-460 notes, newest first.
+465 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,7 @@
 | 2026-04-15 | [I rejected 1000s of resumes at Meta](../engineering-career/2026-04-15-systemdesignone-rejected-1000s-resumes-meta.md) | The System Design Newsletter | `resumes` `hiring` `ats` `career-growth` `interviews` |
 | 2026-04-15 | [How to Ship Your First Pull Request as a PM](../engineering-career/2026-04-15-aakashgupta-ship-first-pull-request-as-pm.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `claude-code` `claude-md` `pull-requests` |
 | 2026-04-14 | [The impact of AI on software engineers in 2026: key trends](../engineering-career/2026-04-14-pragmaticengineer-impact-of-ai-on-software-engineers-2026.md) | The Pragmatic Engineer | `ai-impact` `ai-cost` `ai-coding-agents` `engineering-management` `career-growth` |
+| 2026-04-14 | [How to Spot a World-Class Designer](../engineering-career/2026-04-14-lookingglass-how-to-spot-world-class-designer.md) | The Looking Glass (Julie Zhuo) | `product-design` `hiring` `product-management` `craft` `ownership` |
 | 2026-04-13 | [The Final 1% of Every GitHub Project: Sealing It Properly | DEV Digest](../engineering-career/2026-04-13-devto-dev-digest-final-1-percent-github-project.md) | DEV Community Digest | `open-source` `semantic-versioning` `ai-code-review` `cloudflare-workers` `side-projects` |
 | 2026-04-13 | [Code Review is the New Bottleneck For Engineering Teams](../engineering-career/2026-04-13-gregorojstersek-code-review-new-bottleneck.md) | Engineering Leadership | `code-review` `ai-code-review` `pull-requests` `developer-productivity` `ai-coding-agents` |
 | 2026-04-13 | [Asking engineers, signal areas, and weekly readings](../engineering-career/2026-04-13-refactoring-asking-engineers-signal-areas.md) | Refactoring | `developer-experience` `engineering-metrics` `behavioral-interviews` `hiring` `git` |
@@ -334,10 +335,12 @@
 | 2026-04-05 | [The Seniority Trap: Why You Might Have 1 Year of Experience, 10 Times](../engineering-career/2026-04-05-kevinnaughton-seniority-trap.md) | The Software Engineer Weekly (Kevin Naughton Jr.) | `career-growth` `seniority` `learning` `deliberate-practice` |
 | 2026-04-05 | [High Performers Understand Incentives](../engineering-career/2026-04-05-ryanlpeterman-high-performers-understand-incentives.md) | Developing Dev | `career-growth` `incentives` `promotion` `big-tech` |
 | 2026-04-05 | [Anthropic's $1B to $19B growth run: how Claude became the fastest-growing AI product in history | Amol Avasare](../engineering-career/2026-04-05-lenny-anthropic-1b-to-19b-growth-run.md) | Lenny's Newsletter | `product-management` `ai-product` `anthropic` `experimentation` `podcast` |
+| 2026-04-03 | [The Roundup: How AI Is F*ing Up the Creative Process — and What We Should Do About It](../engineering-career/2026-04-03-designbetter-roundup-ai-creative-process.md) | Design Better | `ai-adoption` `collaboration` `design` `team-dynamics` |
 | 2026-04-02 | [Would I Still Go The Engineering Manager Route in 2026?](../engineering-career/2026-04-02-gregorojstersek-engineering-manager-route-2026.md) | Engineering Leadership (Gregor Ojstersek) | `engineering-management` `career-growth` `ic-vs-manager` `middle-management` |
 | 2026-04-02 | [Join our April Fools Challenge for a chance at TEA-RRIFIC prizes!!! | DEV Digest](../engineering-career/2026-04-02-devto-dev-digest-april-fools-claude-code-leak.md) | DEV Community Digest | `community-digest` `claude-code` `supply-chain-security` `web-platform` `developer-wellbeing` |
 | 2026-04-01 | [The PM's Complete Guide to Bolt.new](../engineering-career/2026-04-01-aakashgupta-pm-complete-guide-bolt-new.md) | Product Growth (Aakash Gupta) | `ai-prototyping` `ai-app-builders` `ai-pm` `prompting` `vibe-coding` |
 | 2026-04-01 | [How AI exposes bad developer habits, a Raspberry Pi weather station, solving age verification, and more!](../engineering-career/2026-04-01-devto-dev-newsletter-ai-exposes-habits-top-7.md) | DEV Community | `dev-digest` `ai-adoption` `company-culture` `benchmarks` `agent-memory` |
+| 2026-04-01 | [David Shim and Rachana Rele: Read AI CEO and VP of Product Design for AI-native products at Adobe on amplifying creativity](../engineering-career/2026-04-01-designbetter-david-shim-rachana-rele-ai-amplify.md) | Design Better (The Curiosity Department) | `podcast` `ai-adoption` `product-design` `ai-agents` `future-of-work` |
 | 2026-03-30 | [Leadership archetypes, perfect teams, and weekly readings](../engineering-career/2026-03-30-refactoring-leadership-archetypes-perfect-teams.md) | Refactoring | `engineering-leadership` `cto` `team-building` `adr` `simplicity` `career-growth` |
 | 2026-03-30 | [How I Almost Burned Out Doing Everything "Right" - DEV Digest](../engineering-career/2026-03-30-devto-dev-digest-burned-out-doing-everything-right.md) | DEV Community Digest | `dev-digest` `burnout` `coding-agents` `token-usage` `developer-wellbeing` |
 | 2026-03-29 | [How to Evaluate AI Fluency in Technical Interviews](../engineering-career/2026-03-29-gregorojstersek-evaluate-ai-fluency-technical-interviews.md) | Engineering Leadership (Gregor Ojstersek) | `hiring` `interviews` `ai-interview` `ai-assisted-coding` `engineering-management` |
@@ -345,6 +348,8 @@
 | 2026-03-27 | [The Ultimate Job Finding-Management Tool | DEV Digest](../engineering-career/2026-03-27-devto-dev-digest-ultimate-job-finding-tool.md) | DEV Community Digest | `dev-digest` `career-growth` `developer-wellbeing` `coding-agents` `hiring` |
 | 2026-03-27 | [Is the FDE role becoming less desirable?](../engineering-career/2026-03-27-pragmaticengineer-pulse-fde-role-less-desirable.md) | The Pragmatic Engineer | `forward-deployed-engineering` `career-growth` `job-market` `hiring` |
 | 2026-03-26 | [Good Judgment is the New Important Skill for Engineers](../engineering-career/2026-03-26-gregorojstersek-good-judgment-new-skill-engineers.md) | Engineering Leadership | `decision-making` `pragmatism` `career-growth` `ai-era` `monolith` |
+| 2026-03-26 | [#4: what if you date your manager?](../engineering-career/2026-03-26-handpickedberlin-careers-4-date-your-manager.md) | Handpicked Berlin (Careers) | `career-growth` `workplace` `ai-jobs` `berlin` `startups` |
+| 2026-03-25 | [Leonardo Giusti: Archetype AI's co-founder on physical AI and the limits of the chatbot](../engineering-career/2026-03-25-designbetter-leonardo-giusti-physical-ai.md) | Design Better | `design` `physical-ai` `foundation-models` `product-design` `podcast` |
 | 2026-03-24 | [State of the product job market in early 2026](../engineering-career/2026-03-24-lenny-state-of-product-job-market-early-2026.md) | Lenny's Newsletter | `job-market` `hiring` `ai-industry` `career-growth` |
 | 2026-03-24 | [Get Started on Dev.to! A Beginner's Guide to Engage with the Community! | DEV Digest](../engineering-career/2026-03-24-devto-dev-digest-beginners-guide-career-lesson.md) | DEV Community | `dev-digest` `career` `ai-security` `vibe-coding` `community-digest` |
 | 2026-03-24 | [AI PM at Netflix, Amazon and Meta - Here's How to Become an AI PM (Fundamentals + Job Search)](../engineering-career/2026-03-24-aakashgupta-how-to-become-ai-pm.md) | Product Growth (Aakash Gupta) | `ai-pm` `product-management` `rag` `context-engineering` `career-growth` |

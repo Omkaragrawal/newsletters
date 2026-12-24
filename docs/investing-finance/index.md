@@ -1,6 +1,6 @@
 # Investing, markets & fintech
 
-51 notes, newest first.
+62 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -8,6 +8,17 @@
 | 2026-07-31 | [The Genius of Leopold Aschenbrenner](../investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md) | AI Supremacy | `hedge-funds` `leverage` `ai-bubble` `semiconductors` `concentration-risk` |
 | 2026-07-02 | [How Big Banks (and their Friends) Fund the Climate Crisis](../investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md) | Artificial Intelligence Made Simple | `climate` `banking` `lobbying` `greenwashing` `incentives` |
 | 2026-06-11 | [How Elon Musk Found is about to Steal from Your 401(k)](../investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md) | Artificial Intelligence Made Simple | `ipo` `index-funds` `passive-investing` `governance` `spacex` |
+| 2026-04-19 | [TomoCredit v. Mikula: Motion to Dismiss](../investing-finance/2026-04-19-fintechbusinessweekly-tomocredit-v-mikula-motion-to-dismiss.md) | Fintech Business Weekly | `fintech` `regulation` `defamation-law` `journalism` `anti-slapp` |
+| 2026-04-13 | [Data to start your week: The jet fuel inflection point](../investing-finance/2026-04-13-exponentialview-jet-fuel-inflection-point.md) | Exponential View (Azeem Azhar) | `energy` `economics` `aviation` `climate-tech` `oil-prices` |
+| 2026-04-12 | [Revisiting the Explosive Growth of Buy Now, Pay Later](../investing-finance/2026-04-12-fintechbusinessweekly-revisiting-bnpl-growth.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `consumer-credit` `bnpl` `regulation` `lending` |
+| 2026-04-12 | [13 Interesting Holding Companies](../investing-finance/2026-04-12-qualitycompounding-13-interesting-holding-companies.md) | Compounding Quality | `holding-companies` `capital-allocation` `quality-investing` `compounding` `valuation` |
+| 2026-04-09 | [Is L'Oréal an interesting stock?](../investing-finance/2026-04-09-qualitycompounding-is-loreal-interesting-stock.md) | Compounding Quality | `stock-analysis` `valuation` `stocks` `consumer` |
+| 2026-03-26 | [TransDigm: Mini-Monopolies at 30,000 Feet](../investing-finance/2026-03-26-qualitycompounding-transdigm-mini-monopolies.md) | Compounding Quality | `quality-investing` `stock-analysis` `moats` `serial-acquirers` `valuation` |
+| 2026-03-24 | [The Psychology of Investing](../investing-finance/2026-03-24-qualitycompounding-psychology-of-investing.md) | Compounding Quality | `investing` `behavioral-finance` `quality-investing` `long-term-thinking` |
+| 2026-03-19 | [Update Buy-Hold-Sell List: March 2026](../investing-finance/2026-03-19-qualitycompounding-buy-hold-sell-list-march.md) | Compounding Quality | `quality-investing` `valuation` `markets` `stock-picking` |
+| 2026-03-19 | [Should you buy Microsoft after the decline?](../investing-finance/2026-03-19-qualitycompounding-should-you-buy-microsoft.md) | Compounding Quality | `quality-investing` `valuation` `stock-analysis` `big-tech` |
+| 2026-03-17 | [Kaplan's Pain Index](../investing-finance/2026-03-17-qualitycompounding-kaplans-pain-index.md) | Compounding Quality | `dollar-cost-averaging` `market-crashes` `long-term-investing` `investor-psychology` |
+| 2026-03-15 | [Revolut, Upstart Apply For National Bank Charters](../investing-finance/2026-03-15-fintechbusinessweekly-revolut-upstart-national-bank-charters.md) | Fintech Business Weekly | `fintech` `banking` `bank-charters` `regulation` `consumer-protection` |
 | 2026-03-15 | [Adding to the Portfolio](../investing-finance/2026-03-15-qualitycompounding-adding-to-the-portfolio.md) | Compounding Quality | `quality-investing` `compounding` `long-term-investing` `free-cash-flow` `portfolio` |
 | 2026-03-12 | [Challenging Times](../investing-finance/2026-03-12-qualitycompounding-challenging-times.md) | Compounding Quality | `quality-investing` `compounding` `valuation` `free-cash-flow` `portfolio` |
 | 2026-03-10 | [4 Stocks You Should Look Into](../investing-finance/2026-03-10-qualitycompounding-4-stocks-you-should-look-into.md) | Compounding Quality | `quality-investing` `economic-moats` `stock-pitch` `diversification` |

@@ -1,11 +1,23 @@
 # Relationships & dating
 
-21 notes, newest first.
+33 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
 | 2026-05-12 | [Open Tab: Esther Perel](../relationships/2026-05-12-onsubstack-open-tab-esther-perel.md) | On Substack (Open Tab) | `relationships` `therapy` `ai-tools` `leadership` `meaning` |
+| 2026-04-16 | [How I Approach Beautiful Women Anywhere (Without Being Creepy)](../relationships/2026-04-16-godtierdating-how-i-approach-women-anywhere.md) | GodTier Dating (Kieren Brown) | `relationships` `dating` `confidence` `conversation` |
+| 2026-04-15 | [Women Don't Want You They Want To Want You](../relationships/2026-04-15-godtierdating-women-want-to-want-you.md) | GodTier Dating (Kieren Brown) | `relationships` `dating` `attraction` `confidence` `neediness` |
 | 2026-04-15 | [The Bridge: Too Far](../relationships/2026-04-15-tidyfirst-bridge-too-far.md) | Software Design: Tidy First? | `relationships` `boundaries` |
+| 2026-04-14 | [She lost interest and you missed it](../relationships/2026-04-14-limo-she-lost-interest-and-you-missed-it.md) | Limo Guide | `relationships` `dating` `attraction` |
+| 2026-04-13 | [What to Do If She Won't Sleep With You](../relationships/2026-04-13-godtierdating-what-to-do-if-she-wont-sleep-with-you.md) | GodTier Dating (Kieren Brown) | `relationships` `dating` `rejection` `consent` |
+| 2026-04-11 | [Why the 'Swipe Culture' Is Killing Real Chemistry](../relationships/2026-04-11-godtierdating-swipe-culture-killing-chemistry.md) | GodTier Dating (Kieren Brown) | `dating` `dating-apps` `confidence` `behavior-change` |
+| 2026-04-08 | [Why You're Failing With Women](../relationships/2026-04-08-godtierdating-why-youre-failing-with-women.md) | GodTier Dating (Kieren Brown) | `dating` `mindset` `confidence` `self-image` |
+| 2026-04-02 | [THIS Is What Women Want](../relationships/2026-04-02-godtierdating-this-is-what-women-want.md) | GodTier Dating | `dating` `attraction` `emotional-stability` `authenticity` |
+| 2026-03-31 | [Most Men Don't Know This](../relationships/2026-03-31-godtierdating-most-men-dont-know-this.md) | GodTier Dating (Kieren Brown) | `dating` `attraction` `confidence` `trust` `communication` |
+| 2026-03-27 | [Why Body Positivity Is BS](../relationships/2026-03-27-godtierdating-why-body-positivity-is-bs.md) | GodTier Dating | `mindset` `fitness` `self-improvement` `identity` |
+| 2026-03-26 | [She Tried Tinder As A Man](../relationships/2026-03-26-godtierdating-she-tried-tinder-as-a-man.md) | GodTier Dating | `dating` `dating-apps` `messaging` `attraction` |
+| 2026-03-23 | [What Nobody Admits About The Manosphere](../relationships/2026-03-23-godtierdating-what-nobody-admits-about-manosphere.md) | GodTier Dating | `dating` `masculinity` `attraction` `confidence` |
+| 2026-03-18 | [Women Wonder Why Men Stopped Approaching Them](../relationships/2026-03-18-godtierdating-why-men-stopped-approaching-women.md) | GodTier Dating | `dating` `confidence` `rejection` `attraction` |
 | 2026-03-10 | [Why Women SAY They Want Equality…](../relationships/2026-03-10-godtierdating-why-women-say-they-want-equality.md) | GodTier Dating | `dating` `attraction` `confidence` `leadership` |
 | 2026-03-07 | [What Western Women & Islamic Men Have In Common](../relationships/2026-03-07-godtierdating-western-women-islamic-men-common.md) | GodTier Dating | `dating` `attraction` `confidence` `psychology` |
 | 2026-03-05 | [13 Ways To Make Women Want You](../relationships/2026-03-05-godtierdating-13-ways-make-women-want-you.md) | GodTier Dating | `dating` `confidence` `attraction` `boundaries` |
