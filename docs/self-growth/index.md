@@ -1,9 +1,13 @@
 # Self-growth, philosophy & ideas
 
-3 notes, newest first.
+7 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-04-19 | [the person who makes you stupid](../self-growth/2026-04-19-selfledclub-the-person-who-makes-you-stupid.md) | SELFLEDCLUB | `stress` `communication` `wellbeing` `habits` |
+| 2026-04-16 | [Parkinson's](../self-growth/2026-04-16-tidyfirst-parkinsons-time-value-of-time.md) | Software Design: Tidy First? | `productivity` `career` |
+| 2026-04-12 | [the conversation ended three days ago. you're still in it.](../self-growth/2026-04-12-selfledclub-conversation-ended-still-in-it.md) | SELFLEDCLUB | `communication` `stress` `habits` `wellbeing` |
+| 2026-04-07 | [A visual guide to getting out of a creative slump](../self-growth/2026-04-07-lenny-visual-guide-creative-slump.md) | Lenny's Newsletter | `creativity` `productivity` `mindset` `habits` |
 | 2026-03-14 | [Who's Killing It?](../self-growth/2026-03-14-foundingjourney-whos-killing-it.md) | Founding Journey | `entrepreneurship` `motivation` `startups` `career` |
 | 2026-02-28 | [advice i’d give as your slightly unhinged behavioral coach if i wasn’t afraid to hurt your feelings](../self-growth/2026-02-28-selfledclub-advice-unhinged-behavioral-coach.md) | SELFLEDCLUB | `boundaries` `stress` `habits` `wellbeing` `self-improvement` |
 | 2026-02-17 | [nervous system regulation is trending. but your body isn't a trend.](../self-growth/2026-02-17-selfledclub-nervous-system-regulation-not-a-trend.md) | SELFLEDCLUB | `stress` `boundaries` `attention` `habits` `wellbeing` |

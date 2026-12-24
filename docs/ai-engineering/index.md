@@ -1,6 +1,6 @@
 # AI engineering (building with LLMs)
 
-445 notes, newest first.
+468 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -319,6 +319,29 @@
 | 2026-09-02 | [Static vs. Dynamic vs. Continuous Batching in LLMs, clearly explained!](../ai-engineering/2026-09-02-avichawla-static-dynamic-continuous-batching-llms.md) | Daily Dose of Data Science | `batching` `llm-serving` `vllm` `kv-cache` `rag` |
 | 2026-09-02 | [How OpenAI Made Chip Design 3× Faster [Guest]](../ai-engineering/2026-09-02-aimadesimple-openai-chip-design-3x-faster.md) | Artificial Intelligence Made Simple | `gpu` `inference` `ai-coding` `open-source` `case-study` |
 | 2026-09-01 | [One Company Is About to Control How You Run Every AI Model](../ai-engineering/2026-09-01-ipenewsletter-nvidia-control-how-you-run-ai.md) | Last Week in Plain English | `llm-routing` `open-models` `local-llms` `ai-news` `inference` |
+| 2026-04-19 | [The Sequence Radar #845: Last Week in AI: Anthropic and OpenAI Enter a New Phase](../ai-engineering/2026-04-19-thesequence-radar-845-anthropic-openai-new-phase.md) | TheSequence | `ai-news` `frontier-models` `codex` `diffusion-llm` `reinforcement-learning` `prompt-injection` |
+| 2026-04-18 | [72 Techniques to Optimize LLMs in Production](../ai-engineering/2026-04-18-avichawla-72-techniques-optimize-llms-production.md) | Daily Dose of Data Science | `inference-serving` `kv-cache` `quantization` `llm-cost` `caching` `rag` |
+| 2026-04-17 | [Your Personalized Developer News from NVIDIA](../ai-engineering/2026-04-17-nvidia-dev-news-deepstream-nvbandwidth-slurm.md) | NVIDIA Developer News | `gpu` `cuda` `kubernetes` `checkpointing` `ai-infrastructure` `computer-vision` |
+| 2026-04-17 | [Evolution of Agent Landscape From 2022-26](../ai-engineering/2026-04-17-avichawla-evolution-agent-landscape-2022-26.md) | Daily Dose of Data Science | `agent-harness` `ai-agents` `context-engineering` `agent-memory` |
+| 2026-04-16 | [The Sequence Opinion #844: Harness Engineering: The Operating System for Agentic Software](../ai-engineering/2026-04-16-thesequence-opinion-844-harness-engineering.md) | TheSequence | `agent-harness` `ai-agents` `context-engineering` |
+| 2026-04-15 | [Rigging a Custom Raffle Agent, Self-Hosted AI on a Raspberry Pi, Why One Dev Crashed Their Mac Five Times Over, and more!](../ai-engineering/2026-04-15-devto-dev-newsletter-raffle-agent-raspberry-pi.md) | DEV Community | `ai-agents` `human-in-the-loop` `agent-memory` `s3` `digest` |
+| 2026-04-14 | [video wars winner](../ai-engineering/2026-04-14-stayingahead-seedance-vs-kling-video-wars.md) | Staying Ahead | `video-generation` `ai-tools` `generative-ai` `claude-code` |
+| 2026-04-14 | [Not all AI agents are created equal](../ai-engineering/2026-04-14-lenny-not-all-ai-agents-created-equal.md) | Lenny's Newsletter | `ai-agents` `agent-frameworks` `prioritization` `n8n` `langgraph` `multi-agent` |
+| 2026-04-14 | [Figma Design to Code, Code to Design: Clearly Explained](../ai-engineering/2026-04-14-bytebytego-figma-design-to-code-code-to-design.md) | ByteByteGo | `mcp` `context-engineering` `coding-agents` `frontend` `design-systems` |
+| 2026-04-13 | [[GUIDE] managed agents 101](../ai-engineering/2026-04-13-stayingahead-managed-agents-101.md) | Staying Ahead | `managed-agents` `agent-harness` `agent-infrastructure` `agent-costs` `claude-code` |
+| 2026-04-13 | [Build Agents That Never Forget](../ai-engineering/2026-04-13-avichawla-agent-memory-layers-never-forget.md) | Daily Dose of Data Science | `agent-memory` `knowledge-graphs` `vector-search` `graph-rag` `context-window` |
+| 2026-04-12 | [We interview an AI CEO! (10 Questions for AI Leaders: Sean Blanchfield)](../ai-engineering/2026-04-12-mindstream-10-questions-sean-blanchfield-jentic.md) | Mindstream | `enterprise-ai` `agent-security` `agent-reliability` `ai-news` `openclaw` |
+| 2026-04-12 | [The Sequence Radar #841: Three Model Releases, Three Futures](../ai-engineering/2026-04-12-thesequence-radar-841-three-model-releases.md) | TheSequence | `model-releases` `ai-security` `agent-skills` `ai-research` `ai-industry` |
+| 2026-04-10 | [meta ai, finally?](../ai-engineering/2026-04-10-stayingahead-meta-ai-muse-spark-tested.md) | Staying Ahead (Vaibhav Sisinty) | `multimodal` `meta` `ai-news` `privacy` |
+| 2026-04-10 | [Build Agents That Don't Fail in Production](../ai-engineering/2026-04-10-avichawla-build-agents-dont-fail-production.md) | Daily Dose of Data Science | `customer-facing-agents` `agent-guardrails` `parlant` `agent-reliability` `web-scraping` |
+| 2026-04-10 | [Advisor Strategy in Agents](../ai-engineering/2026-04-10-avichawla-advisor-strategy-in-agents.md) | Daily Dose of Data Science | `model-routing` `agent-costs` `claude-api` `fine-tuning` `unsloth` |
+| 2026-04-09 | [11 AI Concepts Explained, Simply](../ai-engineering/2026-04-09-systemdesignone-11-ai-concepts-explained.md) | The System Design Newsletter | `llm-basics` `context-window` `embeddings` `evals` `agent-loop` `latency` |
+| 2026-04-08 | [Six Key Metrics for AI Agent Evaluation](../ai-engineering/2026-04-08-avichawla-six-metrics-ai-agent-evaluation.md) | Daily Dose of Data Science | `agent-evals` `ai-evals` `deepeval` `agent-metrics` `tool-calling` |
+| 2026-04-07 | [The Anatomy of an Agent Harness](../ai-engineering/2026-04-07-avichawla-anatomy-of-an-agent-harness.md) | Daily Dose of Data Science | `agent-harness` `ai-agents` `context-engineering` `agent-architecture` `claude-code` |
+| 2026-04-07 | [How to build an autonomous AI agent like OpenClaw (from scratch)](../ai-engineering/2026-04-07-algomaster-build-autonomous-agent-like-openclaw.md) | AlgoMaster | `ai-agents` `openclaw` `agent-skills` `agent-memory` `tool-calling` |
+| 2026-04-07 | [Everything You Need to Know to Design GenAI Systems From Scratch](../ai-engineering/2026-04-07-systemdesignone-design-genai-systems-from-scratch.md) | System Design One | `genai-system-design` `llm-fundamentals` `model-selection` `mixture-of-experts` `training-data` |
+| 2026-04-06 | [MLOps and LLMOps Case Studies](../ai-engineering/2026-04-06-avichawla-mlops-llmops-case-studies.md) | Daily Dose of Data Science | `mlops` `llmops` `kv-cache` `case-study` |
+| 2026-04-05 | [The Sequence Radar #837: Last Week in AI: From Model Releases to Market Structure](../ai-engineering/2026-04-05-thesequence-radar-837-model-releases-market-structure.md) | TheSequence | `ai-news` `model-releases` `open-models` `coding-agents` `ai-evals` `ai-research` |
 | 2026-04-03 | [omma vs blender guru](../ai-engineering/2026-04-03-stayingahead-omma-donut-test.md) | Staying Ahead (Vaibhav Sisinty) | `ai-tools` `ai-app-builders` `open-weights` `ai-news` |
 | 2026-04-03 | [The Monthly Build - Google Developer Program - April 2026](../ai-engineering/2026-04-03-googledev-monthly-build-april-2026.md) | Google Developer Program | `gemini` `mcp` `cloud-run` `ai-coding` `google-cloud` `agent-security` |
 | 2026-04-03 | [Microsoft debuts a clever AI strategy](../ai-engineering/2026-04-03-thenewstack-weekly-514-microsoft-clever-ai-strategy.md) | The New Stack | `digest` `kubernetes` `multi-tenancy` `coding-agents` `career` |

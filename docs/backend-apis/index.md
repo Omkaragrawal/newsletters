@@ -1,6 +1,6 @@
 # Backend, APIs & networking
 
-90 notes, newest first.
+93 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -73,6 +73,9 @@
 | 2026-09-10 | [A Guide to Application Networking Basics](../backend-apis/2026-09-10-bytebytego-guide-application-networking-basics.md) | ByteByteGo | `networking` `http` `tls` `dns` `load-balancing` |
 | 2026-09-07 | [API testing was "hard" until I learned these 53 techniques](../backend-apis/2026-09-07-systemdesignone-api-testing-53-techniques-part-2.md) | System Design One (Neo Kim) | `api-testing` `fuzz-testing` `chaos-engineering` `api-security` `reliability` |
 | 2026-09-02 | [Preptember is here! Plus, prompt-injecting your own agent, 1,000,000 Goroutines, and more!](../backend-apis/2026-09-02-devto-dev-newsletter-preptember-goroutines-prompt-injection.md) | DEV Community | `digest` `prompt-injection` `concurrency` `career` `agent-security` |
+| 2026-04-18 | [EP211: How the JVM Works](../backend-apis/2026-04-18-bytebytego-ep211-how-the-jvm-works.md) | ByteByteGo | `jvm` `java` `garbage-collection` `load-balancing` `locking` `mcp` |
+| 2026-04-12 | [Top 10 API Gateway Use Cases in System Design](../backend-apis/2026-04-12-algomaster-top-10-api-gateway-use-cases.md) | AlgoMaster | `api-gateway` `rate-limiting` `circuit-breaker` `api-versioning` `caching` `microservices` |
+| 2026-04-09 | [GraphQL Weekly - Issue 411](../backend-apis/2026-04-09-graphql-weekly-411-internal-gateways-event-sourcing.md) | GraphQL Weekly | `graphql` `api-gateway` `event-sourcing` `postgresql` |
 | 2026-03-18 | [NET 11 preview 2, GitHub Agentic Workflows and SQL 2025 updates](../backend-apis/2026-03-18-microsoft-source-dotnet-11-agentic-workflows-sql-2025.md) | Microsoft.Source | `dotnet` `github-actions` `coding-agents` `vector-search` `github-copilot` `digest` |
 | 2026-03-17 | [GraphQL Weekly - Issue 408](../backend-apis/2026-03-17-graphql-weekly-408-breadth-first-execution-agents.md) | GraphQL Weekly | `graphql` `performance` `mcp` `ai-agents` `caching` |
 | 2026-03-07 | [GraphQL Weekly - Issue 407](../backend-apis/2026-03-07-graphql-weekly-407-graphos-mcp-wundergraph-hub.md) | GraphQL Weekly | `graphql` `graphql-federation` `mcp` `api-security` `schema-evolution` |

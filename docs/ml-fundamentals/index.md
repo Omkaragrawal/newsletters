@@ -1,6 +1,6 @@
 # ML fundamentals
 
-120 notes, newest first.
+125 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -89,6 +89,11 @@
 | 2026-09-03 | [Members-only Weekly Call session, open for 24 hours](../ml-fundamentals/2026-09-03-newline-grpo-writing-dataset-shortcuts.md) | newline | `grpo` `fine-tuning` `reinforcement-learning` `evaluation` |
 | 2026-09-01 | [The Sequence Knowledge - Issue 924: The Distilled Models You Need to Know About](../ml-fundamentals/2026-09-01-thesequence-knowledge-924-distilled-models.md) | TheSequence | `distillation` `quantization` `open-models` `local-llms` |
 | 2026-09-01 | [How to Shrink a Language Model Without Making it Too Dumb](../ml-fundamentals/2026-09-01-bytebytego-shrink-language-model-without-dumb.md) | ByteByteGo | `quantization` `distillation` `local-llms` `llm-fundamentals` `gpu` |
+| 2026-04-16 | [Google solved an Old RNN Problem](../ml-fundamentals/2026-04-16-avichawla-google-solved-old-rnn-problem.md) | Daily Dose of Data Science | `transformers` `long-context` `attention` `agent-memory` |
+| 2026-04-15 | [What if World Models and Quantum Computing complemented LLMs?](../ml-fundamentals/2026-04-15-aisupremacy-world-models-quantum-computing-llms.md) | AI Supremacy | `world-models` `quantum-computing` `physical-ai` `benchmarks` `bitter-lesson` |
+| 2026-04-14 | [The Sequence Knowledge #842: Everything You Need to Know About World Models](../ml-fundamentals/2026-04-14-thesequence-knowledge-842-world-models-summary.md) | TheSequence | `world-models` `physical-ai` `reinforcement-learning` `robotics` `simulation` |
+| 2026-04-13 | [The Anatomy of Diffusion LLMs](../ml-fundamentals/2026-04-13-avichawla-anatomy-of-diffusion-llms.md) | Daily Dose of Data Science | `diffusion-llm` `diffusion-models` `llm-inference` `memory-bandwidth` `gpu` |
+| 2026-04-04 | [A Memory-efficient Technique to Train Large Models](../ml-fundamentals/2026-04-04-avichawla-memory-efficient-technique-train-large-models.md) | Daily Dose of Data Science | `checkpointing` `gpu-memory` `llm-training` `pytorch` `agent-memory` |
 | 2026-03-27 | [CPU vs GPU vs TPU vs NPU vs LPU](../ml-fundamentals/2026-03-27-avichawla-cpu-gpu-tpu-npu-lpu.md) | Daily Dose of Data Science | `ai-hardware` `gpu` `tpu` `inference` `hardware` |
 | 2026-03-25 | [How Anthropic's Claude Thinks](../ml-fundamentals/2026-03-25-bytebytego-how-anthropics-claude-thinks.md) | ByteByteGo | `interpretability` `claude` `hallucinations` `chain-of-thought` `ai-safety` |
 | 2026-03-24 | [The Future of On-Device AI](../ml-fundamentals/2026-03-24-aimadesimple-future-of-on-device-ai.md) | Artificial Intelligence Made Simple | `on-device-ai` `kv-cache` `memory-bandwidth` `small-models` `distillation` `llm-inference` |

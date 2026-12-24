@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-276 notes, newest first.
+298 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -128,6 +128,28 @@
 | 2026-09-04 | [Making AI agents work in your team 🤖 — with Dennis Pilarinos](../llm-usage/2026-09-04-refactoring-making-ai-agents-work-in-team.md) | Refactoring | `coding-agents` `code-review` `context-engineering` `developer-productivity` |
 | 2026-09-03 | [Stop Guessing Which Local Model To Run](../llm-usage/2026-09-03-avichawla-stop-guessing-local-model-to-run.md) | Daily Dose of Data Science | `local-llms` `coding-agents` `quantization` `memory-bandwidth` `speculative-decoding` |
 | 2026-09-01 | [CODE CONNECTIONS: Your Team's Legacy Code Has a Backlog Problem. AI Can Help](../llm-usage/2026-09-01-codemag-connections-legacy-code-backlog-ai.md) | CODE Magazine | `legacy-migration` `coding-agents` `vector-search` `multi-agent` |
+| 2026-04-20 | [[GUIDE] /ultrareview](../llm-usage/2026-04-20-stayingahead-guide-ultrareview.md) | Staying Ahead | `claude-code` `ai-code-review` `subagents` `mcp` |
+| 2026-04-18 | [Claude Routines and Managed Agents + Opus-4.7 = Magic](../llm-usage/2026-04-18-aibyaakash-claude-routines-managed-agents.md) | AI by Aakash | `claude-code` `agent-infrastructure` `automation` `code-review` `anthropic` `ai-news` |
+| 2026-04-18 | [Claude Design: Everything You Can Build in 16 Minutes (5 Real Use Cases)](../llm-usage/2026-04-18-peteryang-claude-design-five-use-cases.md) | Peter Yang (Behind the Craft) | `claude` `ai-tools` `prototyping` `design-systems` |
+| 2026-04-17 | [“AI psychosis”](../llm-usage/2026-04-17-thenewstack-weekly-516-ai-psychosis.md) | The New Stack | `ai-coding-agents` `developer-wellbeing` `claude-code` `cursor` `codex` `inference` |
+| 2026-04-17 | [opus 4.7 tested](../llm-usage/2026-04-17-stayingahead-opus-4-7-vision-tested.md) | Staying Ahead | `claude` `multimodal` `model-comparison` `gemini` `prompting` |
+| 2026-04-17 | [AI Coding meets Code Health — with Stuart Caborn](../llm-usage/2026-04-17-refactoring-ai-coding-meets-code-health.md) | Refactoring | `ai-coding` `code-health` `dora-metrics` `ai-native-teams` `podcast` |
+| 2026-04-15 | [10 Must-use Slash Commands in Claude Code](../llm-usage/2026-04-15-avichawla-10-must-use-slash-commands-claude-code.md) | Daily Dose of Data Science | `claude-code` `slash-commands` `prompt-engineering` `agent-evals` `agent-observability` |
+| 2026-04-14 | [The Complete Guide to Karpathy's Second Brain](../llm-usage/2026-04-14-aibyaakash-karpathy-second-brain-guide.md) | AI by Aakash | `knowledge-base` `knowledge-management` `claude-md` `rag` `ai-news` |
+| 2026-04-13 | [This week on How I AI: Claude Cowork tutorial for non-engineers + Build your own Slack inbox (for $0)](../llm-usage/2026-04-13-lenny-how-i-ai-claude-cowork-slack-inbox.md) | Lenny's Newsletter (How I AI) | `ai-workflows` `agent-skills` `automation` `context-engineering` `personal-software` |
+| 2026-04-10 | [AI coding tools hit a nerve, and MCP's enterprise push](../llm-usage/2026-04-10-thenewstack-weekly-515-ai-coding-tools-hit-nerve.md) | The New Stack | `digest` `coding-agents` `deskilling` `mcp` `cursor` `ai-agents` |
+| 2026-04-09 | [The Next Step After Karpathy's Wiki Idea](../llm-usage/2026-04-09-avichawla-next-step-after-karpathy-wiki.md) | Daily Dose of Data Science | `llm-wiki` `knowledge-graph` `agent-memory` `agent-skills` `claude-code` `mcp` |
+| 2026-04-08 | [Updates to my AI Coding Workflow](../llm-usage/2026-04-08-refactoring-updates-ai-coding-workflow.md) | Refactoring | `ai-coding` `claude-code` `coding-agents` `code-health` `adr` `knowledge-management` |
+| 2026-04-08 | [The All-You-Can-Use AI Subscription Won't Last Forever](../llm-usage/2026-04-08-peteryang-all-you-can-use-ai-subscription.md) | Peter Yang (Behind the Craft) | `ai-cost` `openclaw` `local-llms` `ollama` `open-models` |
+| 2026-04-08 | [How to build a Team OS in Claude Code with Hannah Stulberg, PM @ DoorDash](../llm-usage/2026-04-08-aakashgupta-team-os-claude-code.md) | Product Growth (Aakash Gupta) | `claude-code` `claude-md` `context-engineering` `knowledge-management` `plan-mode` `ai-pm` |
+| 2026-04-08 | [DHH's new way of writing code](../llm-usage/2026-04-08-pragmaticengineer-dhh-new-way-writing-code.md) | The Pragmatic Engineer | `ai-coding-agents` `developer-workflow` `podcast` `cli` `junior-engineers` `small-teams` |
+| 2026-04-07 | [free ai on your phone](../llm-usage/2026-04-07-stayingahead-free-ai-on-your-phone.md) | Staying Ahead (Vaibhav Sisinty) | `on-device-ai` `open-weights` `gemma` `ai-tools` `agent-skills` |
+| 2026-04-06 | [how to openclaw](../llm-usage/2026-04-06-stayingahead-how-to-openclaw.md) | Staying Ahead (Vaibhav Sisinty) | `ai-agents` `openclaw` `self-hosting` `ai-tools` |
+| 2026-04-06 | [This week on How I AI: I gave Claude Code our entire codebase. Our customers noticed.](../llm-usage/2026-04-06-lenny-how-i-ai-claude-code-entire-codebase-customers.md) | Lenny's Newsletter (How I AI) | `claude-code` `coding-agents` `mcp` `knowledge-management` `ai-workflows` |
+| 2026-04-06 | [How to Use OpenClaw as an Engineering Leader](../llm-usage/2026-04-06-gregorojstersek-openclaw-engineering-leader.md) | Engineering Leadership (Gregor Ojstersek) | `openclaw` `personal-agents` `engineering-leadership` `agent-security` `automation` |
+| 2026-04-06 | [A Guide to Context Engineering for LLMs](../llm-usage/2026-04-06-bytebytego-guide-context-engineering-llms.md) | ByteByteGo | `context-engineering` `context-window` `rag` `multi-agent` `llm-fundamentals` |
+| 2026-04-05 | [How OpenAI's Codex Team Builds with Codex (43 Min) | Alex & Romain](../llm-usage/2026-04-05-peteryang-how-openai-codex-team-builds-with-codex.md) | Peter Yang (Behind the Craft) | `codex` `openai` `multi-agent` `ai-native-teams` `podcast` |
+| 2026-04-04 | [EP209: 12 Claude Code Features Every Engineer Should Know](../llm-usage/2026-04-04-bytebytego-ep209-12-claude-code-features.md) | ByteByteGo | `claude-code` `hooks` `subagents` `agentic-rag` `load-balancing` |
 | 2026-04-03 | [What are Agent Skills and How Agents Use Them?](../llm-usage/2026-04-03-avichawla-agent-skills-how-agents-use-them.md) | Daily Dose of Data Science | `agent-skills` `progressive-disclosure` `context-engineering` `mcp` `coding-agents` |
 | 2026-04-03 | [I tried all 120 Claude releases this year so you don't have to](../llm-usage/2026-04-03-aibyaakash-claude-releases-ranked-q1-2026.md) | AI by Aakash | `claude-code` `coding-agents` `agent-orchestration` `mcp` `ai-news` |
 | 2026-04-03 | [How to Use Reasoning Models Properly](../llm-usage/2026-04-03-aimadesimple-how-to-use-reasoning-models-properly.md) | Artificial Intelligence Made Simple | `reasoning-models` `prompting` `chain-of-thought` `system-prompts` `llm-cost` |

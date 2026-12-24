@@ -1,6 +1,6 @@
 # Databases
 
-60 notes, newest first.
+62 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -55,6 +55,8 @@
 | 2026-09-18 | [Database Types - A Deep Dive](../databases/2026-09-18-systemdesignone-database-types-deep-dive.md) | System Design One (Neo Kim) | `databases` `nosql` `data-modeling` `key-value-store` `time-series` |
 | 2026-09-17 | [Migrations at Scale: Changing the Application Engine at 30,000 Feet](../databases/2026-09-17-bytebytego-migrations-at-scale.md) | ByteByteGo | `migrations` `zero-downtime` `legacy-migration` `data-migration` |
 | 2026-09-03 | [How Databases Keep Their Sanity with Concurrency Control](../databases/2026-09-03-bytebytego-databases-concurrency-control.md) | ByteByteGo | `concurrency` `mvcc` `isolation-anomalies` `transactions` `payments` |
+| 2026-04-16 | [A Guide to Relational Database Design](../databases/2026-04-16-bytebytego-guide-relational-database-design.md) | ByteByteGo | `data-modeling` `sql` |
+| 2026-04-07 | [Nextdoor's Database Evolution: A Scaling Ladder](../databases/2026-04-07-bytebytego-nextdoor-database-evolution-scaling-ladder.md) | ByteByteGo | `postgresql` `connection-pooling` `read-replicas` `caching` `cdc` `sharding` |
 | 2026-04-01 | [How Datadog Redefined Data Replication](../databases/2026-04-01-bytebytego-how-datadog-redefined-data-replication.md) | ByteByteGo | `cdc` `debezium` `kafka` `postgres` `schema-evolution` `replication` |
 | 2026-03-21 | [Relational DBs vs FalkorDB](../databases/2026-03-21-avichawla-relational-dbs-vs-falkordb.md) | Daily Dose of Data Science (Avi Chawla) | `graph-database` `graph-data` `sql` `query-performance` |
 | 2026-03-14 | [Refactoring Databases Is a Different Animal](../databases/2026-03-14-systemdesignclassroom-refactoring-databases-expand-contract.md) | System Design Classroom | `expand-contract` `schema-evolution` `migrations` `dual-writes` `zero-downtime` `postgresql` |

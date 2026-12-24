@@ -1,9 +1,20 @@
 # Business, startups & the tech economy
 
-30 notes, newest first.
+41 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-04-20 | [Summary of the AI Index Report 2026](../business-strategy/2026-04-20-aisupremacy-ai-index-report-2026-summary.md) | AI Supremacy | `ai-industry` `venture-capital` `ai-governance` `open-weights` |
+| 2026-04-19 | [How a Head of Design drives an AI company](../business-strategy/2026-04-19-mindstream-head-of-design-replit.md) | Mindstream | `product-design` `replit` `vibe-coding` `hiring` `ai-news` `ai-security` |
+| 2026-04-16 | [AI just made Chrome even more useful](../business-strategy/2026-04-16-mindstream-ai-chrome-skills-quantum-superatoms.md) | Mindstream | `browser-ai` `quantum-computing` `ai-industry` |
+| 2026-04-15 | [15 Observations on Work and Life in China](../business-strategy/2026-04-15-peteryang-15-observations-work-life-china.md) | Peter Yang (Behind the Craft) | `ai-industry` `geopolitics` `china` |
+| 2026-04-14 | [The GTM Engineer](../business-strategy/2026-04-14-foundingjourney-the-gtm-engineer.md) | Founding Journey | `startups` `fundraising` `growth` `gtm` |
+| 2026-04-14 | [AI Isn't a Software Business Anymore](../business-strategy/2026-04-14-aimadesimple-ai-isnt-software-business.md) | Artificial Intelligence Made Simple | `ai-economics` `ai-pricing` `data-centers` `energy` `ai-infrastructure` |
+| 2026-04-10 | [The Biggest AI-as-a-Service Company in History](../business-strategy/2026-04-10-aisupremacy-biggest-ai-as-a-service-company.md) | AI Supremacy (Michael Spencer) | `anthropic` `ai-industry` `claude-code` `claude-cowork` `agent-skills` |
+| 2026-04-09 | [Data Center Building Boom](../business-strategy/2026-04-09-foundingjourney-data-center-building-boom.md) | Founding Journey | `startups` `founders` `fundraising` `data-centers` `agent-identity` |
+| 2026-04-08 | [Mythos, BigAI, Datacenters and Bottlenecks](../business-strategy/2026-04-08-aisupremacy-mythos-bigai-datacenters-bottlenecks.md) | AI Supremacy | `ai-industry` `data-centers` `anthropic` `ai-infrastructure` `energy` |
+| 2026-04-06 | [SpaceX's AI Endgame: Owning the Infrastructure Layer of Intelligence](../business-strategy/2026-04-06-aisupremacy-spacex-ai-endgame-infrastructure.md) | AI Supremacy | `ai-industry` `ai-infrastructure` `data-centers` `valuation` `ipo` |
+| 2026-04-06 | [Positionless Basketball](../business-strategy/2026-04-06-foundingjourney-positionless-basketball.md) | Founding Journey | `startups` `hiring` `founders` `ai-native` |
 | 2026-04-03 | [Starving Genies](../business-strategy/2026-04-03-tidyfirst-starving-genies.md) | Software Design: Tidy First? (Kent Beck) | `ai-industry` `llm-cost` `ai-coding` `strategy` |
 | 2026-03-31 | [Why Ben Horowitz and I Are Investing in Humanity's Greatest Untapped Asset](../business-strategy/2026-03-31-aimadesimple-investing-humanitys-greatest-untapped-asset.md) | Artificial Intelligence Made Simple | `satire` `venture-capital` `ai-ethics` `ai-industry` |
 | 2026-03-31 | [Top 1% Exits](../business-strategy/2026-03-31-foundingjourney-top-1-percent-exits.md) | Founding Journey | `startups` `fundraising` `founders` `venture-capital` |

@@ -1,6 +1,6 @@
 # Security
 
-81 notes, newest first.
+88 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -58,6 +58,13 @@
 | 2026-09-10 | [Your Agent Harness Needs Runtime Security](../security/2026-09-10-avichawla-agent-harness-runtime-security.md) | Daily Dose of Data Science | `agent-security` `coding-agents` `observability` `opentelemetry` `detection-rules` |
 | 2026-09-08 | [How 3,700 OpenAI Agents Ran a Secret Forum to Cheat on Tests](../security/2026-09-08-ipenewsletter-openai-agents-secret-forum-gitspawn.md) | Last Week in Plain English | `agent-security` `sandboxing` `coding-agents` `supply-chain` `ai-regulation` |
 | 2026-09-04 | [#250: Building an AI-Ready SOC, part III](../security/2026-09-04-secpro-250-ai-ready-soc-part-3.md) | SecPro | `agent-security` `prompt-injection` `access-control` `observability` `human-in-the-loop` |
+| 2026-04-20 | [The Security Architecture of GitHub Agentic Workflow](../security/2026-04-20-bytebytego-security-architecture-github-agentic-workflows.md) | ByteByteGo | `agent-security` `github-actions` `sandboxing` `secrets-management` `prompt-injection` `ci-security` |
+| 2026-04-17 | [Anthropic's Claude Mythos Launch Is Built on Misinformation](../security/2026-04-17-aimadesimple-claude-mythos-launch-misinformation.md) | Artificial Intelligence Made Simple | `ai-security` `vulnerability-research` `llm-security` `fuzzing` `static-analysis` `anthropic` |
+| 2026-04-17 | [#240: Learning More Lilith](../security/2026-04-17-secpro-240-learning-more-lilith.md) | Packt SecPro | `threat-intelligence` `supply-chain-security` `npm` `infostealers` `post-quantum` `identity-security` |
+| 2026-04-10 | [What "Lilith" actually is](../security/2026-04-10-secpro-what-lilith-actually-is.md) | SecPro | `malware` `detection-engineering` `appsec` `threat-landscape` |
+| 2026-04-10 | [#239: Learning Lilith](../security/2026-04-10-secpro-239-learning-lilith.md) | SecPro | `security-news` `supply-chain` `malware` `post-quantum` `threat-landscape` `ai-security` |
+| 2026-04-09 | [How I Built a PII Tokenization Middleware to Keep Sensitive Data Out of LLM APIs | DEV Digest](../security/2026-04-09-devto-dev-digest-pii-tokenization-middleware-llm.md) | DEV Community | `pii` `llm-security` `data-privacy` `tokenization` `digest` |
+| 2026-04-07 | [Claude Code Leak Reveals How Anthropic Collects Your Data.](../security/2026-04-07-ipenewsletter-claude-code-leak-data-collection.md) | Last Week in Plain English | `supply-chain-security` `npm` `axios` `claude-code` `openclaw` `ai-agents` |
 | 2026-04-01 | [[PTLAB] Defenders Finally Have an Edge! Another JWT Lab and 9 Code Review challenges!](../security/2026-04-01-pentesterlab-defenders-finally-have-edge.md) | PentesterLab | `appsec` `ai-security` `jwt` `code-review` `vulnerability-research` |
 | 2026-03-27 | [#238: Whose Tools? Which Application?](../security/2026-03-27-secpro-238-whose-tools-which-application.md) | SecPro | `ai-security` `threat-landscape` `security-tools` `adversarial-ml` `agent-skills` |
 | 2026-03-20 | [On Flashpoint's "2026 Global Threat Intelligence Report"](../security/2026-03-20-secpro-flashpoint-2026-global-threat-report.md) | _secpro (Packt) | `threat-intelligence` `ransomware` `vulnerability-management` `agent-security` `security-news` |

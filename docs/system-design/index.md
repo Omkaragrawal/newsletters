@@ -1,6 +1,6 @@
 # System design
 
-169 notes, newest first.
+172 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -140,6 +140,9 @@
 | 2026-09-09 | [Built for Reliability: How American Express Processes Payments at Scale](../system-design/2026-09-09-bytebytego-american-express-cell-based-payments.md) | ByteByteGo | `cell-based-architecture` `payments` `resilience` `idempotency` `routing` `case-study` |
 | 2026-09-05 | [EP224: MCP vs RAG vs AI Agents](../system-design/2026-09-05-bytebytego-ep224-mcp-vs-rag-vs-ai-agents.md) | ByteByteGo | `mcp` `rag` `distributed-systems` `docker` `tls` |
 | 2026-09-03 | [50 shades of system design](../system-design/2026-09-03-systemdesignone-50-system-design-tradeoffs.md) | System Design One | `trade-offs` `consistency` `caching` `replication` `resilience` `message-queues` |
+| 2026-04-18 | [Consistency is negotiable. But the bill always lands somewhere.](../system-design/2026-04-18-systemdesignclassroom-consistency-is-negotiable.md) | System Design Classroom | `consistency` `cap-theorem` `quorum` `replication` `distributed-systems` `trade-offs` |
+| 2026-04-13 | [How LinkedIn Feed Uses LLMs to Serve 1.3 Billion Users](../system-design/2026-04-13-bytebytego-linkedin-feed-llms-1-3-billion.md) | ByteByteGo | `recommendation-systems` `news-feed` `embeddings` `retrieval` `transformers` `case-study` |
+| 2026-04-04 | [Good System Design Starts With Constraints, Not Diagrams, Not Tools](../system-design/2026-04-04-systemdesignclassroom-starts-with-constraints-not-diagrams.md) | System Design Classroom | `system-design-fundamentals` `trade-offs` `timeouts` `retries` `caching` `postmortems` |
 | 2026-04-01 | [System Design Interview Question: Design Amazon S3](../system-design/2026-04-01-systemdesignone-design-amazon-s3.md) | The System Design Newsletter | `object-storage` `s3` `system-design-interview` `capacity-estimation` `durability` |
 | 2026-03-28 | [EP208: Load Balancer vs API Gateway](../system-design/2026-03-28-bytebytego-ep208-load-balancer-vs-api-gateway.md) | ByteByteGo | `load-balancing` `api-gateway` `grpc` `jwt` `mcp` `linux` |
 | 2026-03-25 | [The 53 Concepts for Highly Effective Mobile System Design](../system-design/2026-03-25-systemdesignone-53-concepts-mobile-system-design.md) | System Design One | `mobile` `offline-first` `idempotency` `http-caching` `cache-invalidation` `retries` |

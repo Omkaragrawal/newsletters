@@ -1,6 +1,6 @@
 # Node.js & JavaScript runtime
 
-505 notes, newest first.
+510 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -71,8 +71,13 @@
 | 2026-05-07 | [Node Weekly #623: Node 26.0 ships Temporal; Node 26.1 brings FFI](../nodejs/2026-05-07-node-weekly-623-node-26-temporal-ffi.md) | Node Weekly | `node-weekly` `nodejs-releases` `temporal-api` `ffi` `bundlers` `data-validation` |
 | 2026-04-30 | [Node Weekly #622: pnpm 11.0, AVA 8.0, and a Node 26 delay](../nodejs/2026-04-30-node-weekly-622-pnpm-11-ava-8.md) | Node Weekly | `node-weekly` `pnpm` `testing` `nodejs-releases` `supply-chain-security` `javascript-language` |
 | 2026-04-23 | [Node Weekly #621: Playwright's exciting new page.screencast API](../nodejs/2026-04-23-node-weekly-621-playwright-page-screencast-api.md) | Node Weekly | `node-weekly` `playwright` `package-managers` `typescript` `native-addons` `databases` |
+| 2026-04-18 | [Issue #641: Bots learn to move like players, Gamedev.js Jam 2026 started, and Phaser 4 released](../nodejs/2026-04-18-gamedevjs-weekly-641-bots-jam-phaser-4.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `phaser` |
 | 2026-04-16 | [Node Weekly #620: Node moves toward Temporal by default](../nodejs/2026-04-16-node-weekly-620-node-temporal-by-default.md) | Node Weekly | `node-weekly` `temporal-api` `nodejs-releases` `npm-security` `webassembly` `aws-lambda` |
+| 2026-04-14 | [MDN ditches React for web components in frontend rebuild](../nodejs/2026-04-14-javascript-weekly-781-mdn-ditches-react-web-components.md) | JavaScript Weekly | `javascript` `web-components` `bun` `promises` `typescript` `react` |
+| 2026-04-10 | [Issue #640: Fake 3D characters in a 2D engine, Crashcat, and Sticker Truck](../nodejs/2026-04-10-gamedevjs-weekly-640-fake-3d-crashcat-pompelmi.md) | Gamedev.js Weekly | `javascript` `digest` `game-development` `physics` `agent-memory` |
 | 2026-04-09 | [Node Weekly #619: Social engineering attacks target high-impact Node.js maintainers](../nodejs/2026-04-09-node-weekly-619-social-engineering-nodejs-maintainers.md) | Node Weekly | `node-weekly` `supply-chain-security` `npm-security` `http-clients` `audio` `cli-tools` |
+| 2026-04-07 | [What to know about JavaScript in 2026](../nodejs/2026-04-07-javascript-weekly-780-what-to-know-js-2026.md) | JavaScript Weekly | `javascript` `supply-chain-security` `npm` `node-releases` `tooling` |
+| 2026-04-06 | [9 Things You're Overengineering (The Browser Already Solved Them) | DEV Digest](../nodejs/2026-04-06-devto-dev-digest-overengineering-browser-solved.md) | DEV Community | `web-platform` `frontend` `code-review` `ai-coding-memory` `java` `digest` |
 | 2026-04-02 | [Node Weekly #618: Node.js 25.9 brings --max-heap-size and better, iterable streams](../nodejs/2026-04-02-node-weekly-618-node-25-9-max-heap-size.md) | Node Weekly | `node-weekly` `nodejs-releases` `streams` `supply-chain-security` `npm` `ai-llm` |
 | 2026-04-02 | [Create a UI for queued chat like ChatGPT and Claude](../nodejs/2026-04-02-learnersbucket-queued-chat-ui-chatgpt-claude.md) | Learnersbucket (Prashant Yadav) | `promises` `abortcontroller` `async` `coding-interview` `queues` |
 | 2026-03-31 | [A new, major npm supply chain attack via Axios](../nodejs/2026-03-31-javascript-weekly-779-axios-supply-chain-attack.md) | JavaScript Weekly | `supply-chain` `npm` `security` `dependency-management` `webgpu` |
