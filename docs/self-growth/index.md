@@ -1,6 +1,6 @@
 # Self-growth, philosophy & ideas
 
-219 notes, newest first.
+274 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -10,6 +10,61 @@
 | 2026-08-14 | [10 Unmistakable Habits of Utterly Authentic People](../self-growth/2026-08-14-travisbradberry-10-habits-authentic-people.md) | The New Emotional Intelligence (Travis Bradberry) | `emotional-intelligence` `habits` `self-improvement` `accountability` |
 | 2026-08-07 | [8 Powerful Ways To Mold Your Children Into Leaders](../self-growth/2026-08-07-travisbradberry-mold-children-into-leaders.md) | The New Emotional Intelligence (Travis Bradberry) | `parenting` `leadership` `emotional-intelligence` `resilience` |
 | 2026-07-21 | [Why a sabbatical can change everything](../self-growth/2026-07-21-lenny-why-sabbatical-can-change-everything.md) | Lenny's Newsletter | `sabbatical` `burnout` `career-transition` `books` |
+| 2026-07-06 | [No One's Reading Your Resume](../self-growth/2026-07-06-nextbigideaclub-no-ones-reading-your-resume.md) | Book of the Day from Next Big Idea Club | `books` `career-advice` `job-search` `resume` `visibility` |
+| 2026-07-05 | [The Feeling Was Never the Problem](../self-growth/2026-07-05-pathsofstoicism-feeling-was-never-the-problem.md) | Paths of Stoicism | `stoicism` `emotional-regulation` `anger` `relationships` `self-awareness` |
+| 2026-07-04 | [The Next Big Idea Club's July 2026 Must-Read Books](../self-growth/2026-07-04-nextbigideaclub-july-2026-must-read-books.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `psychology` `productivity` |
+| 2026-07-04 | [Steal my fireworks photo playbook before tonight](../self-growth/2026-07-04-theshortcut-fireworks-photo-playbook.md) | The Shortcut | `photography` `consumer-tech` `how-to` `smartphones` |
+| 2026-07-03 | [The Roundup: Design history in jazz records](../self-growth/2026-07-03-designbetter-roundup-design-history-jazz-records.md) | Design Better (The Curiosity Department) | `design` `creativity` `design-history` `constraints` |
+| 2026-07-03 | [Specific advice #3: Lessons on how to overcome shyness](../self-growth/2026-07-03-improvementletter-overcome-shyness.md) | The Improvement Letter | `confidence` `social-anxiety` `self-improvement` `courage` |
+| 2026-07-03 | [How Are We Doing, America?](../self-growth/2026-07-03-nextbigideaclub-how-are-we-doing-america.md) | Next Big Idea Club | `books` `big-ideas` `democracy` `history` |
+| 2026-07-02 | [Ben Rhodes on the 250-Year Argument Over What It Means to Be American](../self-growth/2026-07-02-nextbigideaclub-ben-rhodes-250-year-argument.md) | Next Big Idea Club | `books` `history` `politics` `storytelling` |
+| 2026-07-01 | [What You Find When You Finally Go Quiet](../self-growth/2026-07-01-pathsofstoicism-what-you-find-when-quiet.md) | Paths of Stoicism | `stoicism` `solitude` `self-awareness` `reflection` |
+| 2026-07-01 | [The Sun Study That Backfired](../self-growth/2026-07-01-nextbigideaclub-sun-study-that-backfired.md) | Next Big Idea Club | `health` `books` `science` `habits` |
+| 2026-07-01 | [Chris Entwisle and Mark Havens: authors of WAIL on the constraints that led to timeless designs for Prestige Records](../self-growth/2026-07-01-designbetter-wail-prestige-records-constraints.md) | Design Better (The Curiosity Department) | `creativity` `podcast` `design` `constraints` |
+| 2026-06-30 | [The Hidden Science of Midlife](../self-growth/2026-06-30-nextbigideaclub-hidden-science-of-midlife.md) | Next Big Idea Club | `books` `aging` `health` `psychology` |
+| 2026-06-29 | [Your Brain on Fatherhood](../self-growth/2026-06-29-nextbigideaclub-your-brain-on-fatherhood.md) | Next Big Idea Club | `books` `parenting` `psychology` `health` |
+| 2026-06-28 | [Solitude Is Not Loneliness](../self-growth/2026-06-28-pathsofstoicism-solitude-is-not-loneliness.md) | Paths of Stoicism | `stoicism` `solitude` `attention` `habits` |
+| 2026-06-27 | [The Roundup: Summer reading list](../self-growth/2026-06-27-designbetter-roundup-summer-reading-list.md) | Design Better | `books` `reading-list` `craft` `ai-and-society` |
+| 2026-06-27 | [How to become more attractive in 5 simple steps](../self-growth/2026-06-27-improvementletter-become-more-attractive-5-steps.md) | The Improvement Letter | `self-improvement` `body-language` `conversation` `self-worth` |
+| 2026-06-26 | [Embracing Intelligence Abundance](../self-growth/2026-06-26-nextbigideaclub-embracing-intelligence-abundance.md) | Next Big Idea Club | `books` `ai-and-society` `rumination` `body-language` |
+| 2026-06-26 | [A Simple Practice for Real Progress](../self-growth/2026-06-26-stoicwisdoms-simple-practice-real-progress.md) | Stoic Wisdoms | `stoicism` `habits` `consistency` `progress` |
+| 2026-06-25 | [The Science of Why You Should Talk to Strangers](../self-growth/2026-06-25-nextbigideaclub-science-talk-to-strangers.md) | Next Big Idea Club | `books` `social-connection` `loneliness` `happiness` |
+| 2026-06-25 | [Specific advice #2: Lessons on being social and building self-respect](../self-growth/2026-06-25-improvementletter-specific-advice-2-being-social.md) | The Improvement Letter | `social-skills` `self-respect` `confidence` `university` |
+| 2026-06-24 | [The Human Skill AI Can't Replace](../self-growth/2026-06-24-nextbigideaclub-human-skill-ai-cant-replace.md) | Next Big Idea Club | `books` `body-language` `communication` `relationships` |
+| 2026-06-24 | [Most People Never Decide. They Just Continue.](../self-growth/2026-06-24-pathsofstoicism-most-people-never-decide.md) | Paths of Stoicism | `stoicism` `purpose` `meaning` `reflection` |
+| 2026-06-23 | [What the Crane Fly Taught Me](../self-growth/2026-06-23-stoicwisdoms-what-the-crane-fly-taught-me.md) | Stoic Wisdoms | `stoicism` `judgment` `compassion` `perception` |
+| 2026-06-23 | [How to Escape a Thought Spiral](../self-growth/2026-06-23-nextbigideaclub-how-to-escape-thought-spiral.md) | Next Big Idea Club | `books` `rumination` `emotional-regulation` `stress` |
+| 2026-06-21 | [You Have To Learn To Disappoint People](../self-growth/2026-06-21-pathsofstoicism-learn-to-disappoint-people.md) | Paths of Stoicism | `stoicism` `people-pleasing` `boundaries` `approval` |
+| 2026-06-20 | [Looks Matter](../self-growth/2026-06-20-improvementletter-looks-matter.md) | The Improvement Letter | `halo-effect` `cognitive-bias` `fitness` `first-impressions` |
+| 2026-06-19 | [The Art of Pacing, in Sports and in Life](../self-growth/2026-06-19-nextbigideaclub-art-of-pacing-sports-life.md) | Next Big Idea Club | `books` `pacing` `burnout` `podcasts` |
+| 2026-06-19 | [How to Use Anger as Fuel](../self-growth/2026-06-19-stoicwisdoms-how-to-use-anger-as-fuel.md) | Stoic Wisdoms | `stoicism` `anger` `emotions` `philosophy` |
+| 2026-06-18 | [A Journalist Let AI Run Her Life for a Year. Here's What She Learned.](../self-growth/2026-06-18-nextbigideaclub-journalist-let-ai-run-life.md) | Next Big Idea Club | `books` `ai-and-society` `critical-thinking` `privacy` |
+| 2026-06-17 | [The Self That Survives](../self-growth/2026-06-17-pathsofstoicism-the-self-that-survives.md) | Paths of Stoicism | `stoicism` `philosophy` `adversity` `self-knowledge` |
+| 2026-06-17 | [The 100-Year Life Is Coming. Are You Ready for It?](../self-growth/2026-06-17-nextbigideaclub-100-year-life-coming.md) | Next Big Idea Club | `longevity` `health` `books` `future-of-work` |
+| 2026-06-17 | [Mike Schnaidt: Fast Company Creative Director on typography, creative endurance, and designing for the long haul](../self-growth/2026-06-17-designbetter-mike-schnaidt-typography-creative-endurance.md) | Design Better (The Curiosity Department) | `creativity` `podcast` `design` `burnout` |
+| 2026-06-17 | [How to Want Something Without Needing It](../self-growth/2026-06-17-stoicwisdoms-want-something-without-needing-it.md) | Stoic Wisdoms | `stoicism` `philosophy` `desire` `attachment` |
+| 2026-06-16 | [Why Most Men Trade Freedom For Approval](../self-growth/2026-06-16-godtierdating-men-trade-freedom-for-approval.md) | The Man Manual by Kieren Brown | `confidence` `fear` `social-pressure` `personal-growth` |
+| 2026-06-16 | [Why "Energy Management" Beats Time Management, According to Science](../self-growth/2026-06-16-nextbigideaclub-energy-management-beats-time-management.md) | Next Big Idea Club | `books` `productivity` `burnout` `energy-management` |
+| 2026-06-15 | [Why Does Everyone Feel Behind?](../self-growth/2026-06-15-stoicwisdoms-why-does-everyone-feel-behind.md) | Stoic Wisdoms | `stoicism` `social-comparison` `epictetus` `psychology` |
+| 2026-06-15 | [What Hostage Negotiators Know About Getting What You Want](../self-growth/2026-06-15-nextbigideaclub-hostage-negotiators-getting-what-you-want.md) | Next Big Idea Club | `negotiation` `books` `persuasion` `salary-negotiation` |
+| 2026-06-14 | [The Weight of Holding On](../self-growth/2026-06-14-pathsofstoicism-weight-of-holding-on.md) | Paths of Stoicism | `stoicism` `endings` `identity` `seneca` |
+| 2026-06-14 | [If you are a young man aged 18-25, here's 7 brutal lessons you need to hear pt. 2](../self-growth/2026-06-14-improvementletter-7-brutal-lessons-young-men-pt2.md) | The Improvement Letter | `self-improvement` `confidence` `discipline` `masculinity` |
+| 2026-06-13 | [To All the Folks Who Are About to Be Rich](../self-growth/2026-06-13-lookingglass-folks-about-to-be-rich.md) | The Looking Glass (Julie Zhuo) | `money` `happiness` `meaning` `ipo` |
+| 2026-06-13 | [The Roundup: What the founder of Creative Mornings learned about creativity](../self-growth/2026-06-13-designbetter-roundup-creative-mornings-founder.md) | Design Better | `community` `creativity` `design` `trust` |
+| 2026-06-12 | [Why We May Not Be Doomed After All](../self-growth/2026-06-12-nextbigideaclub-why-we-may-not-be-doomed.md) | Next Big Idea Club | `books` `ai` `optimism` `evolution` |
+| 2026-06-11 | [The Marine Veteran Who Says Moral Courage Is Harder Than Physical Courage](../self-growth/2026-06-11-nextbigideaclub-moral-courage-harder-than-physical.md) | Next Big Idea Club | `books` `courage` `leadership` `politics` |
+| 2026-06-11 | [The Easiest Era in History Is Also the Most Anxious](../self-growth/2026-06-11-stoicwisdoms-easiest-era-also-most-anxious.md) | Stoic Wisdoms | `stoicism` `anxiety` `meaning` `mental-health` |
+| 2026-06-11 | [Specific Advice #1: Lesson on finding meaning and purpose](../self-growth/2026-06-11-improvementletter-specific-advice-1-meaning-purpose.md) | The Improvement Letter | `discipline` `career-change` `consistency` `purpose` |
+| 2026-06-10 | [The Life You Want Doesn't Require Approval](../self-growth/2026-06-10-pathsofstoicism-life-you-want-doesnt-require-approval.md) | Paths of Stoicism | `stoicism` `courage` `decision-making` `self-reliance` |
+| 2026-06-10 | [The 3 Habits That Slow Aging, Starting Tonight](../self-growth/2026-06-10-nextbigideaclub-3-habits-that-slow-aging.md) | Next Big Idea Club | `books` `health` `habits` `longevity` |
+| 2026-06-09 | [The Deep Logic Running Your Brain, Your Body, and the Modern World](../self-growth/2026-06-09-nextbigideaclub-deep-logic-running-your-brain.md) | Next Big Idea Club (Book of the Day) | `books` `evolution` `decision-making` `risk` `biomimicry` |
+| 2026-06-09 | [Ego Edits Reality Before You See It](../self-growth/2026-06-09-stoicwisdoms-ego-edits-reality.md) | Stoic Wisdoms | `stoicism` `ego` `feedback` `self-awareness` |
+| 2026-06-07 | [The Art of Moving Forward](../self-growth/2026-06-07-pathsofstoicism-art-of-moving-forward.md) | Paths of Stoicism | `stoicism` `resilience` `uncertainty` `acceptance` |
+| 2026-06-06 | [The biggest flex you can do in the modern world, is to not care about what most people care about.](../self-growth/2026-06-06-improvementletter-biggest-flex-not-caring.md) | The Improvement Letter | `approval-seeking` `social-media` `status` `mindset` |
+| 2026-06-06 | [The Next Big Idea Club’s June 2026 Must-Read Books](../self-growth/2026-06-06-nextbigideaclub-june-2026-must-read-books.md) | Book of the Day from Next Big Idea Club | `books` `big-ideas` `leadership` `relationships` |
+| 2026-06-05 | [The Hidden Cost of Not Connecting](../self-growth/2026-06-05-nextbigideaclub-hidden-cost-of-not-connecting.md) | Next Big Idea Club | `books` `connection` `anxiety` `relationships` |
+| 2026-06-04 | [Your Mind Never Clocked Off.](../self-growth/2026-06-04-pathsofstoicism-your-mind-never-clocked-off.md) | Paths of Stoicism (The Improvement Journal) | `stoicism` `mental-health` `focus` `decision-making` |
+| 2026-06-04 | [Your Accent Reveals More Than You Think](../self-growth/2026-06-04-nextbigideaclub-your-accent-reveals-more.md) | Next Big Idea Club | `books` `linguistics` `identity` `history` |
 | 2026-06-03 | [The Apple Way: Creativity, Obsession, and a Little Insanity](../self-growth/2026-06-03-nextbigideaclub-apple-way-creativity-obsession.md) | Next Big Idea Club | `books` `apple` `innovation` `product-design` |
 | 2026-06-02 | [Why Working Harder Is Making You Less Effective](../self-growth/2026-06-02-nextbigideaclub-working-harder-less-effective.md) | Next Big Idea Club | `books` `productivity` `collaboration` `work-design` |
 | 2026-06-02 | [The Brief: Designing your own portfolio is hell, but it doesn't have to be](../self-growth/2026-06-02-designbetter-designing-your-own-portfolio.md) | Design Better (The Curiosity Department) | `design` `portfolio` `claude-code` `creativity` |

@@ -1,13 +1,35 @@
 # Investing, markets & fintech
 
-96 notes, newest first.
+118 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
 | 2026-08-20 | [We've never seen an Anthropic before](../investing-finance/2026-08-20-aisupremacy-never-seen-an-anthropic-before.md) | AI Supremacy | `ai-industry` `anthropic` `ipo` `ai-economics` |
 | 2026-07-31 | [The Genius of Leopold Aschenbrenner](../investing-finance/2026-07-31-aisupremacy-genius-of-leopold-aschenbrenner.md) | AI Supremacy | `hedge-funds` `leverage` `ai-bubble` `semiconductors` `concentration-risk` |
+| 2026-07-05 | [✈️ HEICO: A 186-page Deep Dive](../investing-finance/2026-07-05-qualitycompounding-heico-deep-dive.md) | Compounding Quality | `stock-analysis` `serial-acquirers` `aerospace` `quality-investing` `compounding` |
+| 2026-07-05 | [Congress Mulls Earned Wage Access Bill (Again)](../investing-finance/2026-07-05-fintechbusinessweekly-congress-earned-wage-access-bill.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `regulation` `consumer-protection` `earned-wage-access` `stablecoins` |
 | 2026-07-02 | [How Big Banks (and their Friends) Fund the Climate Crisis](../investing-finance/2026-07-02-aimadesimple-big-banks-fund-climate-crisis.md) | Artificial Intelligence Made Simple | `climate` `banking` `lobbying` `greenwashing` `incentives` |
+| 2026-07-02 | [10 Stocks for the next 20 years](../investing-finance/2026-07-02-qualitycompounding-10-stocks-next-20-years.md) | Compounding Quality | `investing` `quality-stocks` `long-term-investing` `moats` |
+| 2026-07-01 | [Fintech Recap: What Can We Learn From A Fintech Credit Card's Collapse?](../investing-finance/2026-07-01-fintechbusinessweekly-fintech-recap-parker-card-collapse.md) | Fintech Business Weekly | `fintech` `banking` `podcast` `prediction-markets` `debanking` |
+| 2026-06-30 | [Who is Chris Hohn?](../investing-finance/2026-06-30-qualitycompounding-who-is-chris-hohn.md) | Compounding Quality | `quality-investing` `investor-profiles` `moats` `concentrated-portfolio` |
+| 2026-06-28 | [How We Access The Best Companies](../investing-finance/2026-06-28-neweconomies-ben-miller-fundrise-access-best-companies.md) | NEW ECONOMIES | `private-markets` `venture-capital` `ai-industry` `podcast` |
+| 2026-06-28 | [Coverd Is A Late-Stage Capitalism Fever Dream](../investing-finance/2026-06-28-fintechbusinessweekly-coverd-up-to-100-cash-back.md) | Fintech Business Weekly | `fintech` `credit-cards` `consumer-protection` `regulation` |
+| 2026-06-28 | [Buying 3 stocks](../investing-finance/2026-06-28-qualitycompounding-buying-3-stocks-good-great-gruesome.md) | Compounding Quality | `quality-investing` `valuation` `buffett` `portfolio-update` |
+| 2026-06-25 | [ETF Portfolio Update: June 2026](../investing-finance/2026-06-25-qualitycompounding-etf-portfolio-update-june-2026.md) | Compounding Quality | `etfs` `moats` `small-caps` `quality-investing` |
+| 2026-06-23 | [5 Investing Talks](../investing-finance/2026-06-23-qualitycompounding-5-investing-talks.md) | Compounding Quality | `quality-investing` `podcasts` `valuation` `free-cash-flow` |
+| 2026-06-21 | [SVB Sues Patriot Over $21M of Receivables in Parker Card Mess](../investing-finance/2026-06-21-fintechbusinessweekly-svb-sues-patriot-parker.md) | Fintech Business Weekly | `fintech` `banking-as-a-service` `bankruptcy` `lending` |
+| 2026-06-21 | [Are we buying KKR?](../investing-finance/2026-06-21-qualitycompounding-are-we-buying-kkr.md) | Compounding Quality | `stock-analysis` `asset-management` `private-equity` `insurance` |
+| 2026-06-18 | [Buy-Hold-Sell List: June 2026](../investing-finance/2026-06-18-qualitycompounding-buy-hold-sell-list-june-2026.md) | Compounding Quality | `quality-investing` `valuation` `ipo` `stock-watchlist` |
+| 2026-06-17 | [A Finger in the Wind: How Institutions Decide Which Crimes to Ignore](../investing-finance/2026-06-17-fintechbusinessweekly-finger-in-wind-crimes-ignore.md) | Fintech Business Weekly | `fraud` `aml` `compliance` `fintech` |
+| 2026-06-16 | [Are You Just A Sheep?](../investing-finance/2026-06-16-qualitycompounding-are-you-just-a-sheep.md) | Compounding Quality | `investing` `quality-investing` `momentum` `berkshire-hathaway` `compounding` |
+| 2026-06-14 | [DOJ “Debanking” Subpoenas Are Small Piece of Bigger Puzzle](../investing-finance/2026-06-14-fintechbusinessweekly-doj-debanking-subpoenas.md) | Fintech Business Weekly | `fintech` `banking-regulation` `debanking` `crypto` `lending` |
+| 2026-06-14 | [5 Stocks Superinvestors Are Buying](../investing-finance/2026-06-14-qualitycompounding-5-stocks-superinvestors-buying.md) | Compounding Quality | `investing` `superinvestors` `quality-investing` `valuation` `ai-disruption` |
 | 2026-06-11 | [How Elon Musk Found is about to Steal from Your 401(k)](../investing-finance/2026-06-11-aimadesimple-spacex-ipo-index-funds-401k.md) | Artificial Intelligence Made Simple | `ipo` `index-funds` `passive-investing` `governance` `spacex` |
+| 2026-06-11 | [Exclusive: Neobank Current Raises $80M Series E](../investing-finance/2026-06-11-fintechbusinessweekly-current-raises-80m-series-e.md) | Fintech Business Weekly | `fintech` `neobanks` `funding` `podcast` |
+| 2026-06-10 | [Inside Mercury's Founding Story | Co-Founder & CEO Immad Akhund](../investing-finance/2026-06-10-neweconomies-inside-mercurys-founding-story.md) | New Economies | `fintech` `banking` `startups` `ai-industry` `podcast` |
+| 2026-06-08 | [Why China Is Secretly Hoarding More Gold Than Anyone Knows](../investing-finance/2026-06-08-nextbigideaclub-china-secretly-hoarding-gold.md) | Next Big Idea Club (Book of the Day) | `gold` `central-banks` `money` `books` |
+| 2026-06-07 | [Sen. Warren, CFPB Pressure Bilt to Compensate Users Impacted by Rocky Transition](../investing-finance/2026-06-07-fintechbusinessweekly-warren-cfpb-pressure-bilt.md) | Fintech Business Weekly | `fintech` `regulation` `stablecoins` `payments` `consumer-protection` |
+| 2026-06-07 | [Best Buys: June 2026](../investing-finance/2026-06-07-qualitycompounding-best-buys-june-2026.md) | Compounding Quality | `stocks` `quality-investing` `moats` `switching-costs` |
 | 2026-06-03 | [Fintech Recap: Everyone Wants To Be Bank](../investing-finance/2026-06-03-fintechbusinessweekly-fintech-recap-everyone-wants-to-be-bank.md) | Fintech Business Weekly (Jason Mikula) | `fintech` `banking` `regulation` `podcast` |
 | 2026-06-02 | [The Mango Strategy](../investing-finance/2026-06-02-qualitycompounding-mango-strategy-microcaps.md) | Compounding Quality | `investing` `microcaps` `small-caps` `management-quality` |
 | 2026-05-31 | [ICBA Asks OCC To Rescind Coinbase's Conditional Charter Approval](../investing-finance/2026-05-31-fintechbusinessweekly-icba-occ-coinbase-charter.md) | Fintech Business Weekly | `fintech` `crypto` `regulation` `stablecoins` `banking` |

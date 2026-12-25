@@ -1,9 +1,26 @@
 # Relationships & dating
 
-56 notes, newest first.
+73 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-07-05 | [Why Most Men Completely Misread What Women Notice First](../relationships/2026-07-05-godtierdating-men-misread-what-women-notice-first.md) | The Man Manual by Kieren Brown | `dating` `attraction` `confidence` `body-language` |
+| 2026-07-04 | [You Haven't Given Up On Women…](../relationships/2026-07-04-godtierdating-havent-given-up-on-women.md) | The Man Manual by Kieren Brown | `dating` `mindset` `rejection` `confirmation-bias` `accountability` |
+| 2026-07-03 | [Women Care Less About Looks Than Men Think](../relationships/2026-07-03-godtierdating-women-care-less-about-looks.md) | The Man Manual by Kieren Brown | `dating` `attraction` `resilience` `confidence` |
+| 2026-07-02 | [Nightclub Game Explained](../relationships/2026-07-02-godtierdating-nightclub-game-explained.md) | The Man Manual by Kieren Brown | `dating` `confidence` `social-proof` `communication` |
+| 2026-07-01 | [The Female Test That Exposes Weak Men](../relationships/2026-07-01-godtierdating-female-test-exposes-weak-men.md) | The Man Manual by Kieren Brown | `dating` `confidence` `attraction` `self-esteem` |
+| 2026-06-28 | [Tinder Lay: She Came Straight to My Place](../relationships/2026-06-28-godtierdating-tinder-bio-voice-note-date.md) | The Man Manual | `dating` `online-dating` `texting` `attraction` |
+| 2026-06-27 | [Why Most Men Kill Sexual Tension (Without Even Realising It)](../relationships/2026-06-27-godtierdating-why-men-kill-sexual-tension.md) | The Man Manual | `dating` `flirting` `texting` `attraction` |
+| 2026-06-25 | [Why Some Men Get Dates In 24 Hours While Others Text For Weeks](../relationships/2026-06-25-godtierdating-dates-in-24-hours.md) | GodTier Dating (Kieren Brown) | `dating` `dating-apps` `texting` `listening` |
+| 2026-06-24 | [Sick of Being Ghosted? How to Make Her Want to Reply](../relationships/2026-06-24-godtierdating-sick-of-being-ghosted.md) | GodTier Dating (Kieren Brown) | `dating` `texting` `communication` `banter` |
+| 2026-06-23 | [Same-Day Date From Tinder: How I Turned A Match Into A Real-World Meeting](../relationships/2026-06-23-godtierdating-same-day-date-from-tinder.md) | GodTier Dating (Kieren Brown) | `dating` `dating-apps` `texting` `communication` |
+| 2026-06-23 | [I almost gave up on all of it](../relationships/2026-06-23-limo-almost-gave-up-on-all-of-it.md) | Limo Guide | `dating` `confidence` `identity` `self-image` |
+| 2026-06-22 | [How To Build Sexual Tension Over Text](../relationships/2026-06-22-godtierdating-sexual-tension-over-text.md) | GodTier Dating (Kieren Brown) | `dating` `texting` `flirting` `communication` |
+| 2026-06-19 | [Women Sense This Weakness Instantly](../relationships/2026-06-19-godtierdating-women-sense-this-weakness.md) | GodTier Dating (Kieren Brown) | `dating` `self-mastery` `confidence` `resilience` |
+| 2026-06-16 | [You got closer and she got quieter](../relationships/2026-06-16-limo-you-got-closer-she-got-quieter.md) | Limo Guide | `relationships` `dating` `attraction` `neediness` |
+| 2026-06-09 | [Ten seconds is all she needs](../relationships/2026-06-09-limo-ten-seconds-is-all-she-needs.md) | Limo Guide | `dating` `first-impressions` `body-language` `confidence` |
+| 2026-06-08 | [Why Most Men Have Lost Connection With Themselves](../relationships/2026-06-08-godtierdating-why-men-lost-connection-themselves.md) | The Man Manual by Kieren Brown | `masculinity` `self-awareness` `presence` `relationships` |
+| 2026-06-05 | [A Woman Reveals What Most Women Want From Men](../relationships/2026-06-05-godtierdating-woman-reveals-what-women-want.md) | The Man Manual (Kieren Brown) | `dating` `approach-anxiety` `confidence` `rejection` |
 | 2026-06-03 | [Why Good Men Struggle On Dating Apps (And How To Fix It)](../relationships/2026-06-03-godtierdating-why-good-men-struggle-dating-apps.md) | GodTier Dating (Kieren Brown) | `dating` `dating-apps` `communication` `curiosity` |
 | 2026-06-02 | [The Brutal Truth About Leagues, Self-Worth & Why Women Eventually See You The Way You See Yourself](../relationships/2026-06-02-godtierdating-leagues-self-worth-self-image.md) | GodTier Dating (Kieren Brown) | `dating` `self-worth` `confidence` `identity` |
 | 2026-06-02 | [She went cold and then this happened](../relationships/2026-06-02-limo-she-went-cold-reset-frame.md) | Limo Guide | `dating` `texting` `neediness` |

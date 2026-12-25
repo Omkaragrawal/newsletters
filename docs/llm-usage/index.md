@@ -1,6 +1,6 @@
 # Using LLMs & coding agents better
 
-493 notes, newest first.
+494 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
@@ -202,6 +202,7 @@
 | 2026-06-21 | [How to use Agentic Coding Tools like Claude Code or Codex Effectively](../llm-usage/2026-06-21-aimadesimple-agentic-coding-tools-claude-code-effectively.md) | Artificial Intelligence Made Simple | `claude-code` `context-engineering` `claude-md` `coding-agents` `permissions` `subagents` |
 | 2026-06-21 | [Full Tutorial: Make Professional Launch Videos for Free with HyperFrames | Bin & Jake](../llm-usage/2026-06-21-peteryang-launch-videos-hyperframes.md) | Peter Yang (Behind the Craft) | `claude-code` `agent-skills` `video-generation` `llm-workflows` |
 | 2026-06-19 | [Turn Any Website Into a Custom API in Claude Code](../llm-usage/2026-06-19-avichawla-turn-website-into-custom-api.md) | Daily Dose of Data Science (Avi Chawla) | `claude-code` `web-scraping` `agent-skills` `reranking` `embeddings` `rag` |
+| 2026-06-17 | [Is AI immune to groupthink?](../llm-usage/2026-06-17-exponentialview-is-ai-immune-to-groupthink.md) | Exponential View | `multi-agent` `llm-evals` `model-diversity` `prompting` |
 | 2026-06-17 | [How to Build an AI Advisor to Help You Achieve Your Life and Career Goals (Full Tutorial)](../llm-usage/2026-06-17-peteryang-build-ai-advisor-life-career-goals.md) | Behind the Craft (Peter Yang) | `agent-skills` `personal-os` `claude-code` `context-engineering` `decision-making` |
 | 2026-06-17 | [GitHub Copilot CLI skills, Governing Toolkit and Java modernisation](../llm-usage/2026-06-17-microsoft-source-copilot-cli-skills-governance-java.md) | Microsoft.Source | `github-copilot` `agent-skills` `agent-governance` `mcp` `dotnet` `java` |
 | 2026-06-17 | [30 Core Agentic Engineering Concepts, Explained Simply](../llm-usage/2026-06-17-systemdesignone-30-core-agentic-engineering-concepts.md) | System Design One (Neo Kim) | `agentic-engineering` `context-engineering` `agent-skills` `subagents` `sandboxing` `agent-observability` |
