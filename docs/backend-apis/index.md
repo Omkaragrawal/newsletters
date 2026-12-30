@@ -1,9 +1,13 @@
 # Backend, APIs & networking
 
-114 notes, newest first.
+118 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-29 | [Day 91: Batch API Operations](../backend-apis/2026-12-29-sdcourse-day-91-batch-api-operations.md) | System Design Course | `api-design` `batching` `idempotency` `backpressure` `kafka` |
+| 2026-12-26 | [How One Server Runs a Million Tasks at Once](../backend-apis/2026-12-26-thecodinggopher-processes-threads-coroutines-million-tasks.md) | The Coding Gopher | `concurrency` `threads` `context-switching` `event-loop` `scheduling` `performance` |
+| 2026-12-25 | [15 Principles for Designing APIs That Survive Five Years of Change](../backend-apis/2026-12-25-designgurus-15-principles-apis-survive-change.md) | System Design Nuggets | `api-design` `api-versioning` `interview-prep` `system-design` |
+| 2026-12-23 | [Cache Coherence](../backend-apis/2026-12-23-thecodinggopher-cache-coherence-multicore.md) | The Coding Gopher | `cpu-cache` `concurrency` `computer-architecture` `caching` |
 | 2026-12-21 | [Internet Co-Creator: What He'd Change, Agent Swarms, Interplanetary Networks | Vint Cerf](../backend-apis/2026-12-21-ryanlpeterman-vint-cerf-tcp-ip-redesign.md) | The Peterman Pod | `networking` `protocols` `quic` `ipv6` `agent-security` |
 | 2026-12-19 | [REST vs gRPC vs GraphQL](../backend-apis/2026-12-19-thecodinggopher-rest-vs-grpc-vs-graphql.md) | The Coding Gopher | `rest` `grpc` `graphql` `api-design` `http-caching` `n-plus-one` |
 | 2026-12-16 | [Rust vs Flutter, TypeScript's escape hatches, nginx to Caddy, and more!](../backend-apis/2026-12-16-devto-dev-digest-typescript-escape-hatches-caddy.md) | DEV Community | `dev-digest` `typescript` `caddy` `idempotency` `ai-agents` |

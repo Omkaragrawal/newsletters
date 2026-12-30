@@ -1,7 +1,7 @@
 ---
 title: "Docker & containers: concepts"
 topic: docker-containers
-updated: 2026-12-23
+updated: 2026-12-30
 ---
 
 # Docker & containers
@@ -15,8 +15,8 @@ Coverage here is thin: only 3 notes sit in `docker-containers/`: two digests wit
   Sources: [Crash course: virtualization and containerization](../docker-containers/2026-09-28-designgurus-crash-course-virtualization-containerization.md)
 - VMs underneath: Type 1 hypervisors run on bare metal (KVM, ESXi, Hyper-V, Xen behind older EC2) and serve production; Type 2 (VirtualBox, Parallels) run on a host OS for development. Hardware support (VT-x/AMD-V for CPU, nested page tables for memory) keeps the overhead low, and virtual disks are host files (QCOW2, VMDK), which is what makes snapshots and thin provisioning cheap.
   Sources: [Crash course: virtualization and containerization](../docker-containers/2026-09-28-designgurus-crash-course-virtualization-containerization.md)
-- A container is not a virtual machine: it is an ordinary host process that the kernel isolates. Namespaces control what the process can see (process IDs, network, hostname, mounts); cgroups limit what it can use (CPU, memory, process count), which is what stops a fork bomb inside a container from taking down the host.
-  Sources: [DEV Digest: Docker namespaces](../docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md)
+- A container is not a virtual machine: it is an ordinary host process that the kernel isolates. Namespaces control what the process can see (process IDs, network, hostname, mounts); cgroups limit what it can use (CPU, memory, process count), which is what stops a fork bomb inside a container from taking down the host. The third piece is OverlayFS: one shared read-only image plus a thin copy-on-write layer per container.
+  Sources: [DEV Digest: Docker namespaces](../docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md), [VMs vs containers vs microVMs](../docker-containers/2026-12-24-thecodinggopher-vms-vs-containers-vs-microvms.md)
 - cgroup v2 is now the baseline: Kubernetes put cgroup v1 into maintenance mode in v1.31, and v2 (stable since v1.25) gives one unified hierarchy and better resource isolation. Check that hosts and base images assume v2.
   Sources: [Airbnb query replay digest](../databases/2026-10-12-hungrymindsdev-airbnb-db-migrations-production-traffic.md)
 - Because containers share the host kernel, cgroup cpusets are also the tool for pinning work to CPUs on NUMA machines, and pinning without binding memory to the same node gains nothing.
@@ -53,6 +53,8 @@ Coverage here is thin: only 3 notes sit in `docker-containers/`: two digests wit
 ### Isolation for untrusted code (agents and builds)
 - Plain containers share the kernel, so they are a weak boundary for code you did not write. The options in the notes, from weaker to stronger: containers with command allowlists and path restrictions, gVisor (a user-space kernel, now under CNCF), and hardware-isolated microVMs (Google Cloud now offers a managed microVM service for agents; Firecracker is the usual comparison point).
   Sources: [The New Stack 545](../ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md), [Monthly Build Oct 2026: Cloud Run gVisor sandboxes](../cloud-aws/2026-10-06-googledev-monthly-build-october-2026.md), [The New Stack: gVisor to CNCF](../ai-engineering/2026-11-14-thenewstack-fable-52-gvisor-weekly.md), [Cheap intelligence radar](../ai-engineering/2026-10-25-thesequence-radar-958-cheap-intelligence.md), [Building an AI code assistant](../ai-engineering/2026-11-24-systemdesignone-how-to-build-ai-code-assistant.md)
+- The whole trade-off is whether the kernel is shared and how much hardware is emulated. A container's boundary is the host kernel's 300+ syscalls, so one privilege-escalation bug (Dirty COW, Dirty Pipe) can reach the host and every neighbour even with seccomp and dropped capabilities. A traditional VM boots in 5-30 s with 150-500+ MB of overhead, mostly because QEMU emulates a whole legacy PC in about 1.5M lines of C, where most VM-escape bugs live. Firecracker keeps hardware isolation with about 50K lines of Rust and five devices, loading the kernel straight into guest memory: about 125 ms cold (under 5 ms from a memory snapshot) and under 5 MB overhead. Choose by trust: containers on VMs for your own services (managed Kubernetes already uses the VM as the tenant boundary), microVMs for untrusted or LLM-generated code, CI runners and multi-tenant serverless, gVisor where there is no `/dev/kvm`, and full VMs for Windows, legacy and long-lived stateful servers.
+  Sources: [VMs vs containers vs microVMs](../docker-containers/2026-12-24-thecodinggopher-vms-vs-containers-vs-microvms.md)
 - AWS now sells the microVM directly: Lambda MicroVMs (July 2026) run on the same Firecracker as every Lambda invocation, build from a Dockerfile, snapshot initialised memory and disk, and give each session its own HTTPS endpoint, suspending when idle and resuming in seconds for up to 8 hours. Rule of thumb: code that only reacts to events is a function; code that needs its own long-lived isolated machine per user or session (agent sandboxes, notebooks, CI builds) is a microVM, often launched by a function acting as control plane.
   Sources: [Lambda functions vs MicroVMs](../cloud-aws/2026-10-07-thecloudengineers-lambda-functions-vs-microvms.md)
 - Sandbox rules for agent execution: one sandbox per task, destroyed afterwards, with no production credentials inside. Idle agent containers cost real money, so platforms snapshot idle agents and return workers to a pool.
@@ -80,7 +82,7 @@ Coverage here is thin: only 3 notes sit in `docker-containers/`: two digests wit
 - No note covers Dockerfile craft for Node.js: multi-stage builds, slim or distroless base images, running as non-root, layer ordering for `npm ci` caching, or signal handling (PID 1 and graceful shutdown). These are the biggest gaps in this topic.
 - No note covers container memory limits versus the Node.js heap (how V8 sizes its heap inside a cgroup limit) or OOM-kill diagnosis in containers; worth testing yourself.
 - The two `docker-containers/` notes are digest summaries of other posts, so the namespace and cgroup explanation is second-hand and brief. Sources: [DEV Digest: Docker namespaces](../docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md), [Docker vs Kubernetes](../docker-containers/2026-11-21-bytebytego-ep234-docker-vs-kubernetes.md)
-- gVisor vs Firecracker vs plain containers is listed as worth comparing but no note gives measured overhead. Sources: [The New Stack 545](../ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md)
+- gVisor vs Firecracker vs plain containers: one note now gives rough figures for containers (50-200 ms start, near-zero overhead) and Firecracker (about 125 ms cold, under 5 MB), but nothing measured for gVisor's syscall-interception cost on a real workload. Sources: [The New Stack 545](../ai-engineering/2026-11-07-thenewstack-weekly-545-agent-night-shift.md), [VMs vs containers vs microVMs](../docker-containers/2026-12-24-thecodinggopher-vms-vs-containers-vs-microvms.md)
 
 ## What to learn next
 1. Recreate a container by hand with `unshare` and a cgroup v2 memory and pids limit, then compare with what `docker run --memory --pids-limit` sets. Start with [DEV Digest: Docker namespaces](../docker-containers/2026-10-19-devto-dev-digest-docker-namespaces-mcp-flow-guard.md).

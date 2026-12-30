@@ -1,9 +1,21 @@
 # System design
 
-198 notes, newest first.
+210 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-30 | [One System Design Question, Three Answers: Mid-Level vs Senior vs Staff Engineer](../system-design/2026-12-30-designgurus-mid-senior-staff-url-shortener.md) | System Design Nuggets | `url-shortener` `interview-prep` `staff-engineer` `id-generation` `estimation` |
+| 2026-12-29 | [We Added 2,000,000 Times and Got 1,020,433](../system-design/2026-12-29-thecodinggopher-10-most-important-concurrency-concepts.md) | The Coding Gopher | `concurrency` `race-conditions` `event-loop` `backpressure` `system-design-interview` |
+| 2026-12-29 | [15 Trade-offs Every Backend Engineer Should Be Able to Explain in One Sentence](../system-design/2026-12-29-designgurus-15-trade-offs-one-sentence.md) | System Design Nuggets | `trade-offs` `caching` `indexing` `consistency` `system-design-interview` |
+| 2026-12-28 | [How Meta's Andromeda Evaluates More Than a Billion Ads per Second](../system-design/2026-12-28-bytebytego-meta-andromeda-billion-ads-per-second.md) | ByteByteGo | `recommendation-systems` `retrieval` `mixture-of-experts` `kernel-fusion` `gpu` `case-study` |
+| 2026-12-28 | [115 Engineering Foundations Every AI Engineer Should Master in 2027](../system-design/2026-12-28-aiengineeringinsider-115-engineering-foundations-ai-engineer.md) | AI Engineering Insider | `system-design` `git` `interview-prep` `rate-limiting` `idempotency` |
+| 2026-12-27 | [A Year of Walkthroughs: What I'd Write Differently](../system-design/2026-12-27-systemdr-year-of-walkthroughs-write-differently.md) | systemdr | `interview-prep` `failure` `staff-engineer` `system-design` |
+| 2026-12-26 | [The 12 Most Important System Design Concepts](../system-design/2026-12-26-thecodinggopher-12-most-important-system-design-concepts.md) | The Coding Gopher | `system-design` `scalability` `caching` `rate-limiting` `idempotency` `interview-prep` |
+| 2026-12-26 | [Designing a five-hour usage limit for an LLM platform](../system-design/2026-12-26-softwarevisualized-five-hour-usage-limit-llm.md) | Software Visualized | `rate-limiting` `quotas` `postgresql` `idempotency` `llm-costs` `reservations` |
+| 2026-12-25 | [Geohashing vs Quadtrees](../system-design/2026-12-25-betterengineers-geohashing-vs-quadtrees.md) | Better Engineering from Better Engineers | `geospatial` `geohash` `quadtrees` `interview-prep` `sharding` |
+| 2026-12-24 | [How Senior Engineers Review Someone Else's System Design: A 12-Point Checklist](../system-design/2026-12-24-designgurus-review-someone-elses-system-design.md) | System Design Nuggets | `design-review` `design-docs` `capacity-estimation` `system-design` |
+| 2026-12-24 | [Day 196: Byzantine Fault Tolerance — A Log Store That Survives a Lying Node](../system-design/2026-12-24-sdcourse-day-196-byzantine-fault-tolerance-log-store.md) | System Design Course | `consensus` `fault-tolerance` `distributed-systems` `replication` |
+| 2026-12-23 | [How Staff Engineers Estimate Cost in a System Design Interview](../system-design/2026-12-23-designgurus-staff-engineers-estimate-cost.md) | System Design Nuggets | `estimation` `capacity-estimation` `interview-prep` `cloud-cost` `aws` |
 | 2026-12-22 | [System Design Is Not HARD: A Practical 5-Step Roadmap to Master It](../system-design/2026-12-22-betterengineers-system-design-5-step-roadmap.md) | Better Engineering from Better Engineers | `system-design` `interview-prep` `scalability` `caching` `replication` `load-balancing` |
 | 2026-12-22 | [Lesson 6 — Load Balancing Fundamentals](../system-design/2026-12-22-javatsc-lesson-6-load-balancing-fundamentals.md) | Hands-on System Design with Java Spring Boot | `load-balancing` `nginx` `spring-boot` `docker-compose` `latency` |
 | 2026-12-22 | [Design a Distributed File System (HDFS-style) — Walkthrough](../system-design/2026-12-22-systemdr-design-distributed-file-system-hdfs.md) | systemdr | `system-design` `file-system` `replication` `fault-tolerance` `interview-prep` |

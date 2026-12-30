@@ -1,9 +1,10 @@
 # Node.js & JavaScript runtime
 
-555 notes, newest first.
+556 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-23 | [JavaScript Weekly #816: Bun 1.5 compiles JavaScript to machine code](../nodejs/2026-12-23-javascript-weekly-816-bun-1-5-year-in-review.md) | JavaScript Weekly | `javascript` `bun` `nodejs-releases` `security-releases` `typescript` `supply-chain-security` |
 | 2026-12-22 | [Guess Who in Chrome, a CSS mystery, 22 years of tt_news & more](../nodejs/2026-12-22-devto-weekly-guess-who-chrome-css-mystery.md) | DEV Community | `fastify` `decision-models` `type-checking` `open-source` `digest` |
 | 2026-12-19 | [Bytes #547: 2026 Winners & Losers](../nodejs/2026-12-19-bytes-547-2026-winners-losers.md) | Bytes | `bytes` `year-in-review` `javascript-ecosystem` `typescript` `rust` `turbopack` |
 | 2026-12-17 | [Node Weekly #652: What happened to Node in 2026](../nodejs/2026-12-17-node-weekly-652-node-in-2026.md) | Node Weekly | `node-weekly` `nodejs-releases` `npm-security` `year-in-review` `coding-agents` |

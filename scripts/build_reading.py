@@ -54,6 +54,8 @@ TOPIC_LABEL = {
     "devops-observability": "DevOps & observability", "security": "Security",
     "llm-usage": "Using LLMs", "ai-engineering": "AI engineering",
     "engineering-career": "Career & leadership", "ml-fundamentals": "ML fundamentals",
+    "investing-finance": "Investing & finance", "business-strategy": "Business & strategy",
+    "self-growth": "Self-growth", "relationships": "Relationships",
 }
 # Within group 1, Node.js and backend come slightly ahead (his main stack).
 TOPIC_BONUS = {"nodejs": 2, "backend-apis": 1, "kafka-messaging": 1, "databases": 1}

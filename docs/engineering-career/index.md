@@ -1,11 +1,21 @@
 # Engineering leadership & career
 
-478 notes, newest first.
+488 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-29 | [The Mock Interview Kit: Questions, Scripts and a Scoring Sheet to Use With a Friend](../engineering-career/2026-12-29-dglearning-mock-interview-kit.md) | Cracking the Tech Interview | `coding-interviews` `interview-prep` `interviews` |
+| 2026-12-29 | [2026: the year in review](../engineering-career/2026-12-29-theengineeringmanager-2026-year-in-review.md) | The Engineering Manager | `engineering-management` `focus` `judgment` `org-design` `ai-and-work` |
+| 2026-12-28 | [Your Code Works. Now Prove It: How to Test Your Solution in 3 Minutes](../engineering-career/2026-12-28-dglearning-test-your-solution-in-3-minutes.md) | Cracking the Tech Interview | `coding-interviews` `interview-prep` `testing` `debugging` |
+| 2026-12-28 | [Speed, identity, and weekly readings!](../engineering-career/2026-12-28-refactoring-speed-identity-weekly-readings.md) | Refactoring | `engineering-culture` `career-growth` `focus` `visibility` `local-llms` |
+| 2026-12-28 | [If I had 12 weeks before interviews, I'd learn in this order](../engineering-career/2026-12-28-thecodinggopher-12-week-interview-plan.md) | The Coding Gopher | `interview-prep` `system-design-interview` `learning` `career-growth` |
+| 2026-12-25 | [Software Engineering Career Paths and How to Choose the Right One](../engineering-career/2026-12-25-gregorojstersek-software-engineering-career-paths.md) | Engineering Leadership (Gregor Ojstersek) | `career-growth` `engineering-leadership` `engineering-management` `tech-lead` |
+| 2026-12-24 | [You Can Understand Office Dynamics Without Playing Politics](../engineering-career/2026-12-24-behavioralosfortechies-office-dynamics-without-politics.md) | Big Tech Careers | `career-growth` `influence` `communication` `stakeholder-management` |
+| 2026-12-23 | [What to Stop Learning as a Software Engineer in 2027](../engineering-career/2026-12-23-dglearning-what-to-stop-learning-2027.md) | Cracking the Tech Interview | `learning` `career-growth` `ai-and-work` `fundamentals` `verification` |
+| 2026-12-23 | [The Pragmatic Engineer in 2026](../engineering-career/2026-12-23-pragmaticengineer-the-pragmatic-engineer-in-2026.md) | The Pragmatic Engineer | `year-in-review` `coding-agents` `software-factory` `ai-industry` `career-growth` |
 | 2026-12-22 | [The unknown upper bound](../engineering-career/2026-12-22-theengineeringmanager-the-unknown-upper-bound.md) | The Engineering Manager | `burnout` `ai-productivity` `engineering-management` `engineering-culture` |
 | 2026-12-22 | [The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)](../engineering-career/2026-12-22-pragmaticengineer-essay-challenge-winners-part-2.md) | The Pragmatic Engineer | `software-factory` `coding-agents` `guardrails` `ai-adoption` `engineering-culture` `code-review` |
+| 2026-12-22 | [The Junior Developer Portfolio Checklist for 2027](../engineering-career/2026-12-22-dglearning-junior-developer-portfolio-checklist-2027.md) | Cracking the Tech Interview | `career` `portfolio` `resumes` `interviews` |
 | 2026-12-22 | [I've changed my mind about CS degrees](../engineering-career/2026-12-22-gregorojstersek-changed-my-mind-cs-degrees.md) | Engineering Leadership | `career-growth` `fundamentals` `ai-assisted-engineering` `junior-developers` `learning` |
 | 2026-12-21 | [How to Turn a Small Side Project Into a Strong Resume Bullet](../engineering-career/2026-12-21-dglearning-side-project-strong-resume-bullet.md) | Cracking the Tech Interview | `resumes` `career` `interviews` `career-growth` |
 | 2026-12-20 | [Mock Interview Mistakes: What I See from the Outside](../engineering-career/2026-12-20-systemdr-mock-interview-mistakes-from-outside.md) | systemdr | `system-design-interview` `interview-prep` `interviews` `communication` |

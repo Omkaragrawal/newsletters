@@ -14,10 +14,10 @@ hide:
 Short notes from every useful tech newsletter issue, filed by topic: Node.js and backend, Kafka, databases, system design, Kubernetes, cloud, and using LLMs well. Each note has a summary, the key takeaways, every linked article and the packages it mentions.
 
 <div class="nb-stats">
-<span class="nb-stat"><strong>4017</strong>notes</span>
+<span class="nb-stat"><strong>4111</strong>notes</span>
 <span class="nb-stat"><strong>19</strong>topics</span>
-<span class="nb-stat"><strong>196</strong>newsletters</span>
-<span class="nb-stat"><strong>4617</strong>packages and tools</span>
+<span class="nb-stat"><strong>197</strong>newsletters</span>
+<span class="nb-stat"><strong>4643</strong>packages and tools</span>
 <span class="nb-stat"><strong>2019-11-05</strong>first note</span>
 </div>
 
@@ -130,7 +130,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Releases, event loop and memory, npm supply chain, runtime tooling.
 
-    555 notes · latest 2026-12-22 · [concept page](concepts/nodejs.md)
+    556 notes · latest 2026-12-23 · [concept page](concepts/nodejs.md)
     {: .nb-meta }
 
 -   :material-api:{ .lg } **[Backend & APIs](backend-apis/index.md)**
@@ -139,7 +139,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     HTTP, gRPC, idempotency, resilience, webhooks and serialization.
 
-    114 notes · latest 2026-12-21 · [concept page](concepts/backend-apis.md)
+    118 notes · latest 2026-12-29 · [concept page](concepts/backend-apis.md)
     {: .nb-meta }
 
 -   :simple-apachekafka:{ .lg } **[Kafka & messaging](kafka-messaging/index.md)**
@@ -148,7 +148,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Log model, delivery guarantees, outbox, consumers and schemas.
 
-    56 notes · latest 2026-12-22 · [concept page](concepts/kafka-messaging.md)
+    63 notes · latest 2026-12-30 · [concept page](concepts/kafka-messaging.md)
     {: .nb-meta }
 
 -   :material-database-outline:{ .lg } **[Databases](databases/index.md)**
@@ -157,7 +157,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Storage engines, MVCC and isolation, indexes, replication, migrations.
 
-    69 notes · latest 2026-12-22 · [concept page](concepts/databases.md)
+    77 notes · latest 2026-12-30 · [concept page](concepts/databases.md)
     {: .nb-meta }
 
 -   :material-sitemap-outline:{ .lg } **[System design](system-design/index.md)**
@@ -166,7 +166,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Estimates, caching, partitioning, consistency and case studies.
 
-    198 notes · latest 2026-12-22 · [concept page](concepts/system-design.md)
+    210 notes · latest 2026-12-30 · [concept page](concepts/system-design.md)
     {: .nb-meta }
 
 -   :material-vector-square:{ .lg } **[Architecture](architecture/index.md)**
@@ -193,7 +193,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Images, builds and local dev environments.
 
-    9 notes · latest 2026-11-21 · [concept page](concepts/docker-containers.md)
+    10 notes · latest 2026-12-24 · [concept page](concepts/docker-containers.md)
     {: .nb-meta }
 
 -   :material-aws:{ .lg } **[Cloud & AWS](cloud-aws/index.md)**
@@ -211,7 +211,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Pipelines, deploys, infra as code, signals and incidents.
 
-    58 notes · latest 2026-12-21 · [concept page](concepts/devops-observability.md)
+    60 notes · latest 2026-12-29 · [concept page](concepts/devops-observability.md)
     {: .nb-meta }
 
 -   :material-shield-lock-outline:{ .lg } **[Security](security/index.md)**
@@ -220,7 +220,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Auth, tenant isolation, vulnerability classes, supply chain.
 
-    125 notes · latest 2026-12-22 · [concept page](concepts/security.md)
+    128 notes · latest 2026-12-29 · [concept page](concepts/security.md)
     {: .nb-meta }
 
 -   :material-chat-processing-outline:{ .lg } **[Using LLMs better](llm-usage/index.md)**
@@ -229,7 +229,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Prompting, context, coding agents and day-to-day workflows.
 
-    494 notes · latest 2026-12-22 · [concept page](concepts/llm-usage.md)
+    505 notes · latest 2026-12-30 · [concept page](concepts/llm-usage.md)
     {: .nb-meta }
 
 -   :material-robot-outline:{ .lg } **[AI engineering](ai-engineering/index.md)**
@@ -238,7 +238,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     RAG, agents, vector search, inference serving and evals.
 
-    679 notes · latest 2026-12-22 · [concept page](concepts/ai-engineering.md)
+    710 notes · latest 2026-12-30 · [concept page](concepts/ai-engineering.md)
     {: .nb-meta }
 
 -   :material-brain:{ .lg } **[ML fundamentals](ml-fundamentals/index.md)**
@@ -247,7 +247,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Models, training and research papers explained.
 
-    190 notes · latest 2026-12-22 · [concept page](concepts/ml-fundamentals.md)
+    194 notes · latest 2026-12-28 · [concept page](concepts/ml-fundamentals.md)
     {: .nb-meta }
 
 -   :material-account-group-outline:{ .lg } **[Career & leadership](engineering-career/index.md)**
@@ -256,7 +256,7 @@ Each topic has its notes, newest first, and a concept page that pulls the ideas 
 
     Tech lead skills, management, interviews and career growth.
 
-    478 notes · latest 2026-12-22 · [concept page](concepts/engineering-career.md)
+    488 notes · latest 2026-12-29 · [concept page](concepts/engineering-career.md)
     {: .nb-meta }
 
 </div>
@@ -313,30 +313,30 @@ The newest 12 notes. See [all notes by date](by-date.md) or [browse by tag](tags
 
 <div class="nb-latest" markdown>
 
-- **[Your RAG demo is not a launch check](ai-engineering/2026-12-22-newline-rag-demo-not-launch-check.md)**  
-  <span class="nb-meta">2026-12-22 · newline · AI engineering</span>
-- **[The unknown upper bound](engineering-career/2026-12-22-theengineeringmanager-the-unknown-upper-bound.md)**  
-  <span class="nb-meta">2026-12-22 · The Engineering Manager · Career & leadership</span>
-- **[The Sequence Knowledge - Issue #998: Decision Models: One Input, a Hundred Decisions](ai-engineering/2026-12-22-thesequence-knowledge-998-decision-models-gemini-decision-2.md)**  
-  <span class="nb-meta">2026-12-22 · TheSequence · AI engineering</span>
-- **[The SDLC is now a loop](ai-engineering/2026-12-22-tds-sdlc-is-now-a-loop.md)**  
-  <span class="nb-meta">2026-12-22 · Towards Data Science · AI engineering</span>
-- **[The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)](engineering-career/2026-12-22-pragmaticengineer-essay-challenge-winners-part-2.md)**  
-  <span class="nb-meta">2026-12-22 · The Pragmatic Engineer · Career & leadership</span>
-- **[The 10 Risks When an AI Agent Acts in Your Name](security/2026-12-22-thecodinggopher-10-risks-ai-agent-acts-your-name.md)**  
-  <span class="nb-meta">2026-12-22 · The Coding Gopher · Security</span>
-- **[System Design Is Not HARD: A Practical 5-Step Roadmap to Master It](system-design/2026-12-22-betterengineers-system-design-5-step-roadmap.md)**  
-  <span class="nb-meta">2026-12-22 · Better Engineering from Better Engineers · System design</span>
-- **[Shopify's 90-Day Rust Rewrite, Sandboxing AI Agents at Netflix, Uber's 750 PB Cloud Migration and more in Architecture Weekly #209](architecture/2026-12-22-softwarearchitectureweekly-209-shopify-rust-netflix-agents.md)**  
-  <span class="nb-meta">2026-12-22 · Architecture Weekly · Architecture</span>
-- **[Lesson 6 — Load Balancing Fundamentals](system-design/2026-12-22-javatsc-lesson-6-load-balancing-fundamentals.md)**  
-  <span class="nb-meta">2026-12-22 · Hands-on System Design with Java Spring Boot · System design</span>
-- **[I've changed my mind about CS degrees](engineering-career/2026-12-22-gregorojstersek-changed-my-mind-cs-degrees.md)**  
-  <span class="nb-meta">2026-12-22 · Engineering Leadership · Career & leadership</span>
-- **[Human Need: Significance](llm-usage/2026-12-22-tidyfirst-human-need-significance.md)**  
-  <span class="nb-meta">2026-12-22 · Software Design: Tidy First? · Using LLMs better</span>
-- **[How To Make A Stronger Model By Stitching Together Multiple Models](ml-fundamentals/2026-12-22-bytebytego-stronger-model-stitching-models.md)**  
-  <span class="nb-meta">2026-12-22 · ByteByteGo · ML fundamentals</span>
+- **[The AI Agent Production Project That Puts You in the Top 1% of AI Engineers](ai-engineering/2026-12-30-aiengineeringinsider-agent-production-project-five-protocols.md)**  
+  <span class="nb-meta">2026-12-30 · AI Engineering Insider · AI engineering</span>
+- **[TDS Daily: Your LLM judge is wrong sometimes](ai-engineering/2026-12-30-tds-your-llm-judge-is-wrong-sometimes.md)**  
+  <span class="nb-meta">2026-12-30 · Towards Data Science · AI engineering</span>
+- **[One System Design Question, Three Answers: Mid-Level vs Senior vs Staff Engineer](system-design/2026-12-30-designgurus-mid-senior-staff-url-shortener.md)**  
+  <span class="nb-meta">2026-12-30 · System Design Nuggets · System design</span>
+- **[Lesson 89: Capacity Planning](kafka-messaging/2026-12-30-handsonkafka-lesson-89-capacity-planning.md)**  
+  <span class="nb-meta">2026-12-30 · Hands On Kafka · Kafka & messaging</span>
+- **[How vLLM works, step by step](ai-engineering/2026-12-30-avichawla-how-vllm-works-step-by-step.md)**  
+  <span class="nb-meta">2026-12-30 · Daily Dose of Data Science · AI engineering</span>
+- **[Distributed SQL: Spanner TrueTime vs. HLC](databases/2026-12-30-systemdesignprimer-spanner-truetime-vs-hlc.md)**  
+  <span class="nb-meta">2026-12-30 · System Design Primer · Databases</span>
+- **[8 Prompt Patterns Every Engineer Should Know](llm-usage/2026-12-30-thecodinggopher-8-prompt-patterns-every-engineer.md)**  
+  <span class="nb-meta">2026-12-30 · The Coding Gopher · Using LLMs better</span>
+- **[We Added 2,000,000 Times and Got 1,020,433](system-design/2026-12-29-thecodinggopher-10-most-important-concurrency-concepts.md)**  
+  <span class="nb-meta">2026-12-29 · The Coding Gopher · System design</span>
+- **[The Sequence Knowledge - Issue #1002: Decision Models: Inside Liquid d1 from Cloud to Edge](ai-engineering/2026-12-29-thesequence-knowledge-1002-decision-models-liquid-d1.md)**  
+  <span class="nb-meta">2026-12-29 · TheSequence · AI engineering</span>
+- **[The Mock Interview Kit: Questions, Scripts and a Scoring Sheet to Use With a Friend](engineering-career/2026-12-29-dglearning-mock-interview-kit.md)**  
+  <span class="nb-meta">2026-12-29 · Cracking the Tech Interview · Career & leadership</span>
+- **[RAG System Design: 10 Production Problems and How Senior Engineers Solve Them](ai-engineering/2026-12-29-designgurus-rag-10-production-problems.md)**  
+  <span class="nb-meta">2026-12-29 · System Design Nuggets · AI engineering</span>
+- **[LightRAG or GraphRAG? Let your questions decide](ai-engineering/2026-12-29-newline-lightrag-or-graphrag-question-mix.md)**  
+  <span class="nb-meta">2026-12-29 · newline · AI engineering</span>
 
 </div>
 
@@ -346,7 +346,7 @@ The newest 12 notes. See [all notes by date](by-date.md) or [browse by tag](tags
 
 -   :material-package-variant-closed:{ .lg } **[Packages & tools](packages/index.md)**
 
-    Every library and tool the notes mention (4617), grouped by area.
+    Every library and tool the notes mention (4643), grouped by area.
 
 -   :material-lightbulb-on-outline:{ .lg } **[Concept pages](concepts/index.md)**
 

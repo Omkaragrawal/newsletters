@@ -1,9 +1,13 @@
 # ML fundamentals
 
-190 notes, newest first.
+194 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-28 | [Stephen Wolfram: What AI Means For Math, Science And Human Thinking](../ml-fundamentals/2026-12-28-ryanlpeterman-stephen-wolfram-ai-math-science.md) | The Peterman Pod | `podcast` `ai-research` `llm-limitations` `tool-calling` `computational-irreducibility` |
+| 2026-12-27 | [The Sequence Radar - Issue 1001: Last Week in AI — OpenAI and Anthropic Missed the Christmas Memo](../ml-fundamentals/2026-12-27-thesequence-radar-1001-christmas-memo.md) | TheSequence | `ai-news` `ai-research` `multi-agent` `formal-verification` `model-releases` |
+| 2026-12-25 | [What Can AI Learn From Biological Intelligence?](../ml-fundamentals/2026-12-25-aimadesimple-ai-learn-from-biological-intelligence.md) | Artificial Intelligence Made Simple | `neuroscience` `continual-learning` `catastrophic-forgetting` `agi` `ai-safety` |
+| 2026-12-24 | [AI Agent Engineering Interview #76 - The GRPO Free-Lunch Trap](../ml-fundamentals/2026-12-24-aiinterviewprep-grpo-free-lunch-trap.md) | AI Interview Prep | `grpo` `ppo` `reinforcement-learning` `ai-agents` `interview-prep` |
 | 2026-12-22 | [How To Make A Stronger Model By Stitching Together Multiple Models](../ml-fundamentals/2026-12-22-bytebytego-stronger-model-stitching-models.md) | ByteByteGo | `model-merging` `fine-tuning` `open-weight-models` `llm-fundamentals` |
 | 2026-12-21 | [The Sequence Chat - Issue 997: Goodfire's Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment](../ml-fundamentals/2026-12-21-thesequence-chat-997-goodfire-mechanistic-interpretability.md) | TheSequence | `alignment` `ai-research` `llm-security` `monitoring` |
 | 2026-12-18 | [Ring Attention in LLMs](../ml-fundamentals/2026-12-18-avichawla-ring-attention-in-llms.md) | Daily Dose of Data Science | `long-context` `transformers` `quantization` `llm-inference` |

@@ -1,9 +1,17 @@
 # Databases
 
-69 notes, newest first.
+77 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-30 | [Distributed SQL: Spanner TrueTime vs. HLC](../databases/2026-12-30-systemdesignprimer-spanner-truetime-vs-hlc.md) | System Design Primer | `distributed-sql` `clocks` `spanner` `consistency` `distributed-systems` |
+| 2026-12-28 | [SQL Roadmap & Interview Questions You Should Know to Crack the Interview](../databases/2026-12-28-aiengineeringinsider-sql-roadmap-interview-questions-2027.md) | AI Engineering Insider | `sql` `postgres` `window-functions` `data-modeling` `interviews` |
+| 2026-12-28 | [Database Federation: Why One Query Sees Three Different Moments](../databases/2026-12-28-systemdesignprimer-database-federation-three-moments.md) | System Design Primer | `database-federation` `consistency` `snapshots` `distributed-systems` `data-engineering` |
+| 2026-12-27 | [Eventual Consistency](../databases/2026-12-27-thecodinggopher-eventual-consistency.md) | The Coding Gopher | `eventual-consistency` `consistency` `linearizability` `cap-theorem` `replication` |
+| 2026-12-27 | [Dynamo Architecture: The Origin of Non-Relational Databases](../databases/2026-12-27-systemdesignfromscratch-dynamo-architecture-origin-nosql.md) | System Design From Scratch | `dynamo` `consistent-hashing` `eventual-consistency` `distributed-systems` `paper-review` |
+| 2026-12-25 | [The $12 Burger With a $15 Receipt: 10 Data Modeling Principles](../databases/2026-12-25-designgurus-10-data-modeling-principles.md) | System Design Nuggets | `data-modeling` `sql` `normalization` `databases` |
+| 2026-12-25 | [LSM Trees vs. B-Trees: Where Your Write Actually Goes](../databases/2026-12-25-systemdr-lsm-trees-vs-b-trees-write.md) | systemdr | `lsm-tree` `b-tree` `write-amplification` `rocksdb` `storage-engines` `bloom-filters` |
+| 2026-12-23 | [PostgreSQL Evolution and Internals: Foundations That Compound Over Decades](../databases/2026-12-23-systemdesignprimer-postgresql-evolution-internals.md) | System Design Primer | `postgres` `wal` `durability` `database-internals` `storage` |
 | 2026-12-22 | [A Deep Dive into MongoDB's Architecture](../databases/2026-12-22-thecodinggopher-mongodb-architecture-deep-dive.md) | The Coding Gopher | `mongodb` `replication` `sharding` `data-modeling` `wal` |
 | 2026-12-20 | [Data Lake vs Data Warehouse vs Lakehouse: How to Choose the Right Analytics Architecture](../databases/2026-12-20-designgurus-data-lake-warehouse-lakehouse.md) | System Design Nuggets | `data-engineering` `olap` `columnar` `object-storage` `lakehouse` |
 | 2026-12-17 | [Read-Your-Writes Consistency: Why Your Post Vanishes When You Pull to Refresh](../databases/2026-12-17-systemdesignprimer-read-your-writes-consistency.md) | System Design Primer | `read-your-writes` `replication-lag` `consistency` `mobile` `idempotency` |

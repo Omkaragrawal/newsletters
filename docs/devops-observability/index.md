@@ -1,9 +1,11 @@
 # DevOps, CI/CD & observability
 
-58 notes, newest first.
+60 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-29 | [A broken laptop, Zelda songs decoded, a flawed AI goalie, and more!](../devops-observability/2026-12-29-devto-dev-newsletter-broken-laptop-zelda-ai-goalie.md) | DEV Community | `debugging` `data-pipelines` `reverse-engineering` `testing` `community-digest` |
+| 2026-12-27 | [Git & GitHub Shortcuts: Commands Every Developer Should Know](../devops-observability/2026-12-27-betterengineers-git-github-shortcuts-every-developer.md) | Better Engineering from Better Engineers | `git` `github` `developer-productivity` |
 | 2026-12-21 | [Previews, linters, and weekly readings!](../devops-observability/2026-12-21-refactoring-previews-linters-weekly-readings.md) | Refactoring | `deployments` `progressive-delivery` `linting` `coding-agents` `engineering-leadership` |
 | 2026-12-16 | [Feature management in the age of AI](../devops-observability/2026-12-16-refactoring-feature-management-age-of-ai.md) | Refactoring | `feature-flags` `progressive-delivery` `ci-cd` `ai-coding` `release-engineering` |
 | 2026-12-12 | [Week 21: Advanced Processing Integrations](../devops-observability/2026-12-12-sdcourse-week-21-advanced-processing-integrations.md) | System Design Course from Systemdr | `logging` `log-analytics` `stream-processing` `full-text-search` `time-series` |

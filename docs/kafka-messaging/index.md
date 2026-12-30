@@ -1,9 +1,16 @@
 # Kafka & messaging
 
-56 notes, newest first.
+63 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-30 | [Lesson 89: Capacity Planning](../kafka-messaging/2026-12-30-handsonkafka-lesson-89-capacity-planning.md) | Hands On Kafka | `kafka` `kafka-streams` `capacity-planning` `rocksdb` |
+| 2026-12-29 | [Day 41: Kafka Streams Fundamentals](../kafka-messaging/2026-12-29-handsonkafka-day-41-kafka-streams-fundamentals.md) | Hands On Kafka | `kafka-streams` `stream-processing` `state-stores` `rocksdb` `kafka` `testing` |
+| 2026-12-26 | [Queue, Stream, Pub/Sub, or Event Store? 4 Questions That Pick the Right One](../kafka-messaging/2026-12-26-designgurus-queue-stream-pubsub-event-store.md) | System Design Nuggets | `message-queues` `pub-sub` `event-streaming` `event-sourcing` `system-design` |
+| 2026-12-26 | [Lesson 88: Standby Replicas](../kafka-messaging/2026-12-26-handsonkafka-lesson-88-standby-replicas.md) | Hands On Kafka | `kafka-streams` `state-stores` `failover` `rocksdb` `kafka` |
+| 2026-12-25 | [Day 40: Error Handling in Connect](../kafka-messaging/2026-12-25-handsonkafka-day-40-error-handling-in-connect.md) | Hands On Kafka | `kafka-connect` `error-handling` `dead-letter-queue` `testing` `kafka` |
+| 2026-12-24 | [Kafka Delivery Guarantees: At Most Once, At Least Once, and What "Exactly Once" Really Means](../kafka-messaging/2026-12-24-systemdr-kafka-delivery-guarantees-exactly-once.md) | System Design Interview Roadmap | `kafka` `exactly-once` `idempotency` `delivery-semantics` `interview-prep` |
+| 2026-12-23 | [Lesson 87: RocksDB Tuning](../kafka-messaging/2026-12-23-handsonkafka-lesson-87-rocksdb-tuning.md) | Hands On Kafka | `kafka-streams` `rocksdb` `memory-management` `state-stores` `kafka` |
 | 2026-12-22 | [Event-Driven Architecture: 20 Principles Every Backend Engineer Should Know](../kafka-messaging/2026-12-22-designgurus-event-driven-architecture-20-principles.md) | System Design Nuggets | `event-driven` `idempotency` `transactional-outbox` `saga` `schema-evolution` `backpressure` |
 | 2026-12-22 | [Day 39: Database Integration Patterns](../kafka-messaging/2026-12-22-handsonkafka-day-39-database-integration-patterns.md) | Hands On Kafka | `kafka-connect` `cdc` `postgres` `conflict-resolution` `kafka` |
 | 2026-12-19 | [Lesson 86: Prometheus Metrics](../kafka-messaging/2026-12-19-handsonkafka-lesson-86-prometheus-metrics.md) | Hands On Kafka | `prometheus` `metrics` `consumer-lag` `monitoring` `kafka` |

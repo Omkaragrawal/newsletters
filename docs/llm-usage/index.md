@@ -1,9 +1,20 @@
 # Using LLMs & coding agents better
 
-494 notes, newest first.
+505 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-30 | [8 Prompt Patterns Every Engineer Should Know](../llm-usage/2026-12-30-thecodinggopher-8-prompt-patterns-every-engineer.md) | The Coding Gopher | `prompt-engineering` `prompt-caching` `structured-outputs` `chain-of-thought` `few-shot` |
+| 2026-12-28 | [Karpathy's 3 Rules for Coding with AI](../llm-usage/2026-12-28-thecodinggopher-karpathy-3-rules-coding-with-ai.md) | The Coding Gopher | `coding-agents` `autoresearch` `verification` `agent-loop` `agents-md` |
+| 2026-12-28 | [Human Need: Economics OrXX Through Humanity](../llm-usage/2026-12-28-tidyfirst-human-need-economics-through-humanity.md) | Software Design: Tidy First? | `coding-agents` `ai-assisted-coding` `developer-productivity` `engineering-culture` |
+| 2026-12-28 | [How I AI: Inside Microsoft's bet on AI coworkers + Loom's AI playbook](../llm-usage/2026-12-28-lenny-how-i-ai-microsoft-copilot-loom-playbook.md) | Lenny's Newsletter (How I AI) | `coding-agents` `agent-skills` `evals` `enterprise-ai` `context-engineering` `prototyping` |
+| 2026-12-28 | [Agentic Verification 101](../llm-usage/2026-12-28-hungrymindsdev-agentic-verification-101.md) | Hungry Minds | `property-based-testing` `coding-agents` `temporal` `canary-deployment` `agent-skills` |
+| 2026-12-26 | [5 AI-Written Solutions That Look Right but Fail the Interview](../llm-usage/2026-12-26-dglearning-ai-written-solutions-fail-interview.md) | Cracking the Tech Interview | `ai-code-review` `interview-prep` `code-review` `testing` `edge-cases` |
+| 2026-12-26 | [12 AI Terms Every Engineer Should Know](../llm-usage/2026-12-26-thecodinggopher-12-ai-terms-every-engineer.md) | The Coding Gopher | `llm-fundamentals` `tokens` `rag` `quantization` `fine-tuning` `mcp` |
+| 2026-12-24 | [Why AI Makes Solo Devs Faster but Teams Slower | DEV Digest](../llm-usage/2026-12-24-devto-dev-digest-ai-solo-devs-faster-teams-slower.md) | DEV Community | `ai-productivity` `code-review` `rust` `monorepo` `digest` |
+| 2026-12-24 | [AI & Cognitive Debt](../llm-usage/2026-12-24-refactoring-ai-and-cognitive-debt.md) | Refactoring | `skill-atrophy` `critical-thinking` `cognitive-bias` `ai-assisted-development` |
+| 2026-12-23 | [Redesigning Tolaria and shipping Android!](../llm-usage/2026-12-23-refactoring-redesigning-tolaria-shipping-android.md) | Refactoring | `ai-workflows` `coding-agents` `design-systems` `feature-flags` `mcp` |
+| 2026-12-23 | [Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)](../llm-usage/2026-12-23-peteryang-learn-95-claude-code-30-minutes.md) | Peter Yang (Behind the Craft) | `claude-code` `coding-agents` `agent-workflows` `multi-agent` |
 | 2026-12-22 | [Human Need: Significance](../llm-usage/2026-12-22-tidyfirst-human-need-significance.md) | Software Design: Tidy First? | `coding-agents` `ai-assisted-coding` `engineering-culture` `leadership` |
 | 2026-12-22 | [How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste](../llm-usage/2026-12-22-lenny-how-i-ai-opus-56-sonnet-56-review.md) | Lenny's Newsletter (How I AI) | `claude-code` `coding-agents` `llm-models` `ai-assisted-coding` `prompting` |
 | 2026-12-22 | [Genie Session Recap: Using Google's Antigravity to Search for Beauty](../llm-usage/2026-12-22-tidyfirst-genie-session-antigravity-beauty.md) | Software Design: Tidy First? | `coding-agents` `code-quality` `refactoring` `rust` `b-tree` |

@@ -1,10 +1,13 @@
 # Security
 
-125 notes, newest first.
+128 notes, newest first.
 
 | Date | Note | Source | Tags |
 |---|---|---|---|
+| 2026-12-29 | [2027: The Year You Get Your First AI Security Job. Stop Applying Only for AI Engineer Roles.](../security/2026-12-29-aiengineeringinsider-first-ai-security-job-2027.md) | AI Engineering Insider | `ai-security` `job-market` `roadmap` `threat-modeling` `prompt-injection` `career` |
+| 2026-12-26 | [How Does SSO Work?](../security/2026-12-26-betterengineers-how-does-sso-work.md) | Better Engineering from Better Engineers | `sso` `authentication` `saml` `oidc` `mfa` |
 | 2026-12-22 | [The 10 Risks When an AI Agent Acts in Your Name](../security/2026-12-22-thecodinggopher-10-risks-ai-agent-acts-your-name.md) | The Coding Gopher | `agent-security` `prompt-injection` `owasp` `agent-permissions` `agent-memory` `human-in-the-loop` |
+| 2026-12-22 | [Six things to do before the next cyberattack](../security/2026-12-22-exponentialview-six-things-before-next-cyberattack.md) | Exponential View | `phishing` `passkeys` `prompt-injection` `authentication` |
 | 2026-12-17 | [How Modern Apps Manage Passwords, API Keys, and Secrets](../security/2026-12-17-systemdesignone-hashicorp-vault-secrets-management.md) | System Design One | `secrets-management` `kubernetes` `authentication` `access-control` `aws` |
 | 2026-12-15 | [How AI Agent Identity Actually Works](../security/2026-12-15-thecodinggopher-how-ai-agent-identity-works.md) | The Coding Gopher | `agent-security` `oauth` `jwt` `mcp` `authorization` |
 | 2026-12-14 | [Your browser agent needs the password. Your LLM doesn't. | DEV Digest](../security/2026-12-14-devto-dev-digest-browser-agent-password.md) | DEV Community | `agent-security` `secrets-management` `webhooks` `observability` `digest` |
